@@ -1,0 +1,606 @@
+{
+  "ma-0": {
+    "id": "ma26",
+    "variant": 3,
+    "change": "Der nächste Sensor meldet −√16. Zur kleinsten passenden Zahlenmenge stehen natürliche, ganze und rationale Zahlen zur Wahl. Welche passt und warum?",
+    "reason": "−√16 = −4. Der Wert ist ganz und negativ. Er ist auch rational, denn −4 = −4/1. Von den drei Mengen ist die der ganzen Zahlen die kleinste passende."
+  },
+  "ma-1": {
+    "id": "ma1",
+    "variant": 3,
+    "change": "Gib die Abweichung mit Vorzeichen in Millimetern an. Was bedeutet sie, wenn die Abweichung als Istmaß minus Sollmaß definiert ist?",
+    "reason": "−0,00072 × 1 000 = −0,72 mm. Das Bauteil ist um 0,72 mm kürzer als geplant. Die Umrechnung ändert die Richtung nicht.",
+    "number": -0.72
+  },
+  "ma-2": {
+    "id": "ma1",
+    "variant": 4,
+    "change": "Ein 2 m² großes Stück desselben Films wird eingeschmolzen. Welches Volumen ergibt das in Litern, wenn es weder schrumpft noch aufquillt?",
+    "reason": "250 Mikrometer = 0,00025 m. Fläche mal Dicke ist 2 × 0,00025 = 0,0005 m³. Ein Kubikmeter fasst 1 000 Liter, also hat der Film 0,5 Liter Volumen.",
+    "number": 0.5
+  },
+  "ma-3": {
+    "id": "ma27",
+    "variant": 3,
+    "change": "Die Werkstatt rundet nun den Stückpreis kaufmännisch auf Cent. Wie viel mehr kosten die acht Stück in Cent?",
+    "reason": "Pro Stück sind es nun 1,28 €. Acht Stück kosten 10,24 € statt 10,20 €. Die Differenz beträgt 4 Cent. Kläre vor dem Vergleich die Rundungsregel.",
+    "number": 4
+  },
+  "ma-4": {
+    "id": "ma2",
+    "variant": 3,
+    "change": "In einem anderen Auftrag sind 18 Etiketten fehlerhaft. Das entspricht 0,6 %. Wie viele Etiketten wurden insgesamt geprüft?",
+    "reason": "0,6 % = 0,006. Der Gesamtumfang ist 18 ÷ 0,006 = 3 000. Prüfe mit 0,006 × 3 000 = 18.",
+    "number": 3000
+  },
+  "ma-5": {
+    "id": "ma28",
+    "variant": 3,
+    "change": "Der Sollwert bleibt −7 °C. Die Anzeige warnt genau dann, wenn |T + 7| > 2 gilt. Welcher Temperaturbereich löst keine Warnung aus?",
+    "reason": "Der Abstand zu −7 darf höchstens 2 betragen. Das ergibt −9 ≤ T ≤ −5 in °C. Auch die beiden Randwerte sind zulässig, weil die Warnung erst bei einem größeren Abstand auslöst."
+  },
+  "ma-6": {
+    "id": "ma5",
+    "variant": 3,
+    "change": "Ein anderes Modell lautet (x² − 4x) ÷ x. Vereinfache den Term und erkläre, was ein Tabellenprogramm bei x = 0 melden sollte.",
+    "reason": "Klammere x im Zähler aus. Für x ≠ 0 gilt x(x − 4) ÷ x = x − 4. Bei null ist der ursprüngliche Quotient 0 ÷ 0 undefiniert. Trage dort keinen Messwert −4 ein."
+  },
+  "ma-7": {
+    "id": "ma29",
+    "variant": 3,
+    "change": "Beim nächsten Modell gilt t = 80 × 16^(−3/4). Berechne die Zeit in Sekunden und prüfe, ob sie unter 80 liegt.",
+    "reason": "Die vierte Wurzel aus 16 ist 2. Die dritte Potenz ergibt 8. Für den negativen Exponenten verwendest du 1/8, also 80 ÷ 8 = 10 Sekunden.",
+    "number": 10
+  },
+  "ma-8": {
+    "id": "ma22",
+    "variant": 3,
+    "change": "Was ergibt log₁₀(a² × b) mit denselben Werten? Erkläre auch, weshalb hier positive Messwerte gegeben sind.",
+    "reason": "Logarithmen eines Produkts addieren sich. Der Exponent wird zum Faktor, also 2 × 5 + 2 = 12. Für die verwendeten reellen Logarithmen von a und b müssen beide Werte positiv sein.",
+    "number": 12
+  },
+  "ma-9": {
+    "id": "ma0",
+    "variant": 3,
+    "change": "Derselbe Anbieter rechnet jetzt jede angefangene Stunde voll ab. Welche tatsächlichen Mietzeiten sind mit einem Beleg über 22 € vereinbar?",
+    "reason": "Die Rechnung steht für sechs verrechnete Stunden. Jede Dauer über fünf bis einschließlich sechs Stunden passt. Genau fünf Stunden würden nur fünf Stunden kosten."
+  },
+  "ma-10": {
+    "id": "ma4",
+    "variant": 3,
+    "change": "Eine Pyramide hat ebenfalls 8 cm Höhe und 9π cm² Grundfläche. Vergleiche ihr Volumen mit dem einer Kugel mit 3 cm Radius. Nenne das Verhältnis Kugel zu Pyramide.",
+    "reason": "Bei der Pyramide ist es wieder Grundfläche mal Höhe durch drei, also 24π cm³. Für die Kugel gilt V = 4πr³/3 = 36π cm³. Das Verhältnis ist 36/24 = 1,5. Die Kugel hat 50 % mehr Volumen.",
+    "number": 1.5
+  },
+  "ma-11": {
+    "id": "ma4",
+    "variant": 4,
+    "change": "Der Radius wächst stattdessen um 20 %. Wie hoch steht die Flüssigkeit danach in cm, wenn es zuvor 36 cm waren?",
+    "reason": "Der Radius wächst auf das 1,2-Fache. Die neue Grundfläche ist 1,2² = 1,44 Mal so groß. 36 cm ÷ 1,44 ergibt 25 cm. Prüfe mit 25 × 1,44 = 36.",
+    "number": 25
+  },
+  "ma-12": {
+    "id": "ma3",
+    "variant": 3,
+    "change": "Ein Anbieter beschreibt seinen Tarif nun als 2y − 4x = 12. Vergleiche ihn mit y = 6 + 2x. Wie viele Lösungen gibt es und was heißt das für die Tarifwahl?",
+    "reason": "Durch zwei teilen und umstellen liefert y = 2x + 6. Beide Gleichungen beschreiben dieselbe Gerade. Bei frei wählbarem x gibt es unendlich viele gemeinsame Punkte und keinen Preisvorteil."
+  },
+  "ma-13": {
+    "id": "ma30",
+    "variant": 3,
+    "change": "Die zweite Waage zeigte 2 kg zu viel. A + C sind also 9 kg. Bestimme das korrigierte Gewicht von A und kontrolliere alle drei Gleichungen.",
+    "reason": "2A = 9 + 9 − 12 = 6, also A = 3 kg. Dann sind B = 6 kg und C = 6 kg. Die Summen sind 9, 9 und 12 kg. Dokumentiere auch bei einem Gleichungslöser die drei Eingaben.",
+    "number": 3
+  },
+  "ma-14": {
+    "id": "ma5",
+    "variant": 4,
+    "change": "Aus 16 m Randprofil soll ein Rechteck mit 17 m² entstehen. Zeige ohne Probieren, ob sich das ausgeht.",
+    "reason": "Bei Umfang 16 m gilt Länge = 8 − x. Die Fläche x(8 − x) = 16 − (x − 4)² ist höchstens 16 m². Ein Quadrat mit Seite 4 m schafft genau das Maximum. Für 17 m² gibt es keine reelle Lösung."
+  },
+  "ma-15": {
+    "id": "ma8",
+    "variant": 3,
+    "change": "Du misst nur zur vollen Stunde. Ab welcher Messung liegt der Wert erstmals unter 50 mg/l, wenn die erste Messung nach einer Stunde erfolgt?",
+    "reason": "Nach drei Stunden sind es noch 51,2 mg/l, nach vier Stunden 40,96 mg/l. Die vierte Messung ist die erste unter der Grenze. Die exakte Grenzzeit dazwischen ist keine Messung.",
+    "number": 4
+  },
+  "ma-16": {
+    "id": "ma31",
+    "variant": 3,
+    "change": "Löse dieselbe Gleichung auf 0 ≤ t ≤ 4π am Prüfungsgerät. Halte den Winkelmodus, die Gleichung, den Bereich und die Ergebnisse fest. Wie viele Lösungen findest du?",
+    "reason": "Im Bogenmaß schneidet y = 0,5 den Sinus zweimal pro Periode. Zu π/6 und 5π/6 kommen 13π/6 und 17π/6 hinzu. Insgesamt sind es 4. Kontrolliere durch Einsetzen und am Graphen.",
+    "number": 4
+  },
+  "ma-17": {
+    "id": "ma6",
+    "variant": 3,
+    "change": "Du willst bei derselben Höhe auf genau 5 % Steigung kommen. Welche waagrechte Länge in Metern verlangt das Modell?",
+    "reason": "5 % bedeutet Höhe ÷ waagrechte Länge = 0,05. Damit ist die Länge 1,2 ÷ 0,05 = 24 m. Die Strecke entlang der schrägen Fläche ist etwas länger.",
+    "number": 24
+  },
+  "ma-18": {
+    "id": "ma0",
+    "variant": 4,
+    "change": "Skizziere den Preis bis zur vierten Stunde. Welche Zeitspanne passt zu einer Rechnung über 7 €? Zeige, welche Randwerte dazugehören.",
+    "reason": "Für eine positive Mietzeit bis einschließlich 2 h gilt 3 €, über 2 bis einschließlich 3 h gilt 5 €, über 3 bis einschließlich 4 h gilt 7 €. Die Stufen sind links offen und rechts geschlossen."
+  },
+  "ma-19": {
+    "id": "ma0",
+    "variant": 5,
+    "change": "Wie viel war bei Minute null im Tank, wenn die Rate auch vorher galt? Formuliere die Gleichung und erkläre, wo du sie nicht mehr verwenden darfst.",
+    "reason": "Gehe zwei Minuten zurück und addiere 6 Liter. Der Anfangswert ist 55 Liter. V(t) = 55 − 3t trifft beide Messpunkte. Spätestens beim Leerwerden nach 55/3 Minuten endet dieses Modell.",
+    "number": 55
+  },
+  "ma-20": {
+    "id": "ma32",
+    "variant": 3,
+    "change": "Vergleiche t(n) = 24/n mit der Seitenlänge s(n) = √(24/n) eines quadratischen Filters der Fläche 24/n m². Was passiert bei viermal so vielen Pumpen? Welche n sind möglich?",
+    "reason": "t(4n) = t(n)/4. Die Seitenlänge sinkt nur auf die Hälfte, denn √(1/4) = 1/2. Skizziere beide fallenden Kurven für n > 0. Für die Zahl der Pumpen passen nur positive ganze Zahlen."
+  },
+  "ma-21": {
+    "id": "ma11",
+    "variant": 3,
+    "change": "Die Form wird enger und lautet nun g(x) = 4(x − 2)² − 9. Bestimme die rechte Nullstelle und begründe, was sich am Scheitel ändert.",
+    "reason": "4(x − 2)² = 9 ergibt x = 2 ± 1,5. Rechts liegt 3,5. Der Scheitel bleibt bei (2 | −9), da die Streckung nur den quadratischen Anteil betrifft.",
+    "number": 3.5
+  },
+  "ma-22": {
+    "id": "ma7",
+    "variant": 3,
+    "change": "Die Raumtemperatur beträgt nun 25 °C, der Ofen ist anfangs wieder 100 °C heiß. Der Überschuss halbiert sich weiterhin stündlich. Wie warm ist er nach einer Stunde?",
+    "reason": "Der Startüberschuss ist 100 − 25 = 75 °C. Damit gilt T(t) = 25 + 75 × 0,5ᵗ. Nach einer Stunde erhältst du 25 + 37,5 = 62,5 °C.",
+    "number": 62.5
+  },
+  "ma-23": {
+    "id": "ma7",
+    "variant": 4,
+    "change": "Ohne Rundung wäre der vierte Wert 172,8. Prognostiziere den nächsten auf ganze Einheiten. Was könnte die Prognose bei einem begrenzten Lager widerlegen?",
+    "reason": "172,8 × 1,2 = 207,36, gerundet 207. Bei nur 200 Lagerplätzen ist diese Prognose unmöglich. Prüfe vor dem Fortsetzen, ob die Wachstumsannahme noch gilt.",
+    "number": 207
+  },
+  "ma-24": {
+    "id": "ma5",
+    "variant": 5,
+    "change": "Zu welchem Zeitpunkt t > 0 ist der Strahl wieder auf 4 m Höhe? Gib t in Sekunden an. Woran erkennst du, dass das Wasser dann abwärts fliegt?",
+    "reason": "Setze h(t) = 4. Dann ist t(3 − t) = 0. Bei t = 0 beginnt der Strahl. Bei t = 3 erreicht er die Höhe erneut. h′(3) = −3 bestätigt die Abwärtsbewegung.",
+    "number": 3
+  },
+  "ma-25": {
+    "id": "ma0",
+    "variant": 6,
+    "change": "Für den Bau darfst du nur 0 ≤ x ≤ 2 verwenden. Wie viele der beiden Schnittpunkte bleiben im Bauabschnitt? Begründe am Graphen.",
+    "reason": "Die Schnittpunkte sind (−1 | 1) und (3 | 9). Beide liegen außerhalb des Abschnitts. Im erlaubten Bereich bleibt die Gerade über der Parabel. Es gibt dort 0 gemeinsame Punkte.",
+    "number": 0
+  },
+  "ma-26": {
+    "id": "ma0",
+    "variant": 7,
+    "change": "Zum Vergleich legt der Laden im Rechenmodell 1 000 € für zwei Jahre zu jährlich 3 % mit Zinseszins an. Wie viele Euro Ertrag sind das ohne Steuern und Gebühren?",
+    "reason": "Der Faktor 1,03 wirkt jedes Jahr auf den neuen Stand. 1 000 × 1,03² = 1 060,90 €. Ziehe das Anfangskapital ab. Der Ertrag von 60,90 € enthält 0,90 € Zinsen auf die ersten Zinsen.",
+    "number": 60.9
+  },
+  "ma-27": {
+    "id": "ma9",
+    "variant": 3,
+    "change": "Ein Messprogramm versucht an genau diesem Winkel den Tangens auszugeben. Was erwartest du und woran erkennst du ein Rundungsproblem?",
+    "reason": "tan(x) = sin(x) ÷ cos(x). Hier ist der Nenner null. Der Tangens ist undefiniert. Ein sehr großer endlicher Wert kann entstehen, wenn das Gerät π nur näherungsweise einsetzt."
+  },
+  "ma-28": {
+    "id": "ma33",
+    "variant": 3,
+    "change": "Der Sensor meldet für t = 2 nun fest den Wert 5. Ist der Verlauf stetig? Welche Zahl müsste die Software stattdessen an dieser Stelle ergänzen?",
+    "reason": "Links und rechts bleibt der Grenzwert 4. Mit dem Funktionswert 5 besteht eine behebbare Unstetigkeit. Mit dem Wert 4 stimmen Funktionswert und Grenzwert überein.",
+    "number": 4
+  },
+  "ma-29": {
+    "id": "ma10",
+    "variant": 3,
+    "change": "Ein anderer Lift folgt h(t) = 10 − t² für 0 ≤ t ≤ 3. Wie groß ist seine momentane Höhenänderung in m/s bei t = 2? Vergleiche mit dem Mittel für die ersten zwei Sekunden.",
+    "reason": "h′(t) = −2t, bei 2 s also −4 m/s. Die Sekante zwischen 0 und 2 s hat die Steigung (6 − 10) ÷ 2 = −2 m/s. Am Ende sinkt der Lift schneller als im Mittel.",
+    "number": -4
+  },
+  "ma-30": {
+    "id": "ma11",
+    "variant": 4,
+    "change": "Ein Signalverstärker liefert stattdessen g(t) = t × (2t + 1)³. Bestimme g′(1) und benenne die beiden Rechenschritte.",
+    "reason": "Die Produktregel ergibt g′(t) = (2t + 1)³ + t × 3(2t + 1)² × 2. Die letzte 2 ist die innere Ableitung aus der Kettenregel. Bei t = 1 ergibt das 27 + 54 = 81.",
+    "number": 81
+  },
+  "ma-31": {
+    "id": "ma11",
+    "variant": 5,
+    "change": "Bestimme die Steigung am Wendepunkt. Ist dort auch ein Hoch- oder Tiefpunkt? Zeichne die Tangente am Gerät.",
+    "reason": "h(2) = 4. Setze 2 in h′ ein. 3 × 4 − 24 + 10 = −2. Die Tangente y = 4 − 2(x − 2) fällt. Die Steigung ist ungleich null, also liegt dort kein Extrempunkt vor.",
+    "number": -2
+  },
+  "ma-32": {
+    "id": "ma12",
+    "variant": 3,
+    "change": "Bestimme den Bestand von B nach 4 Minuten in Litern. Skizziere die beiden Bestandsgraphen und zeige, wo ihre Tangenten parallel sind.",
+    "reason": "Eine Stammfunktion von 2t + 1 ist t² + t. Daher B(4) = 5 + 16 + 4 = 25. A liegt überall 7 Liter darüber. Zu jedem gleichen Zeitpunkt haben beide dieselbe Tangentensteigung.",
+    "number": 25
+  },
+  "ma-33": {
+    "id": "ma12",
+    "variant": 4,
+    "change": "Ein zweiter Auftrag hat die Rate 4t³ − 2t. Für ihn gilt F(1) = 6. Bestimme F(2) und kontrolliere das Ergebnis durch Ableiten.",
+    "reason": "F(t) = t⁴ − t² + C. Bei 1 verschwinden die beiden Potenzen in der Differenz, also C = 6. F(2) = 16 − 4 + 6 = 18. Die Ableitung ist wieder 4t³ − 2t.",
+    "number": 18
+  },
+  "ma-34": {
+    "id": "ma12",
+    "variant": 5,
+    "change": "Halbiere die Intervallbreite. Wie groß ist nun die linke Summe in Litern? Erkläre, wohin sie bei immer feinerer Unterteilung strebt.",
+    "reason": "Die vier Höhen sind 0, 1, 2 und 3. Multipliziert mit 0,5 Minuten ergeben sie 3 Liter. Da die Rate steigt, bleibt die linke Summe unter dem Integral. Der Grenzwert ist 2² − 0² = 4 Liter.",
+    "number": 3
+  },
+  "ma-35": {
+    "id": "ma12",
+    "variant": 6,
+    "change": "Die Pumpe zählt alle bewegten Liter, auch den Abfluss positiv. Wie viele Liter zeigt sie nach dem Versuch? Was unterscheidet diese Zahl vom neuen Tankinhalt?",
+    "reason": "Das Integral des Betrags addiert 12 + 10 = 22 Liter. Der Tankinhalt wächst nur um 2 Liter. Für den Endbestand brauchst du zusätzlich den Anfangsbestand.",
+    "number": 22
+  },
+  "ma-36": {
+    "id": "ma13",
+    "variant": 3,
+    "change": "Eine Grafik vergleicht 25 % mit 30 %. Ihre Balken beginnen bei 20 %. Wie groß wirkt der zweite Balken im Vergleich zum ersten und wie groß ist der tatsächliche relative Anstieg?",
+    "reason": "Die sichtbaren Höhen 5 und 10 erwecken den Eindruck einer Verdopplung. Der Anteil steigt aber um 5 Prozentpunkte. Bezogen auf 25 sind 5 ÷ 25 = 20 % Zuwachs."
+  },
+  "ma-37": {
+    "id": "ma13",
+    "variant": 4,
+    "change": "Die letzte Lieferung dauert 60 statt 20 Minuten. Gib die neue Spannweite in Minuten ein. Berechne am Gerät für alle acht Lieferungen Varianz und Standardabweichung mit Divisor 8. Was bleibt an der Box gleich?",
+    "reason": "Spannweite 60 − 2 = 58 min. Bei Mittelwert 14,5 min ist die mittlere quadrierte Abweichung 309,75 min². Ihre Wurzel ist σ ≈ 17,60 min. Q1 = 5, Median = 9 und Q3 = 13 bleiben gleich, weil sich nur das Maximum ändert.",
+    "number": 58
+  },
+  "ma-38": {
+    "id": "ma14",
+    "variant": 3,
+    "change": "Berechne die beobachtete relative Häufigkeit als Prozentwert mit einer Nachkommastelle. Muss der nächste Wurf die Abweichung ausgleichen?",
+    "reason": "14 ÷ 60 × 100 = 23,3 % gerundet. Bei unabhängigen fairen Würfen beträgt die Chance auf eine Sechs weiter 1/6. Die bisherigen Ergebnisse erzwingen keinen Ausgleich.",
+    "number": 23.3
+  },
+  "ma-39": {
+    "id": "ma14",
+    "variant": 4,
+    "change": "Nach dem ersten Zug wird das Ticket zurückgelegt und gemischt. Zeichne den neuen Baum. Wie groß ist die Wahrscheinlichkeit für genau ein rotes Ticket in Prozent?",
+    "reason": "Beide Stufen haben nun dieselben Anteile. Rot-Blau und Blau-Rot liefern je 2/5 × 3/5 = 0,24. Zusammen sind es 48 %. Vergleiche die zweiten Zweige mit dem ersten Baum.",
+    "number": 48
+  },
+  "ma-40": {
+    "id": "ma15",
+    "variant": 3,
+    "change": "Bei 40 unabhängigen Tests beträgt die Erfolgswahrscheinlichkeit jeweils 0,8. Wie wahrscheinlich sind 30 bis 35 Erfolge einschließlich? Nutze dein Gerät. Runde in Prozent auf eine Nachkommastelle und nenne eine Grenze des Modells.",
+    "reason": "X ist binomialverteilt mit n = 40 und p = 0,8. Für F(k) = P(X ≤ k) gilt P(30 ≤ X ≤ 35) = F(35) − F(29) ≈ 0,763316. Das sind 76,3 %. Ein gemeinsamer Defekt könnte die Tests voneinander abhängig machen.",
+    "number": 76.3
+  },
+  "ma-41": {
+    "id": "ma16",
+    "variant": 3,
+    "change": "Das symmetrische 90-%-Intervall reicht von 12 bis 28 Minuten. Bestimme am Gerät die Standardabweichung σ in Minuten auf zwei Dezimalstellen. Welches Quantil der Standardnormalverteilung brauchst du?",
+    "reason": "Die Mitte ist 20 min. Unter 28 min liegen 95 %. Das 0,95-Quantil der Standardnormalverteilung ist etwa 1,64485. Aus 28 = 20 + 1,64485 × σ folgt σ ≈ 4,86 min. Die 95 % sind eine Fläche unter der Dichtekurve.",
+    "number": 4.86
+  },
+  "ma-42": {
+    "id": "ma17",
+    "variant": 3,
+    "change": "Zeichne ein Venn-Diagramm und berechne, wie viele Gäste keine der beiden Karten haben. Ist die Gruppe mit beiden Karten eine echte Teilmenge der Bahngruppe?",
+    "reason": "Nur Bahn 30, beide 12, nur Rad 18. Damit bleiben 80 − 60 = 20 ohne Karte. Alle mit beiden Karten haben eine Bahnkarte. Weitere 30 haben nur sie, daher ist die Teilmenge echt.",
+    "number": 20
+  },
+  "ma-43": {
+    "id": "ma18",
+    "variant": 3,
+    "change": "Der Wegweiser wird um 90° gegen den Uhrzeigersinn gedreht. Gib die neue x-Komponente bei Länge 1 an und prüfe mit dem Skalarprodukt.",
+    "reason": "Aus (0,6 | 0,8) wird (−0,8 | 0,6). Das Skalarprodukt 0,6 × (−0,8) + 0,8 × 0,6 = 0 bestätigt den rechten Winkel. Die Länge bleibt 1.",
+    "number": -0.8
+  },
+  "ma-44": {
+    "id": "ma19",
+    "variant": 3,
+    "change": "Ist der Winkel durch beide Seiten und die Fläche eindeutig bestimmt? Nenne die zweite mögliche Winkelgröße in Grad und erkläre, was sich an der dritten Seite ändert.",
+    "reason": "Auch 150° hat den Sinus 0,5. Daher ist die Fläche gleich. Im Kosinussatz ändert cos(α) das Vorzeichen. Bei 150° ist die gegenüberliegende Seite länger als bei 30°.",
+    "number": 150
+  },
+  "ma-45": {
+    "id": "ma20",
+    "variant": 3,
+    "change": "Erstelle für einen 5 m hohen Bogen mit Bodenpunkten x = ±2 ein Modell h(x) = 5 − a × x⁴. Bestimme a und prüfe beide Randwerte.",
+    "reason": "Am Rand gilt 0 = 5 − a × 16. Damit a = 5/16 = 0,3125. Beide Randwerte haben dieselbe vierte Potenz, also erreicht der symmetrische Bogen dort den Boden. Außerhalb gilt das Modell nicht.",
+    "number": 0.3125
+  },
+  "ma-46": {
+    "id": "ma21",
+    "variant": 3,
+    "change": "Eine andere Reihe beginnt ebenfalls bei 80 und verliert monatlich genau 20 Stück. Formuliere sie rekursiv und explizit. Wann liefern die Modelle zum ersten Mal verschiedene Werte?",
+    "reason": "b₀ = 80, bₙ₊₁ = bₙ − 20 und bₙ = 80 − 20n. Bei n = 1 sind beide 60. Bei n = 2 stehen 40 den 45 gegenüber. Beim Bestand endet das lineare Modell spätestens bei null."
+  },
+  "ma-47": {
+    "id": "ma22",
+    "variant": 4,
+    "change": "Ein anderes Gerät zeigt y = ln(x). Um welchen Faktor musst du x verändern, damit y um genau 2 steigt? Runde auf zwei Nachkommastellen.",
+    "reason": "Gesucht ist k mit ln(kx) − ln(x) = ln(k) = 2. Die Umkehrfunktion ist die e-Funktion, also k = e² ≈ 7,39. Die Basis 10 des ersten Geräts spielt hier keine Rolle.",
+    "number": 7.39
+  },
+  "ma-48": {
+    "id": "ma23",
+    "variant": 3,
+    "change": "Der Punkt (1 | 4) gehört zum selben Profil. Bestimme a. Prüfe anschließend, ob die zusätzliche Angabe f′(1) = 2 mit deinem Modell vereinbar ist.",
+    "reason": "Setze f(1) = a + 3 + 2 = 4, also a = −1. Die Ableitung ist −4x³ + 6x, bei 1 also 2. Die Angabe passt. Die geforderte Symmetrie steckt bereits im Ansatz.",
+    "number": -1
+  },
+  "ma-49": {
+    "id": "ma24",
+    "variant": 3,
+    "change": "Bestimme am Gerät die Ausgleichsgerade und den Pearson-Koeffizienten r für die vier Paare. Gib die Prognose des Exponentialmodells für x = 4 ein. Belegt ein großes r hier eine lineare Beziehung?",
+    "reason": "3 × 2⁴ = 48. Die Gerade y = 6,9x + 0,9 ergibt dagegen 28,5. Trotz r ≈ 0,959 trifft nur die Exponentialkurve alle vier Punkte exakt. Beide Prognosen liegen außerhalb des Messbereichs. Mehr Daten wären hilfreich.",
+    "number": 48
+  },
+  "ma-50": {
+    "id": "ma25",
+    "variant": 3,
+    "change": "Welches Spiel erreicht häufiger mindestens 4 Punkte? Vergleiche die Verteilungsfunktionen bei x = 4. Was würdest du bei einer festen Mindestanforderung wählen?",
+    "reason": "F(4) ist die Chance auf höchstens 4 Punkte. Sie ist bei A null, bei B 0,5. Da kein Spiel genau 4 ausschüttet, erreichen 100 % bei A und 50 % bei B das Ziel. Beide haben denselben Mittelwert."
+  },
+  "de-51": {
+    "id": "de11",
+    "variant": 3,
+    "change": "Hör die Durchsage einmal an. „Zwei Wagen sind geprüft. Ob der dritte heute durchkommt, erfahren wir erst nach vier.“ Formuliere eine kurze Sprachnachricht und eine offene Frage.",
+    "reason": "„Zwei Wagen sind geprüft, beim dritten ist die Abnahme noch offen. Erst nach vier wissen wir mehr. Wer informiert dann den Fahrdienst?“ Behalte „nach vier“ bei, solange die genaue Uhrzeit ungeklärt ist."
+  },
+  "de-52": {
+    "id": "de6",
+    "variant": 3,
+    "change": "Moderiere eine Minute lang. Person A fürchtet, dass ein früherer Schichtbeginn Eltern ausschließt. Person B braucht eine Übergabe vor Ladenöffnung. Formuliere dann dieselbe Bitte an die Geschäftsführung.",
+    "reason": "Fasse beide Interessen fair zusammen. Bitte um eine konkrete Lösung, etwa eine rotierende Frühübergabe. Gegenüber der Geschäftsführung nennst du zusätzlich Zuständigkeit und Testdauer. Lass eine Person sagen, ob sie ihre Position wiedererkennt."
+  },
+  "de-53": {
+    "id": "de4",
+    "variant": 3,
+    "change": "Eine Tabelle nennt 12 Minuten reine Fahrt plus 18 Minuten Wartezeit für die neue Linie und 24 plus 3 für die alte. Schreibe eine Überschrift für Pendelnde und begründe deine Wahl.",
+    "reason": "„Neue Linie fährt schneller, die Reise dauert drei Minuten länger.“ Insgesamt sind es 30 statt 27 Minuten. Halte die Annahmen zu Startzeit, Wartezeit und Umsteigen fest. Ein anderer Fahrplan könnte den Vorteil umkehren."
+  },
+  "de-54": {
+    "id": "de1",
+    "variant": 3,
+    "change": "Schreibe mit diesen Angaben einen Protokolleintrag. Kim holt Angebote ein, die Leitung prüft nächste Woche und ein Betrag wurde nicht genannt. Lasse keine erfundenen Kosten einfließen.",
+    "reason": "„Kim holt bis Freitag Angebote ein. Die Leitung prüft sie nächste Woche. Budget und Kaufentscheidung sind offen.“ Prüfe, ob jede Frist bei der richtigen Handlung steht und ungeklärte Punkte als offen erkennbar bleiben."
+  },
+  "de-55": {
+    "id": "de9",
+    "variant": 3,
+    "change": "Schreibe „Gib mir bis morgen Bescheid, ob’s passt“ für eine bisher unbekannte Projektpartnerin um. Mach deutlich, worüber sie entscheidet, und erläutere zwei Änderungen.",
+    "reason": "„Könnten Sie mir bitte bis morgen mitteilen, ob Sie dem Liefertermin zustimmen?“ Die förmliche Anrede passt zum Kontakt. Der konkrete Liefertermin löst die unbestimmte Wendung „ob’s passt“ auf."
+  },
+  "de-56": {
+    "id": "de2",
+    "variant": 3,
+    "change": "Schreibe zwei gegensätzliche kurze Beiträge zur Aktion, einen für die Firmenseite und einen für die Beschäftigtenvertretung. Nenne zu jedem eine Information, die du erst belegen müsstest.",
+    "reason": "Die Firmenseite könnte Teamleistung hervorheben, die Vertretung Zeitdruck ansprechen. Belege Produktivität etwa mit vergleichbaren Aufträgen und Belastung mit anonymen Rückmeldungen. Unterscheide Perspektive, Wertung und prüfbare Aussage."
+  },
+  "de-57": {
+    "id": "de3",
+    "variant": 3,
+    "change": "Eine Freiwilligengruppe kann nur am ersten Sonntag helfen. Schreibe zwei kurze Absätze mit Gegenargument und begründetem Urteil. Nenne einen Maßstab, an dem der Versuch scheitern könnte.",
+    "reason": "Die Nachfrage spricht für einen begrenzten Test. Gegen eine dauerhafte Öffnung spricht die unsichere Besetzung. Ein mögliches Urteil ist ein Versuch am ersten Sonntag unter der Bedingung einer verlässlichen Aufsicht. Benenne vorab, woran du Nutzen und Aufwand misst."
+  },
+  "de-58": {
+    "id": "de2",
+    "variant": 4,
+    "change": "Die Verkehrsleitung sagt, ein früherer Bus wäre für die erste Schicht zu früh. Schreibe einen Kommentarabschluss, der diesen Einwand aufnimmt und einen prüfbaren Vorschlag macht.",
+    "reason": "„Ein früherer Start hilft wenig, wenn die erste Schicht dann vor einem leeren Bahnsteig steht. Testen wir vier Wochen lang fünf Minuten mehr Übergangszeit und zählen wir verpasste Anschlüsse beider Gruppen.“ Prüfe Haltung, Einwand und überprüfbare Folge."
+  },
+  "de-59": {
+    "id": "de0",
+    "variant": 3,
+    "change": "Verfasse einen kurzen Leserbrief. Nenne die Wirkung auf wartende Familien, würdige den freien Durchgang und schlage einen Standort für zwei Bänke vor.",
+    "reason": "Eine mögliche Kernpassage wäre „Der breite Durchgang hilft uns mit dem Kinderwagen. Beim Warten fehlt uns allerdings ein Sitzplatz. Könnten zwei Bänke am Rand stehen?“ Prüfe auch Anrede, Artikelbezug, konkretes Anliegen und Abschluss."
+  },
+  "de-60": {
+    "id": "de6",
+    "variant": 4,
+    "change": "Sprich 60 Sekunden frei. Ein Mitglied warnt vor Reparaturkosten. Entkräfte den Einwand fair, ohne einen Preis zu erfinden. Schließe mit einem abstimmbaren Antrag.",
+    "reason": "Erkenne das Kostenrisiko an, etwa mit einer Ausgabenobergrenze und einem vorab einzuholenden Wartungsangebot. Formuliere, worüber genau abgestimmt wird. Lass eine Person den Antrag nach der Rede in eigenen Worten wiederholen."
+  },
+  "de-61": {
+    "id": "de4",
+    "variant": 4,
+    "change": "Die Redaktion kürzt auf „Wir warten auf den Bus und die Antwort“. Analysiere, wie sich Rhythmus und mögliche Wirkung ändern. Belege beides am Wortlaut.",
+    "reason": "Die Kurzfassung nennt „Wir warten“ nur einmal. Die Pause zwischen zwei Sätzen entfällt. Der Text fließt schneller, die doppelte Belastung kann dadurch weniger eindringlich wirken. Die tatsächliche Wirkung auf alle Lesenden bleibt offen."
+  },
+  "de-62": {
+    "id": "de5",
+    "variant": 3,
+    "change": "Ergänze gedanklich den Satz „Im Fenster winkte jemand zurück.“ Entwickle zwei Lesarten der Szene. Welche genaue Textstelle stützt die jeweilige Deutung?",
+    "reason": "„Im Fenster“ kann ein Spiegelbild meinen. Dann wirkt das Winken einsam oder spielerisch. Es könnte auch eine andere Person im Zug antworten. Der Bahnsteig bleibt in beiden Fällen leer. Markiere, was sicher erzählt und was nur möglich ist."
+  },
+  "de-63": {
+    "id": "de1",
+    "variant": 4,
+    "change": "Der Verein ergänzt, dass sieben der zwölf nur freitags könnten. Fasse beide Aussagen kurz und sachlich zusammen. Nenne die Quelle.",
+    "reason": "„Laut Verein erwägen zwölf von zwanzig befragten Mitgliedern eine Fahrgemeinschaft. Sieben davon kämen nur freitags infrage.“ Prüfe Quelle, Bezugsgruppe und Vorbehalt. Lass eigene Empfehlungen weg."
+  },
+  "de-64": {
+    "id": "de7",
+    "variant": 3,
+    "change": "Der Auftrag ändert sich zu „Vergleichen Sie beide Vorschläge und bewerten Sie einen davon.“ Erstelle einen Plan für zwei Absätze über längere Öffnung oder mehr Personal.",
+    "reason": "Vergleiche beide Vorschläge zuerst nach demselben Merkmal, etwa Wartezeit oder Kosten. Beurteile dann einen Vorschlag anhand eines begründeten Maßstabs. Markiere im Entwurf die Sätze, die den jeweiligen Auftrag erfüllen."
+  },
+  "de-65": {
+    "id": "de10",
+    "variant": 3,
+    "change": "Ein anderes Paket verlangt 270–330 und 540–660 Wörter. Die Texte haben 299 und 535 Wörter. Es fehlen eine Begründung und die Schlusskontrolle. Plane die letzten 20 Minuten.",
+    "reason": "B fehlen mindestens fünf Wörter. Gib der fehlenden Begründung inhaltlichen Vorrang, etwa zehn Minuten. Nutze danach je fünf Minuten pro Text für Auftrag, Sprache und Umfang. Behalte beide Einzellimits im Blick."
+  },
+  "de-66": {
+    "id": "de8",
+    "variant": 3,
+    "change": "Verteidige deinen Text laut. Die Prüferin ergänzt, dass sich die Zahl der angebotenen Plätze verdoppelt hat. Was ändert sich an deiner Bewertung und an deiner ersten Folie?",
+    "reason": "Halte die absoluten Anmeldungen fest. Die Auslastungsquote fällt bei doppelter Kapazität, sofern Anmeldungen die belegten Plätze abbilden. Ersetze die Beliebtheitsthese durch eine überprüfbare Aussage und sage, welche Daten zur Ursache fehlen."
+  },
+  "en-67": {
+    "id": "en1",
+    "variant": 3,
+    "change": "A festival boosts overnight stays, but residents complain about noise. Give the council two options in English. A hotel owner objects to a limit. Respond and name one result to measure.",
+    "reason": "One option is a quiet period near homes. Another is to move late events and offer a shuttle. Acknowledge the hotel’s concern about bookings. Suggest a trial and compare guest nights and noise reports with similar dates."
+  },
+  "en-68": {
+    "id": "en2",
+    "variant": 3,
+    "change": "One colleague cancels. Recommend a new plan in English. The train takes 40 minutes longer. Ask a question that could change your recommendation.",
+    "reason": "Driving alone now costs €120. Rail saves €50, with an extra 40 minutes of travel. Ask when the meeting starts or whether the traveller needs to carry equipment. Explain how that would affect the choice."
+  },
+  "en-69": {
+    "id": "en3",
+    "variant": 3,
+    "change": "A trade fair brings 30 orders from 1,000 visits. The director wants to drop the online campaign. Give a short recommendation and ask for the missing budget figures.",
+    "reason": "The fair generated six more orders, but the order rate was 3% compared with 4% online. Ask for the cost of each campaign and the margin per order. A lower conversion rate can still be worthwhile if the total return is higher."
+  },
+  "en-70": {
+    "id": "en4",
+    "variant": 3,
+    "change": "The student says their voice would identify them too. In English, agree on a way to include their views and ask how they would like to handle follow-up questions.",
+    "reason": "Offer a written statement read by the chair after approval. Questions could be sent through a private text channel. Check whether details in the statement could identify them and ask for their preference before sharing anything."
+  },
+  "en-71": {
+    "id": "en5",
+    "variant": 3,
+    "change": "A local supplier wants €15 per item including delivery and can replace faulty goods within a day. Imports take three weeks to replace. Explain when the €40 premium would be worth paying.",
+    "reason": "For 40 items the local quote is €600, against €560 delivered. If a replacement delay could cost more than €40 in lost business, reliability matters. Ask about failure rates, spare stock and the terms of both offers."
+  },
+  "en-72": {
+    "id": "en0",
+    "variant": 3,
+    "change": "Give a one-minute pitch comparing a monthly membership with a fee per use. Your partner says occasional users would leave. Offer a compromise and a measurable test.",
+    "reason": "A subscription could help with predictable revenue. A single rental can suit occasional users. Offer both for a trial period. Compare revenue per user, repeat bookings and cancellations before committing to one plan."
+  },
+  "en-73": {
+    "id": "en6",
+    "variant": 3,
+    "change": "A tutor offers recordings but no live sessions. Explain your work pattern, ask for a way to practise speaking and negotiate a date for reviewing progress.",
+    "reason": "Explain which shifts clash with live sessions. Ask about paired practice or occasional feedback calls. Offer a time you can keep. Agree to review progress after two weeks using a short recorded talk or a conversation."
+  },
+  "en-74": {
+    "id": "en7",
+    "variant": 3,
+    "change": "The editor worries that a careful headline will attract fewer readers. Offer a compelling headline in English, explain your choice and propose one way to broaden the evidence.",
+    "reason": "Try “Nine back the plan in a ten-person local poll. Who is missing?” It reports the result and invites participation. Seek views outside the group, for example through a range of local venues and an accessible phone option."
+  },
+  "en-75": {
+    "id": "en8",
+    "variant": 3,
+    "change": "The owner wants to advertise a 20% cut in waste. Explain what you can support, what remains unknown and how to measure the next trial.",
+    "reason": "Packaging per order fell by 20%, while total packaging rose from 1,000 to 1,200 g. Waste depends on reuse and disposal too. Report both totals and rates, then measure discarded material over comparable periods."
+  },
+  "en-76": {
+    "id": "en9",
+    "variant": 3,
+    "change": "Answer that interview question using an experience of your own. The interviewer asks how you know the change was due to training. Give a limit to your evidence.",
+    "reason": "Describe a concrete task, your action and one change you observed. For example, new staff completed a return without help. Acknowledge that they also gained experience on the job. Give your own example and avoid invented percentages."
+  },
+  "en-77": {
+    "id": "en10",
+    "variant": 3,
+    "change": "Give a four-minute briefing using those figures. Describe the trend, give two possible explanations and recommend a transport measure. Then answer “Why invest if cycling is losing ground?”",
+    "reason": "A clear talk distinguishes a rising head count from a falling share. Explain what the sample leaves open. Possible causes include a larger catchment or a changed mix of shifts. Propose a trial, justify its cost and identify evidence that would change your mind."
+  },
+  "en-78": {
+    "id": "en11",
+    "variant": 3,
+    "change": "Your partner now says approval depends on a manager who is away. Negotiate a temporary solution. Ask your partner to challenge it in English, then summarise the agreement.",
+    "reason": "Ask who can confirm availability and by when. Offer to hold the quoted price until the manager returns if you have authority. Rephrase the objection, adapt one part of the proposal and finish with who will do what by which date."
+  },
+  "bw-79": {
+    "id": "bw15",
+    "variant": 3,
+    "change": "Eine zusätzliche Messung braucht zwei Stunden. Die Freigabe reicht bis 300 €. Wie weit liegt die neue Schätzung in Euro darüber? Nenne die nächsten Schritte für dein Projekthandbuch.",
+    "reason": "10 × 25 + 60 = 310 €. Das sind 10 € mehr als freigegeben. Dokumentiere die Änderung im Ressourcen- und Kostenplan, kläre die Freigabe und prüfe den nächsten Meilenstein. Trage tatsächliche Zeiten gesondert ins Protokoll ein.",
+    "number": 10
+  },
+  "bw-80": {
+    "id": "bw16",
+    "variant": 3,
+    "change": "Im ersten Monat liegt der Mittelwert bei 12 Minuten, im zweiten bei 9. Im zweiten Monat fehlen die Großaufträge. Formuliere den Befund und zeige, wie du die Einschränkung prüfst.",
+    "reason": "Im erfassten Bestand sank der Mittelwert um 3 Minuten beziehungsweise 25 %. Die veränderte Zusammensetzung kann das erklären. Vergleiche zunächst kleine Aufträge beider Monate getrennt, beschaffe die fehlenden Daten und dokumentiere die Auswirkung."
+  },
+  "bw-81": {
+    "id": "bw18",
+    "variant": 3,
+    "change": "Zwei Einträge dauern 1 h 45 min und 2 h 30 min. Welche Dezimalstundensumme trägst du ein? Beschreibe, wie du einen falsch verstandenen Minutenwert im ganzen Protokoll findest.",
+    "reason": "105 + 150 = 255 Minuten. Teile durch 60 und erhalte 4,25 h. Vergleiche die Summe der Minuten mit der Summe der Dezimalstunden. 1 h 45 min sind 1,75 h, nicht 1,45 h.",
+    "number": 4.25
+  },
+  "bw-82": {
+    "id": "bw17",
+    "variant": 3,
+    "change": "Vorher gab es 8 Retouren bei 100 Lieferungen, danach 10 bei 200. Erkläre in 30 Sekunden, warum der Betrieb trotz niedrigerer Quote mehr Arbeit haben könnte.",
+    "reason": "Die Quote sinkt um 3 Prozentpunkte, die absolute Zahl steigt um 2. Der Anteil spricht für weniger Retouren je Lieferung. Für den Personalbedarf zählen auch Gesamtzahl und Aufwand je Fall. Empfiehl, beides zu messen."
+  },
+  "bw-83": {
+    "id": "bw17",
+    "variant": 4,
+    "change": "Ein Lieferant verlangt morgen 3 000 €, verfügbar sind 2 000 €. Begründe eine kurzfristige Maßnahme. Lass dir danach je eine Rückfrage zu Finanzierung, Buchung und Kundenbeziehung stellen.",
+    "reason": "Die Liquiditätslücke beträgt 1 000 €. Kläre etwa eine Fristverlängerung oder verhandle eine Teilzahlung des Kunden. Vergleiche die Kosten, nenne die jeweils betroffenen Konten und erkläre, was geschieht, wenn das Geld später eintrifft."
+  },
+  "bw-84": {
+    "id": "bw6",
+    "variant": 3,
+    "change": "Du kaufst Ware auf Ziel für 1 000 € netto laut Liste, abzüglich 10 % Rabatt, zuzüglich 20 % USt. Du bist voll vorsteuerabzugsberechtigt und zahlst mit 2 % Skonto per Bank. Buche Rechnung und Zahlung.",
+    "reason": "Nach Rabatt bleiben 900 € netto. Buche Wareneinkauf 900 und Vorsteuer 180 an Verbindlichkeiten 1 080.\nBei Zahlung gehen 2 % ab. Buche Verbindlichkeiten 1 080 an Bank 1 058,40, Lieferantenskonti 18 und Vorsteuer 3,60."
+  },
+  "bw-85": {
+    "id": "bw8",
+    "variant": 3,
+    "change": "Die Maschine kostet 4 000 € und wird nun am 1. Mai in Betrieb genommen. Nutzungsdauer fünf Jahre, keine Sonderregel. Welcher Buchwert in Euro bleibt am Jahresende?",
+    "reason": "Bei mehr als sechs Monaten Nutzung gilt in diesem Modell die volle lineare Jahres-AfA von 4 000 ÷ 5 = 800 €. Buchwert 4 000 − 800 = 3 200 €. Unterscheide das von einer internen Kalkulation mit geplantem Restwert.",
+    "number": 3200
+  },
+  "bw-86": {
+    "id": "bw11",
+    "variant": 3,
+    "change": "Die Werkstatt hat außerdem 1 600 € weitere Gemeinkosten und 8 000 € Fertigungslöhne. Nimm die Löhne als Zuschlagsbasis. Wie hoch ist der Zuschlag in Prozent?",
+    "reason": "Gemeinkosten sind 2 400 + 1 600 = 4 000 €. Der Zuschlag ist 4 000 ÷ 8 000 × 100 = 50 %. Bei 80 € Fertigungslohn wären das 40 € zugerechnete Gemeinkosten.",
+    "number": 50
+  },
+  "bw-87": {
+    "id": "bw5",
+    "variant": 3,
+    "change": "Wie hoch ist die Überweisung an die Person in Euro? Nimm anschließend eine anonymisierte Kursabrechnung. Ordne ihre Abzüge und Zusatzkosten zu und prüfe die dort verwendeten Sätze mit den aktuellen Kursunterlagen.",
+    "reason": "Die Überweisung ist 2 400 − 480 = 1 920 €. Der Abstand zum Aufwand ergibt sich aus 480 + 570 = 1 050 €. Die Beispielbeträge sind frei gewählt. Übernimm aus ihnen keine Beitragssätze für eine echte Abrechnung.",
+    "number": 1920
+  },
+  "bw-88": {
+    "id": "bw2",
+    "variant": 3,
+    "change": "Im zweiten Fall ist die Ware einwandfrei und vertragsgemäß geliefert. Die fällige Rechnung bleibt unbezahlt. Benenne die Störung und erkläre, welche Belege du zuerst prüfst.",
+    "reason": "Hier geht es um möglichen Zahlungsverzug. Prüfe Bestellung, dokumentierte Leistung, Fälligkeit, Zahlungseingang und etwaige Einwände. Für konkrete Ansprüche und Fristen brauchst du die aktuelle Rechtslage und die genaue Vertragsart."
+  },
+  "bw-89": {
+    "id": "bw4",
+    "variant": 3,
+    "change": "Eine Kollegin fällt kurz vor Öffnung aus. Das Team hat fünf Minuten. Begründe, welche Teile du jetzt selbst entscheidest und welche du später mit der Gruppe besprichst.",
+    "reason": "Prüfe zuerst Verfügbarkeit und notwendige Qualifikationen, teile die dringenden Aufgaben klar zu und hole eine kurze Bestätigung ein. Besprich anschließend Belastung und Ausgleich. Begründe das Vorgehen durch Zeitdruck und die Folgen für das Team."
+  },
+  "bw-90": {
+    "id": "bw1",
+    "variant": 3,
+    "change": "Die Lieferzeit steigt auf sieben Tage. Wie viele Kartons brauchst du nun als Meldebestand bei derselben Reserve? Erläutere den Nachteil eines dauerhaft höheren Lagers.",
+    "reason": "18 × 7 + 25 = 151 Kartons. Bei früherer Bestellung bleibt mehr Zeit für die Lieferung. Tatsächlich höhere Bestände binden Kapital und benötigen Platz. Der Meldebestand ist keine Bestellmenge.",
+    "number": 151
+  },
+  "bw-91": {
+    "id": "bw3",
+    "variant": 3,
+    "change": "Bei jedem dieser Erstkäufe bleiben vor Werbung 22 € Deckungsbeitrag. Wie groß ist das Ergebnis der Aktion in Euro mit Vorzeichen, wenn es keine Folgeverkäufe gibt?",
+    "reason": "Die Erstkäufe tragen 30 × 22 = 660 € bei. Nach 900 € Werbekosten bleiben −240 €. Für eine andere Entscheidung bräuchtest du etwa belastbare Angaben zu zusätzlichen Folgeverkäufen.",
+    "number": -240
+  },
+  "bw-92": {
+    "id": "bw12",
+    "variant": 3,
+    "change": "Ein Anbieter schlägt Leasing vor. Nenne drei Angaben für einen fairen Vergleich und erkläre, warum die kleinere Monatsrate allein nicht ausreicht.",
+    "reason": "Vergleiche bei gleicher Nutzung Laufzeit, Anzahlung, laufende Raten, Gebühren, Wartung und die Regelung am Ende. Trenne laufende Zahlungsfähigkeit von Gesamtkosten und möglichem Restwert. Prüfe, wem die Maschine am Ende gehört."
+  }
+}

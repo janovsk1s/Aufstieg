@@ -1,0 +1,971 @@
+[
+  {
+    "title": "Die letzte Kiste",
+    "skill": "Rohertrag, Spanne und Liquidität unterscheiden",
+    "intro": "600 € in der Kasse. Hefte kosten 4 € sofort, Verkauf bar um 7 €. Heute wollen 80 Leute je ein Heft. Rest bleibt im Lager. Sonst keine Kosten, keine Steuern. Ziel ist höchster Rohertrag, bei Gleichstand mehr Bargeld. Wie viele bestellst du?",
+    "choices": [
+      "60 Hefte",
+      "80 Hefte",
+      "120 Hefte"
+    ],
+    "right": 1,
+    "feedback": [
+      "60 Verkäufe bringen 180 € Rohertrag und 780 € Kassenstand. 20 Leute gehen leer aus.",
+      "80 Verkäufe bringen 240 € Rohertrag. Du schließt mit 840 € in der Kasse und leerem Regal.",
+      "240 € Rohertrag, aber nur 680 € in der Kasse. 160 € stecken in 40 Heften. Was, wenn das Motiv morgen keiner mehr will?"
+    ],
+    "lesson": "Je verkauftem Heft bleiben 3 € Rohertrag. Die Marge am Verkaufspreis beträgt 3 ÷ 7 ≈ 42,9 %. Bezahlen musst du heute alle bestellten Hefte. Restware bindet Geld und kann an Wert verlieren. Nur bei sofortiger Barzahlung fließt der Preis gleich in die Kasse. Mehr Vorrat kann bei zusätzlicher Nachfrage sinnvoll sein.",
+    "guide": "Eine Klasse kommt dazu. Jetzt sind heute genau 100 Verkäufe möglich. Es gibt weiter nur die drei Bestellmengen. Der Rohertrag hat Vorrang. Welche Menge wählst du?",
+    "opts": [
+      "60 Stück",
+      "80 Stück",
+      "120 Stück"
+    ],
+    "correct": 2,
+    "hints": [
+      "Wie viele Käufe kannst du mit 60 Heften überhaupt bedienen?",
+      "80 Stück bringen viel Bargeld. Welches Ziel hat bei dieser Entscheidung Vorrang?",
+      "Trenne die bezahlte Menge von der verkauften Menge. Was bleibt im Regal?"
+    ],
+    "solution": "120 Hefte erlauben 100 Verkäufe. Das ergibt 300 € Rohertrag und 820 € in der Kasse. Bei 80 wären es 240 € und 840 €. Der höhere Rohertrag entscheidet, 20 Hefte bleiben liegen.",
+    "transfer": "Für einen Test in deinem Projekt stehen 500 € bereit. Es gibt Pakete mit 30 oder 50 Stoffbeuteln zu je 6 € Vorkasse. 40 Personen würden heute je einen um 10 € bar kaufen. Morgen sind 650 € fällig. Sonst fließt kein Geld. Begründe mündlich, welche Variante du freigibst.",
+    "model": "Keine der beiden Varianten sichert die Zahlung. 30 Stück bringen 120 € Rohertrag und 620 € Kassenstand. Mit 50 Stück sind es 160 € und 600 €, weil 10 liegen bleiben. Vor der Freigabe müssten sich die Konditionen ändern oder zusätzliche Mittel gesichert sein.",
+    "checks": [
+      "Ich ermittle die tatsächlich verkauften Mengen.",
+      "Ich trenne beide Roherträge von den Kassenständen.",
+      "Ich vergleiche mit 650 € und begründe die Freigabe oder Absage."
+    ],
+    "review": "Ein Stand zahlt aus 300 € sofort 100 € für 20 Becher. 12 verkauft er bar um je 8 €. Der Rest bleibt liegen. Was stimmt ohne weitere Kosten oder Steuern?",
+    "answers": [
+      "36 € Rohertrag, 296 € Kasse",
+      "−4 € Rohertrag, 296 € Kasse",
+      "36 € Rohertrag, 336 € Kasse"
+    ],
+    "key": 0,
+    "why": "12 Verkäufe zu je 3 € Spanne ergeben 36 €. Die Kasse enthält 300 − 100 + 96 = 296 €. 40 € stecken im Bestand.",
+    "rival": "Kasse gleich Gewinn",
+    "follow": [
+      "Welche einzige Änderung der Zahlungskonditionen könnte deinen Test ermöglichen?",
+      "Eine Person storniert. Wie ändert sich deine Entscheidung bei der kleineren Bestellung?",
+      "Welche Zahl würdest du der Projektleitung täglich melden und warum?"
+    ]
+  },
+  {
+    "title": "Die leere Schublade",
+    "skill": "Meldebestand aus Verbrauch und Lieferzeit ableiten",
+    "intro": "Das Kontor verbraucht je Öffnungstag 8 Etikettenrollen. Nach der Bestellung vergehen 4 volle Öffnungstage bis zum Eintreffen. 10 Rollen sollen als Sicherheit bleiben. Keine Lieferungen sind unterwegs. Bei welchem Bestand bestellst du?",
+    "choices": [
+      "Bei 10 Rollen",
+      "Bei 32 Rollen",
+      "Bei 42 Rollen"
+    ],
+    "right": 2,
+    "feedback": [
+      "Der Puffer ist nach gut einem Tag weg. Der Lieferwagen braucht länger.",
+      "Bei pünktlicher Lieferung reicht der Vorrat gerade bis null. Der Puffer fehlt.",
+      "32 Rollen decken die Wartezeit. 10 bleiben, falls der Lieferwagen später kommt."
+    ],
+    "lesson": "Der Meldebestand löst die Bestellung aus. Bei gleichmäßigem Verbrauch entspricht er dem Bedarf bis zur Lieferung plus Sicherheitsbestand. Er sagt nichts über die Bestellmenge. Bei schwankendem Verbrauch oder unzuverlässiger Lieferung musst du die Reserve neu prüfen.",
+    "guide": "Der Lieferant braucht jetzt 5 Öffnungstage, der tägliche Verbrauch sinkt auf 6 Rollen. Der Puffer bleibt bei 10. Bei welchem Bestand meldet sich das Lager?",
+    "opts": [
+      "30 Rollen",
+      "40 Rollen",
+      "50 Rollen"
+    ],
+    "correct": 1,
+    "hints": [
+      "Welche Menge soll selbst nach fünf Tagen noch im Regal liegen?",
+      "Wie viele Rollen sind bei rechtzeitiger Lieferung noch da?",
+      "Benutzt du den Verbrauch vor oder nach der Änderung?"
+    ],
+    "solution": "5 × 6 = 30 Rollen gehen bis zur Lieferung weg. Mit 10 Rollen Sicherheitsbestand löst ein Bestand von 40 die Bestellung aus.",
+    "transfer": "Ein Fahrradservice verbaut 3 Schläuche pro Werktag. Lieferzeit sind 6 Werktage, die Reserve soll für 2 weitere Werktage reichen. Es sind 23 Schläuche da, keiner ist unterwegs. Soll heute bestellt werden? Begründe und nenne eine Grenze deiner Entscheidung.",
+    "model": "Der Bedarf für 8 Werktage beträgt 24 Schläuche. Bei 23 ist die Schwelle bereits unterschritten. Heute bestellen. Bei gleichbleibendem Verbrauch bleiben 5 statt 6 Schläuche Reserve. Saisonspitzen oder Lieferverzug können die Rechnung ändern.",
+    "checks": [
+      "Ich rechne alle Zeitangaben in Werktagen.",
+      "Ich nenne Schwelle und Entscheidung.",
+      "Ich erläutere eine Annahme, die sich ändern kann."
+    ],
+    "review": "Ein Café verbraucht täglich 2 kg Bohnen. Lieferung nach 3 Tagen, Sicherheit für 1 Tag. Was löst die Bestellung aus?",
+    "answers": [
+      "8 kg",
+      "6 kg",
+      "7 kg"
+    ],
+    "key": 0,
+    "why": "3 Tage Lieferzeit und 1 Tag Reserve entsprechen 4 × 2 kg. Ein Tag ist hier eine Zeitangabe, kein Kilogramm.",
+    "rival": "Einheit übersehen",
+    "follow": [
+      "Was passiert bei zwei Tagen Lieferverzug nach der heutigen Bestellung?",
+      "Wie würdest du prüfen, ob der Saisonbeginn im Verbrauch schon sichtbar ist?",
+      "Warum ist die Bestellmenge noch offen, obwohl die Schwelle feststeht?"
+    ]
+  },
+  {
+    "title": "Das falsche Paket",
+    "skill": "Abweichungen vom Kaufvertrag belegen und klären",
+    "intro": "Vereinbart sind 40 blaue Mappen bis Freitag. Heute kommen 40 rote an. Die Rechnung nennt blaue Mappen. Das Kontor braucht sie am Montag für einen Workshop. Welcher Schritt klärt die Abweichung am besten?",
+    "choices": [
+      "Lieferung dokumentieren und sofort um rechtzeitigen Austausch ersuchen",
+      "Mappen verteilen und nur den Preis verhandeln",
+      "Anhand der Rechnung 40 blaue Mappen einbuchen"
+    ],
+    "right": 0,
+    "feedback": [
+      "Die Fotos und die Bestellung zeigen, worin die Abweichung liegt. Nun kannst du eine Lösung für den Workshop abstimmen.",
+      "Die Teilnehmenden haben rote Mappen. Ob diese Farbe überhaupt akzeptiert wird, bleibt offen.",
+      "Das System meldet passenden Bestand. Am Montag stehen trotzdem nur rote Mappen bereit."
+    ],
+    "lesson": "Vergleiche Vereinbarung, tatsächliche Lieferung und Rechnung getrennt. Belege die Abweichung mit Datum, Menge und Fotos, und formuliere eine konkrete Bitte. Ob ein Ersatz praktisch genügt, hängt vom Einsatzzweck ab. Rechtsansprüche werden hier nicht beurteilt.",
+    "guide": "Der Lieferant bietet 35 blaue Mappen am Freitag und 5 am Dienstag. Der Workshop erfordert am Montag 40 blaue. Wie reagierst du?",
+    "opts": [
+      "Nur einen neuen Lieferschein anfordern",
+      "Zusagen, weil insgesamt 40 kommen",
+      "Für die fehlenden 5 eine Lösung bis Montag vor Beginn verlangen"
+    ],
+    "correct": 2,
+    "hints": [
+      "Was ändert ein korrigierter Beleg an der Ware im Regal?",
+      "Wie viele Mappen sind zum Beginn des Workshops da?",
+      "Welche Menge und welchen Zeitpunkt sollte deine Nachricht ausdrücklich nennen?"
+    ],
+    "solution": "Die Summe stimmt, die Verfügbarkeit am Montag nicht. Bestätige die 35 und kläre vor Zusage, wie die übrigen 5 rechtzeitig eintreffen. Prüfe parallel eine Ersatzquelle.",
+    "transfer": "Für deinen Projekttest sind 12 Leihgeräte mit je 8 Stunden Akkulaufzeit bestellt. Beim gleichen Test halten 3 Geräte nur 4 Stunden. Morgen startet ein sechsstündiger Außeneinsatz ohne Steckdose. Sprich eine kurze Nachricht an den Anbieter und begründe deine Forderung.",
+    "model": "Bestellung und Testprotokoll nennen, die 3 betroffenen Geräte kennzeichnen und 4 statt 8 Stunden angeben. Für den Einsatz von 6 Stunden reichen sie nicht. Um geprüften Ersatz vor dem Start und eine rechtzeitige Rückmeldung bitten. Eine gleichwertige Alternative kann geprüft werden.",
+    "checks": [
+      "Ich vergleiche Soll und Ist mit messbaren Angaben.",
+      "Ich nenne einen überprüfbaren Beleg.",
+      "Ich begründe eine konkrete Bitte samt Zeitpunkt."
+    ],
+    "review": "Auf dem Lieferschein stehen 50 Gläser, du zählst 48 intakte und 2 zerbrochene. Was dokumentierst du?",
+    "answers": [
+      "Nur 48 geliefert",
+      "Alle 50 verwendbar",
+      "50 geliefert, davon 2 beschädigt, Befund mit Foto"
+    ],
+    "key": 2,
+    "why": "Die Menge ist vollständig, die Beschaffenheit weicht ab. Ein genauer Befund hilft, gezielt Ersatz für die 2 Gläser zu organisieren.",
+    "rival": "Behauptung ohne Beleg",
+    "follow": [
+      "Was würdest du sagen, wenn der Anbieter andere Messbedingungen vermutet?",
+      "Unter welcher Bedingung wären Powerbanks eine brauchbare Alternative?",
+      "Wie sicherst du den Einsatz ab, falls der Anbieter heute nicht antwortet?"
+    ]
+  },
+  {
+    "title": "Klicks oder Kundschaft?",
+    "skill": "Marketingmaßnahmen am Kampagnenziel beurteilen",
+    "intro": "Das Kontor vergleicht zwei gleich teure Inserate. A bringt 600 Klicks und 12 bezahlte Erstbestellungen, B bringt 240 Klicks und 18 solche Bestellungen. Ziel sind möglichst viele neue zahlende Kunden. Jede Person bestellte einmal. Wer führt?",
+    "choices": [
+      "A wegen der Klicks",
+      "B wegen der Erstbestellungen",
+      "Gleichstand wegen gleicher Kosten"
+    ],
+    "right": 1,
+    "feedback": [
+      "A lockt mehr Klicks an. Trotzdem kaufen dort 6 Personen weniger.",
+      "B erreicht das Ziel bei 18 Personen. Ob sie wiederkommen, muss das Kontor noch messen.",
+      "Beide Inserate kosten gleich viel. Das Ergebnis in zahlenden Kunden unterscheidet sich."
+    ],
+    "lesson": "Wähle die Kennzahl vor dem Test passend zum Ziel. Gleiche Kosten erleichtern den Vergleich. Für ein Gewinnziel zählen auch Deckungsbeiträge. Verschiedene Zielgruppen oder Zeiträume können den Vergleich verzerren. Klicks allein belegen keine Verkäufe.",
+    "guide": "Jetzt geht es um den Gesamtbeitrag nach Werbung. Pro Bestellung bleiben bei A 12 €, bei B 6 € vor Werbekosten. Jedes Inserat kostet 90 €. Wer liegt vorn?",
+    "opts": [
+      "A mit 54 € nach Werbung",
+      "B mit 108 € nach Werbung",
+      "B mit 18 € nach Werbung"
+    ],
+    "correct": 0,
+    "hints": [
+      "Welche zwei Rechnungen sichern deinen Vergleich ab?",
+      "Sind die Kosten für das Inserat schon abgezogen?",
+      "Der Wert für B stimmt. Wie hoch ist der vergleichbare Wert bei A?"
+    ],
+    "solution": "A erzielt 12 × 12 − 90 = 54 €, B nur 18 × 6 − 90 = 18 €. Das geänderte Ziel dreht die Empfehlung um.",
+    "transfer": "Ein Verein testet zwei Einladungen im Projekt. Der Aushang kostet 60 € und bringt 15 Anmeldungen, 6 Personen erscheinen. Eine Mail kostet 40 € und bringt 10 Anmeldungen, 8 erscheinen. Entscheidend sind geringe Kosten pro tatsächlicher Teilnahme. Empfiehl eine Variante und kritisiere den Test.",
+    "model": "Aushang 60 ÷ 6 = 10 €, Mail 40 ÷ 8 = 5 € je anwesender Person. Die Mail ist nach diesem Ziel günstiger. Kleine Gruppen oder unterschiedliche Vorkenntnisse der Empfänger schränken die Übertragbarkeit ein. Ein vergleichbarer zweiter Test wäre sinnvoll.",
+    "checks": [
+      "Ich verwende die Zahl der Anwesenden.",
+      "Ich nenne für beide Wege die Kosten pro Teilnahme.",
+      "Ich begründe meine Wahl und benenne eine Schwäche des Tests."
+    ],
+    "review": "Ziel ist die geringste Ausgabe je eingelöstem Gutschein. Radio kostet 300 € für 30 Einlösungen, Flyer 180 € für 15. Welcher Weg führt?",
+    "answers": [
+      "Flyer mit 12 € je Einlösung",
+      "Radio mit 10 € je Einlösung",
+      "Beide gleich, weil Radio doppelt so viele Einlösungen bringt"
+    ],
+    "key": 1,
+    "why": "Radio kostet je Einlösung 300 ÷ 30 = 10 €, Flyer 180 ÷ 15 = 12 €. Die höhere Gesamtausgabe beim Radio verteilt sich auf mehr Einlösungen.",
+    "rival": "Ziel verwechselt",
+    "follow": [
+      "Wie würdest du mit Personen umgehen, die beide Einladungen gesehen haben?",
+      "Welche Kennzahl passt, wenn der Verein langfristige Mitglieder gewinnen will?",
+      "Wie würde eine zusätzliche Arbeitsstunde für die Mail deinen Vergleich verändern?"
+    ]
+  },
+  {
+    "title": "Eine Schicht fällt aus",
+    "skill": "Personal nach Qualifikation und Engpass einsetzen",
+    "intro": "Samstag 9 bis 12 Uhr braucht das Kontor gleichzeitig eine Kassenkraft und eine Person im Lager. Nur Mila kann die Kasse bedienen. Amir kennt das Lager, beide sind verfügbar. Die Inventur kann warten. Wie teilst du ein?",
+    "choices": [
+      "Beide ins Lager, die Kasse bei Bedarf öffnen",
+      "Mila an die Kasse, Amir ins Lager",
+      "Mila macht Inventur, Amir das Lager"
+    ],
+    "right": 1,
+    "feedback": [
+      "Sobald ein Kunde kommt, musst du wechseln. Die durchgehende Kassenbesetzung fehlt.",
+      "Beide Stationen sind durchgehend besetzt. Für die spätere Inventur brauchst du einen neuen Termin.",
+      "Die Stapel sind gezählt. An der Kasse fehlt aber eine eingewiesene Person."
+    ],
+    "lesson": "Plane nach gleichzeitig nötigen Aufgaben, Qualifikation und verfügbarer Zeit. Eine Person mit einer seltenen Fähigkeit ist ein Engpass. Eine zweite eingewiesene Person kann Ausfälle abfangen. Ein gleichmäßiger Stundenplan allein sichert keine Station.",
+    "guide": "Amir muss von 10 bis 11 Uhr zu einer Schulung. Lea darf beide Stationen übernehmen, ist aber nur diese Stunde frei. Welche Änderung lässt die restliche Einteilung unverändert und hält beide Stationen offen?",
+    "opts": [
+      "Lea übernimmt die Inventur",
+      "Mila betreut von 10 bis 11 beide Stationen allein",
+      "Lea vertritt Amir im Lager"
+    ],
+    "correct": 2,
+    "hints": [
+      "Welche Aufgabe bleibt während der Schulung unbesetzt?",
+      "Kann eine Person zwei getrennte Stationen gleichzeitig ständig besetzen?",
+      "Vergleiche die Stunde vor der Schulung mit der Stunde währenddessen."
+    ],
+    "solution": "Lea deckt die eine fehlende Lagerstunde ab. Mila bleibt an der Kasse. Die Inventur bleibt verschiebbar. Kontrolle pro Zeitfenster verhindert, dass eine Lücke im Tagesdurchschnitt verschwindet.",
+    "transfer": "Beim Projekttag laufen Empfang und Technik von 14 bis 16 Uhr gleichzeitig. Nur Sam kennt die Technik. Alex kann den Empfang nur bis 15 Uhr besetzen, Jo ab 15 Uhr. Erkläre dem Team deinen Plan samt Übergabe und nenne das größte Ausfallrisiko.",
+    "model": "Sam übernimmt die Technik durchgehend. Alex betreut bis 15 Uhr den Empfang, Jo ab 15 Uhr. Eine vorbereitete Übergabeliste hält offene Fälle fest. Sam hat keine eingewiesene Vertretung. Vorab eine weitere Person schulen oder technische Unterstützung organisieren.",
+    "checks": [
+      "Ich sichere beide Aufgaben für jede Stunde.",
+      "Ich beschreibe eine praktikable Übergabe.",
+      "Ich benenne ein konkretes Risiko und eine Gegenmaßnahme."
+    ],
+    "review": "Ein Versand braucht gleichzeitig eine Person am Stapler und eine beim Packen. Nur Niki ist für den Stapler geschult. Toni kann packen. Was passt?",
+    "answers": [
+      "Beide packen zuerst.",
+      "Niki fährt, Toni packt.",
+      "Toni fährt, Niki packt."
+    ],
+    "key": 1,
+    "why": "Die seltene Qualifikation entscheidet über die Zuordnung. Beide Aufgaben bleiben so gleichzeitig besetzt.",
+    "rival": "Ziel verwechselt",
+    "follow": [
+      "Was tust du, wenn Jo erst um 15 Uhr 20 eintrifft?",
+      "Woran erkennst du vor dem Projekttag, ob die Vertretung wirklich einsatzbereit ist?",
+      "Warum reicht die Summe aller verfügbaren Stunden für die Entscheidung nicht aus?"
+    ]
+  },
+  {
+    "title": "Was kommt aufs Konto?",
+    "skill": "Brutto, Netto und Personalaufwand trennen",
+    "intro": "Vereinfachter Übungszettel im Kontor. Monatsbrutto 2.400 €, vorgegebene Abzüge der Arbeitnehmerin 460 €, zusätzliche Arbeitgeberkosten 510 €. Weitere Posten gibt es im Modell nicht. Wie viel wird der Mitarbeiterin überwiesen?",
+    "choices": [
+      "1.430 €",
+      "2.910 €",
+      "1.940 €"
+    ],
+    "right": 2,
+    "feedback": [
+      "Du hast auch die zusätzlichen Kosten des Betriebs abgezogen. Diese mindern ihren Auszahlungsbetrag hier nicht.",
+      "Das ist der vereinfachte gesamte Personalaufwand. Die Überweisung an die Mitarbeiterin fällt kleiner aus.",
+      "Die Mitarbeiterin erhält das Brutto abzüglich ihrer eigenen Abzüge."
+    ],
+    "lesson": "Beim vereinfachten Lohnzettel ist Netto gleich Brutto minus Abzüge der beschäftigten Person. Der Betrieb trägt das Brutto plus eigene Zusatzkosten. Die Abzüge sind bereits im Brutto enthalten. Alle Beträge hier sind erfundene Übungswerte ohne echte Beitragssätze.",
+    "guide": "Für den nächsten Monat stehen 3.000 € Personalbudget zur Verfügung. Brutto und Zusatzkosten bleiben gleich. Wie viel Spielraum hat der Betrieb nach dieser Stelle?",
+    "opts": [
+      "90 €",
+      "600 €",
+      "1.060 €"
+    ],
+    "correct": 0,
+    "hints": [
+      "Kontrolliere, ob die Abzüge der Mitarbeiterin nur einmal berücksichtigt sind.",
+      "Welche Kosten zahlt der Betrieb zusätzlich zum Brutto?",
+      "Bist du von der Überweisung oder vom gesamten Aufwand ausgegangen?"
+    ],
+    "solution": "Der Aufwand beträgt 2.400 + 510 = 2.910 €. Im Budget bleiben 90 €. Die 460 € werden beim Gesamtaufwand nicht ein zweites Mal addiert.",
+    "transfer": "Für einen Messetag plant dein Projekt zwei Aushilfen. Pro Person sind 150 € brutto vereinbart, 20 € Abzüge und 35 € zusätzliche Betriebskosten vorgegeben. Im Personalbudget sind 350 €. Erkläre den Aushilfen und der Projektleitung, welche Beträge sie jeweils betreffen und ob das Budget reicht.",
+    "model": "Jede Aushilfe erhält 150 − 20 = 130 €, zusammen 260 €. Der Betrieb plant pro Person 150 + 35 = 185 €, zusammen 370 €. Es fehlen 20 €. Im Übungsmodell sind die Arbeitnehmerabzüge im Brutto enthalten.",
+    "checks": [
+      "Ich nenne den Auszahlungsbetrag je Person.",
+      "Ich berechne den Aufwand für beide Stellen.",
+      "Ich erkläre die Budgetlücke ohne Doppelzählung."
+    ],
+    "review": "Ein Übungsfall nennt 900 € brutto, 100 € eigene Abzüge der beschäftigten Person und 180 € zusätzliche Arbeitgeberkosten. Wie hoch ist der modellierte Personalaufwand?",
+    "answers": [
+      "1.080 €",
+      "980 €",
+      "1.180 €"
+    ],
+    "key": 0,
+    "why": "900 € brutto enthalten bereits die 100 € Abzüge. Dazu kommen 180 € auf Arbeitgeberseite. Der Betrieb kalkuliert 1.080 €.",
+    "rival": "Kasse gleich Gewinn",
+    "follow": [
+      "Welche Zahl ändert sich, wenn nur die Abzüge je Person um 5 € steigen?",
+      "Wie würdest du erklären, weshalb die Überweisungen zusammen unter dem Personalaufwand liegen?",
+      "Welche Unterlagen bräuchtest du, um aus der Übung eine echte Kalkulation zu machen?"
+    ]
+  },
+  {
+    "title": "Die Rechnung ist offen",
+    "skill": "Zielkauf und Zahlung getrennt verbuchen",
+    "intro": "Das Kontor erhält eine bereits ausgeführte Reparatur um 240 € auf Ziel. Die Rechnung ist noch offen. Das Modell ignoriert Steuern. Welcher Buchungssatz bildet den Eingang der Rechnung ab?",
+    "choices": [
+      "Bank an Reparaturaufwand 240 €",
+      "Reparaturaufwand an Bank 240 €",
+      "Reparaturaufwand an Verbindlichkeiten 240 €"
+    ],
+    "right": 2,
+    "feedback": [
+      "Das Bankguthaben stiege und der Aufwand sänke. Tatsächlich hat der Betrieb eine Leistung bezogen.",
+      "Die Reparatur ist als Aufwand erfasst. Der Bankstand würde jedoch vor der Überweisung sinken.",
+      "Die bezogene Leistung erhöht den Aufwand im Soll, die offene Schuld wächst im Haben. Das Bankkonto bleibt unverändert."
+    ],
+    "lesson": "Im Buchungssatz steht das Sollkonto vor „an“, das Habenkonto danach. Aufwand nimmt im Soll zu, Schulden im Haben. Die spätere Zahlung tilgt die Schuld. Bei sofortiger Barzahlung würde stattdessen gleich die Kassa im Haben sinken. Das Modell lässt Umsatzsteuer weg.",
+    "guide": "Das Kontor überweist die offenen 240 € ohne Abzug. Welcher Buchungssatz gehört jetzt zum Kontoauszug?",
+    "opts": [
+      "Verbindlichkeiten an Bank 240 €",
+      "Bank an Verbindlichkeiten 240 €",
+      "Reparaturaufwand an Bank 240 €"
+    ],
+    "correct": 0,
+    "hints": [
+      "Zeige bei beiden Konten, warum ihr Bestand sinkt.",
+      "Auf welcher Seite nimmt ein aktives Bankguthaben ab?",
+      "Wie oft wurde die Reparatur ausgeführt und wie oft würdest du sie als Aufwand erfassen?"
+    ],
+    "solution": "Die Verbindlichkeit sinkt im Soll, das Bankguthaben im Haben. Der Aufwand wurde bereits beim Eingang der Rechnung gebucht und wird kein zweites Mal erfasst.",
+    "transfer": "Dein Projektteam erbringt für eine Kundin eine Schulung um 600 € auf Ziel. Eine Woche später gehen 600 € am Bankkonto ein. Steuern bleiben außer Betracht. Nenne aus Sicht des Anbieters beide Buchungssätze und erkläre, wann der Erlös entsteht.",
+    "model": "Bei der abgerechneten Schulung werden 600 € Forderungen an Leistungserlöse gebucht. Beim Geldeingang folgen 600 € Bank an Forderungen. Die erbrachte Schulung erzeugt den Erlös. Bei Zahlung wird die Forderung durch Bankguthaben ersetzt.",
+    "checks": [
+      "Ich wähle beim ersten Satz die Sicht des Anbieters.",
+      "Ich löse die Forderung mit dem zweiten Buchungssatz auf.",
+      "Ich erkläre den Unterschied zwischen Erlös und Zahlung."
+    ],
+    "review": "Eine bereits gebuchte Lieferverbindlichkeit von 90 € wird aus der Kassa bezahlt. Kein Skonto, keine Steuer. Welcher Satz passt?",
+    "answers": [
+      "Kassa an Verbindlichkeiten 90 €",
+      "Aufwand an Kassa 90 €",
+      "Verbindlichkeiten an Kassa 90 €"
+    ],
+    "key": 2,
+    "why": "Die Schuld und der Kassabestand sinken. Die ursprüngliche Aufwandsbuchung bleibt unberührt.",
+    "rival": "Kasse gleich Gewinn",
+    "follow": [
+      "Wie hoch ist die offene Forderung, wenn zunächst nur 450 € eintreffen?",
+      "Wie sähe der Satz bei sofortiger vollständiger Bankzahlung für die Schulung aus?",
+      "Welche Belege würdest du für die zwei Buchungen im Projektordner erwarten?"
+    ]
+  },
+  {
+    "title": "Die Steuer im Preis",
+    "skill": "Netto, Steuer und Brutto richtig verbuchen",
+    "intro": "Ein Wiener Laden verkauft ein Produkt um 120 € bar inklusive 20 % Umsatzsteuer. Dieser Satz gilt nur als Vorgabe im Übungsfall. Wie viel davon ist Verkaufserlös ohne Steuer?",
+    "choices": [
+      "96 €",
+      "100 €",
+      "120 €"
+    ],
+    "right": 1,
+    "feedback": [
+      "Du hast 20 % vom Endpreis abgezogen. Der Prozentsatz bezieht sich auf den Nettobetrag.",
+      "100 € netto und 20 € Steuer ergeben genau den Preis an der Kassa.",
+      "120 € fließen in die Kassa. Darin steckt auch der Steueranteil."
+    ],
+    "lesson": "Bei vorgegebenen 20 % entspricht der Bruttopreis 120 % des Nettopreises. Teile durch 1,20, um den Erlös zu finden. Beim Verkauf steht die Umsatzsteuer getrennt im Haben. Das Verfahren setzt voraus, dass der gesamte Betrag demselben Steuersatz unterliegt.",
+    "guide": "Diesmal verkauft der Laden um 360 € brutto bar, wieder mit 20 % Umsatzsteuer im Preis. Welcher Satz erfasst nur die Verkaufsseite, ohne Wareneinsatz?",
+    "opts": [
+      "Kassa 360 € an Erlöse 360 €",
+      "Kassa 360 € an Erlöse 300 € und Umsatzsteuer 60 €",
+      "Kassa 360 € an Erlöse 288 € und Umsatzsteuer 72 €"
+    ],
+    "correct": 1,
+    "hints": [
+      "Welche zwei Bestandteile müssen zusammen die Einnahme ergeben?",
+      "Prüfe, ob der Steuerbetrag genau ein Fünftel des Erlöses ist.",
+      "Welcher Betrag ist die Basis für die 20 %?"
+    ],
+    "solution": "360 ÷ 1,20 = 300 € Erlös. 60 € Steuer kommen dazu. Im Soll der Kassa stehen 360 €, im Haben der beiden übrigen Konten zusammen ebenfalls 360 €.",
+    "transfer": "Für ein Projekt kauft der Betrieb sofort verbrauchtes Büromaterial um 180 € brutto auf Ziel. Die Rechnung weist 20 % Steuer aus. Im Modell ist die Vorsteuer vollständig abziehbar. Nenne den Buchungssatz und erkläre, welcher Betrag den Aufwand erhöht.",
+    "model": "Büromaterialaufwand 150 € und Vorsteuer 30 € an Verbindlichkeiten 180 €. Die Lieferantenschuld umfasst den Gesamtbetrag. Bei unterstelltem vollem Vorsteuerabzug sind die 30 € ein eigener Posten. Den Aufwand erhöhen 150 €.",
+    "checks": [
+      "Ich ermittle Netto und Steuer aus dem Bruttopreis.",
+      "Ich erfasse Aufwand und Vorsteuer im Soll sowie die volle Schuld im Haben.",
+      "Ich erläutere, warum die 30 € hier kein Aufwand sind."
+    ],
+    "review": "Eine bezahlte Dienstleistung bringt 240 € einschließlich vorgegebener 20 % Umsatzsteuer. Wie hoch ist der Steueranteil?",
+    "answers": [
+      "20 €",
+      "48 €",
+      "40 €"
+    ],
+    "key": 2,
+    "why": "240 ÷ 1,20 ergibt 200 € netto. Der Unterschied zum Bruttobetrag beträgt 40 €.",
+    "rival": "Einheit übersehen",
+    "follow": [
+      "Welchen Betrag muss das Team für die spätere Überweisung einplanen?",
+      "Wie verändert sich die Aufwandsbetrachtung im Modell ohne Vorsteuerabzug?",
+      "Was würdest du bei einer Rechnung mit zwei verschiedenen Steuersätzen zuerst trennen?"
+    ]
+  },
+  {
+    "title": "Der alte Drucker",
+    "skill": "Lineare Abschreibung und Buchwert erklären",
+    "intro": "Ein Drucker um 2.400 € wird am ersten Tag des Geschäftsjahres bezahlt und in Betrieb genommen. Im Übungsmodell verteilt das Kontor den Wert linear auf 4 volle Jahre, Restwert null. Wie hoch ist der Aufwand aus Abschreibung im ersten Jahr?",
+    "choices": [
+      "600 €",
+      "2.400 €",
+      "1.800 €"
+    ],
+    "right": 0,
+    "feedback": [
+      "Ein Viertel des abschreibbaren Wertes entfällt auf dieses Jahr.",
+      "So viel ist abgeflossen. Der Drucker liefert aber vier Jahre lang Leistung.",
+      "Das ist der Buchwert nach dem ersten Jahr. Die jährliche Wertminderung ist kleiner."
+    ],
+    "lesson": "Im Plan verteilen wir den Kaufpreis abzüglich Restwert auf volle Nutzungsjahre. Die Abschreibung mindert den Buchwert, ohne Geldabfluss. Bei der üblichen linearen Steuer-AfA in Österreich zählt auch die Nutzungszeit. Bei höchstens sechs Monaten im Wirtschaftsjahr gilt grundsätzlich der halbe Jahresbetrag.",
+    "guide": "Nach zwei vollen Jahren will die Chefin den Buchwert wissen. Die ursprünglichen Annahmen gelten. Wie hoch ist er?",
+    "opts": [
+      "600 €",
+      "1.200 €",
+      "1.800 €"
+    ],
+    "correct": 1,
+    "hints": [
+      "Ist das eine jährliche Veränderung oder der verbliebene Wert?",
+      "Prüfe, ob Buchwert plus bisherige Abschreibung wieder die Anschaffungskosten ergibt.",
+      "Wie viele volle Jahresbeträge wurden inzwischen verbucht?"
+    ],
+    "solution": "Die zwei Abschreibungen von jeweils 600 € mindern den Buchwert von 2.400 € auf 1.200 €. Für diesen Rechenschritt ist der ursprüngliche Zahlungstag unerheblich.",
+    "transfer": "Eine Kühlvitrine für dein Projekt kostet 5.000 € und wird sofort bezahlt. Nach 3 vollen Jahren soll ein Restwert von 500 € verbleiben. Rechne im linearen Planmodell mit diesem Restwert. Erkläre den Aufwand des ersten Jahres, den Wert am Jahresende und die Wirkung auf das Geldkonto.",
+    "model": "Abschreibbar sind 5.000 − 500 = 4.500 €. Auf 3 Jahre verteilt sind das 1.500 € Aufwand im ersten Jahr. Der Buchwert beträgt danach 3.500 €. Beim Kauf fließen 5.000 € ab. Die Abschreibung selbst verursacht keine weitere Zahlung.",
+    "checks": [
+      "Ich berücksichtige den geplanten Restwert.",
+      "Ich rechne Jahresbetrag und Buchwert getrennt aus.",
+      "Ich grenze Aufwand und tatsächliche Zahlung zeitlich ab."
+    ],
+    "review": "Ein Werkzeug um 900 € wird linear über 3 volle Jahre auf null abgeschrieben. Nach zwei Jahren wird es um 400 € angeboten. Welcher Buchwert steht bis dahin in den Büchern?",
+    "answers": [
+      "400 €",
+      "300 €",
+      "600 €"
+    ],
+    "key": 1,
+    "why": "Zwei Jahresbeträge von je 300 € sind abgezogen. Der Angebotspreis ändert den planmäßig errechneten Buchwert in dieser Übung nicht.",
+    "rival": "Kasse gleich Gewinn",
+    "follow": [
+      "Warum ist der Buchwert keine Garantie für den erzielbaren Preis?",
+      "Welche Auswirkung hätte ein geplanter Restwert von null auf den jährlichen Aufwand?",
+      "Wie würdest du für die angenommene Nutzungsdauer Belege finden?"
+    ]
+  },
+  {
+    "title": "Bezahlt bis März",
+    "skill": "Vorauszahlungen zeitlich richtig abgrenzen",
+    "intro": "Das Kontor zahlt am 1. Oktober im Voraus 600 € für eine Wartungspauschale von Oktober bis einschließlich März. Alle Monate sind gleich viel wert. Abschluss ist am 31. Dezember. Wie viel Aufwand gehört ins alte Jahr?",
+    "choices": [
+      "300 €",
+      "100 €",
+      "600 €"
+    ],
+    "right": 0,
+    "feedback": [
+      "Für Oktober bis Dezember fallen drei Monatsanteile an. Die andere Hälfte betrifft das nächste Jahr.",
+      "Das ist nur eine Monatsrate. Bis Jahresende sind drei Monate vergangen.",
+      "Die Zahlung deckt auch drei Monate nach dem Abschluss ab. Der Aufwand des alten Jahres wäre zu hoch."
+    ],
+    "lesson": "Beim Jahresabschluss zählt, wann die Leistung das Unternehmen betrifft. Eine im Voraus bezahlte Ausgabe für spätere Monate wird hier aktiv abgegrenzt. Im neuen Jahr wird der Posten aufgelöst. Die Aufteilung nach Monaten passt nur bei gleichmäßiger Leistung.",
+    "guide": "Die 600 € sind zunächst vollständig als Wartungsaufwand gebucht. Wie korrigierst du am 31. Dezember den Anteil für Jänner bis März? Ohne Steuern.",
+    "opts": [
+      "Wartungsaufwand an aktive Rechnungsabgrenzung 300 €",
+      "Wartungsaufwand an Bank 300 €",
+      "Aktive Rechnungsabgrenzung an Wartungsaufwand 300 €"
+    ],
+    "correct": 2,
+    "hints": [
+      "Würde der bereits zu hohe Aufwand durch eine weitere Sollbuchung kleiner?",
+      "Gab es am Jahresende eine zweite Überweisung?",
+      "Auf welcher Kontoseite verringert sich der bereits erfasste Aufwand?"
+    ],
+    "solution": "300 € Aufwand werden im Haben herausgenommen und auf der Aktivseite vorgetragen. Die Bank verändert sich bei dieser Abschlussbuchung nicht.",
+    "transfer": "Dein Projekt erhält am 1. November 1.200 € für einen gleichmäßig erbrachten sechsmonatigen Service bis Ende April. Alles wurde als Erlös gebucht. Ohne Steuern. Erkläre dem Team die Abschlusskorrektur zum 31. Dezember aus Sicht des Anbieters.",
+    "model": "Zwei von sechs Monaten gehören ins alte Jahr. 400 € sind Erlös, 800 € betreffen die Leistung im Folgejahr. Die Korrektur lautet Serviceerlöse an passive Rechnungsabgrenzung 800 €. Der Geldeingang bleibt unverändert.",
+    "checks": [
+      "Ich zähle die beiden erbrachten Monate.",
+      "Ich teile 1.200 € in Erlös und späteren Anteil.",
+      "Ich erkläre die passive Abgrenzung aus Sicht des Leistungserbringers."
+    ],
+    "review": "Eine Firma zahlt am 1. Dezember 480 € für gleiche Monatsleistungen bis Ende März. Welcher Betrag wird am 31. Dezember aktiv abgegrenzt?",
+    "answers": [
+      "360 €",
+      "120 €",
+      "480 €"
+    ],
+    "key": 0,
+    "why": "Vier Monate zu je 120 €. Erst der Dezember ist verbraucht. Drei Monate zu je 120 € werden ins neue Jahr übertragen.",
+    "rival": "Kasse gleich Gewinn",
+    "follow": [
+      "Wie wirkt die Korrektur auf das Ergebnis des alten Jahres?",
+      "Was ändert sich, wenn der gesamte Service bereits im Dezember erledigt wurde?",
+      "Welche Information aus dem Vertrag begründet deine Verteilung?"
+    ]
+  },
+  {
+    "title": "Der späte Auftrag",
+    "skill": "Zusatzauftrag mit Deckungsbeitrag beurteilen",
+    "intro": "Die Druckerei hat freie Zeit. Ein Zusatzauftrag bringt 40 € je Plakat. Material und zusätzliche Arbeit kosten 25 € je Stück. Die Miete läuft ohnehin, anteilig wären es 20 € je Stück. Kein anderer Auftrag entfällt. Wie entscheidest du?",
+    "choices": [
+      "Annehmen, der Gewinn steigt um 40 € je Plakat.",
+      "Ablehnen, jedes Plakat kostet insgesamt 45 €.",
+      "Annehmen, jedes Plakat verbessert das Ergebnis um 15 €."
+    ],
+    "right": 2,
+    "feedback": [
+      "Die Rechnung übersieht Material und zusätzliche Arbeit. Der Erlös steht nur teilweise zur Verfügung.",
+      "Die anteilige Miete bleibt auch bei Absage bestehen. Der zusätzliche Beitrag ginge verloren.",
+      "15 € je Stück bleiben zur Deckung der bestehenden Fixkosten. Die freie Zeit wird genutzt."
+    ],
+    "lesson": "Der Stückdeckungsbeitrag ist der Preis abzüglich variabler Stückkosten. Bei freier Kapazität verbessert ein positiver Beitrag das Ergebnis, sofern keine weiteren Nachteile entstehen. Langfristig müssen auch die Fixkosten gedeckt sein. Bei knapper Zeit zählt der verdrängte Auftrag.",
+    "guide": "Jetzt würden 10 Plakate einen Auftrag mit 180 € Gesamtdeckungsbeitrag verdrängen. Sonst bleibt alles gleich. Was bringt der Tausch?",
+    "opts": [
+      "150 € mehr",
+      "30 € weniger",
+      "30 € mehr"
+    ],
+    "correct": 1,
+    "hints": [
+      "Welcher Beitrag geht verloren, wenn die Maschine für Plakate läuft?",
+      "Schreibe neuen Beitrag minus entgangenen Beitrag in dieser Reihenfolge.",
+      "Welche der beiden Alternativen liefert den höheren Beitrag?"
+    ],
+    "solution": "Die Plakate bringen 10 × 15 = 150 €. Der wegfallende Auftrag hätte 180 € gebracht. Der Tausch verschlechtert das Ergebnis um 30 €.",
+    "transfer": "Eine freie Küche kann für ein Projekt 60 Snacks zu je 5 € liefern. Zusätzliche Zutaten und Arbeitszeit kosten 3 € pro Snack. Nur für diesen Auftrag muss ein Kühlwagen um 140 € gemietet werden. Empfiehl eine Entscheidung und erkläre, ab welcher ganzen Stückzahl sich der Auftrag positiv auswirkt.",
+    "model": "60 Stück liefern vor Wagenmiete 120 €. Nach 140 € Miete bleiben −20 €. Zu diesen Bedingungen ablehnen. Bei 70 Stück ist die Miete genau gedeckt, ab 71 steigt das Ergebnis, falls Preis, Kosten je Stück und Kapazität unverändert bleiben.",
+    "checks": [
+      "Ich berücksichtige die nur hier anfallende Miete.",
+      "Ich entscheide anhand des zusätzlichen Ergebnisses.",
+      "Ich unterscheide Kostendeckung und erste positive Stückzahl."
+    ],
+    "review": "Ein Sonderdruck bringt 8 € je Stück bei 5 € variablen Kosten. Für 50 Exemplare entstehen einmalig 90 € Einrichtungskosten. Die Maschine ist frei. Wie ändert sich das Ergebnis?",
+    "answers": [
+      "+150 €",
+      "+60 €",
+      "−90 €"
+    ],
+    "key": 1,
+    "why": "50 × (8 − 5) = 150 € vor Einrichtung. Der nur für diesen Auftrag fällige Betrag von 90 € lässt 60 € übrig.",
+    "rival": "Ziel verwechselt",
+    "follow": [
+      "Was passiert, wenn der Kühlwagen ohnehin gemietet ist?",
+      "Welche Mindestvergütung pro Snack würde bei 60 Stück gerade reichen, in ganzen Cent?",
+      "Welche Folge könnte ein niedriger Sonderpreis für bestehende Kunden haben?"
+    ]
+  },
+  {
+    "title": "Wer trägt die Werkstatt?",
+    "skill": "Gemeinkosten mit Bezugsgrößen zurechnen",
+    "intro": "Die Werkstatt verteilt 900 € Fertigungsgemeinkosten im Verhältnis zu 3.000 € Fertigungslöhnen. Ein Auftrag verursacht 200 € Fertigungslöhne und 500 € Material. Wie viel dieser Gemeinkosten erhält er?",
+    "choices": [
+      "60 €",
+      "150 €",
+      "210 €"
+    ],
+    "right": 0,
+    "feedback": [
+      "Der Auftrag bindet ein Fünfzehntel der Löhne und erhält ein Fünfzehntel der Gemeinkosten.",
+      "Der Betrag ergibt sich aus dem Material. Als Grundlage sind hier die Löhne vereinbart.",
+      "Du beziehst den Satz auf Material und Löhne zusammen. Das weicht von der gewählten Grundlage ab."
+    ],
+    "lesson": "Ein Zuschlagssatz teilt die Gemeinkosten durch die gesamte Bezugsgröße. Aufträge tragen den Satz entsprechend ihrem eigenen Anteil. Die Verteilung ist nur so aussagekräftig wie die gewählte Grundlage. Bei stark automatisierter Fertigung können Maschinenstunden besser passen.",
+    "guide": "Die Werkstatt stellt um. Sie verteilt 900 € auf 300 Maschinenstunden. Der Auftrag nutzt 12 Stunden. Welcher Betrag wird verrechnet?",
+    "opts": [
+      "36 €",
+      "3 €",
+      "60 €"
+    ],
+    "correct": 0,
+    "hints": [
+      "Prüfe, ob der Anteil des Auftrags an allen Stunden dem Kostenanteil entspricht.",
+      "Ist dieser Betrag der Satz pro Stunde oder der ganze Auftrag?",
+      "Welche Bezugsgröße gilt nach der Umstellung?"
+    ],
+    "solution": "900 € ÷ 300 Stunden ergeben 3 € pro Stunde. Für 12 Stunden entfallen 36 € auf den Auftrag. Der alte Zuschlag nach Löhnen kommt nicht zusätzlich dazu.",
+    "transfer": "Im Projekt teilen zwei Teams ein Testlabor. Es kostet 1.200 € im Monat. A belegt es 25 Stunden, B 75 Stunden. Beide haben je zwei Mitglieder. Die Kosten sollen nach Nutzung verteilt werden. Begründe die Beträge und erläutere, wann eine andere Verteilung besser passen könnte.",
+    "model": "100 Nutzungsstunden ergeben 12 € je Stunde. A trägt 300 €, B 900 €. Eine Aufteilung pro Kopf ergäbe zweimal 600 € und verfehlte das Nutzungsziel. Geht es um die unabhängig von der Nutzung garantierte Verfügbarkeit für beide Teams, wäre eine gleichmäßige Grundpauschale denkbar.",
+    "checks": [
+      "Ich nenne eine passende Bezugsgröße samt Einheit.",
+      "Ich verteile alle 1.200 € vollständig.",
+      "Ich begründe eine mögliche Grenze der Verteilung."
+    ],
+    "review": "Ein Lager verteilt 500 € auf 250 belegte Stellplatztage. Eine Aktion braucht 4 Plätze für 3 Tage. Was kostet sie nach diesem Schlüssel?",
+    "answers": [
+      "24 €",
+      "8 €",
+      "6 €"
+    ],
+    "key": 0,
+    "why": "Vier Plätze an drei Tagen sind 12 Stellplatztage. Ein Stellplatztag kostet 500 ÷ 250 = 2 €. Die Aktion trägt 24 €.",
+    "rival": "Einheit übersehen",
+    "follow": [
+      "Wie kontrollierst du, ob die Nutzungsstunden verlässlich erfasst wurden?",
+      "Was passiert mit dem Stundensatz, wenn bei gleichen Kosten weniger Stunden anfallen?",
+      "Wie reagierst du auf den Einwand, dass ein Team teurere Geräte nutzt?"
+    ]
+  },
+  {
+    "title": "Geld von der Bank",
+    "skill": "Bilanzveränderungen und Finanzierung erklären",
+    "intro": "Die Bilanz des Kontors zeigt 40.000 € Vermögen, 16.000 € Eigenkapital und 24.000 € Fremdkapital. Eine Bank zahlt einen neuen Kredit von 10.000 € aufs Geschäftskonto. Ohne Gebühren. Was gilt sofort danach?",
+    "choices": [
+      "26.000 € Eigenkapital, 50.000 € Bilanzsumme",
+      "16.000 € Eigenkapital, 40.000 € Bilanzsumme",
+      "16.000 € Eigenkapital, 50.000 € Bilanzsumme"
+    ],
+    "right": 2,
+    "feedback": [
+      "Das zusätzliche Geld muss zurückgezahlt werden. Eine Einlage der Eigentümer hätte eine andere Wirkung.",
+      "Das Eigenkapital bleibt gleich. Auf beiden Bilanzseiten kommt aber eine Position dazu.",
+      "Das Bankguthaben steigt auf der Aktivseite um 10.000 €. Die Kreditschuld steigt auf der Passivseite ebenso stark."
+    ],
+    "lesson": "Die Bilanz stellt Vermögen und Finanzierung gegenüber. Ein neuer Kredit erhöht Vermögen und Fremdkapital. Die Eigenkapitalquote ist Eigenkapital geteilt durch Bilanzsumme. Sie kann trotz höherem Bankguthaben sinken. Ob Raten zahlbar sind, zeigt erst ein zeitlicher Finanzplan.",
+    "guide": "Das Kontor kauft mit den 10.000 € am Bankkonto eine Maschine zum selben Wert. Keine weiteren Effekte. Wie hoch ist die Eigenkapitalquote unmittelbar danach?",
+    "opts": [
+      "40 %",
+      "52 %",
+      "32 %"
+    ],
+    "correct": 2,
+    "hints": [
+      "Welche Bilanzsumme gilt seit der Kreditaufnahme?",
+      "Stammt das neue Geld wirklich aus dem Eigenkapital?",
+      "Welche zwei Vermögenspositionen verändern sich beim Kauf in Gegenrichtung?"
+    ],
+    "solution": "Die Maschine ersetzt 10.000 € Bankguthaben. Die Bilanzsumme bleibt bei 50.000 €, das Eigenkapital bei 16.000 €. Die Quote beträgt 16.000 ÷ 50.000 = 32 %.",
+    "transfer": "Ein Projektbetrieb hat 30.000 € Vermögen und 12.000 € Eigenkapital. Für den Ausbau fließen entweder 6.000 € als dauerhafte Einlage oder als Kredit zu. Die Leitung will eine Eigenkapitalquote von mindestens 45 % erreichen. Prüfe beide Varianten unmittelbar nach Zufluss und nenne einen weiteren Entscheidungsgrund.",
+    "model": "Beide Varianten führen zu 36.000 € Vermögen. Mit Einlage sind 18.000 € Eigenkapital vorhanden, also 50 %. Beim Kredit bleiben es 12.000 €, rund 33,3 %. Nur die Einlage erreicht das Ziel. Zusätzlich sind etwa die verfügbare Einlage oder die Belastung durch Kreditraten wichtig.",
+    "checks": [
+      "Ich verwende in beiden Varianten dieselbe neue Bilanzsumme.",
+      "Ich begründe die unterschiedlichen Eigenkapitalquoten.",
+      "Ich beziehe das Ziel und einen zweiten Gesichtspunkt ein."
+    ],
+    "review": "Eine Firma zahlt 2.000 € einer Kreditschuld vom positiven Bankkonto zurück. Zinsen fallen in diesem Schritt keine an. Was geschieht?",
+    "answers": [
+      "Vermögen und Eigenkapital sinken je um 2.000 €.",
+      "Nur die Zusammensetzung des Vermögens ändert sich.",
+      "Vermögen und Fremdkapital sinken je um 2.000 €."
+    ],
+    "key": 2,
+    "why": "Die Tilgung mindert Bankguthaben und Schuld. Sie erzeugt hier keinen Aufwand und verändert das Eigenkapital nicht.",
+    "rival": "Kasse gleich Gewinn",
+    "follow": [
+      "Warum reicht die Quote für eine Aussage über die nächste Monatsrate nicht aus?",
+      "Welche Unterlagen würdest du vor einer Aussage zur Zahlungsfähigkeit anfordern?",
+      "Wie ändert sich deine Antwort bei einer Einlage von nur 3.000 €?"
+    ]
+  },
+  {
+    "title": "Die zweite Maschine",
+    "skill": "Statische Amortisation berechnen und einordnen",
+    "intro": "Im Kontor stehen zwei Geräte zur Wahl. A kostet 4.800 € und spart jährlich netto 1.200 € an Auszahlungen. B kostet 6.000 € und spart 2.000 €. Gleichmäßige Rückflüsse, kein Restwert. Welches Gerät spielt den Kaufpreis früher ein?",
+    "choices": [
+      "A wegen des kleineren Kaufpreises",
+      "Beide nach 4 Jahren",
+      "B nach 3 Jahren"
+    ],
+    "right": 2,
+    "feedback": [
+      "A ist beim Kauf billiger. Die geringere jährliche Ersparnis verlängert aber die Rückflussdauer.",
+      "Nach 4 Jahren hat A den Kaufpreis eingeholt. B hat ihn dann schon überschritten.",
+      "Nach 3 Jahren sind bei B 6.000 € zurückgeflossen. A benötigt ein Jahr länger."
+    ],
+    "lesson": "Die statische Amortisationsdauer misst, wie lange Rückflüsse den Kapitaleinsatz ausgleichen. Bei konstanten jährlichen Beträgen teilst du den Einsatz durch den jährlichen Rückfluss. Bei wechselnden Werten summierst du sie. Das Verfahren ignoriert Zinsen und den Nutzen nach der Amortisation.",
+    "guide": "Für B wird ein Wartungsvertrag um 800 € jährlich nötig. B spart vor Wartung weiter 2.000 € im Jahr. A bleibt unverändert. Welches Gerät amortisiert sich jetzt früher?",
+    "opts": [
+      "Beide in 5 Jahren",
+      "B in 3 Jahren, A in 4 Jahren",
+      "A in 4 Jahren, B in 5 Jahren"
+    ],
+    "correct": 2,
+    "hints": [
+      "Bei welchem Gerät wurde der jährliche Rückfluss überhaupt geändert?",
+      "Ist der Vertrag bereits von der Ersparnis abgezogen?",
+      "Welche jährliche Einsparung bleibt B nach der Wartung?"
+    ],
+    "solution": "Bei B bleiben jährlich 2.000 − 800 = 1.200 €. Für 6.000 € braucht es nun 5 Jahre. A bleibt bei 4 Jahren. Diese Aussage betrifft nur die Dauer bis zum Rückfluss.",
+    "transfer": "Ein Projektteam bezahlt heute 9.000 € für ein System. Es erwartet am Ende der nächsten drei Jahre jeweils 2.000 €, 3.000 € und 4.500 € an Nettoeinsparungen. Die Leitung verlangt Rückfluss spätestens nach 3 Jahren. Verteidige oder verwerfe den Vorschlag und prüfe einen Ausfall von 1.000 € im dritten Jahr.",
+    "model": "Nach zwei Jahren sind 5.000 € zurückgeflossen, nach drei Jahren 9.500 €. Der Vorschlag erfüllt das Ziel mit 500 € Reserve. Fallen im dritten Jahr 1.000 € weg, bleiben 8.500 €. Dann fehlen 500 €. Die Empfehlung hängt vom Nachweis der Einsparungen ab.",
+    "checks": [
+      "Ich prüfe die Rückflüsse in zeitlicher Reihenfolge.",
+      "Ich nenne Reserve und Fehlbetrag in beiden Fällen.",
+      "Ich begründe meine Empfehlung und ihre Grenze."
+    ],
+    "review": "Ein Scanner kostet 3.000 €. Er spart jährlich 900 € Personalzahlungen und verursacht 300 € zusätzliche Wartung. Wie lange dauert der Rückfluss ohne Zinsen?",
+    "answers": [
+      "Etwa 3,3 Jahre",
+      "5 Jahre",
+      "2,5 Jahre"
+    ],
+    "key": 1,
+    "why": "Der jährliche Nettorückfluss beträgt 900 − 300 = 600 €. Die 3.000 € sind nach 5 Jahren ausgeglichen.",
+    "rival": "Ziel verwechselt",
+    "follow": [
+      "Welche Einsparung im dritten Jahr ist mindestens nötig?",
+      "Wie prüfst du, ob eine eingesparte Arbeitsstunde tatsächlich Auszahlungen senkt?",
+      "Warum könnte ein langsamer amortisiertes System langfristig besser sein?"
+    ]
+  },
+  {
+    "title": "Das Projekt bekommt Form",
+    "skill": "Praxisfrage und Projektauftrag eingrenzen",
+    "intro": "Die Leiterin eines Wiener Fachgeschäfts beklagt viele Fehlbestände. Du suchst ein bearbeitbares Thema für das BWRW-Projekthandbuch. Wofür würdest du zuerst ihre Zustimmung und Datenzugang erbitten?",
+    "choices": [
+      "Vier Wochen lang bei 10 Artikeln Fehlbestände prüfen und Nachbestellung planen",
+      "Ein Lexikon aller Lagerbegriffe verfassen",
+      "Den gesamten Handel in Wien effizienter machen"
+    ],
+    "right": 0,
+    "feedback": [
+      "Umfang, Partnerbetrieb und betriebliche Entscheidung sind abgrenzbar. Jetzt musst du Daten und Ergebnis vereinbaren.",
+      "Das liefert Theorie. Die Leiterin hat danach noch keine Grundlage für ihre Nachbestellung.",
+      "Der Anspruch klingt groß. Zuständigkeit, verfügbare Zeit und messbares Ergebnis bleiben offen."
+    ],
+    "lesson": "Ein tragfähiger Projektauftrag verbindet eine betriebliche Frage mit einem abgrenzbaren Ergebnis. Kläre Nutzen, Auftraggeber, Umfang, Ressourcen und Erfolgskriterien. Die VBS verlangt die erste Fassung des Projekthandbuchs spätestens drei Wochen nach Anmeldung. Eine Idee allein ist noch keine Freigabe.",
+    "guide": "Die Leiterin stellt für den Zeitraum nur Artikellisten und tägliche Bestandszahlen bereit. Welches Ergebnis lässt sich daraus belastbar gewinnen?",
+    "opts": [
+      "Sicherer Nachweis für verärgerte Kunden",
+      "Zahl der dokumentierten Tage ohne Bestand je Artikel",
+      "Exakter Umsatzverlust je Tag"
+    ],
+    "correct": 1,
+    "hints": [
+      "Welche Quelle sagt etwas über die Stimmung der Kundschaft aus?",
+      "Formuliere, was eine tägliche Momentaufnahme über den ganzen Tag offenlässt.",
+      "Weißt du, wie viele Kaufwünsche an diesen Tagen tatsächlich bestanden?"
+    ],
+    "solution": "Du kannst Nullbestände zum Erfassungszeitpunkt zählen. Entgangene Käufe und Gründe für Unzufriedenheit erfordern andere Daten. Ein einzelner Messzeitpunkt belegt keinen ganztägigen Ausfall.",
+    "transfer": "Ein Reparaturbetrieb wünscht kürzere Wartezeiten. Vorhanden sind anonymisierte Zeitstempel von Annahme und Fertigstellung für 30 Aufträge. Skizziere mündlich eine untersuchbare Projektfrage, ein Ergebnis für den Betrieb und eine Grenze. Begründe die Eingrenzung.",
+    "model": "Prüfe, ob die Frage mit den 30 Zeitpaaren beantwortbar ist. Eine Auswertung der Durchlaufzeiten kann einen betrieblichen Sollwert prüfen. Wartezeit und aktive Arbeitszeit lassen sich daraus nicht trennen. Ursachen oder Wirkung einer Maßnahme benötigen zusätzliche Beobachtungen.",
+    "checks": [
+      "Meine Frage passt zu den zugänglichen Daten.",
+      "Ich nenne einen konkreten Nutzen für den Betrieb.",
+      "Ich grenze messbare Dauer von vermuteten Ursachen ab."
+    ],
+    "review": "Ein Projektpartner liefert nur monatliche Kundenzahlen. Welches Ergebnis ist damit direkt belegbar?",
+    "answers": [
+      "Ursache der Abwanderung",
+      "Zufriedenheit jeder Person",
+      "Veränderung der erfassten Kundenzahl nach Monaten"
+    ],
+    "key": 2,
+    "why": "Die Zahlen zeigen einen zeitlichen Verlauf. Motive oder Zufriedenheit müsstest du separat erheben.",
+    "rival": "Behauptung ohne Beleg",
+    "follow": [
+      "Was änderst du, wenn fünf Aufträge keinen Endzeitpunkt haben?",
+      "Wer müsste im Betrieb dein Ergebnis abnehmen und nach welchem Kriterium?",
+      "Wie könntest du mit wenig Zusatzaufwand Bearbeitungszeit und Liegezeit trennen?"
+    ]
+  },
+  {
+    "title": "Der Termin wackelt",
+    "skill": "Projektstruktur, Meilensteine und Ressourcen planen",
+    "intro": "Im Projekt braucht die Datenfreigabe 2 Arbeitstage. Erst danach kann die Auswertung beginnen, sie dauert 3 Tage. Die Präsentationsvorlage kann eine zweite Person parallel ab Tag 1 in 2 Tagen erstellen. Wann sind alle drei Pakete fertig?",
+    "choices": [
+      "Nach 3 Arbeitstagen",
+      "Nach 5 Arbeitstagen",
+      "Nach 7 Arbeitstagen"
+    ],
+    "right": 1,
+    "feedback": [
+      "Die Auswertung kann erst nach der Freigabe starten. Deine Planung überlagert abhängige Aufgaben.",
+      "Freigabe und Auswertung brauchen zusammen 5 Tage. Die Vorlage ist bereits an Tag 2 fertig.",
+      "Du addierst auch die Arbeit der zweiten Person. Diese Aufgabe darf gleichzeitig laufen."
+    ],
+    "lesson": "Ein Projektstrukturplan zerlegt das Vorhaben in Arbeitspakete. Im Terminplan zählen Abhängigkeiten und verfügbare Personen. Ein Meilenstein markiert ein prüfbares Ergebnis. Die längste notwendige Abfolge bestimmt die Mindestdauer, solange die Ressourcen tatsächlich verfügbar sind.",
+    "guide": "Die Datenfreigabe kommt erst am Ende von Tag 4. Am Ende von Tag 6 sollen geprüfte Zahlen vorliegen. Die Auswertung braucht weiterhin 3 volle Tage. Was tust du?",
+    "opts": [
+      "Einen Tag Verzug melden und eine umsetzbare Anpassung klären",
+      "Die fertige Vorlage als Nachweis für fertige Zahlen melden",
+      "Am Termin festhalten, weil die Vorlage schon fertig ist"
+    ],
+    "correct": 0,
+    "hints": [
+      "Wann endet der dritte volle Auswertungstag nach Tag 4?",
+      "Welches konkrete Ergebnis verlangt der Meilenstein?",
+      "Verkürzt eine fertige Vorlage die noch benötigte Rechenzeit?"
+    ],
+    "solution": "Die Auswertung läuft von Tag 5 bis 7. Der Meilenstein wird ohne Änderung um einen Arbeitstag verfehlt. Eine Verschiebung oder realistisch geprüfte Entlastung muss mit der Leitung abgestimmt werden.",
+    "transfer": "Für einen Messestand brauchst du 2 Tage Gestaltung, anschließend 4 Tage Druck. Eine andere Person organisiert ab Tag 1 in 3 Tagen den Transport. Der Druck kostet 240 €, Transport 80 €, Budget 300 €. Beurteile die Zusage „gedruckt und im Budget am Ende von Tag 6“ und schlage eine Änderung vor.",
+    "model": "Die Gestaltung endet an Tag 2, der Druck an Tag 6. Die Transportorganisation ist an Tag 3 erledigt. Zeitlich passt es ohne Reserve. 320 € überschreiten das Budget um 20 €. Vor Zusage Preisnachlass, freigegebenes Zusatzbudget oder eine günstigere Lösung klären. Die Fahrt selbst ist nicht eingeplant.",
+    "checks": [
+      "Ich beachte die Abhängigkeit von Gestaltung und Druck.",
+      "Ich prüfe Termin und Budget getrennt.",
+      "Ich begründe eine konkrete Reaktion auf die Abweichung."
+    ],
+    "review": "Ein Entwurf braucht 3 Tage, die anschließende Freigabe 2 Tage. Eine zweite Person erstellt parallel ab Tag 1 eine Liste in 4 Tagen. Wann liegt alles vor?",
+    "answers": [
+      "Tag 9",
+      "Tag 4",
+      "Tag 5"
+    ],
+    "key": 2,
+    "why": "Die abhängige Folge dauert 3 + 2 = 5 Tage. Die Liste ist früher fertig. Die längere Folge legt den Endtermin fest.",
+    "rival": "Ziel verwechselt",
+    "follow": [
+      "Welcher Meilenstein zeigt dir früh, dass der Druck rechtzeitig starten kann?",
+      "Wie ändert sich dein Urteil, wenn die Fahrt nach dem Druck einen Tag dauert?",
+      "Wen informierst du zuerst über die Budgetlücke und was brauchst du von dieser Person?"
+    ]
+  },
+  {
+    "title": "Hält der Beleg?",
+    "skill": "Quellen, Praxisdaten und Arbeitsprotokoll prüfen",
+    "intro": "Im Projektbericht steht, die neue Regalordnung senke die Suchzeit um 40 %. Im Anhang liegt nur ein Foto vom neuen Regal. Welche Ergänzung macht die Aussage am besten überprüfbar?",
+    "choices": [
+      "Vergleichbare Zeitmessungen vor und nach dem Umbau samt Rechenweg",
+      "Ein Lob der Filialleitung",
+      "Ein zweites Foto aus größerer Nähe"
+    ],
+    "right": 0,
+    "feedback": [
+      "Die Leserin kann die Veränderung nachrechnen. Ob der Umbau allein die Ursache ist, erfordert weitere Prüfung.",
+      "Das Lob belegt eine Einschätzung. Die Zahl 40 % lässt sich daraus nicht ableiten.",
+      "Das Foto zeigt die Anordnung genauer. Die behauptete Zeitersparnis bleibt ungemessen."
+    ],
+    "lesson": "Theorie, praktische Beobachtung und Schlussfolgerung erfüllen verschiedene Aufgaben. Dokumentiere Quellen, Messbedingungen und Berechnung. Ein Vorher-Nachher-Vergleich kann Veränderungen zeigen. Andere Einflüsse bleiben möglich. Die VBS verlangt auch eine nachvollziehbare Prozessdokumentation.",
+    "guide": "Vorher betrug die mittlere Suchzeit 50 Sekunden, danach 30. Das zweite Team war erfahrener. Welche Aussage ist vertretbar?",
+    "opts": [
+      "Die gemessene Zeit sank um 40 %, die Ursache bleibt offen.",
+      "Nur die Regalordnung hat 40 % eingespart.",
+      "Die gemessene Zeit sank um 20 %."
+    ],
+    "correct": 0,
+    "hints": [
+      "Welche Größe dient als Ausgangswert für die prozentuelle Veränderung?",
+      "Welcher Unterschied zwischen den Teams könnte ebenfalls Zeit sparen?",
+      "Die Differenz hat zunächst eine Zeiteinheit. Wie groß ist sie im Verhältnis zur vorherigen Zeit?"
+    ],
+    "solution": "20 Sekunden weniger sind 20 ÷ 50 = 40 %. Die Erfahrung der Teams ist ein möglicher zusätzlicher Einfluss. Sichere deshalb die Messwerte und beschreibe die Einschränkung ausdrücklich.",
+    "transfer": "Ein Betrieb meldet nach einer Schulung 6 Reklamationen bei 150 Verkäufen. Davor waren es 8 bei 100 Verkäufen. Im selben Zeitraum änderte sich das Sortiment. Erkläre im Fachgespräch, was du belegen kannst, was offenbleibt und welche Unterlagen du vorlegen würdest.",
+    "model": "Die Rate fällt von 8 % auf 4 %, also um 4 Prozentpunkte oder relativ um 50 %. Schulung und Sortimentswechsel sind mögliche Einflüsse. Vergleichbare Zeiträume, Verkaufslisten, anonymisierte Reklamationen und ein nachvollziehbarer Rechenweg stützen die Aussage über die Rate.",
+    "checks": [
+      "Ich vergleiche die Reklamationsraten korrekt.",
+      "Ich unterscheide beobachtete Veränderung und Ursache.",
+      "Ich nenne passende Belege für eine Überprüfung."
+    ],
+    "review": "Im Tätigkeitsprotokoll stehen bisher nur Aufgabenüberschriften. Welche Ergänzung macht den eigenen Arbeitsaufwand am besten prüfbar?",
+    "answers": [
+      "Nur ein geschätztes Enddatum",
+      "Datum, Tätigkeit, Dauer, Anmerkungen und Gesamtstunden",
+      "Die Namen aller befragten Personen"
+    ],
+    "key": 1,
+    "why": "Die VBS-Checkliste verlangt die Prozessdokumentation mit Angaben zu den Tätigkeiten und einer Stundensumme auf der letzten Seite.",
+    "rival": "Behauptung ohne Beleg",
+    "follow": [
+      "Welche Aussage ändert sich, wenn mehrere Beschwerden denselben Verkauf betreffen?",
+      "Wie würdest du den Einfluss des Sortimentswechsels genauer untersuchen?",
+      "Wie könnte ich deine Berechnung prüfen, ohne persönliche Kundendaten zu sehen?"
+    ]
+  },
+  {
+    "title": "Fünf Minuten Gegenwind",
+    "skill": "Projekt präsentieren und fachlich verteidigen",
+    "intro": "Für die VBS-Präsentation hast du 5 bis 6 Minuten. Die Projektleitung will wissen, ob ein Pilot ausgeweitet werden soll. Wie eröffnest du frei gesprochen?",
+    "choices": [
+      "Mit dem vollständigen Tätigkeitsprotokoll",
+      "Mit Entscheidungsfrage, Ergebnis und dem wichtigsten Beleg",
+      "Mit einer ausführlichen Aufzählung aller Literaturtitel"
+    ],
+    "right": 1,
+    "feedback": [
+      "Deine Arbeitsschritte werden sichtbar. Der betriebliche Nutzen geht in der Chronologie unter.",
+      "Die Zuhörenden wissen, worüber sie entscheiden und welche Zahl sie prüfen sollen.",
+      "Die Quellen sind wichtig. Für Methode, Ergebnis und Empfehlung bleibt kaum Zeit."
+    ],
+    "lesson": "Strukturiere den Kurzvortrag um Frage, Vorgehen, Befund, Grenze und Empfehlung. Eine Folie kann den entscheidenden Vergleich sichtbar machen. Laut VBS zählen Arbeit 20 %, Präsentation 20 % und mündlicher Fachteil 60 %. Jeder Teil muss für sich positiv sein. Das Fachgespräch kann über das Projekt hinausgehen.",
+    "guide": "Die Kommission fragt, ob 300 € mehr Umsatz den Erfolg beweisen. Durch den Pilotversuch entstanden 340 € zusätzliche Kosten. Alle anderen Effekte bleiben gleich. Wie reagierst du?",
+    "opts": [
+      "Den Umsatzanstieg wiederholen",
+      "Die Verschlechterung um 40 € erklären und Bedingungen für eine Änderung nennen",
+      "Den Pilot als Gewinn von 300 € darstellen"
+    ],
+    "correct": 1,
+    "hints": [
+      "Welche weitere Größe braucht die Kommission für eine Erfolgsbeurteilung?",
+      "Welche einzelne Änderung könnte den Fehlbetrag ausgleichen?",
+      "Wohin sind die zusätzlichen Kosten in deiner Aussage verschwunden?"
+    ],
+    "solution": "Das Ergebnis sinkt um 40 €. Begründe eine Revision anhand der Mehrkosten. Bei unverändertem Umsatz wären 40 € weniger Kosten für Gleichstand nötig, mehr als 40 € für eine Verbesserung.",
+    "transfer": "Probe fürs Fachgespräch. Ein Lieferdienst testet längere Öffnungszeiten. 50 zusätzliche Aufträge bringen je 6 € nach variablen Kosten. Die Schicht kostet zusätzlich 260 €. Für nächsten Monat werden nur 35 Aufträge erwartet. Verteidige mündlich eine Empfehlung, nenne einen Einwand und reagiere darauf.",
+    "model": "Der Test trägt 50 × 6 − 260 = 40 € bei. Die Prognose ergibt 35 × 6 − 260 = −50 €. Ab 44 ganzen Aufträgen ist der Beitrag positiv. Eine Ausweitung unter den neuen Bedingungen ist fraglich. Ein Einwand wie Kundenbindung braucht überprüfbare Belege für den erwarteten Zusatznutzen.",
+    "checks": [
+      "Ich erkläre den Wechsel zwischen Test und Prognose.",
+      "Ich verknüpfe meine Empfehlung mit einer prüfbaren Bedingung.",
+      "Ich beantworte einen konkreten Einwand in eigenen Worten."
+    ],
+    "review": "Die Projektarbeit ist sehr gut, die Präsentation positiv, der mündliche Fachteil negativ. Was folgt nach dem VBS-Leitfaden für die Projektvariante?",
+    "answers": [
+      "Die Teilprüfung ist insgesamt nicht positiv.",
+      "Die Arbeit gleicht den Fachteil automatisch aus.",
+      "Die beiden positiven Teile bilden allein die Note."
+    ],
+    "key": 0,
+    "why": "Laut VBS muss jeder der drei Bestandteile positiv sein. Die Gewichtung ersetzt diese Mindestanforderung nicht.",
+    "rival": "Behauptung ohne Beleg",
+    "follow": [
+      "Wie hoch dürfen die Schichtkosten bei 35 Aufträgen sein, wenn kein Verlust entstehen soll?",
+      "Wie belegst du, dass die Bestellungen wirklich zusätzlich und nicht nur zeitlich verschoben sind?",
+      "Welches Thema aus der Personalverrechnung wäre bei einer späteren Schicht praktisch relevant?"
+    ]
+  },
+  {
+    "title": "Vor der Bindung",
+    "skill": "Projektabgabe mit der VBS-Checkliste prüfen",
+    "intro": "Der Copyshop wartet. Im Übungsexemplar fehlen Eigenständigkeitserklärung und die Summe der Stunden im Tätigkeitsprotokoll. Die Danksagung fehlt ebenfalls. Was lässt du vor der Bindung ergänzen?",
+    "choices": [
+      "Nur die Danksagung",
+      "Erklärung und Danksagung",
+      "Erklärung und Gesamtstunden"
+    ],
+    "right": 2,
+    "feedback": [
+      "Der Gruß an Unterstützende ist freiwillig. Die beiden benötigten Bestandteile fehlen weiterhin.",
+      "Die Erklärung ist ergänzt. Ohne die Stundensumme ist die Prozessdokumentation noch unvollständig.",
+      "Beide Lücken der VBS-Checkliste sind geschlossen. Für die Danksagung kannst du dich frei entscheiden."
+    ],
+    "lesson": "Die VBS-Checkliste trennt erforderliche Belege von freiwilligen Teilen. Prüfe jede Position an der letzten Fassung und halte die Fundstelle fest. Eine abgehakte Liste belegt keine inhaltliche Qualität. Zum Abgabepaket gehört laut Projektleitfaden auch der Plagiats- und KI-Scan.",
+    "guide": "Die letzte Fassung enthält ein fremdes Diagramm als Abbildung 3. Darunter stehen Nummer und Titel. Im Abbildungsverzeichnis steht nur „Internet“. Was fehlt noch?",
+    "opts": [
+      "Eine größere Schrift für den Titel",
+      "Der vollständige Quellenbeleg zur Abbildung im Verzeichnis",
+      "Eine zweite Nummer für dieselbe Abbildung"
+    ],
+    "correct": 1,
+    "hints": [
+      "Könnte eine andere Person mit einer größeren Schrift das Original finden?",
+      "Woran lässt sich prüfen, woher gerade diese Grafik stammt?",
+      "Welche Information würde eine zusätzliche Nummer liefern?"
+    ],
+    "solution": "Nummer und Titel kennzeichnen die Abbildung im Text. Der Vollbeleg im Abbildungsverzeichnis muss die Quelle nachvollziehbar machen. „Internet“ erfüllt das nicht.",
+    "transfer": "Bei der Probeabgabe zu einem Werkstattprojekt wurden 1 h 20 min Befragung und 55 min Auswertung samt Datum protokolliert. Die Gesamtdauer fehlt. Die Befragungsergebnisse werden im Text zitiert, der eigene Fragebogen fehlt im Anhang. Der Scan betrifft einen älteren Entwurf. Begründe deine Freigabeentscheidung.",
+    "model": "Vor der Bindung nachbessern. Auf der letzten Protokollseite 2 h 15 min ausweisen und den Fragebogen im Anhang dokumentieren. Die überarbeitete Endfassung prüfen und ihren Scan beilegen. Danach die übrigen Positionen der VBS-Checkliste an genau dieser Version kontrollieren.",
+    "checks": [
+      "Ich berechne die Gesamtzeit und nenne ihren Platz im Protokoll.",
+      "Ich benenne den fehlenden Praxisbeleg und seine Funktion.",
+      "Ich begründe, warum Entwurf und Abgabefassung nicht austauschbar sind."
+    ],
+    "review": "Ein vollständiges Arbeitsprotokoll enthält 40, 85 und 35 Minuten. Welche Gesamtzeit gehört auf die letzte Seite?",
+    "answers": [
+      "2 Stunden und 40 Minuten",
+      "1 Stunde und 60 Minuten",
+      "2 Stunden und 20 Minuten"
+    ],
+    "key": 0,
+    "why": "40 + 85 + 35 = 160 Minuten. Zwei volle Stunden sind 120 Minuten. Damit bleiben 40 Minuten.",
+    "rival": "Behauptung ohne Beleg",
+    "follow": [
+      "Wie stellst du sicher, dass der Copyshop genau die geprüfte Fassung bindet?",
+      "Was würdest du vor der Weitergabe betrieblicher Daten an einen externen Dienst klären?",
+      "Wie würdest du die Stunden belegen, wenn eine Nachfrage zum Auswertungstag kommt?"
+    ]
+  }
+]

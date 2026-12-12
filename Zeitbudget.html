@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>Aufstieg · Lernzeit bis zur BRP</title>
+<style>
+:root{color-scheme:dark;--background:#101216;--foreground:#f7f6f0;--muted-foreground:#bec6d0;--secondary:#272e39;--border:#404958;--primary:#d5fa24;--accent:#65e8d1;--project:#ff906f;--other:#bfa4ff;--negative:#ffa394;--font-sans:"Segoe UI",Arial,sans-serif;--font-mono:"Cascadia Mono",Consolas,monospace}
+*{box-sizing:border-box}body{max-width:999px;margin:auto;padding:36px 5%;font:16px/1.5 var(--font-sans);background:var(--background);color:var(--foreground)}h1,h2,p{margin:0}p+p{margin-top:12px}h1{font-size:clamp(35px,5vw,54px);line-height:1.04;letter-spacing:-.04em;margin:19px 0 15px;text-wrap:balance}.kicker{font:800 14px var(--font-mono);color:var(--primary);letter-spacing:.08em}.lead{max-width:66ch}p,small,footer,.value-label{color:var(--muted-foreground)}h2{font-size:22px;line-height:1.2;letter-spacing:-.02em}section,aside{margin-top:25px}section{border-top:1px solid var(--border);padding-top:20px}.row,.top,.legend li,.actions,.result{display:flex;align-items:center;justify-content:space-between;gap:14px}.top,.actions{flex-wrap:wrap}.date,.counts,#days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:17px 0}#days{grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}.counts{grid-template-columns:repeat(3,minmax(0,1fr))}label,.legend{font-size:15px}label{line-height:1.3;font-weight:600;display:flex;flex-direction:column;justify-content:space-between}input,select,button{color:inherit;font:inherit;min-width:0;background:var(--secondary);border:1px solid var(--border);border-radius:4px;padding:10px 11px}input,select{width:100%;margin-top:7px;min-height:44px;font-variant-numeric:tabular-nums}button,select{cursor:pointer}button:hover,select:hover{border-color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}input:invalid{border-color:var(--project)}.primary{font-weight:770;background:var(--primary);border-color:var(--primary);color:var(--background)}.top output,.result output,#available{font:700 18px var(--font-mono);color:var(--accent);white-space:nowrap}aside{background:#1b2029;border-top:4px solid var(--accent);padding:clamp(14px,3vw,26px);border-radius:4px}aside small{font-size:14px;display:block;margin:4px 0 12px}.bar{height:28px;display:flex;background:var(--secondary);overflow:hidden;border-radius:4px;position:relative;margin:15px 0 17px}.bar i{display:block;flex-shrink:0}.bar span{border-right:3px solid var(--foreground);position:absolute;height:100%}.t{background:var(--primary)}.m{background:var(--accent)}.p{background:var(--project)}.o{background:var(--other)}.free{background:#515f72}.legend{list-style:none;padding:0;margin:0}.legend li{padding:5px 0}.legend li span{display:flex;align-items:center;gap:10px}.legend i{width:12px;height:12px;flex-shrink:0;border-radius:2px}.legend b,td{font-variant-numeric:tabular-nums;text-align:right}.result{border-top:1px solid var(--border);padding-top:13px;margin:14px 0;align-items:baseline;flex-wrap:wrap;row-gap:4px}.result output{font-size:clamp(22px,3.8vw,28px)}.warn,#error{color:var(--negative)!important}#error:empty{display:none}#error{margin:18px 0}table{width:100%;border-collapse:collapse;font-size:15px;margin-top:12px}th{text-align:left;font-weight:500}th,td{padding:9px 0;border-bottom:1px solid var(--border)}td{font-weight:700;white-space:nowrap;padding-left:9px}.actions{margin:25px 0}a{color:var(--accent)}footer{font-size:14px}#tip,#blocks{font-size:15px}
+@media screen and (max-width:650px){body{padding:22px 4%}.date{grid-template-columns:1fr}.counts{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 9px}#days{grid-template-columns:repeat(4,minmax(0,1fr))}label,.legend{font-size:14px}.legend b{min-width:6em}#days input{padding:8px}#available{font-size:16px}th,td{font-size:14px}}
+@page{size:A4;margin:11mm}
+@media print{:root{color-scheme:light;background:white}body{max-width:none;padding:0;background:white;font:9.5pt/1.2 Arial,sans-serif}body :is(.legend,label,footer,th,td,#tip,#blocks,button){font-size:9pt!important}body .result{margin:6px 0;padding-top:5px}body .result output{font-size:15pt}body .bar{margin:4px 0;height:18px}body :is(.counts,#days,.date){gap:6px;margin:6px 0}body :is(input,select){margin-top:3px;padding:2px 6px}body aside small{margin-bottom:5px;font-size:9pt}body :is(.top output,#available){font-size:12pt}body p+p{margin-top:5px}body table{margin-top:6px}body h1{font-size:19pt;margin:6px 0}body h2{font-size:12pt}body :is(section,aside){margin:7px 0;padding:7px 0}body #summary section{margin-bottom:5px}body .legend li{padding:1px}body #limit{border-color:black}*{color:black!important}section,aside{break-inside:avoid;margin:12px 0;padding:10px 0}aside{background:white}input,select{background:white;min-height:0}button,.actions{display:none}.bar,.legend i{print-color-adjust:exact;-webkit-print-color-adjust:exact}th,td{padding:4px 0}.legend li{padding:2px}footer{font-size:9pt}}
+</style></head>
+<body>
+<header><div class="kicker">AUFSTIEG &nbsp; / &nbsp; LERNZEIT</div><h1>Was passt in deine Woche?</h1>
+<p class="lead">Beginne mit dem Wochenplan aus dem Spiel. Trage ein, wie viele Stofffelder noch offen sind und wie viel Zeit du für dein Projekt brauchst. So siehst du vor der Anmeldung, wo es eng werden könnte.</p></header>
+<main><form id="form">
+<section><div class="top"><h2>Deine Lernzeiten</h2><output id="perWeek"></output></div>
+<div class="date"><label>Erster Lerntag<input id="start" type="date" min="2026-01-01" max="2027-05-02" value="2026-12-12" required></label>
+<label>Planung bis einschließlich<select id="end"><option value="2027-02-14">14. Februar · vor Anmeldung</option><option value="2027-03-31">31. März · erstes Stoffziel</option><option value="2027-05-02" selected>2. Mai · vor Projektabgabe</option></select></label></div>
+<small>Stunden pro Wochentag, auch in halben Stunden</small><div id="days"></div>
+<p id="blocks"></p></section>
+<section><h2>Was hast du noch vor?</h2>
+<div class="counts">
+<label>Offene Stofffelder<input type="number" id="topics" min="0" max="93" value="93" required></label>
+<label>Minuten je Einstieg<input type="number" id="mins" min="0" max="600" step="5" value="45" required></label>
+<label>Projektstunden<input type="number" id="project" min="0" max="999" step=".5" value="0" required></label>
+<label>Deutschproben à 5 h<input type="number" id="de" min="0" max="20" value="3" required></label>
+<label>Matheproben à 4,5 h<input type="number" id="ma" min="0" max="20" value="3" required></label>
+<label>Weitere Stunden<input type="number" id="other" min="0" max="999" step=".5" value="0" required></label>
+</div><small>Rechne Korrekturen, Sprechen, Wiederholen und absehbare Ausfälle unter „Weitere Stunden“ ein. Die Anzahl der Proben und die Minuten pro Feld sind eigene Planungswerte.</small></section>
+</form>
+<p id="error" role="alert"></p>
+<div id="summary"><aside><div class="top"><h2>Zeit bis zum Ziel</h2><b id="available"></b></div>
+<small id="range"></small><div class="bar" id="bar" role="img"><i class="t"></i><i class="m"></i><i class="p"></i><i class="o"></i><i class="free"></i><span id="limit"></span></div>
+<ul class="legend"><li><span><i class="t"></i>Erster Stoffdurchgang</span><b id="first"></b></li><li><span><i class="m"></i>Schriftliche Proben</span><b id="mocks"></b></li><li><span><i class="p"></i>Projektarbeit</span><b id="reserved"></b></li><li><span><i class="o"></i>Weitere Stunden</span><b id="rest"></b></li></ul>
+<div class="result" aria-live="polite"><b id="status"></b><output id="balance"></output></div>
+<p id="tip"></p></aside>
+<section><h2>Wie viel Zeit hast du insgesamt?</h2><p>Jede Zeile zählt ab deinem ersten Lerntag bis einschließlich des genannten Tages. Die Werte überschneiden sich.</p><table aria-label="Kumulierte Lernzeit seit dem ersten Lerntag"><tbody id="cutoffs"></tbody></table>
+</section></div>
+<div class="actions"><button type="button" class="primary" id="print">Plan drucken oder als PDF sichern</button><button type="button" id="reset">Zurücksetzen</button></div>
+</main><footer><p>Stand 12. Dezember 2026. Annahme für den <a href="https://externisten.vbs.ac.at/richtung/berufsreifepruefung/berufsreifepruefungtermine/" target="_blank" rel="noopener noreferrer">VBS-Sommertermin 2027</a> mit Projektabgabe am 3. Mai, Deutsch schriftlich am 5. Mai und Mathematik am 10. Mai. Die Anmeldung ist vom 15. Februar bis 5. März vorgesehen. Für die mündlichen Prüfungen gelten eigene Termine im Juni.</p><p>Die Stundenrechnung sagt nichts über deine Prüfungsreife aus. Vollständige Proben und das Projekthandbuch brauchen eigene Termine. Die Seite arbeitet lokal. Sie liest deinen Spielstand nicht aus und speichert keine Eingaben. Beim Neuladen erscheinen wieder die Ausgangswerte.</p></footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const days=["Mo","Di","Mi","Do","Fr","Sa","So"],defaults=[.5,3,1.5,1,3,.5,.5];
+$("days").innerHTML=days.map((d,i)=>'<label>'+d+'<input type="number" id="w'+i+'" min="0" max="24" step="0.5" value="'+defaults[i]+'" required></label>').join("");
+const before=[["2027-02-14","14. Februar · vor Anmeldebeginn"],["2027-03-31","31. März · erstes Stoffziel"],["2027-05-02","2. Mai · vor Projektabgabe"],["2027-05-04","4. Mai · vor Deutsch"],["2027-05-09","9. Mai · vor Mathematik"],["2027-06-18","18. Juni · vor Englisch (vorläufig)"]];
+function day(value){return Date.parse(value+"T00:00:00Z")/86400000}
+function minutes(a,b,w){if(a>b)return 0;const len=b-a+1,first=(a+3)%7;let total=Math.floor(len/7)*w.reduce((s,n)=>s+n,0);for(let i=0;i<len%7;i++)total+=w[(first+i)%7];return total}
+function hours(total){const h=Math.floor(total/60),r=total%60;return (h?h+" h":"")+(r?(h?" ":"")+r+" min":h?"":"0 h")}
+function draw(){
+ const start=day($("start").value),end=day($("end").value);
+ const ok=$("form").checkValidity()&&Number.isFinite(start)&&start<=end;
+ $("summary").hidden=!ok;$("print").disabled=!ok;
+ $("error").textContent=ok?"":start>end?"Wähle einen Lerntag vor oder am Zieltag.":"Prüfe die markierten Felder und die Schrittweite.";
+ if(!ok){$("perWeek").textContent="";$("blocks").textContent="";return}
+ const w=days.map((d,i)=>60*+$("w"+i).value);
+ const cap=minutes(start,end,w),perWeek=w.reduce((s,n)=>s+n,0),mocks=+$("de").value*300 + +$("ma").value*270;
+ const parts=[+$("topics").value*+$("mins").value,mocks,+$("project").value*60,+$("other").value*60];
+ const used=parts.reduce((s,n)=>s+n,0),free=cap-used,width=Math.max(cap,used,1);
+ $("perWeek").textContent=hours(perWeek)+" pro Woche";
+ const longest=+$("de").value>0?300:+$("ma").value>0?270:0;
+ let large=0,medium=0;
+ for(let d=start;d<=end;d++){const available=w[(d+3)%7];if(available>=300)large++;if(available>=270)medium++}
+ const amount=+$("de").value + +$("ma").value;
+ $("blocks").textContent=cap===0?"Bis zum Ziel ist keine Lernzeit eingeplant.":!longest?"Für schriftliche Proben sind keine Stunden eingetragen.":(longest===300?large:medium)===0?"Kein einzelner Lerntag reicht für die längste Probe. Lege Stunden für einen ununterbrochenen Block zusammen.":large<+$("de").value||medium<amount?"Wenn jede Probe einen eigenen Tag bekommt, fehlen lange Lernblöcke. Passe die Stundenverteilung an.":"Behalte für jede vollständige Probe einen ununterbrochenen Zeitblock frei.";
+ $("available").textContent=hours(cap)+" verfügbar";
+ $("range").textContent=free<0?"Die helle Linie zeigt die Grenze deiner verfügbaren Zeit.":free===0?"Deine Zeit ist vollständig verplant.":"Der graue Abschnitt zeigt noch nicht verplante Zeit.";
+ $("bar").querySelectorAll('i').forEach((el,i)=>el.style.width=(100*(i<4?parts[i]:Math.max(0,free))/width)+"%");
+ $("limit").hidden=free>=0;$("limit").style.left="clamp(0px,"+(100*cap/width)+"% - 1px,100%)";
+ $("bar").setAttribute("aria-label",hours(used)+" verplant, "+hours(cap)+" verfügbar");
+ ["first","mocks","reserved","rest"].forEach((id,i)=>$(id).textContent=hours(parts[i]));
+ $("status").textContent=free<0?"So viel Zeit fehlt":"Noch nicht verplant";
+ $("balance").textContent=hours(Math.abs(free));$("balance").className=free<0?"warn":"";
+ const tips=[];
+ if(free<0)tips.push("Überprüfe, welche Antritte du verschieben kannst und wo du zusätzliche Lernzeit findest.");
+ if(!parts[2])tips.push("Für dein Projekt ist noch keine Zeit reserviert. Schätze den Aufwand für Daten, Auswertung und Schreiben, falls diese Schritte noch offen sind.");
+ if(!parts[3])tips.push("Berücksichtige auch Korrekturen, Sprechen und Ausfälle.");
+ $("tip").textContent=tips.join(" ")||"Prüfe den Plan nach der ersten Woche mit den tatsächlich benötigten Zeiten.";
+ $("cutoffs").innerHTML=before.map(([d,label])=>'<tr><th scope="row">'+label+'</th><td>'+(day(d)<start?"bereits vorbei":hours(minutes(start,day(d),w)))+'</td></tr>').join("");
+}
+$("form").addEventListener("input",draw);$("form").addEventListener("submit",event=>event.preventDefault());$("reset").onclick=()=>{$("form").reset();draw()};$("print").onclick=()=>window.print();draw();
+</script></body></html>

@@ -1,0 +1,1702 @@
+[
+  {
+    "title": "Der Heftauftrag",
+    "skill": "A 3.2, 3.8 · Lineare Kosten und Schnittpunkt",
+    "intro": "Für die Abschlussfeier brauchst du 12 Hefte. CopyFix verlangt 1 € je Auftrag und 1,20 € je Heft. PrintPlus verlangt 5 € je Auftrag und 0,70 € je Heft. Schätze zuerst. Wo zahlst du weniger?",
+    "choices": [
+      "CopyFix",
+      "PrintPlus",
+      "Gleich teuer"
+    ],
+    "right": 1,
+    "feedback": [
+      "Du zahlst 15,40 €. Trotz niedriger Grundgebühr sind das 2 € mehr als bei PrintPlus.",
+      "Du zahlst 13,40 € und sparst 2 € gegenüber CopyFix.",
+      "Auf den Rechnungen stehen 15,40 € und 13,40 €. Der Abstand beträgt 2 €."
+    ],
+    "lesson": "Die Grundgebühr fällt einmal an. Mit jedem weiteren Heft holt PrintPlus 0,50 € auf. Am Schnittpunkt stimmen beide Gesamtkosten überein. Probiere verschiedene Stückzahlen aus. Bei Mengenrabatten kann sich die Steigung ändern.",
+    "guide": "Bei wie vielen Heften sind die Rechnungen gleich hoch? Überlege, wie oft die Ersparnis je Heft die höhere Grundgebühr ausgleichen muss.",
+    "opts": [
+      "4 Hefte",
+      "10 Hefte",
+      "8 Hefte"
+    ],
+    "correct": 2,
+    "hints": [
+      "4 € sind der Startabstand. Spart ein Heft tatsächlich einen ganzen Euro?",
+      "Auch CopyFix verlangt eine Grundgebühr. Wie viel mehr kostet der Start bei PrintPlus?",
+      "Prüfe beide Rechnungen bei dieser Stückzahl."
+    ],
+    "solution": "5 € − 1 € = 4 € Startabstand. 4 € geteilt durch 0,50 € je Heft ergibt 8 Hefte. Beide Rechnungen betragen dann 10,60 €. Erst ab dem neunten Heft ist PrintPlus billiger.",
+    "transfer": "In zwei Behältern sind anfangs 57 und 30 Liter. Gleichzeitig öffnest du die Abläufe. Der anfangs vollere verliert konstant 5 Liter pro Minute, der andere 2. Nach wie vielen Minuten enthalten beide gleich viel? Begründe.",
+    "model": "Nach 9 Minuten. Der Abstand sinkt pro Minute um 5 − 2 = 3 Liter. Die anfänglichen 27 Liter sind nach 27 ÷ 3 Minuten aufgeholt. In beiden Behältern sind dann noch 12 Liter.",
+    "checks": [
+      "Ich berücksichtige beide Anfangsmengen.",
+      "Ich erkläre, wie sich der Abstand verändert.",
+      "Meine Antwort nennt die Zeit und prüft die Gleichheit."
+    ],
+    "review": "Zwei Werkstätten verlangen 18 € plus 4 € je Teil bzw. 6 € plus 6 € je Teil. Ab welcher ganzen Stückzahl ist die erste erstmals günstiger?",
+    "answers": [
+      "7 Teile",
+      "6 Teile",
+      "12 Teile"
+    ],
+    "key": 0,
+    "why": "Bei 6 Teilen kosten beide 42 €. Erst beim nächsten Teil ist die erste Werkstatt günstiger.",
+    "rival": "Frage verfehlt",
+    "follow": [],
+    "value": 9.0,
+    "unit": "min",
+    "eps": 0.000001
+  },
+  {
+    "title": "Wasser für den Stadtpark",
+    "skill": "A 1.2, 1.3 · Größen und Zehnerpotenzen",
+    "intro": "Der Tankwagen fasst 3 m³. Für 80 junge Bäume sind je 35 Liter vorgesehen. Reicht eine Fahrt ohne Nachfüllen?",
+    "choices": [
+      "Ja, 200 Liter bleiben.",
+      "Nein, 2 500 Liter fehlen.",
+      "Ja, 2 720 Liter bleiben."
+    ],
+    "right": 0,
+    "feedback": [
+      "2 800 Liter gehen an die Bäume. Der Wagen fährt mit 200 Litern zurück.",
+      "Mit 300 Litern wäre der Wagen viel zu klein angesetzt. Ein Kubikmeter fasst 1 000 Liter.",
+      "Das wären nur 280 Liter für alle Bäume. Bereits zehn brauchen 350 Liter."
+    ],
+    "lesson": "Eine Länge in Metern wird in Dezimetern zehnmal so groß angeschrieben. Beim Volumen wirkt der Faktor in drei Richtungen. Ein Würfel von 1 m Kantenlänge enthält 10³ dm³, also 1 000 Liter. Flächen haben nur zwei Richtungen.",
+    "guide": "Ein Becken ist innen 2 m lang, 1,5 m breit und 40 cm hoch. Wie viel Wasser passt bis zum Rand hinein?",
+    "opts": [
+      "1 200 Liter",
+      "120 Liter",
+      "120 000 Liter"
+    ],
+    "correct": 0,
+    "hints": [
+      "Kontrolliere zuerst das Volumen in m³.",
+      "Wie viele Zentimeter sind ein Meter? Schreibe 40 cm in Metern.",
+      "Hast du die Zahl 40 mit den beiden Meterangaben multipliziert?"
+    ],
+    "solution": "40 cm = 0,4 m. Das Becken fasst 2 · 1,5 · 0,4 = 1,2 m³. Jeder Kubikmeter entspricht 1 000 Litern.",
+    "transfer": "Eine Maschine bedruckt eine Papierbahn. Laut Zähler sind 2,4 · 10⁶ mm durchgelaufen. Welche Länge in Metern verrechnest du? Begründe deine Umrechnung.",
+    "model": "2 400 m. Die Maschine zählt Millimeter. 1 m sind 10³ mm. Beim Teilen durch 10³ wird aus 2,4 · 10⁶ die Zahl 2,4 · 10³.",
+    "checks": [
+      "Ich deute die Zehnerpotenz.",
+      "Ich verwende den passenden Längenfaktor.",
+      "Meine Angabe in Metern ist kleiner als die in Millimetern."
+    ],
+    "review": "Wie viele quadratische Fliesen mit 10 cm Seitenlänge bedecken 1 m² ohne Fugen und Verschnitt?",
+    "answers": [
+      "1 000",
+      "100",
+      "10"
+    ],
+    "key": 1,
+    "why": "Zehn Fliesen passen nebeneinander und zehn Reihen übereinander. Die Fläche verlangt zwei Faktoren.",
+    "rival": "Einheiten vertauscht",
+    "follow": [],
+    "value": 2400.0,
+    "unit": "m",
+    "eps": 0.000001
+  },
+  {
+    "title": "Der zweite Rabatt",
+    "skill": "A 1.5 · Prozentwerte und Grundwert",
+    "intro": "Eine Jacke kostet 100 €. Heute gibt es zuerst 20 % und danach nochmals 10 % auf den reduzierten Preis. Was zieht die Kassa ein?",
+    "choices": [
+      "72 €",
+      "70 €",
+      "80 €"
+    ],
+    "right": 0,
+    "feedback": [
+      "Nach dem ersten Rabatt bleiben 80 €. Der zweite spart weitere 8 €.",
+      "Du rechnest beide Rabatte auf 100 €. Der zweite bezieht sich auf den kleineren Preis.",
+      "Das ist der Zwischenpreis. Der zweite Rabatt senkt ihn nochmals."
+    ],
+    "lesson": "Bei einer Änderung um p % bleibt der Faktor 1 ± p/100. Aufeinanderfolgende Änderungen multiplizieren sich, weil sich der Grundwert ändert. Nur bei gleicher Bezugsgröße lassen sich die prozentuellen Anteile direkt addieren.",
+    "guide": "Ein Abo steigt von 50 auf 60 €. Um wie viel Prozent muss der neue Preis sinken, damit du wieder 50 € zahlst? Runde auf eine Dezimalstelle.",
+    "opts": [
+      "20,0 %",
+      "10,0 %",
+      "16,7 %"
+    ],
+    "correct": 2,
+    "hints": [
+      "Von welchem Preis geht der Nachlass aus? Rechne probeweise 20 % von 60 €.",
+      "Du hast die Differenz in Euro. Welchem Anteil am aktuellen Preis entspricht sie?",
+      "Prüfe, wie groß der Nachlass in Euro wäre."
+    ],
+    "solution": "Gesucht ist der Anteil der 10 € am neuen Preis. 10 ÷ 60 · 100 ≈ 16,7 %. Der Anstieg hatte dagegen 50 € als Basis.",
+    "transfer": "Auf der Rechnung für einen Scheinwerfer stehen 180 € inklusive 20 % Umsatzsteuer. Welchen Nettobetrag trägst du ein? Begründe, wie du vom Endpreis zurückrechnest.",
+    "model": "150 €. Der Bruttobetrag entspricht 120 % des Nettobetrags. Deshalb teile ich 180 € durch 1,20. Zur Kontrolle ergeben 150 € plus 30 € Steuer wieder 180 €.",
+    "checks": [
+      "Ich benenne die Bezugsgröße.",
+      "Ich mache den Aufschlag rückgängig.",
+      "Meine Gegenprobe ergibt den Rechnungsbetrag."
+    ],
+    "review": "Die Auslastung einer Halle steigt von 40 % auf 50 %. Wie groß ist der relative Anstieg gegenüber der alten Auslastung?",
+    "answers": [
+      "20 %",
+      "25 %",
+      "10 %"
+    ],
+    "key": 1,
+    "why": "Der Zuwachs beträgt 10 Prozentpunkte. Bezogen auf die anfänglichen 40 % entspricht das 10 ÷ 40 = 25 %.",
+    "rival": "Falscher Bezugswert",
+    "follow": [],
+    "value": 150.0,
+    "unit": "€",
+    "eps": 0.000001
+  },
+  {
+    "title": "Volles Haus",
+    "skill": "A 2.7 · Zwei lineare Gleichungen",
+    "intro": "Ein Konzert verkauft 50 Karten zu 12 € oder 7 €. Die Einnahmen betragen 500 €. Eine Kollegin meldet 30 teure Karten. Passt das?",
+    "choices": [
+      "Ja, die Kassa stimmt.",
+      "Nein, 140 € fehlen.",
+      "Nein, 100 € zu viel."
+    ],
+    "right": 0,
+    "feedback": [
+      "30 · 12 € und 20 · 7 € ergeben zusammen 500 €.",
+      "Du hast nur die 30 teuren Karten gezählt. Die 20 übrigen bringen genau 140 €.",
+      "600 € kämen herein, wenn alle 50 Karten zum vollen Preis verkauft wären."
+    ],
+    "lesson": "Zwei unbekannte Anzahlen brauchen zwei unabhängige Angaben. Die Gesamtzahl legt fest, was nach Wahl der ersten Sorte übrig bleibt. Die zweite Angabe trennt die Sorten nur, wenn sich ihr Beitrag unterscheidet.",
+    "guide": "Morgen werden 40 Karten zu denselben Preisen verkauft. Die Kassa zeigt 380 €. Wie viele Karten zum vollen Preis waren dabei? Starte mit 40 günstigen Karten.",
+    "opts": [
+      "32",
+      "20",
+      "8"
+    ],
+    "correct": 1,
+    "hints": [
+      "Wären schon 32 volle Karten allein mit der gesamten Einnahme vereinbar?",
+      "Prüfe die Einnahmen mit den restlichen ermäßigten Karten.",
+      "Für jeden Wechsel entfällt eine günstige Karte. Um wie viel steigt der Betrag wirklich?"
+    ],
+    "solution": "40 günstige Karten bringen 280 €. Es fehlen 100 €. Jeder Tausch bringt 5 € mehr. Also wurden 20 Karten zum vollen Preis verkauft.",
+    "transfer": "Eine Reisegruppe belegt genau 26 Zimmer, alle Betten sind belegt. Es gibt nur Zwei- und Dreibettzimmer. Wie viele Zweibettzimmer wurden für die 60 Personen gebucht? Begründe.",
+    "model": "18 Zweibettzimmer. Bei 26 Dreibettzimmern wären es 78 Plätze. Jeder Wechsel in ein Zweibettzimmer verringert die Zahl um einen Platz. 78 − 60 = 18 Wechsel sind nötig.",
+    "checks": [
+      "Ich berücksichtige Zimmer und Personen.",
+      "Ich erkläre den Beitrag beider Zimmerarten.",
+      "Ich nenne die Anzahl der angefragten Zimmerart."
+    ],
+    "review": "Im Stall sind 14 Hühner und Kaninchen zusammen. Du zählst 40 Beine. Wie viele Kaninchen sind es?",
+    "answers": [
+      "12",
+      "6",
+      "8"
+    ],
+    "key": 1,
+    "why": "14 Hühner hätten 28 Beine. Die 12 zusätzlichen Beine ergeben bei zwei weiteren Beinen je Kaninchen sechs Kaninchen.",
+    "rival": "Frage verfehlt",
+    "follow": [],
+    "value": 18.0,
+    "unit": "Zweibettzimmer",
+    "eps": 0.000001
+  },
+  {
+    "title": "Die runde Dose",
+    "skill": "A 2.5, 2.6 · Geometrische Formeln umstellen",
+    "intro": "Eine zylindrische Dose bekommt bei gleicher Höhe den doppelten Innendurchmesser. Was geschieht mit ihrem Fassungsvermögen?",
+    "choices": [
+      "Es verdoppelt sich.",
+      "Es verachtfacht sich.",
+      "Es vervierfacht sich."
+    ],
+    "right": 2,
+    "feedback": [
+      "Der Durchmesser verdoppelt sich. Die Kreisfläche wächst in zwei Richtungen.",
+      "Dieses Volumen hättest du, wenn auch die Höhe verdoppelt würde.",
+      "Die Grundfläche wird viermal so groß. Jede Schicht der Dose fasst nun viermal so viel."
+    ],
+    "lesson": "Beim geraden Zylinder gilt V = π · r² · h. Die Grundfläche bleibt über die gesamte Höhe gleich. Der Radius geht quadratisch, die Höhe einfach ein. Bei einer kegelförmigen Dose ändert sich die Querschnittsfläche.",
+    "guide": "Ein zylindrischer Behälter hat innen 20 cm Durchmesser und fasst 2 000π cm³. Welche Innenhöhe ergibt sich? Bestimme zuerst die Grundfläche.",
+    "opts": [
+      "5 cm",
+      "200 cm",
+      "20 cm"
+    ],
+    "correct": 2,
+    "hints": [
+      "Die Formel enthält den Radius. Welche Strecke misst du vom Mittelpunkt zum Rand?",
+      "Ist der Radius in der Kreisfläche einmal oder zweimal als Faktor enthalten?",
+      "Multipliziere deine Höhe zur Kontrolle mit der Grundfläche."
+    ],
+    "solution": "Der Radius beträgt 10 cm, die Grundfläche daher 100π cm². Das Volumen durch die Fläche ergibt 2 000π ÷ (100π) = 20 cm.",
+    "transfer": "Auf einem runden Platz wird eine gleichmäßig 0,2 m dicke Kiesschicht aufgetragen. Ohne Verdichtung braucht man 5π m³ Kies. Welchen Radius hat der Platz? Erkläre deinen Weg.",
+    "model": "5 m. Die gleichmäßige Schicht ist ein flacher Zylinder. Grundfläche = 5π ÷ 0,2 = 25π m². Damit ist r² = 25 m². Als Radius kommt nur die positive Wurzel infrage.",
+    "checks": [
+      "Ich begründe die geometrische Form.",
+      "Ich unterscheide Fläche und Länge.",
+      "Ich wähle den positiven Radius."
+    ],
+    "review": "Ein rechteckiger Boden hat 36 m² Fläche und 4 m Breite. Wie lang ist der Raum?",
+    "answers": [
+      "9 m",
+      "144 m",
+      "6 m"
+    ],
+    "key": 0,
+    "why": "Länge mal Breite ergibt die Fläche. Durch die bekannte Breite teilen liefert 36 m² ÷ 4 m = 9 m.",
+    "rival": "Einheiten vertauscht",
+    "follow": [],
+    "value": 5.0,
+    "unit": "m",
+    "eps": 0.000001
+  },
+  {
+    "title": "Das Hochbeet",
+    "skill": "A 2.9 · Quadratische Gleichungen im Kontext",
+    "intro": "Für ein rechteckiges Beet hast du 20 m Randsteine. Das Beet soll 24 m² groß sein. Welche Innenmaße passen, wenn die Breite der Steine vernachlässigt wird?",
+    "choices": [
+      "5 m und 5 m",
+      "4 m und 6 m",
+      "3 m und 8 m"
+    ],
+    "right": 1,
+    "feedback": [
+      "Der Rand reicht genau, die Fläche wäre um 1 m² größer.",
+      "Sowohl die Fläche von 24 m² als auch der Umfang von 20 m stimmen.",
+      "Die Fläche stimmt, doch für den Rand fehlen 2 m."
+    ],
+    "lesson": "Mit Seiten x und 10 − x wird die Fläche x · (10 − x). Das Produkt enthält x². Eine quadratische Gleichung kann zwei, eine oder keine reelle Lösung haben. Prüfe jede davon an den Bedingungen der Situation.",
+    "guide": "Eine rechteckige Plane ist 3 m länger als breit und hat 40 m² Fläche. Für die Breite x gilt x(x + 3) = 40. Was gibst du der Werkstatt durch?",
+    "opts": [
+      "8 m",
+      "−8 m",
+      "5 m"
+    ],
+    "correct": 2,
+    "hints": [
+      "Ist die gesuchte Seite die kürzere oder die längere?",
+      "Die Gleichung kann aufgehen. Kann die Werkstatt diese Länge abschneiden?",
+      "Prüfe, ob die Länge genau 3 m größer wäre."
+    ],
+    "solution": "x² + 3x − 40 = (x − 5)(x + 8) = 0. Die Lösungen sind 5 und −8. Nur 5 m ist als Breite sinnvoll.",
+    "transfer": "Ein Ball fliegt ab dem Abwurf bei t = 0. Seine Höhe in Metern ist bis zum Aufprall h(t) = −t² + 3t + 4, t in Sekunden. Wann trifft er den Boden? Begründe die Wahl deines Ergebnisses.",
+    "model": "Nach 4 s. Am Boden gilt h(t) = 0. Aus −(t − 4)(t + 1) = 0 folgen 4 und −1. Die negative Zeit liegt vor dem Abwurf und außerhalb des Modells.",
+    "checks": [
+      "Ich übersetze den Aufprall in eine Bedingung.",
+      "Ich löse die Gleichung vollständig.",
+      "Ich begründe, welche Zeit zum Flug gehört."
+    ],
+    "review": "Eine quadratische Platte hat 81 cm² Fläche. Wie viele physikalisch mögliche Seitenlängen ergeben sich?",
+    "answers": [
+      "Eine",
+      "Zwei",
+      "Keine"
+    ],
+    "key": 0,
+    "why": "Die Gleichung x² = 81 liefert 9 und −9. Nur 9 cm ist eine mögliche Länge.",
+    "rival": "Grenzen übersehen",
+    "follow": [],
+    "value": 4.0,
+    "unit": "s",
+    "eps": 0.000001
+  },
+  {
+    "title": "Der Hang am See",
+    "skill": "A 2.12 · Winkel im rechtwinkeligen Dreieck",
+    "intro": "Ein Weg gewinnt auf 100 m waagrechter Entfernung 10 m Höhe. Dein Freund behauptet, die Steigung von 10 % bedeute 10°. Wie groß ist der Winkel zur Waagrechten ungefähr?",
+    "choices": [
+      "84,3°",
+      "5,7°",
+      "10°"
+    ],
+    "right": 1,
+    "feedback": [
+      "Das ist der Winkel zur Senkrechten. Der Weg verläuft fast waagrecht.",
+      "Der Weg ist flacher als vermutet. tan(5,7°) ist ungefähr 0,10.",
+      "Bei 10° läge der Höhengewinn schon bei rund 17,6 m."
+    ],
+    "lesson": "Die Steigung ist Höhenunterschied geteilt durch waagrechte Entfernung. Im rechtwinkeligen Dreieck ist das der Tangens des Winkels zur Waagrechten. Bei gegebener schräger Strecke musst du die Seiten anders zuordnen. Achte auf den Winkelmodus.",
+    "guide": "Eine 10 m lange gerade Rampe bildet mit dem Boden 30°. Welche Höhe erreicht sie? Zeichne ein Dreieck und markiere die längste Seite.",
+    "opts": [
+      "5 m",
+      "5,77 m",
+      "8,66 m"
+    ],
+    "correct": 0,
+    "hints": [
+      "Prüfe, welche Seite dem Winkel gegenüberliegt.",
+      "Der Tangens braucht die waagrechte Strecke. Sind die 10 m waagrecht gemessen?",
+      "Der Kosinus beschreibt hier die Bodenlänge. Welche Seite suchst du?"
+    ],
+    "solution": "Die Rampe ist die Hypotenuse. Die Höhe liegt dem 30°-Winkel gegenüber. Aus sin(30°) = h/10 folgt h = 5 m.",
+    "transfer": "Auf ebenem Boden wirft ein senkrechter Mast einen 6 m langen Schatten. Die Sonnenstrahlen treffen in einem Winkel von 45° zum Boden auf. Wie hoch ist der Mast? Begründe anhand der Geometrie.",
+    "model": "6 m. Schatten und Mast sind die beiden Katheten. tan(45°) = Höhe ÷ Schattenlänge = 1. Das rechtwinkelige Dreieck ist gleichschenkelig.",
+    "checks": [
+      "Ich ordne die Schattenlänge richtig zu.",
+      "Ich begründe das Seitenverhältnis.",
+      "Ich gebe die Höhe als Länge an."
+    ],
+    "review": "Ein Seil von 8 m ist gerade gespannt und bildet mit dem waagrechten Boden 60°. Wie lang ist seine waagrechte Projektion?",
+    "answers": [
+      "13,86 m",
+      "4 m",
+      "6,93 m"
+    ],
+    "key": 1,
+    "why": "Die gesuchte Strecke liegt am Winkel an. Sie ist 8 · cos(60°) = 4 m lang.",
+    "rival": "Einheiten vertauscht",
+    "follow": [],
+    "value": 6.0,
+    "unit": "m",
+    "eps": 0.000001
+  },
+  {
+    "title": "Der wachsende Kanal",
+    "skill": "A 3.5, 3.6 · Linear oder exponentiell?",
+    "intro": "Ein Kanal mit 200 Abos gewinnt monatlich 10 % des aktuellen Bestands dazu. Wie viele Abos erwartest du laut Modell nach zwei Monaten?",
+    "choices": [
+      "242",
+      "240",
+      "220"
+    ],
+    "right": 0,
+    "feedback": [
+      "Der zweite Zuwachs beträgt 22 Abos, weil inzwischen 220 Menschen dabei sind.",
+      "Das ergäbe sich bei einem festen Plus von 20 Abos pro Monat.",
+      "Das ist der Stand nach dem ersten Monat. Es folgt ein weiterer Zuwachs."
+    ],
+    "lesson": "Bei gleichem absolutem Zuwachs pro Schritt passt eine Gerade. Bei gleichem prozentuellem Zuwachs multiplizierst du mit einem festen Faktor. Das Modell gilt nur, solange der Faktor stabil ist. Begrenzte Zielgruppen bremsen das Wachstum.",
+    "guide": "Eine zweite Seite meldet 100, 120 und 144 Abos zu drei monatlichen Stichtagen. Welche Fortsetzung passt am besten zu einem konstanten Faktor?",
+    "opts": [
+      "164 laut Modell",
+      "172,8 laut Modell",
+      "168 laut Modell"
+    ],
+    "correct": 1,
+    "hints": [
+      "Du schreibst den ersten Zuwachs fort. Welcher Anteil von 144 entspricht 20 %?",
+      "Vergleiche die Quotienten aufeinanderfolgender Werte.",
+      "Du addierst die letzte Zunahme. War die erste Zunahme genauso groß?"
+    ],
+    "solution": "120 ÷ 100 = 144 ÷ 120 = 1,2. Der nächste Modellwert ist 144 · 1,2 = 172,8. Tatsächliche Abos sind ganzzahlig.",
+    "transfer": "Ein gebrauchtes Lastenrad ist heute 1 000 € wert. Laut Schätzung verliert es jedes Jahr 10 % seines jeweiligen Werts. Welchen Wert erwartest du nach drei Jahren? Begründe deine Modellwahl.",
+    "model": "729 €. Der Verlust bezieht sich jedes Jahr auf den dann aktuellen Wert. Der Restfaktor ist 0,9. Drei Jahre ergeben 1 000 · 0,9³ = 729.",
+    "checks": [
+      "Ich erkenne die wechselnde Bezugsgröße.",
+      "Ich begründe den Faktor für eine Abnahme.",
+      "Ich berücksichtige genau drei Jahre."
+    ],
+    "review": "Eine Maschine läuft jede Woche genau 32 Stunden. Der Zähler zeigt anfangs 210 Stunden. Welches Modell beschreibt den Stand nach w Wochen?",
+    "answers": [
+      "32 + 210w",
+      "210 + 32w",
+      "210 · 1,32ʷ"
+    ],
+    "key": 1,
+    "why": "Der Ausgangswert ist 210. Jede Woche kommen gleich viele Stunden dazu. Eine feste prozentuelle Änderung ist nicht angegeben.",
+    "rival": "Modell verwechselt",
+    "follow": [],
+    "value": 729.0,
+    "unit": "€",
+    "eps": 0.000001
+  },
+  {
+    "title": "Speicher fast voll",
+    "skill": "A 2.10, 3.5 · Exponentialgleichungen lösen",
+    "intro": "Ein Datenarchiv wächst von 10 GB um 50 % pro Monat. Beim ersten Monatsende mit mehr als 30 GB wird aufgerüstet. Wann ist das?",
+    "choices": [
+      "Nach 3 Monaten",
+      "Nach 2 Monaten",
+      "Nach 5 Monaten"
+    ],
+    "right": 0,
+    "feedback": [
+      "Die Monatsstände sind 15, 22,5 und 33,75 GB. Beim dritten überschreitest du die Grenze.",
+      "Nach zwei Schritten sind 22,5 GB belegt. Der Wechsel wäre zu früh.",
+      "So lange dauert es bei 5 GB Zuwachs monatlich. Der tatsächliche Zuwachs wächst mit."
+    ],
+    "lesson": "Steht die Zeit im Exponenten, macht der Logarithmus sie zugänglich. Aus a · bᵗ = z folgt t = ln(z/a) ÷ ln(b) für positive a, z und b mit b ≠ 1. Bei festen Stichtagen prüfe, wann die Bedingung tatsächlich erstmals gilt.",
+    "guide": "Bei 20 GB Startwert und Faktor 1,3 pro Monat ergibt die Gleichung für 50 GB etwa 3,49 Monate. An welchem Monatsende sind erstmals mindestens 50 GB belegt?",
+    "opts": [
+      "Am fünften",
+      "Am vierten",
+      "Am dritten"
+    ],
+    "correct": 1,
+    "hints": [
+      "Prüfe 20 · 1,3⁴. Musst du dann wirklich noch einen Monat warten?",
+      "Vergleiche die Speicherstände unmittelbar davor und danach.",
+      "Ist die Schwelle nach drei ganzen Monaten schon erreicht?"
+    ],
+    "solution": "Nach drei Monaten sind es 43,94 GB, nach vier etwa 57,12 GB. Die erste passende Kontrolle ist die vierte. Normales Runden auf drei wäre hier zu früh.",
+    "transfer": "Ein Sammlerstück ist derzeit 400 € wert. Ein Gutachter modelliert den Wert nach t Jahren durch 400 · 1,25ᵗ auch für Bruchteile von Jahren. Nach wie vielen Jahren ist der Wert doppelt so hoch? Begründe und runde auf zwei Dezimalstellen.",
+    "model": "3,11 Jahre. 400 · 1,25ᵗ = 800 führt zu 1,25ᵗ = 2. t = ln(2) ÷ ln(1,25) ≈ 3,1063. Das Modell erlaubt Zwischenzeiten, also runde ich erst am Schluss auf Hundertstel.",
+    "checks": [
+      "Ich wähle den richtigen Zielwert.",
+      "Ich löse nach dem Exponenten auf.",
+      "Ich begründe die Rundung für dieses Zeitmodell."
+    ],
+    "review": "Ein Filter lässt bei jedem Durchgang die Hälfte der Teilchen durch. Nach wie vielen Durchgängen sind noch genau 12,5 % der Ausgangsmenge übrig?",
+    "answers": [
+      "4",
+      "2",
+      "3"
+    ],
+    "key": 2,
+    "why": "Die Anteile nach den Durchgängen sind 50 %, 25 % und 12,5 %. Der Startwert zählt als Zeitpunkt null.",
+    "rival": "Zu früh gerundet",
+    "follow": [],
+    "value": 3.11,
+    "unit": "Jahre",
+    "eps": 0.000001
+  },
+  {
+    "title": "Im Riesenrad",
+    "skill": "A 3.10 · Sinus im Bogenmaß",
+    "intro": "Ein Riesenrad hat Radius 10 m. Die Achse liegt 12 m über dem Boden. Dein Sitz startet auf Achsenhöhe und bewegt sich aufwärts. Wo bist du nach einer Vierteldrehung?",
+    "choices": [
+      "10 m über dem Boden",
+      "2 m über dem Boden",
+      "22 m über dem Boden"
+    ],
+    "right": 2,
+    "feedback": [
+      "Du misst nur den Abstand zur Achse. Diese liegt bereits 12 m hoch.",
+      "Das wäre der tiefste Punkt. Der Sitz startet aufwärts.",
+      "Oben liegt der Sitz genau einen Radius über der Achse."
+    ],
+    "lesson": "Für diesen Start beschreibt h = 12 + 10 · sin(α) die Höhe. Eine ganze Drehung entspricht 2π im Bogenmaß. Der Sinus gibt den vorzeichenbehafteten Höhenanteil an. Bei einem anderen Startpunkt muss die Phase angepasst werden.",
+    "guide": "Das Rad dreht sich gleichmäßig weiter. Wie hoch sitzt du nach insgesamt 3π/2 im Bogenmaß? Verfolge die Vierteldrehungen.",
+    "opts": [
+      "22 m",
+      "12 m",
+      "2 m"
+    ],
+    "correct": 2,
+    "hints": [
+      "In welcher Hälfte des Kreises liegt der Sitz nach drei Vierteldrehungen?",
+      "Achsenhöhe erreichst du alle halbe Drehung. Wie viele halbe Drehungen sind 3π/2?",
+      "Vergleiche die Höhe mit dem tiefsten Punkt."
+    ],
+    "solution": "sin(3π/2) = −1. Die Höhe beträgt 12 + 10 · (−1) = 2 m. Im Rechner muss dafür das Bogenmaß eingestellt sein.",
+    "transfer": "Ein Sensor misst den Wasserstand in einem Wellenbecken. Das Modell lautet h(t) = 15 + 4 · sin(πt/6) in cm, t in Sekunden. Welchen Stand meldet er nach 5 Sekunden? Begründe.",
+    "model": "17 cm. Das Argument beträgt 5π/6 im Bogenmaß. Der Sinus ist dort 0,5. Der Pegel liegt deshalb 4 · 0,5 = 2 cm über dem Mittelstand von 15 cm.",
+    "checks": [
+      "Ich setze die Zeit richtig ein.",
+      "Ich werte den Sinus im Bogenmaß aus.",
+      "Ich berücksichtige den Mittelstand."
+    ],
+    "review": "Ein Zeiger startet waagrecht nach rechts und rotiert gegen den Uhrzeigersinn. Wo liegt seine Spitze nach π Radiant?",
+    "answers": [
+      "Links auf Achsenhöhe",
+      "Senkrecht oben",
+      "Wieder rechts"
+    ],
+    "key": 0,
+    "why": "π entspricht einer halben Umdrehung. Der Höhenanteil sin(π) ist null, der horizontale Anteil cos(π) ist −1.",
+    "rival": "Vorzeichen übersehen",
+    "follow": [],
+    "value": 17.0,
+    "unit": "cm",
+    "eps": 0.000001
+  },
+  {
+    "title": "Tempo am Radweg",
+    "skill": "A 4.2 · Mittlere und momentane Änderungsrate",
+    "intro": "Dein Kilometerzähler zeigt um 8 Uhr 12 km, um 8.30 Uhr 21 km. Was lässt sich ohne weitere Messungen sicher sagen?",
+    "choices": [
+      "Dein Tempo um 8.30 Uhr ist 18 km/h.",
+      "Du fährst im Schnitt 42 km/h.",
+      "Du fährst im Schnitt 18 km/h."
+    ],
+    "right": 2,
+    "feedback": [
+      "Du könntest am Ende bereits stehen. Zwei Zählerstände zeigen kein Momentantempo.",
+      "Die 12 km vom Start des Messintervalls sind in deiner Rechnung nochmals enthalten.",
+      "In einer halben Stunde sind 9 km dazugekommen. Auf eine Stunde umgerechnet sind das 18 km/h."
+    ],
+    "lesson": "Die mittlere Rate ist die Änderung der Messgröße geteilt durch die verstrichene Zeit. Im Graphen ist sie die Steigung der Verbindungsgeraden. Die Ableitung an einem Zeitpunkt beschreibt dagegen die lokale Rate.",
+    "guide": "Für eine Fahrt gilt s(t) = t² km mit t in Stunden. Wie groß ist die mittlere Geschwindigkeit von t = 1 bis t = 3? Vergleiche die beiden Streckenstände.",
+    "opts": [
+      "6 km/h",
+      "8 km/h",
+      "4 km/h"
+    ],
+    "correct": 2,
+    "hints": [
+      "Du hast möglicherweise die Ableitung am Ende verwendet. Was fragt der ganze Abschnitt?",
+      "Das ist die zurückgelegte Strecke. Auf wie viele Stunden verteilt sie sich?",
+      "Prüfe, wie lange genau der betrachtete Abschnitt dauert."
+    ],
+    "solution": "Die Strecke nimmt von 1 auf 9 km zu. 8 km in 2 Stunden ergeben 4 km/h. Am Ende ist die Momentangeschwindigkeit mit s′(3) = 6 km/h größer.",
+    "transfer": "Ein Tank enthält nach t Minuten V(t) = 100 + 3t + t² Liter. Mit welcher Rate nimmt der Inhalt genau in Minute t = 2 zu? Begründe den Rechenweg und die Einheit.",
+    "model": "7 Liter/min. Gefragt ist die lokale Füllrate. V′(t) = 3 + 2t liefert bei t = 2 den Wert 7. Die Volumenänderung wird auf die Zeit bezogen.",
+    "checks": [
+      "Ich unterscheide Zeitpunkt und Zeitspanne.",
+      "Ich leite den Inhalt nach der Zeit ab.",
+      "Ich interpretiere die Einheit der Rate."
+    ],
+    "review": "Eine Anzeige sinkt in 4 Stunden von 80 auf 60 Kilowattstunden. Wie groß ist die mittlere Änderung pro Stunde mit Vorzeichen?",
+    "answers": [
+      "5 kWh/h",
+      "−20 kWh/h",
+      "−5 kWh/h"
+    ],
+    "key": 2,
+    "why": "Der Endwert minus Anfangswert ergibt −20 kWh. Geteilt durch 4 h folgen −5 kWh/h. Das Minus zeigt die Abnahme.",
+    "rival": "Frage verfehlt",
+    "follow": [],
+    "value": 7.0,
+    "unit": "Liter/min",
+    "eps": 0.000001
+  },
+  {
+    "title": "Das beste Format",
+    "skill": "A 4.3, 4.4 · Ableiten und Extremwerte prüfen",
+    "intro": "Ein rechteckiges Plakat hat den Flächeninhalt A(x) = 12x − x² in dm² für 0 ≤ x ≤ 12. Welche Breite bringt die größte Fläche?",
+    "choices": [
+      "3 dm",
+      "6 dm",
+      "12 dm"
+    ],
+    "right": 1,
+    "feedback": [
+      "27 dm² sind möglich, doch bei etwas mehr Breite wächst die Fläche noch.",
+      "Bei 6 dm Breite erreichst du 36 dm². Links und rechts davon sinkt die Fläche.",
+      "Die andere Seite wäre null. Du hättest keine Fläche."
+    ],
+    "lesson": "Eine innere Extremstelle einer differenzierbaren Funktion hat Steigung null. Prüfe, ob die Ableitung das Vorzeichen wechselt, und vergleiche die Randwerte. Eine waagrechte Tangente allein garantiert kein Maximum.",
+    "guide": "Für einen zweiten Entwurf gilt A(x) = 20x − x². Zulässig sind nur 2 ≤ x ≤ 8. Für welche Breite ist die Fläche am größten? Nutze A′(x) = 20 − 2x.",
+    "opts": [
+      "2 dm",
+      "8 dm",
+      "10 dm"
+    ],
+    "correct": 1,
+    "hints": [
+      "Ist die Fläche hier steigend oder fallend? Prüfe die Ableitung.",
+      "Betrachte das Vorzeichen der Ableitung bis zur oberen Grenze.",
+      "Die Rechnung führt zu einer waagrechten Tangente. Liegt sie im erlaubten Bereich?"
+    ],
+    "solution": "Bis einschließlich 8 ist die Ableitung positiv. Die Fläche wächst im ganzen erlaubten Bereich. Das Maximum liegt am rechten Rand bei 8 dm.",
+    "transfer": "Ein Ofentest liefert für die Temperaturabweichung in Grad das Modell D(t) = t² − 12t + 40 für 0 ≤ t ≤ 10 Minuten. Zu welchem Zeitpunkt ist die Abweichung am geringsten? Begründe, weshalb das wirklich das Minimum ist.",
+    "model": "Bei 6 min. D′(t) = 2t − 12 ist bei 6 null. Vorher ist die Ableitung negativ, danach positiv. Die Abweichung fällt und steigt anschließend im zulässigen Bereich. Auch D(t) = (t − 6)² + 4 zeigt das Minimum.",
+    "checks": [
+      "Ich bestimme einen zulässigen Zeitpunkt.",
+      "Ich begründe das Minimum im ganzen Intervall.",
+      "Ich gebe die Zeit statt der Abweichung an."
+    ],
+    "review": "Beim Graphen von f(x) = x³ ist die Tangente bei x = 0 waagrecht. Was liegt dort vor?",
+    "answers": [
+      "Kein Extremum",
+      "Ein Hochpunkt",
+      "Ein Tiefpunkt"
+    ],
+    "key": 0,
+    "why": "Die Ableitung 3x² ist auf beiden Seiten positiv. Die Funktion steigt vor und nach der Stelle.",
+    "rival": "Grenzen übersehen",
+    "follow": [],
+    "value": 6.0,
+    "unit": "min",
+    "eps": 0.000001
+  },
+  {
+    "title": "Durch den Zähler",
+    "skill": "A 4.6–4.8 · Aus Raten Bestände ermitteln",
+    "intro": "Ein Akku startet mit 5 kWh. Eine Stunde lang fließen netto 3 kW hinein, danach eine Stunde lang netto 2 kW heraus. Welchen Stand liest du am Ende ab?",
+    "choices": [
+      "1 kWh",
+      "6 kWh",
+      "10 kWh"
+    ],
+    "right": 1,
+    "feedback": [
+      "Das ist die Änderung. Der Anfangsstand fehlt in deiner Anzeige.",
+      "Nach der Ladung stehen 8 kWh bereit. Die Entnahme senkt den Stand auf 6 kWh.",
+      "Du hast die Entnahme wie eine zweite Ladung behandelt."
+    ],
+    "lesson": "Rate mal Zeit ergibt bei konstanter Rate die Änderung. Bei wechselnder Rate summiert das bestimmte Integral die Beiträge mit Vorzeichen. Zum Endbestand gehört zusätzlich der Anfangswert. Für den gesamten Durchsatz zählen hingegen beide Richtungen positiv.",
+    "guide": "In einen Tank fließen ab t = 0 pro Minute 2t Liter, t in Minuten. Wie viel kommt in den ersten 3 Minuten dazu? Die Fläche unter der Geraden ist ein Dreieck.",
+    "opts": [
+      "6 Liter",
+      "9 Liter",
+      "18 Liter"
+    ],
+    "correct": 1,
+    "hints": [
+      "Die Rechnung 2 · 3 ergibt die letzte Rate. Welche Fläche liegt darunter?",
+      "Prüfe den Flächeninhalt mit Grundseite und Höhe.",
+      "Wäre die Rate während der gesamten Zeit schon so groß wie am Ende?"
+    ],
+    "solution": "Die Gerade steigt von 0 auf 6 Liter/min. Die Dreiecksfläche beträgt 3 · 6 ÷ 2 = 9 Liter. Auch die Stammfunktion t² liefert 3² − 0² = 9.",
+    "transfer": "Auf dem Laufband einer Testanlage zeigt der Streckenzähler zu Beginn 10 km. Die Geschwindigkeit beträgt v(t) = 12 + 6t in km/h für 0 ≤ t ≤ 2 Stunden. Welchen Stand zeigt der Zähler am Ende? Begründe.",
+    "model": "46 km. Die Stammfunktion 12t + 3t² liefert zwischen 0 und 2 die Strecke 24 + 12 = 36 km. Dazu kommen die 10 km vom Start. Alternativ ergibt die mittlere Geschwindigkeit von 18 km/h dieselbe Strecke.",
+    "checks": [
+      "Ich berücksichtige die veränderliche Geschwindigkeit.",
+      "Ich berechne den Zuwachs über das Intervall.",
+      "Ich beziehe den alten Zählerstand ein."
+    ],
+    "review": "Das Konto beginnt bei 30 €. Vier Tage lang gehen netto 3 € pro Tag ab. Wie groß ist die Änderung mit Vorzeichen?",
+    "answers": [
+      "12 €",
+      "−12 €",
+      "18 €"
+    ],
+    "key": 1,
+    "why": "Die vier Abgänge ergeben zusammen −12 €. 18 € wäre der neue Kontostand.",
+    "rival": "Vorzeichen übersehen",
+    "follow": [],
+    "value": 46.0,
+    "unit": "km",
+    "eps": 0.000001
+  },
+  {
+    "title": "Die lange Warteschlange",
+    "skill": "A 5.1, 5.2 · Häufigkeiten, Mittelwert und Median",
+    "intro": "Fünf Gäste warten 2, 3, 4, 6 und 45 Minuten. Welcher Kennwert gibt die mittlere Position in der geordneten Reihe an und bleibt gleich, wenn nur die 45 auf 90 steigt?",
+    "choices": [
+      "Der Mittelwert von 12 Minuten",
+      "Die Spannweite von 43 Minuten",
+      "Der Median von 4 Minuten"
+    ],
+    "right": 2,
+    "feedback": [
+      "Dieser Durchschnitt stimmt zuerst. Bei 90 Minuten am Ende steigt er aber auf 21.",
+      "Sie misst den Abstand der beiden Extreme und steigt auf 88 Minuten.",
+      "Der dritte Platz bleibt bei 4 Minuten. Die besonders lange Wartezeit verändert ihn hier nicht."
+    ],
+    "lesson": "Der Median hängt von der Reihenfolge ab. Bei gerader Anzahl nimmst du den Mittelwert der beiden mittleren Werte. Das arithmetische Mittel berücksichtigt jede Größe und ist nützlich, wenn die Gesamtsumme zählt.",
+    "guide": "Sechs neue Wartezeiten sind 2, 3, 4, 8, 10 und 21 Minuten. Welcher Median steht im Bericht? Markiere die beiden mittleren Plätze.",
+    "opts": [
+      "6 Minuten",
+      "4 Minuten",
+      "8 Minuten"
+    ],
+    "correct": 0,
+    "hints": [
+      "Prüfe, wie viele Beobachtungen auf jeder Seite liegen.",
+      "Die Reihe hat eine gerade Länge. Gibt es neben Platz drei noch einen mittleren Platz?",
+      "Ist 8 der einzige zentrale Wert? Vergleiche die Plätze drei und vier."
+    ],
+    "solution": "Die Plätze drei und vier tragen 4 und 8 Minuten. Ihr Mittel ist (4 + 8) ÷ 2 = 6 Minuten. Der Median muss selbst kein Messwert sein.",
+    "transfer": "Auf einer Strecke kommen sechs Busse mit je 5 Minuten Verspätung an, drei mit je 10 Minuten und einer mit 20 Minuten. Welche durchschnittliche Verspätung pro Bus meldest du als arithmetisches Mittel? Begründe.",
+    "model": "8 Minuten. Die gesamte Verspätung ist 6 · 5 + 3 · 10 + 1 · 20 = 80 Minuten. Diese verteile ich auf alle zehn Fahrten. Die drei Kategorien kommen verschieden oft vor.",
+    "checks": [
+      "Ich gewichte die Zeiten mit ihren Häufigkeiten.",
+      "Ich zähle die Busse für den Nenner.",
+      "Ich erkläre den Durchschnitt pro Fahrt."
+    ],
+    "review": "Bei 20 Lieferungen sind 7 Pakete verspätet. Welche relative Häufigkeit trägst du im Balkendiagramm für verspätete Lieferungen ein?",
+    "answers": [
+      "7 %",
+      "65 %",
+      "35 %"
+    ],
+    "key": 2,
+    "why": "Von 20 erfassten Sendungen sind 7 verspätet. 7 ÷ 20 = 0,35. Die übrigen 65 % sind pünktlich.",
+    "rival": "Falscher Bezugswert",
+    "follow": [],
+    "value": 8.0,
+    "unit": "min",
+    "eps": 0.000001
+  },
+  {
+    "title": "Die Losbox",
+    "skill": "A 5.3, 5.4 · Wahrscheinlichkeiten und Pfadregeln",
+    "intro": "In einer Box liegen 3 goldene und 2 silberne Lose. Zwei Lose werden zufällig ohne Zurücklegen gezogen. Das erste ist golden. Wie wahrscheinlich ist jetzt ein weiteres goldenes Los?",
+    "choices": [
+      "50 %",
+      "60 %",
+      "40 %"
+    ],
+    "right": 0,
+    "feedback": [
+      "Von vier verbleibenden Losen sind zwei golden.",
+      "Das war die Chance vor der ersten Ziehung. Inzwischen fehlt ein goldenes Los.",
+      "Du hast die Zahl der goldenen Lose gesenkt. Auch die Gesamtzahl ist gesunken."
+    ],
+    "lesson": "Entlang eines Pfads multiplizierst du die bedingten Wahrscheinlichkeiten. Verschiedene Wege zum selben Ereignis addierst du, wenn sie sich ausschließen. Ohne Zurücklegen ändern sich die verfügbaren Anzahlen.",
+    "guide": "Du startest wieder mit allen fünf Losen. Wie wahrscheinlich ziehst du ohne Zurücklegen genau ein goldenes und ein silbernes Los? Denke an die Reihenfolge.",
+    "opts": [
+      "48 %",
+      "60 %",
+      "30 %"
+    ],
+    "correct": 1,
+    "hints": [
+      "Welche Gesamtzahl steht beim zweiten Zug im Nenner, wenn das erste Los draußen bleibt?",
+      "Prüfe, ob beide möglichen Abfolgen gezählt sind.",
+      "Was passiert, wenn zuerst Silber und dann Gold kommt?"
+    ],
+    "solution": "Gold vor Silber ergibt 3/5 · 2/4 = 0,3. Silber vor Gold ergibt 2/5 · 3/4 = 0,3. Die Wege schließen sich aus. Zusammen sind das 60 %.",
+    "transfer": "Ein Team besteht aus drei Personen aus Graz und zwei aus Linz. Zwei verschiedene Personen werden zufällig ausgewählt, jedes Paar ist gleich wahrscheinlich. Mit welcher Wahrscheinlichkeit in Prozent kommen beide aus Graz? Begründe.",
+    "model": "30 %. Zuerst muss eine der drei Personen aus Graz gewählt werden, danach eine der zwei verbliebenen unter vier. 3/5 · 2/4 = 0,30. Alternativ sind drei der zehn möglichen Paare reine Grazer Paare.",
+    "checks": [
+      "Ich berücksichtige die zufällige Auswahl.",
+      "Ich wähle zwei verschiedene Personen aus.",
+      "Ich erkläre, warum beide aus Graz sein müssen."
+    ],
+    "review": "Ein gleichmäßig unterteilter Kreisel hat drei blaue und ein grünes Feld. Zwei Drehungen sind unabhängig. Wie wahrscheinlich ist zweimal Grün?",
+    "answers": [
+      "12,5 %",
+      "25 %",
+      "6,25 %"
+    ],
+    "key": 2,
+    "why": "Die Chance bleibt bei jeder Drehung 1/4. Der Pfad Grün und Grün hat Wahrscheinlichkeit 1/4 · 1/4 = 1/16.",
+    "rival": "Doppelt gezählt",
+    "follow": [],
+    "value": 30.0,
+    "unit": "%",
+    "eps": 0.000001
+  },
+  {
+    "title": "Die Ersatzteile",
+    "skill": "A 5.5 · Binomialverteilung und Gegenereignis",
+    "intro": "Vier unabhängig produzierte Teile sind je mit Wahrscheinlichkeit 10 % fehlerhaft. Wie wahrscheinlich ist mindestens ein fehlerhaftes Teil?",
+    "choices": [
+      "0,01 %",
+      "34,39 %",
+      "40 %"
+    ],
+    "right": 1,
+    "feedback": [
+      "Diese winzige Chance betrifft vier fehlerhafte Teile zugleich.",
+      "Alle vier sind mit Wahrscheinlichkeit 0,9⁴ in Ordnung. Der Rest enthält mindestens einen Fehler.",
+      "Beim Addieren zählst du Fälle mit mehreren Fehlern mehrfach."
+    ],
+    "lesson": "Die Binomialverteilung zählt Treffer bei einer festen Versuchszahl mit gleicher Trefferchance und unabhängigen Versuchen. Für mindestens einen Treffer genügt oft das Gegenereignis kein Treffer. Bei gemeinsamem Maschinenausfall kann die Unabhängigkeit fehlen.",
+    "guide": "Wie wahrscheinlich ist unter denselben Bedingungen genau ein fehlerhaftes Teil? Für eine vorgegebene Fehlerposition gilt 0,1 · 0,9³.",
+    "opts": [
+      "34,39 %",
+      "29,16 %",
+      "7,29 %"
+    ],
+    "correct": 1,
+    "hints": [
+      "Sind zwei fehlerhafte Teile für die neue Frage noch ein Treffer?",
+      "Prüfe, wie viele unterschiedliche Plätze der Fehler haben kann.",
+      "Du zählst einen festen Platz. Könnte das fehlerhafte Teil auch an anderer Stelle liegen?"
+    ],
+    "solution": "Jeder der vier Plätze kann der einzige fehlerhafte sein. Das ergibt 4 · 0,1 · 0,9³ = 0,2916. Die vier Fälle schließen einander aus.",
+    "transfer": "Eine Spielerin trifft bei jedem Freiwurf unabhängig mit Wahrscheinlichkeit 60 %. Mit welcher Wahrscheinlichkeit in Prozent trifft sie bei vier Würfen genau dreimal? Begründe die Rechnung.",
+    "model": "34,56 %. Bei vier unabhängigen Versuchen bleibt die Trefferchance gleich. Ein Fehlwurf kann an vier verschiedenen Stellen liegen. Daher 4 · 0,6³ · 0,4 = 0,3456.",
+    "checks": [
+      "Ich prüfe, ob das Modell hier passt.",
+      "Ich zähle alle zulässigen Reihenfolgen genau einmal.",
+      "Ich berücksichtige Treffer und Fehlwürfe."
+    ],
+    "review": "Zwanzig unabhängige Bestellungen kommen jeweils mit 85 % Wahrscheinlichkeit pünktlich. Wie viele pünktliche Lieferungen sind im Mittel zu erwarten?",
+    "answers": [
+      "17",
+      "3",
+      "20"
+    ],
+    "key": 0,
+    "why": "Der Erwartungswert der Trefferzahl ist n · p = 20 · 0,85 = 17. Eine einzelne Gruppe kann davon abweichen.",
+    "rival": "Doppelt gezählt",
+    "follow": [],
+    "value": 34.56,
+    "unit": "%",
+    "eps": 0.000001
+  },
+  {
+    "title": "Die Abfüllanlage",
+    "skill": "A 5.6 · Normalverteilung und Quantile",
+    "intro": "Flascheninhalte sind normalverteilt mit Mittelwert 500 ml. Etwa 68 % liegen zwischen 495 und 505 ml. Wie viel Prozent liegen ungefähr unter 495 ml?",
+    "choices": [
+      "34 %",
+      "16 %",
+      "32 %"
+    ],
+    "right": 1,
+    "feedback": [
+      "Das ist die Fläche von 495 ml bis zum Mittelwert. Gesucht ist der Bereich links davon.",
+      "Die übrigen 32 % verteilen sich wegen der Symmetrie gleichmäßig auf beide Seiten.",
+      "Das sind beide Randbereiche zusammen. Die zu vollen Flaschen zählen hier nicht."
+    ],
+    "lesson": "Bei einer Normalverteilung entspricht Wahrscheinlichkeit der Fläche unter der Dichtekurve. Der Mittelwert bestimmt die Mitte, die Standardabweichung die Breite. Die Aufteilung auf gleiche Randflächen gilt für symmetrische Intervalle um den Mittelwert.",
+    "guide": "Eine neue Anlage hat Mittelwert 500 ml und Standardabweichung 4 ml. Für die Standardnormalverteilung gilt P(Z ≤ 1) ≈ 0,8413. Wie viel liegt über 504 ml?",
+    "opts": [
+      "15,87 %",
+      "84,13 %",
+      "34,13 %"
+    ],
+    "correct": 0,
+    "hints": [
+      "Die Flächen links und rechts der Grenze ergeben zusammen eins.",
+      "Auf welcher Seite der Grenze liegt die in der Angabe genannte Fläche?",
+      "Du misst gerade vom Mittelwert bis zur Grenze. Wo beginnt der verlangte Bereich?"
+    ],
+    "solution": "504 ml liegt genau eine Standardabweichung über der Mitte. Gesucht ist der rechte Rand. 1 − 0,8413 = 0,1587.",
+    "transfer": "Fahrzeiten sind normalverteilt mit Mittelwert 35 Minuten und Standardabweichung 5 Minuten. Beim Standardnormalwert 2 liegt der Anteil links davon bei rund 97,725 %. Wie viele Minuten planst du ein, um diesen Anteil der Fahrten abzudecken? Begründe.",
+    "model": "45 Minuten. Der passende Grenzwert liegt zwei Standardabweichungen über dem Mittel. 35 + 2 · 5 = 45. Unter dem Modell dauern rund 97,725 % der Fahrten höchstens so lange.",
+    "checks": [
+      "Ich deute den gesuchten Anteil als linke Fläche.",
+      "Ich wandle die Standardisierung in Minuten um.",
+      "Ich erkläre, was die Zeitgrenze bedeutet."
+    ],
+    "review": "Ein normalverteiltes Gewicht hat Mittelwert 200 g. Die Standardabweichung sinkt bei gleichbleibendem Mittelwert. Was passiert mit dem Anteil zwischen 195 und 205 g?",
+    "answers": [
+      "Er nimmt zu.",
+      "Er bleibt gleich.",
+      "Er nimmt ab."
+    ],
+    "key": 0,
+    "why": "Das feste Intervall umfasst jetzt mehr Standardabweichungen um die Mitte. Daher steigt die Fläche zwischen den beiden Grenzen.",
+    "rival": "Grenzen übersehen",
+    "follow": [],
+    "value": 45.0,
+    "unit": "min",
+    "eps": 0.000001
+  },
+  {
+    "title": "Zwei Workshops",
+    "skill": "B_P_1.1 · Vereinigungen und Schnittmengen",
+    "intro": "Von 40 Gästen besuchen 23 den Fotokurs und 16 den Schnittkurs. 7 besuchen beide. Für alle, die mindestens einen Kurs besuchen, brauchst du je ein Namensschild. Wie viele?",
+    "choices": [
+      "39",
+      "25",
+      "32"
+    ],
+    "right": 2,
+    "feedback": [
+      "Sieben Personen würden zwei Schilder bekommen.",
+      "Du hast alle mit zwei Buchungen ganz aus der Liste entfernt.",
+      "Die sieben Doppelbuchungen erhalten jeweils ein einziges Schild."
+    ],
+    "lesson": "Beim Addieren beider Mengen wird der gemeinsame Bereich zweimal erfasst. Für die Vereinigung ziehst du ihn einmal ab. Für genau eine der Mengen musst du den gemeinsamen Bereich vollständig ausschließen. Ein Venn-Diagramm trennt diese Flächen.",
+    "guide": "Wie viele der 40 Gäste besuchen genau einen der beiden Kurse? Bestimme zuerst die beiden äußeren Teile der Kreise.",
+    "opts": [
+      "25",
+      "32",
+      "8"
+    ],
+    "correct": 0,
+    "hints": [
+      "Prüfe, ob zusammen mit den Doppelbuchungen alle Kursteilnehmenden erfasst sind.",
+      "In der Vereinigung sind noch Personen enthalten, die beide Kurse besuchen.",
+      "Das ist der Bereich außerhalb beider Kreise. Welche Bereiche liegen in genau einem Kreis?"
+    ],
+    "solution": "Nur Foto sind 23 − 7 = 16, nur Schnitt sind 16 − 7 = 9. Genau einen Kurs besuchen 16 + 9 = 25 Personen.",
+    "transfer": "Von 60 Beschäftigten besitzen 32 eine Jahreskarte, 24 ein Dienstrad und 9 beides. Wie viele haben keines dieser Angebote? Begründe, wie du Doppelzählungen vermeidest.",
+    "model": "13 Personen. Mindestens eines der Angebote haben 32 + 24 − 9 = 47 Personen. Die 9 mit beiden Angeboten sind darin nur einmal enthalten. Übrig bleiben 60 − 47 = 13.",
+    "checks": [
+      "Ich unterscheide beide Angebote und ihre Überschneidung.",
+      "Ich zähle jede Person nur einmal.",
+      "Ich berechne den Anteil außerhalb beider Mengen als Anzahl."
+    ],
+    "review": "Von 28 Leserinnen und Lesern nutzen 19 die App, 14 die Webseite und alle zumindest eines der beiden Angebote. Wie viele nutzen beide?",
+    "answers": [
+      "9",
+      "0",
+      "5"
+    ],
+    "key": 2,
+    "why": "19 + 14 = 33 Nutzungen bei 28 Personen. Die fünf zusätzlichen Nennungen stammen von Personen mit beiden Zugängen.",
+    "rival": "Doppelt gezählt",
+    "follow": [],
+    "value": 13.0,
+    "unit": "Personen",
+    "eps": 0.000001
+  },
+  {
+    "title": "Die Hafenrunde",
+    "skill": "B_P_2.1 · Vektorsumme, Betrag und Skalarprodukt",
+    "intro": "Ein Boot fährt 3 km nach Osten und dann 4 km nach Norden. Auf der Karte misst du jetzt die direkte Entfernung vom Startpunkt. Welchen Wert erwartest du?",
+    "choices": [
+      "1 km",
+      "5 km",
+      "7 km"
+    ],
+    "right": 1,
+    "feedback": [
+      "Subtrahieren von Streckenlängen passt bei genau entgegengesetzten Richtungen.",
+      "Der Verschiebungsvektor hat die Komponenten 3 und 4. Seine Länge ist 5 km.",
+      "Das ist die gefahrene Strecke entlang der beiden Abschnitte."
+    ],
+    "lesson": "Verschiebungen addierst du getrennt nach Koordinaten. Bei rechtwinkeligen Achsen liefert der Satz des Pythagoras die Länge des Summenvektors. Für die gesamte Weglänge müsstest du dagegen die einzelnen Beträge addieren.",
+    "guide": "Ein zweites Boot bewegt sich um (6, 2) km, dann um (−3, 2) km. Wie weit liegt es nun vom Start entfernt? Addiere zuerst die Verschiebungen.",
+    "opts": [
+      "Etwa 9,85 km",
+      "5 km",
+      "7 km"
+    ],
+    "correct": 1,
+    "hints": [
+      "In welcher Richtung wirkt die Komponente −3 auf den ersten Ostanteil?",
+      "Kontrolliere die beiden Komponenten des Summenvektors.",
+      "Du hast die neuen Koordinaten addiert. Liegen beide Strecken auf derselben Achse?"
+    ],
+    "solution": "Die Verschiebung beträgt (6 − 3, 2 + 2) = (3, 4). Der Abstand ist √(3² + 4²) = 5 km.",
+    "transfer": "Ein Hallenplan gibt den Startpunkt eines Roboters mit (−4, 7) und die Ladestation mit (8, 2) an. Beide Koordinatenachsen messen Meter und stehen senkrecht aufeinander. Wie lang ist der direkte Weg? Begründe.",
+    "model": "13 m. Der Vektor vom Start zum Ziel ist (8 − (−4), 2 − 7) = (12, −5). Sein Betrag ist √(12² + (−5)²) = 13. Die Richtung der zweiten Komponente ändert die Länge nicht.",
+    "checks": [
+      "Ich bilde den Unterschied der Ortsvektoren.",
+      "Ich beachte die Vorzeichen.",
+      "Ich begründe die direkte Entfernung geometrisch."
+    ],
+    "review": "Zwei Wege verlaufen in den Richtungen (2, 1) und (−1, 2). Welchen Winkel schließen die Richtungen ein?",
+    "answers": [
+      "0°",
+      "180°",
+      "90°"
+    ],
+    "key": 2,
+    "why": "Das Skalarprodukt 2 · (−1) + 1 · 2 ist null. Beide Vektoren sind von null verschieden und stehen daher senkrecht aufeinander.",
+    "rival": "Frage verfehlt",
+    "follow": [],
+    "value": 13.0,
+    "unit": "m",
+    "eps": 0.000001
+  },
+  {
+    "title": "Die Brücke am Teich",
+    "skill": "B_P_2.2 · Kosinus- und Sinussatz",
+    "intro": "Zwei gerade Uferwege starten am selben Punkt, sind je 10 m lang und schließen 60° ein. Eine Brücke soll ihre Enden direkt verbinden. Wie lang wäre sie?",
+    "choices": [
+      "10 m",
+      "Etwa 14,14 m",
+      "20 m"
+    ],
+    "right": 0,
+    "feedback": [
+      "Die Wege und die Brücke bilden ein gleichseitiges Dreieck.",
+      "Das wäre die Länge bei einem rechten Winkel zwischen den Wegen.",
+      "Das ist der Umweg über den gemeinsamen Startpunkt."
+    ],
+    "lesson": "Sind zwei Seiten und ihr eingeschlossener Winkel bekannt, gilt für die Gegenseite c² = a² + b² − 2ab · cos(γ). Der Winkel steuert, wie weit die Enden auseinanderliegen. Nur bei 90° verschwindet das letzte Glied.",
+    "guide": "Zwei Wege von 5 m und 8 m schließen jetzt 60° ein. Wie lang ist die Verbindung ihrer Enden? Nutze cos(60°) = 0,5.",
+    "opts": [
+      "7 m",
+      "Etwa 9,43 m",
+      "49 m"
+    ],
+    "correct": 0,
+    "hints": [
+      "Kontrolliere zuerst das Quadrat der gesuchten Länge.",
+      "Du hast nur die beiden Quadrate addiert. Bei welchem Winkel wäre das ausreichend?",
+      "Welche Größe liefert der Kosinussatz vor dem Wurzelziehen?"
+    ],
+    "solution": "c² = 25 + 64 − 2 · 5 · 8 · 0,5 = 49 m². Die Verbindung ist √49 = 7 m lang.",
+    "transfer": "Ein dreieckiges Sonnensegel hat zwei Kanten von je 10/√3 Metern. Sie schließen einen Winkel von 120° ein. Wie lang ist die gegenüberliegende Kante in Metern? Begründe und runde erst am Ende.",
+    "model": "10 m. Für a = 10/√3 und cos(120°) = −0,5 ergibt sich c² = 2a² − 2a² · (−0,5) = 3a² = 100. Die positive Wurzel liefert die Kantenlänge.",
+    "checks": [
+      "Ich ordne die gegenüberliegende Kante zu.",
+      "Ich beachte das Vorzeichen beim stumpfen Winkel.",
+      "Ich bestimme die Länge ohne frühes Runden."
+    ],
+    "review": "In einem Dreieck liegt der Seite a = 5 m ein Winkel von 30° gegenüber. Die Seite b liegt einem Winkel von 90° gegenüber. Wie lang ist b?",
+    "answers": [
+      "2,5 m",
+      "5 m",
+      "10 m"
+    ],
+    "key": 2,
+    "why": "Der Sinussatz ergibt b = 5 · sin(90°) ÷ sin(30°) = 10 m. Die längste Seite liegt gegenüber dem größten Winkel.",
+    "rival": "Zu früh gerundet",
+    "follow": [],
+    "value": 10.0,
+    "unit": "m",
+    "eps": 0.000001
+  },
+  {
+    "title": "Die Faltschachtel",
+    "skill": "B_P_3.1 · Polynommodelle bis Grad vier",
+    "intro": "Aus einem 20 cm mal 12 cm großen Karton schneidest du an jeder Ecke ein Quadrat mit Seitenlänge x aus. Die Ränder werden hochgefaltet. Wie groß ist das Volumen bei x = 2 cm ohne Materialstärke?",
+    "choices": [
+      "360 cm³",
+      "128 cm³",
+      "256 cm³"
+    ],
+    "right": 2,
+    "feedback": [
+      "Du hast je Richtung nur einen Rand abgezogen. An beiden Enden wird gefaltet.",
+      "Das ist die Fläche des Bodens in cm². Die Schachtel hat auch eine Höhe.",
+      "Die Grundfläche misst 16 cm mal 8 cm. Bei 2 cm Höhe erhältst du 256 cm³."
+    ],
+    "lesson": "V(x) = x · (20 − 2x) · (12 − 2x) ist ein Polynom dritten Grades. Mehr Höhe verkleinert zugleich den Boden. Ein sinnvolles Modell verlangt positive Seiten. Hier bleibt dafür nur 0 < x < 6.",
+    "guide": "Eine Kollegin möchte 7 cm hohe Schachteln aus genau diesem Karton. Was zeigt dir das Modell? Prüfe die kurze Seite.",
+    "opts": [
+      "Die Schachtel ist so nicht faltbar.",
+      "Ein Volumen von 84 cm³ ist möglich.",
+      "Das Volumen ist null."
+    ],
+    "correct": 0,
+    "hints": [
+      "Zeichne die beiden Randstreifen an der kurzen Seite ein.",
+      "Ein Betrag würde eine negative Seitenlänge verdecken. Wie breit ist der Boden wirklich?",
+      "Für welchen genauen Wert von x würden sich die beiden Ränder gerade berühren?"
+    ],
+    "solution": "Bei x = 7 wird 12 − 2x = −2. Die ausgeschnittenen Ecken würden sich überlappen. Das Polynom liefert hier keinen realen Behälter.",
+    "transfer": "Ein verstellbarer rechteckiger Bilderrahmen hat außen die Seitenlängen (x² + 10) cm und (x² + 20) cm. Sein Rand ist rundum 1 cm breit. Wie viele cm² Material liegen bei x = 2 zwischen Außenkante und Bildöffnung? Begründe.",
+    "model": "72 cm². Die Außenmaße sind 14 cm und 24 cm, die Öffnung misst 12 cm mal 22 cm. Der Flächenunterschied ist 14 · 24 − 12 · 22 = 336 − 264 = 72 cm².",
+    "checks": [
+      "Ich berechne die äußeren Abmessungen.",
+      "Ich beachte den Rand an beiden Enden jeder Seite.",
+      "Ich begründe die Differenz der Flächen."
+    ],
+    "review": "Ein quadratisches Logo hat die Seitenlänge (t² + 1) cm. Welchen Grad hat das Polynom für seine Fläche?",
+    "answers": [
+      "Grad 8",
+      "Grad 4",
+      "Grad 2"
+    ],
+    "key": 1,
+    "why": "Die Fläche lautet (t² + 1)² = t⁴ + 2t² + 1. Der höchste Exponent ist vier.",
+    "rival": "Grenzen übersehen",
+    "follow": [],
+    "value": 72.0,
+    "unit": "cm²",
+    "eps": 0.000001
+  },
+  {
+    "title": "Die letzte Reihe",
+    "skill": "B_P_3.2 · Arithmetische und geometrische Folgen",
+    "intro": "Ein Freiluftkino stellt in der ersten Reihe 14 Sessel auf. Jede weitere Reihe hat 3 Sessel mehr als die vorige. Wie viele Plätze bietet die zehnte Reihe?",
+    "choices": [
+      "41",
+      "44",
+      "30"
+    ],
+    "right": 0,
+    "feedback": [
+      "Vom ersten zum zehnten Reihenanfang sind es neun Zuwächse.",
+      "Du hast schon den Zuwachs zur elften Reihe mitgezählt.",
+      "Du berücksichtigst die anfänglichen 14 Sessel nicht und zählst einen Zuwachs zu viel."
+    ],
+    "lesson": "Mit Start bei n = 1 gibt es bis zum n-ten Glied genau n − 1 Übergänge. Bei fester Differenz d gilt aₙ = a₁ + (n − 1)d. Bei festem Faktor q gilt aₙ = a₁ · q^(n − 1). Eine Gesamtzahl erfordert die Summe der Glieder.",
+    "guide": "Das Kino stellt nur die ersten vier Reihen auf. Wie viele Plätze stehen zusammen bereit? Schreibe die vier Reihengrößen auf.",
+    "opts": [
+      "23",
+      "80",
+      "74"
+    ],
+    "correct": 2,
+    "hints": [
+      "Das ist nur die Größe der letzten Reihe. Was ist mit den drei davor?",
+      "Prüfe, wie oft bis zur vierten Reihe tatsächlich drei Plätze dazukommen.",
+      "Kontrolliere die Summe über die erste und letzte sowie die beiden mittleren Reihen."
+    ],
+    "solution": "Die Reihen haben 14, 17, 20 und 23 Plätze. Die Summe ist 74. Auch 4 · (14 + 23) ÷ 2 liefert bei gleichmäßigen Zuwächsen dasselbe Ergebnis.",
+    "transfer": "Eine Werkstatt produziert in der ersten Schicht 5 Musterstücke. In jeder folgenden Schicht verdoppelt sich die Stückzahl gegenüber der vorigen. Wie viele entstehen allein in Schicht sechs? Begründe das verwendete Modell.",
+    "model": "160 Stück. Der Faktor 2 bleibt konstant. Zwischen der ersten und der sechsten Schicht liegen fünf Verdopplungen. 5 · 2⁵ = 160. Die früheren Schichten werden nicht mitgezählt.",
+    "checks": [
+      "Ich unterscheide Faktor und Differenz.",
+      "Ich zähle die Übergänge ab der ersten Schicht.",
+      "Ich nenne die Produktion der einzelnen Schicht."
+    ],
+    "review": "Die erste Rate beträgt 80 €, die zweite 76 €, die dritte 72 €. Welche vierte Rate passt zu einer arithmetischen Folge?",
+    "answers": [
+      "68 €",
+      "68,40 €",
+      "64 €"
+    ],
+    "key": 0,
+    "why": "Die Differenz ist beide Male −4 €. Ein weiterer Schritt führt von 72 € auf 68 €.",
+    "rival": "Frage verfehlt",
+    "follow": [],
+    "value": 160.0,
+    "unit": "Stück",
+    "eps": 0.000001
+  },
+  {
+    "title": "Die Schallskala",
+    "skill": "B_P_3.3 · Logarithmus und Umkehrfunktion",
+    "intro": "Ein Messgerät berechnet einen Pegel L = 10 · log₁₀(I/I₀). Die Intensität I steigt auf das Hundertfache, I₀ bleibt gleich. Um wie viel steigt der Pegel?",
+    "choices": [
+      "10 dB",
+      "20 dB",
+      "100 dB"
+    ],
+    "right": 1,
+    "feedback": [
+      "Dieser Anstieg entspräche erst einer Verzehnfachung.",
+      "Der Faktor 100 entspricht zwei Zehnerpotenzen. Das Messgerät zeigt 20 dB mehr.",
+      "Auf dieser Skala wird aus einem Faktor eine Differenz. 100 dB wären ein viel größerer Sprung."
+    ],
+    "lesson": "Der Logarithmus gibt an, welcher Exponent zur Basis passt. log₁₀(100) = 2, weil 10² = 100. Produkte werden zu Summen. Die Umkehrung verwendet dieselbe Basis. Im Reellen muss das Argument des Logarithmus positiv sein.",
+    "guide": "Ein zweites Messgerät zeigt nach einer Änderung 30 dB mehr an. Mit welchem Faktor hat sich die Intensität verändert? Löse 10 · log₁₀(f) = 30.",
+    "opts": [
+      "3",
+      "30",
+      "1 000"
+    ],
+    "correct": 2,
+    "hints": [
+      "Das ist der Exponent. Welche Zahl hat zur Basis 10 diesen Exponenten?",
+      "Prüfe, ob der Logarithmus von 30 tatsächlich 3 ist.",
+      "Setze den Faktor zur Probe in die Pegeldifferenz ein."
+    ],
+    "solution": "Durch 10 teilen ergibt log₁₀(f) = 3. Daher gilt f = 10³ = 1 000. Der Pegelunterschied ist hier dreimal 10 dB.",
+    "transfer": "Ein Datenvisualisierer legt einen positiven Messwert x auf der Skala y = ln(x) ab. Ein Punkt liegt bei y = ln(2) + ln(15). Welchen ursprünglichen Messwert hat er? Begründe die Rückrechnung.",
+    "model": "30. Die Summe ln(2) + ln(15) ist ln(2 · 15). Mit der Umkehrfunktion folgt x = eʸ = 30. Beide Faktoren sind positiv, daher ist die Umformung zulässig.",
+    "checks": [
+      "Ich erkenne die Basis des natürlichen Logarithmus.",
+      "Ich verknüpfe die beiden Logarithmen korrekt.",
+      "Ich begründe, wie ich den ursprünglichen Wert erhalte."
+    ],
+    "review": "Für ein Modell gilt y = ln(x). Welcher x-Wert gehört zu y = 0?",
+    "answers": [
+      "1",
+      "0",
+      "−1"
+    ],
+    "key": 0,
+    "why": "e⁰ = 1, also ln(1) = 0. Bei null und bei negativen Zahlen ist der reelle Logarithmus nicht definiert.",
+    "rival": "Modell verwechselt",
+    "follow": [],
+    "value": 30.0,
+    "unit": "Messwert",
+    "eps": 0.000001
+  },
+  {
+    "title": "Das verlorene Profil",
+    "skill": "B_P_4.1 · Polynome aus Bedingungen ermitteln",
+    "intro": "Ein Torbogen wird durch h(x) = ax² + bx + c beschrieben. In der Mitte bei x = 0 ist er 4 m hoch und waagrecht. Welche Werte folgen direkt daraus?",
+    "choices": [
+      "b = 4 und c = 0",
+      "a = 0 und c = 4",
+      "b = 0 und c = 4"
+    ],
+    "right": 2,
+    "feedback": [
+      "Dein Bogen hätte in der Mitte Höhe null und eine steile Tangente.",
+      "Du hast die Krümmung entfernt. Die Angabe zur Steigung legt den linearen Term fest.",
+      "Höhe und Steigung in der Mitte sind damit richtig festgelegt."
+    ],
+    "lesson": "Ein Punkt liefert eine Gleichung für den Funktionswert, eine Tangente eine Gleichung für die Ableitung. Für drei unbekannte Koeffizienten brauchst du drei unabhängige Bedingungen. Wiederholte Angaben liefern keine zusätzliche Information.",
+    "guide": "Der Bogen hat jetzt h(x) = ax² + 4. Am rechten Fuß bei x = 2 ist die Höhe null. Welchen Wert muss a haben?",
+    "opts": [
+      "−1",
+      "1",
+      "−2"
+    ],
+    "correct": 0,
+    "hints": [
+      "Setze deinen Wert ein und prüfe die Höhe am Fuß.",
+      "Steigt oder fällt der Bogen mit diesem Vorzeichen nach rechts?",
+      "Prüfe, welcher Faktor beim Einsetzen von x = 2 vor a steht."
+    ],
+    "solution": "h(2) = 4a + 4 = 0 ergibt a = −1. Damit liegt die Mitte bei 4 m und beide Füße liegen bei x = ±2 auf Bodenhöhe.",
+    "transfer": "Eine Testfahrt folgt s(t) = at² + bt + c mit s in Metern und t in Sekunden. Zu Beginn beträgt der Zählerstand 2 m, das Anfangstempo 2 m/s. Nach 2 s zeigt der Zähler 10 m. Welchen Stand zeigt er nach 3 s? Begründe.",
+    "model": "17 m. s(0) = 2 ergibt c = 2. Wegen s′(0) = 2 ist b = 2. Aus s(2) = 4a + 4 + 2 = 10 folgt a = 1. Somit gilt s(3) = 9 + 6 + 2 = 17.",
+    "checks": [
+      "Ich unterscheide Anfangsstand und Anfangstempo.",
+      "Ich nutze die Messung nach zwei Sekunden.",
+      "Ich begründe die Vorhersage mit dem bestimmten Modell."
+    ],
+    "review": "Ein Profil f ist bei x = 3 genau 7 m hoch und hat dort eine waagrechte Tangente. Welches Bedingungenpaar passt?",
+    "answers": [
+      "f(3) = 0 und f′(3) = 7",
+      "f(3) = 7 und f′(3) = 0",
+      "f(7) = 3 und f′(7) = 0"
+    ],
+    "key": 1,
+    "why": "Die Stelle ist 3, die Höhe 7. Eine waagrechte Tangente bedeutet, dass die erste Ableitung dort null ist.",
+    "rival": "Vorzeichen übersehen",
+    "follow": [],
+    "value": 17.0,
+    "unit": "m",
+    "eps": 0.000001
+  },
+  {
+    "title": "Kaffee und Kundschaft",
+    "skill": "B_P_5.1 · Regression und Korrelation",
+    "intro": "Eine Filiale findet für Außentemperatur und Eiskaffeeverkauf einen Pearson-Koeffizienten von r = 0,92. Was darfst du in der Besprechung vertreten?",
+    "choices": [
+      "Die Daten zeigen einen starken positiven linearen Zusammenhang.",
+      "Jedes Grad bringt 0,92 zusätzliche Verkäufe.",
+      "Wärme verursacht genau 92 % der Verkäufe."
+    ],
+    "right": 0,
+    "feedback": [
+      "Du beschreibst die beobachtete Tendenz, ohne ihre Ursache vorzutäuschen.",
+      "r ist einheitenlos. Den Zuwachs pro Grad würdest du an der Steigung ablesen.",
+      "Aus der Korrelation folgt keine solche Ursache. Auch der Besucherstrom könnte mitwirken."
+    ],
+    "lesson": "Eine lineare Regression passt eine Gerade an Daten an, indem sie die Summe der quadrierten vertikalen Abweichungen minimiert. Pearson-r beschreibt Stärke und Richtung des linearen Zusammenhangs. Prüfe die Punktwolke und die Grenzen des Messbereichs.",
+    "guide": "Für 15 bis 30 °C liefert die Regression ŷ = 2,5x − 20 Verkäufe pro Tag. Was kannst du für 24 °C sinnvoll angeben?",
+    "opts": [
+      "Etwa 60 Verkäufe",
+      "Etwa 40 Verkäufe als Schätzung",
+      "Garantiert genau 40 Verkäufe"
+    ],
+    "correct": 1,
+    "hints": [
+      "Steht in der Geradengleichung noch ein konstanter Term?",
+      "Prüfe, ob der Wert innerhalb des beobachteten Bereichs liegt.",
+      "Wie weit können einzelne Beobachtungen von der angepassten Geraden abweichen?"
+    ],
+    "solution": "2,5 · 24 − 20 = 40. Das ist eine Vorhersage innerhalb des beobachteten Bereichs. Wetter und Kundschaft können trotzdem für Abweichungen sorgen.",
+    "transfer": "Ein Betrieb misst Laufzeit x in Stunden und Energiebedarf y in kWh. Die Paare sind (1, 4), (2, 5), (3, 9), (4, 10). Welchen Verbrauch schätzt eine lineare Ausgleichsgerade für 3,5 Stunden? Begründe die Schätzung und ihre Grenzen.",
+    "model": "9,2 kWh. Lineare Regression von y auf x mit allen vier Wertepaaren ergibt ŷ = 2,2x + 1,5. Bei 3,5 Stunden sind das 9,2 kWh. Der Wert liegt im Messbereich. Die Punkte streuen, also bleibt es eine Schätzung.",
+    "checks": [
+      "Ich gebe alle vier Paare mit der richtigen Achsenzuordnung ein.",
+      "Ich nenne die Regressionsgerade.",
+      "Ich erkläre die Unsicherheit der Schätzung."
+    ],
+    "review": "Ein Datensatz folgt genau einer U-förmigen Kurve. Trotzdem ist Pearson-r null. Welche Aussage passt dazu?",
+    "answers": [
+      "Die Größen sind sicher unabhängig.",
+      "Alle Messwerte müssen gleich sein.",
+      "Es kann ein deutlicher nichtlinearer Zusammenhang vorliegen."
+    ],
+    "key": 2,
+    "why": "Pearson-r erfasst lineare Beziehungen. Bei einer symmetrischen U-Form können sich die linearen Beiträge aufheben.",
+    "rival": "Modell verwechselt",
+    "follow": [],
+    "value": 9.2,
+    "unit": "kWh",
+    "eps": 0.000001
+  },
+  {
+    "title": "Der Überraschungsstand",
+    "skill": "B_P_5.2 · Erwartungswert und Verteilungsfunktion",
+    "intro": "Ein Gewinnrad zahlt in 70 % der Fälle 0 €, in 20 % 5 € und in 10 % 10 € aus. Ein Dreh kostet 2 €. Welchen Nettobetrag erwartest du im langfristigen Mittel je Dreh?",
+    "choices": [
+      "2 € Gewinn",
+      "3 € Gewinn",
+      "0 €"
+    ],
+    "right": 2,
+    "feedback": [
+      "Du hast die Auszahlung vor dem Einsatz bestimmt. Der Einsatz fällt bei jedem Dreh an.",
+      "Die drei Auszahlungen sind unterschiedlich wahrscheinlich. Das einfache Mittel passt hier nicht.",
+      "Der mittlere Auszahlungsbetrag beträgt 2 €. Der Einsatz verbraucht diesen Betrag."
+    ],
+    "lesson": "Der Erwartungswert summiert jeden möglichen Wert mal seiner Wahrscheinlichkeit. Ein fixer Einsatz wird einmal abgezogen. Dieser Wert beschreibt ein langfristiges Mittel. Was ein einzelner Dreh bringt und wie stark die Ergebnisse schwanken, bleibt offen.",
+    "guide": "Sei X die Auszahlung vor Einsatz. Die Verteilungsfunktion ist F(x) = P(X ≤ x). Wie groß ist F(5)? Sammle alle passenden Auszahlungen.",
+    "opts": [
+      "0,20",
+      "0,70",
+      "0,90"
+    ],
+    "correct": 2,
+    "hints": [
+      "Du hast nur die Auszahlung von genau 5 € erfasst. Was liegt darunter?",
+      "Gehört bei einem Kleiner-gleich-Zeichen der Randwert dazu?",
+      "Prüfe, ob der Grenzwert 5 selbst enthalten ist."
+    ],
+    "solution": "Auszahlungen bis einschließlich 5 € sind 0 € und 5 €. Ihre Wahrscheinlichkeiten addieren sich zu 0,70 + 0,20 = 0,90.",
+    "transfer": "An einem Bahnübergang wartest du mit 40 % Wahrscheinlichkeit gar nicht, mit 30 % genau 2 Minuten und sonst genau 7 Minuten. Wie viele Minuten Wartezeit sind langfristig pro Ankunft zu erwarten? Begründe.",
+    "model": "2,7 Minuten. Für 7 Minuten bleiben 1 − 0,4 − 0,3 = 0,3. Der gewichtete Mittelwert ist 0 · 0,4 + 2 · 0,3 + 7 · 0,3 = 2,7. Keine einzelne Wartezeit muss genau diesem Mittel entsprechen.",
+    "checks": [
+      "Ich ermittle die verbleibende Wahrscheinlichkeit.",
+      "Ich berücksichtige auch Ankünfte ohne Warten.",
+      "Ich erkläre die Bedeutung als langfristiges Mittel."
+    ],
+    "review": "X nimmt mit gleicher Wahrscheinlichkeit die Werte 1 und 5 an. Der Erwartungswert ist 3. Welche Varianz ergibt sich?",
+    "answers": [
+      "0",
+      "4",
+      "2"
+    ],
+    "key": 1,
+    "why": "Beide Abweichungen vom Mittelwert sind im Betrag 2. Das gewichtete Mittel ihrer Quadrate ist 0,5 · 4 + 0,5 · 4 = 4.",
+    "rival": "Falscher Bezugswert",
+    "follow": [],
+    "value": 2.7,
+    "unit": "min",
+    "eps": 0.000001
+  },
+  {
+    "title": "Auf der Skala",
+    "skill": "A 1.1 · Zahlenmengen und Zahlengerade",
+    "intro": "Ein Gerät zeigt drei Temperaturen in °C an. Welche der Zahlen −1,5, −√2 und −1,4 steht auf der Zahlengeraden am weitesten links?",
+    "choices": [
+      "−√2",
+      "−1,4",
+      "−1,5"
+    ],
+    "right": 2,
+    "feedback": [
+      "Die Wurzel ist ungefähr 1,414. Ihr negativer Wert liegt rechts von −1,5.",
+      "Diese Zahl liegt näher an null als die beiden anderen und ist damit die größte der drei.",
+      "Die kleinste Temperatur steht links. −√2 liegt mit rund −1,414 zwischen den beiden Dezimalzahlen."
+    ],
+    "lesson": "Auf der Zahlengeraden wachsen die Werte nach rechts. Beim Negieren kehrt sich die Reihenfolge um. Ganze Zahlen sind auch rationale Zahlen. Rationale Zahlen lassen sich als Bruch ganzer Zahlen mit Nenner ungleich null darstellen. Für √2 geht das nicht.",
+    "guide": "Deine Anzeige erlaubt nur rationale Zahlen. Welche Zahl kannst du exakt übernehmen? Prüfe, ob sich die Wurzel ohne Näherungswert vereinfachen lässt.",
+    "opts": [
+      "−(√9) / 2",
+      "√5",
+      "−π"
+    ],
+    "correct": 0,
+    "hints": [
+      "Ziehe zuerst die Wurzel aus 9 und schreibe das Ergebnis als Bruch.",
+      "Liegt 5 zwischen zwei aufeinanderfolgenden Quadratzahlen? Eine gerundete Anzeige ist keine exakte Darstellung.",
+      "Das Minus ändert die Richtung auf der Zahlengeraden. Ändert es auch die Darstellbarkeit als Bruch?"
+    ],
+    "solution": "−√9 / 2 = −3/2 ist rational. Die Wurzel aus einer natürlichen Zahl, die keine Quadratzahl ist, ist irrational. Auch −π ist irrational.",
+    "transfer": "Ein Tunnelplan zeigt die Höhenlage einer Leitung bei −√8 Metern relativ zum Straßenniveau. Markierungen gibt es nur in ganzen Metern. Welche Markierung liegt der Leitung am nächsten? Begründe, wo der Wert auf der Zahlengeraden liegt.",
+    "model": "−3 m. √8 liegt zwischen 2 und 3 und ist größer als 2,5, weil 2,5² = 6,25 kleiner als 8 ist. Damit liegt −√8 zwischen −3 und −2,5. Die nächste ganze Zahl ist −3.",
+    "checks": [
+      "Ich grenze den Wurzelwert ein.",
+      "Ich beachte das Minus auf der Zahlengeraden.",
+      "Ich vergleiche die Abstände zu den benachbarten ganzen Zahlen."
+    ],
+    "review": "Ein Kontostand beträgt −7 €. In welche kleinste der drei genannten Zahlenmengen fällt der Zahlenwert?",
+    "answers": [
+      "Rationale Zahlen",
+      "Ganze Zahlen",
+      "Natürliche Zahlen"
+    ],
+    "key": 1,
+    "why": "Negative Zahlen gehören nicht zu den natürlichen Zahlen. −7 ist ganzzahlig und damit auch rational. Die kleinste passende der genannten Mengen ist die der ganzen Zahlen.",
+    "rival": "Vorzeichen übersehen",
+    "follow": [],
+    "value": -3,
+    "unit": "m",
+    "eps": 0.000001
+  },
+  {
+    "title": "Der Kassencheck",
+    "skill": "A 1.4 · Überschlagen und kaufmännisch runden",
+    "intro": "Du kaufst 19 Hefte zu je 4,90 €. Am Terminal erscheinen 931 €. Welcher Überschlag passt zur Bestellung?",
+    "choices": [
+      "Rund 100 €",
+      "Rund 1 000 €",
+      "Rund 10 €"
+    ],
+    "right": 0,
+    "feedback": [
+      "20 Hefte zu 5 € ergeben rund 100 €. Du entdeckst die verschobene Kommastelle vor dem Bezahlen.",
+      "Dafür müsste ein Heft bei etwa 20 Stück rund 50 € kosten.",
+      "Das reicht ungefähr für zwei Hefte zum angegebenen Preis."
+    ],
+    "lesson": "Ein Überschlag prüft die Größenordnung. Für eine genaue Abrechnung behältst du die Zwischenwerte und rundest nach der vereinbarten Regel. Beim kaufmännischen Runden positiver Zahlen entscheidest du anhand der ersten wegfallenden Ziffer. Bei 5 bis 9 rundest du auf.",
+    "guide": "Eine Druckerei berechnet 0,145 € je Etikett für 30 Stück. Nur der Gesamtbetrag wird auf Cent gerundet. Was steht auf der Rechnung?",
+    "opts": [
+      "4,50 €",
+      "4,20 €",
+      "4,35 €"
+    ],
+    "correct": 2,
+    "hints": [
+      "Du rechnest mit 15 Cent je Stück. An welcher Stelle soll laut Vereinbarung gerundet werden?",
+      "Du hast den halben Cent je Stück weggelassen. Was ergibt sich über alle 30 Stück?",
+      "Prüfe, ob du den vollen Stückpreis bis zur Multiplikation behalten hast."
+    ],
+    "solution": "0,145 € · 30 = 4,35 €. Schon ein halber Cent Unterschied pro Etikett verändert den Gesamtbetrag um 15 Cent.",
+    "transfer": "Du kaufst 2,34 m Vorhangstoff zu 3,75 € pro Meter. Die Verkäuferin rundet den Gesamtbetrag kaufmännisch auf Cent. Welchen Betrag zahlst du? Begründe die Rundung und prüfe die Größenordnung.",
+    "model": "8,78 €. Das Produkt ergibt 8,775 €. Die dritte Nachkommastelle ist 5, also erhöhe ich die Centstelle um eins. Rund 2,3 m zu etwa 4 € je Meter ergeben knapp über 9 €. Die Größenordnung passt.",
+    "checks": [
+      "Ich rechne mit den ungekürzten Ausgangswerten.",
+      "Ich begründe die Rundungsrichtung mit der entscheidenden Ziffer.",
+      "Ich prüfe den Betrag durch eine unabhängige Schätzung."
+    ],
+    "review": "Für 62 Personen sind Kleinbusse mit je 9 Fahrgastplätzen zu buchen. Wie viele Busse brauchst du mindestens?",
+    "answers": [
+      "6",
+      "6,89",
+      "7"
+    ],
+    "key": 2,
+    "why": "62 ÷ 9 liegt zwischen 6 und 7. Nur ganze Busse sind buchbar und sechs bieten lediglich 54 Fahrgastplätze. Hier entscheidet die Kapazität über das Aufrunden.",
+    "rival": "Zu früh gerundet",
+    "follow": [],
+    "value": 8.78,
+    "unit": "€",
+    "eps": 0.000001
+  },
+  {
+    "title": "Abseits der Ideallinie",
+    "skill": "A 1.6 · Betrag und Abstand",
+    "intro": "Zwei Farblinien verlaufen 4 mm links und 3 mm rechts von der Sollmarke. Ihre Positionen sind −4 mm und +3 mm. Wie weit sind die Linien voneinander entfernt?",
+    "choices": [
+      "−7 mm",
+      "7 mm",
+      "1 mm"
+    ],
+    "right": 1,
+    "feedback": [
+      "Das Vorzeichen zeigt eine Richtung. Ein Abstand kann nicht negativ sein.",
+      "Die Sollmarke liegt dazwischen. Die beiden Teilstrecken ergeben zusammen 7 mm.",
+      "So stark unterscheiden sich die Abstände zur Marke. Die Linien selbst liegen auf verschiedenen Seiten."
+    ],
+    "lesson": "Der Betrag einer Zahl ist ihr Abstand von null. Der Abstand zwischen a und b ist |a − b|. Er bleibt gleich, wenn du Start und Ziel vertauschst. Brauchst du die Bewegungsrichtung, behalte die vorzeichenbehaftete Differenz.",
+    "guide": "Ein Sensor soll −6 °C anzeigen. Zulässig sind Abweichungen bis einschließlich 2 °C. Welche Messung ist zulässig? Vergleiche den Abstand jeder Messung zum Sollwert.",
+    "opts": [
+      "−3 °C",
+      "6 °C",
+      "−8 °C"
+    ],
+    "correct": 2,
+    "hints": [
+      "Gehe auf der Skala von −6 nach −3. Wie viele Einerschritte brauchst du?",
+      "Gleiche Beträge der beiden Messwerte bedeuten keinen kleinen Abstand zueinander.",
+      "Prüfe, ob genau 2 °C Abweichung noch erlaubt sind."
+    ],
+    "solution": "Die zulässigen Werte reichen von −8 °C bis −4 °C. Bei −8 °C ergibt sich |−8 − (−6)| = 2. Die anderen beiden Werte sind 3 bzw. 12 Grad entfernt.",
+    "transfer": "Ein Bühnenschlitten steht bei −5,25 cm relativ zu einer Markierung und fährt ohne Richtungswechsel bis +2,25 cm. Welche Weglänge legt er zurück? Begründe, welche Rolle die Vorzeichen spielen.",
+    "model": "7,5 cm. Der Start liegt links und das Ziel rechts der Marke. Der Abstand ergibt sich aus |2,25 − (−5,25)| = 7,5. Ohne Richtungswechsel entspricht dieser Abstand der Weglänge.",
+    "checks": [
+      "Ich berücksichtige beide Positionen samt Vorzeichen.",
+      "Ich unterscheide Richtung und Länge.",
+      "Ich erkläre, warum hier die direkte Entfernung ausreicht."
+    ],
+    "review": "Ein Thermometer fällt von +2 °C auf −4 °C. Welche vorzeichenbehaftete Änderung wird im Protokoll eingetragen?",
+    "answers": [
+      "−6 °C",
+      "6 °C",
+      "−2 °C"
+    ],
+    "key": 0,
+    "why": "Endwert minus Startwert liefert −4 − 2 = −6. Der Betrag der Änderung wäre 6. Das Vorzeichen hält fest, dass die Temperatur gefallen ist.",
+    "rival": "Vorzeichen übersehen",
+    "follow": [],
+    "value": 7.5,
+    "unit": "cm",
+    "eps": 0.000001
+  },
+  {
+    "title": "Der Wurzelcode",
+    "skill": "A 2.2 · Rationale und negative Exponenten",
+    "intro": "Eine digitale Anzeige stellt die Seitenlänge eines Quadrats mit 81 cm² Fläche als 81^(1/2) cm dar. Welche Länge wird tatsächlich angezeigt?",
+    "choices": [
+      "6 561 cm",
+      "9 cm",
+      "40,5 cm"
+    ],
+    "right": 1,
+    "feedback": [
+      "Damit hast du 81 quadriert. Gesucht ist die Umkehrung.",
+      "9 · 9 = 81. Die Hochzahl 1/2 steht für die Quadratwurzel.",
+      "Das wäre die Hälfte der Zahl. Der Exponent beschreibt eine andere Rechenoperation."
+    ],
+    "lesson": "Für a > 0 und natürliche n > 0 bedeutet a^(m/n), dass du die n-te Wurzel ziehst und zur m-ten Potenz erhebst. Ein negativer Exponent verlangt den Kehrwert. Bei Basis null ist ein negativer Exponent ausgeschlossen.",
+    "guide": "Eine Bilddatei wird mit dem Faktor 27^(−2/3) skaliert. Welcher Faktor ist das? Ziehe zuerst die dritte Wurzel und betrachte dann den Exponenten −2.",
+    "opts": [
+      "1/9",
+      "−9",
+      "1/6"
+    ],
+    "correct": 0,
+    "hints": [
+      "Erkläre das Minus im Exponenten mit einem Kehrwert.",
+      "Ein negativer Exponent macht eine positive Basis nicht negativ. Welche Umkehrung ist gemeint?",
+      "Nach dem Wurzelziehen bleibt noch die zweite Potenz. Wird dabei mit 2 oder mit derselben Zahl multipliziert?"
+    ],
+    "solution": "Die dritte Wurzel aus 27 ist 3. Es bleibt 3^(−2) = 1/3² = 1/9. Die Reihenfolge von Wurzel und Potenz ist hier wegen der positiven Basis unproblematisch.",
+    "transfer": "Ein würfelförmiges Paket hat ein Volumen von 64 cm³. Welche Fläche hat eine einzelne Seitenwand in cm²? Begründe den Zusammenhang zwischen Volumen und Fläche mit einer Potenz oder Wurzel.",
+    "model": "16 cm². Die Kantenlänge ist die dritte Wurzel aus 64, also 4 cm. Eine Seitenwand hat daher 4² = 16 cm². In einer Rechnung ist das 64^(2/3).",
+    "checks": [
+      "Ich bestimme die Kantenlänge aus dem Volumen.",
+      "Ich erkläre den Zusammenhang zur Fläche.",
+      "Ich berechne genau eine Seitenwand."
+    ],
+    "review": "Eine Kamera speichert einen Skalierungsfaktor als 2³ · 2^(−5). Welcher Wert entspricht diesem Faktor?",
+    "answers": [
+      "−4",
+      "1/4",
+      "4"
+    ],
+    "key": 1,
+    "why": "Gleiche Basen erlauben beim Multiplizieren das Addieren der Exponenten. 3 + (−5) = −2, also ist der Faktor 2^(−2) = 1/4.",
+    "rival": "Modell verwechselt",
+    "follow": [],
+    "value": 16,
+    "unit": "cm²",
+    "eps": 0.000001
+  },
+  {
+    "title": "Die drei Lieferungen",
+    "skill": "A 2.8 · Lineare Systeme mit drei Unbekannten",
+    "intro": "Drei Kisten A, B und C werden paarweise gewogen. A und B wiegen zusammen 17 kg, A und C 15 kg, B und C 20 kg. Beim Addieren aller Messungen erhältst du 52 kg. Wie viel wiegen die drei Kisten insgesamt?",
+    "choices": [
+      "52 kg",
+      "Rund 17,33 kg",
+      "26 kg"
+    ],
+    "right": 2,
+    "feedback": [
+      "Jede Kiste wäre in der Lieferung zweimal verbucht.",
+      "Du berechnest den Durchschnitt der drei Paarmessungen. Das ist kein Gesamtgewicht.",
+      "Jede Kiste steht auf zwei Wiegezetteln. Die Summe enthält das Gesamtgewicht doppelt."
+    ],
+    "lesson": "Lege für jede unbekannte Masse eine Variable an. Jede Paarmessung ergibt eine Gleichung. Ein Gleichungslöser braucht alle Gleichungen und die gesuchten Variablen. Eindeutigkeit setzt hier drei unabhängige Bedingungen voraus. Prüfe jede ursprüngliche Messung.",
+    "guide": "Gib A + B = 17, A + C = 15 und B + C = 20 in den Gleichungslöser deines Rechners ein. Welcher Wert gehört zu Kiste B? Nutze das Gesamtgewicht zur Kontrolle.",
+    "opts": [
+      "9 kg",
+      "11 kg",
+      "6 kg"
+    ],
+    "correct": 1,
+    "hints": [
+      "Ziehe vom Gesamtgewicht genau das Paar ab, in dem B fehlt.",
+      "Welche beiden Kisten bilden zusammen den Rest des Gesamtgewichts?",
+      "Prüfe die Reihenfolge der Variablen in der Ausgabe. Zu welcher Kiste gehört der erste Wert?"
+    ],
+    "solution": "Die Lösung lautet A = 6, B = 11 und C = 9 in kg. Die Probe 6 + 11 = 17, 6 + 9 = 15 und 11 + 9 = 20 erfüllt alle Messungen. Auch 26 − 15 ergibt für B genau 11.",
+    "transfer": "Eine Versandstelle verschickt 34 kleine, mittlere und große Pakete zu 2 €, 3 € bzw. 6 € je Paket. Insgesamt fallen 112 € an. Kleine Pakete gibt es doppelt so viele wie große. Wie viele mittlere Pakete sind es? Begründe und dokumentiere die Rechnung.",
+    "model": "4 mittlere Pakete. Mit k, m, g als Anzahlen lautet das System k + m + g = 34, 2k + 3m + 6g = 112 und k = 2g. Der Gleichungslöser liefert k = 20, m = 4, g = 10. Die Kostenprobe ergibt 40 + 12 + 60 = 112 €.",
+    "checks": [
+      "Ich lege drei Unbekannte fest und übersetze alle Angaben.",
+      "Ich dokumentiere Gleichungen, Lösungsweg und Ergebnis.",
+      "Ich prüfe die Lösung und nenne die Anzahl der mittleren Pakete."
+    ],
+    "review": "Drei Preise x, y, z erfüllen x + y = 10 und y + z = 12. Als dritte Angabe erhältst du 2x + 2y = 20. Sind die Preise eindeutig bestimmt?",
+    "answers": [
+      "Ja, drei Gleichungen reichen immer.",
+      "Nein, die Angaben widersprechen sich.",
+      "Nein, die dritte Angabe wiederholt die erste."
+    ],
+    "key": 2,
+    "why": "Teilen der dritten Gleichung durch 2 liefert die erste. Es gibt nur zwei unabhängige Angaben. Etwa (6, 4, 8) und (5, 5, 7) erfüllen beide die Bedingungen.",
+    "rival": "Frage verfehlt",
+    "follow": [],
+    "value": 4,
+    "unit": "mittlere Pakete",
+    "eps": 0.000001
+  },
+  {
+    "title": "Das zweite Signal",
+    "skill": "A 2.11 · Gleichungen mit Technologie lösen",
+    "intro": "Ein Signal folgt sin(t) im Bogenmaß von t = 0 bis 2π. Das Gerät meldet für sin(t) = 0,5 zuerst t ≈ 0,524. Wie oft erreicht das Signal in diesem Intervall insgesamt den Wert 0,5?",
+    "choices": [
+      "Viermal",
+      "Zweimal",
+      "Einmal"
+    ],
+    "right": 1,
+    "feedback": [
+      "In der zweiten Hälfte der Periode ist der Sinus unter null.",
+      "Beim Anstieg und beim Abstieg schneidet die Kurve die Höhe 0,5.",
+      "Die erste Rechnerausgabe deckt nur den ansteigenden Abschnitt ab."
+    ],
+    "lesson": "Lege am Gerät die Gleichung und den sinnvollen Suchbereich fest. Ein numerischer Löser kann je nach Startwert nur eine Lösung finden. Prüfe den Graphen, die Intervallgrenzen und die eingesetzten Werte. Bei Winkelfunktionen ist der Winkelmodus entscheidend.",
+    "guide": "Ein anderer Sensor liefert t³ + t. Nutze einen numerischen Löser im Intervall von 0 bis 4. Zu welchem Zeitpunkt erreicht er den Wert 10? Setze den angezeigten Wert zur Kontrolle ein.",
+    "opts": [
+      "t = 2",
+      "t ≈ 2,154",
+      "t = 3"
+    ],
+    "correct": 0,
+    "hints": [
+      "Prüfe sowohl den kubischen als auch den linearen Anteil des Signals.",
+      "Hast du den linearen Summanden im Gleichungslöser mit eingegeben?",
+      "Setze den Wert für t in beide Summanden ein. Wird das Signal damit zu groß oder zu klein?"
+    ],
+    "solution": "Die Nullstellensuche für t³ + t − 10 auf [0, 4] liefert t = 2. Die Probe ist 2³ + 2 = 10. Der Ausdruck steigt in diesem Bereich streng an, daher ist die Lösung eindeutig.",
+    "transfer": "Die Helligkeit einer Leuchte folgt H(t) = 150 · 0,8^t für 0 bis 8 Stunden. Wann erreicht sie genau 50 Helligkeitseinheiten? Gib die Zeit in Stunden auf zwei Dezimalstellen an und begründe mit dokumentierter Rechnung und Probe.",
+    "model": "4,92 h. Die numerische Nullstellensuche für 150 · 0,8^t − 50 im Bereich [0, 8] liefert t ≈ 4,92334. Eingesetzt ergibt sich rund 50. Wegen des Faktors 0,8 fällt die Helligkeit durchgehend. Die Lösung ist eindeutig.",
+    "checks": [
+      "Ich benenne die verwendete Gleichung und das Suchintervall.",
+      "Ich dokumentiere die Rechnung vor dem Runden.",
+      "Ich prüfe Ergebnis und Eindeutigkeit im Modell."
+    ],
+    "review": "Die Anzeige cos(t) hat im Intervall [0, 2π] bei π/2 eine Nullstelle. Wo liegt die nächste Nullstelle im selben Intervall?",
+    "answers": [
+      "π",
+      "2π",
+      "3π/2"
+    ],
+    "key": 2,
+    "why": "Im Bogenmaß ist cos(3π/2) gleich null. Bei π ist der Kosinus −1 und bei 2π ist er 1.",
+    "rival": "Grenzen übersehen",
+    "follow": [],
+    "value": 4.92,
+    "unit": "h",
+    "eps": 0.000001
+  },
+  {
+    "title": "Die geteilte Arbeit",
+    "skill": "A 3.3 · Potenzfunktionen und Wurzelfunktionen",
+    "intro": "Ein Auftrag umfasst 24 gleich große Arbeitseinheiten. Ein ideales Modell setzt die Dauer bei x gleich schnellen Personen mit f(x) = 24/x Stunden an. Was sagt es für x = 0?",
+    "choices": [
+      "Kein Funktionswert",
+      "0 Stunden",
+      "24 Stunden"
+    ],
+    "right": 0,
+    "feedback": [
+      "Ohne Arbeitskraft kann das Modell keine endliche Dauer liefern.",
+      "Null Stunden würden sofortige Fertigstellung bedeuten. 24 geteilt durch null ist nicht definiert.",
+      "Diese Dauer gehört zu genau einer Person."
+    ],
+    "lesson": "Der Graph von 24/x hat bei null eine Polstelle und ist punktsymmetrisch zum Ursprung. In der Arbeitssituation sind nur positive ganze Personenzahlen sinnvoll. Die Funktion √x ist dagegen bei null definiert und liefert für x ≥ 0 ausschließlich nichtnegative Werte.",
+    "guide": "Ein Zeichenprogramm zeichnet f(x) = 24/x auch links vom Ursprung. Welcher Punkt gehört zum Graphen? Prüfe, wie sich das Vorzeichen von x auf den Wert auswirkt.",
+    "opts": [
+      "(−3, 8)",
+      "(0, 0)",
+      "(−3, −8)"
+    ],
+    "correct": 2,
+    "hints": [
+      "Der Nenner ist negativ und der Zähler positiv. Welches Vorzeichen hat ihr Quotient?",
+      "Darf das Zeichenprogramm an der Stelle null überhaupt dividieren?",
+      "Prüfe, ob das Produkt beider Koordinaten 24 ergibt."
+    ],
+    "solution": "24 ÷ (−3) = −8. Der Punkt (−3, −8) liegt dem Punkt (3, 8) am Ursprung genau gegenüber. Im Arbeitsmodell steht er für keine zulässige Besetzung.",
+    "transfer": "Ein quadratisches Foto hat 9 cm² Fläche. Für eine Ausstellung wird seine Fläche vervierfacht. Wie lang ist eine Seite des neuen Fotos? Begründe die Änderung der Seitenlänge und die Wahl des Vorzeichens.",
+    "model": "6 cm. Das neue Quadrat hat 36 cm² Fläche. Die Seitenlänge ist √36 = 6 cm. Beim Vervierfachen der Fläche verdoppelt sich die Seitenlänge. Eine negative Länge ist geometrisch ausgeschlossen.",
+    "checks": [
+      "Ich unterscheide die Fläche von der Seitenlänge.",
+      "Ich begründe den passenden Funktionstyp.",
+      "Ich wähle den zulässigen Wert für die Länge."
+    ],
+    "review": "Welche reellen x sind für die Funktion g(x) = √(−x) erlaubt?",
+    "answers": [
+      "Alle reellen Zahlen außer null",
+      "x ≤ 0",
+      "x ≥ 0"
+    ],
+    "key": 1,
+    "why": "Der Ausdruck unter der Wurzel muss mindestens null sein. Aus −x ≥ 0 folgt x ≤ 0. Auch x = 0 ist zulässig.",
+    "rival": "Grenzen übersehen",
+    "follow": [],
+    "value": 6,
+    "unit": "cm",
+    "eps": 0.000001
+  },
+  {
+    "title": "Die Lücke im Fahrpreis",
+    "skill": "A 4.1 · Grenzwerte und Stetigkeit",
+    "intro": "Eine Fahrt kostet für Strecken unter 5 km genau 2 €. Ab einschließlich 5 km kostet sie 3 €. Was geschieht beim Übergang von knapp unter 5 km auf genau 5 km?",
+    "choices": [
+      "Der Preis steigt stetig an.",
+      "Der Preis bei 5 km ist undefiniert.",
+      "Der Preis springt um 1 €."
+    ],
+    "right": 2,
+    "feedback": [
+      "Eine Zwischenstufe wie 2,50 € kommt im Tarif gar nicht vor.",
+      "Die Formulierung „ab einschließlich“ legt den Preis an der Grenze fest.",
+      "Auch bei beliebig kleiner Verlängerung über die Grenze steigt der Preis plötzlich um einen Euro."
+    ],
+    "lesson": "Für Stetigkeit an einer inneren Stelle müssen die Werte von links und rechts demselben Grenzwert zustreben und der Funktionswert muss dazu passen. Bei einem Sprung hilft das Ändern eines einzigen Punktes nicht. Eine einzelne Lücke lässt sich dagegen manchmal schließen.",
+    "guide": "Ein neuer Tarif kostet bis unter 5 km genau 2 €. Für x > 5 km gilt p(x) = 2 + 0,5 · (x − 5) in Euro. Welcher Preis bei genau 5 km macht den Übergang stetig?",
+    "opts": [
+      "Keine Ergänzung möglich",
+      "2 €",
+      "2,50 €"
+    ],
+    "correct": 1,
+    "hints": [
+      "Vergleiche etwa die Preise bei 4,999 und 5,001 km. Bleibt ein fester Abstand?",
+      "Betrachte die Zusatzkosten, wenn die Mehrstrecke gegen null geht.",
+      "Das wäre der Preis für einen ganzen zusätzlichen Kilometer. Wie klein kann die Mehrstrecke werden?"
+    ],
+    "solution": "Von links bleibt der Preis bei 2 €. Von rechts geht 0,5 · (x − 5) gegen null. Mit p(5) = 2 € stimmen beide Grenzwerte und der eingetragene Preis überein.",
+    "transfer": "Bei einer Temperaturmessung fehlt der Wert genau bei t = 3 Minuten. Für alle anderen Zeitpunkte in der Umgebung gilt T(t) = (t² − 9)/(t − 3) + 1 in °C. Welchen Wert ergänzt du für einen stetigen Verlauf? Begründe die Ergänzung.",
+    "model": "7 °C. Für t ≠ 3 lässt sich (t² − 9)/(t − 3) zu t + 3 kürzen. T(t) ist dort t + 4. Von beiden Seiten nähert sich das Ergebnis 7. Die ursprüngliche Formel ist bei 3 undefiniert, daher wird der Wert ausdrücklich ergänzt.",
+    "checks": [
+      "Ich erkenne die Definitionslücke.",
+      "Ich vereinfache die Formel nur für zulässige Zeitpunkte.",
+      "Ich vergleiche die Annäherung von beiden Seiten mit dem ergänzten Wert."
+    ],
+    "review": "Eine Messkurve nähert sich bei x = 2 von links dem Wert 4 und von rechts dem Wert 6. Kann ein einziger neuer Wert bei x = 2 sie stetig machen?",
+    "answers": [
+      "Nein, die Grenzwerte unterscheiden sich.",
+      "Ja, mit dem Mittelwert 5.",
+      "Ja, mit dem rechten Wert 6."
+    ],
+    "key": 0,
+    "why": "Der linksseitige und der rechtsseitige Grenzwert sind verschieden. Kein einzelner Punkt kann beide zugleich treffen.",
+    "rival": "Grenzen übersehen",
+    "follow": [],
+    "value": 7,
+    "unit": "°C",
+    "eps": 0.000001
+  }
+]

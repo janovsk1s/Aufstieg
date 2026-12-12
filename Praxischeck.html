@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Aufstieg · Praxischeck</title>
+<style>
+:root{color-scheme:light dark;--background:#101216;--foreground:#f7f6f0;--muted-foreground:#bdc3cf;--card:#1b2029;--secondary:#272e39;--border:#39414e;--primary:#d5fa24;--primary-foreground:#101216;--accent:#65e8d1;--destructive:#ff967f;--radius:5px;--font-sans:"Segoe UI",Arial,sans-serif;--font-mono:"Cascadia Mono",Consolas,monospace}
+body{margin:0 auto;padding:32px clamp(14px,4vw,48px);background:var(--background);color:var(--foreground);font:17px/1.53 var(--font-sans);max-width:980px}
+*{box-sizing:border-box}main,article,div{min-width:0}h1,h2,p{margin:0}h1,h2{font-weight:850;font-family:"Arial Narrow",var(--font-sans);line-height:1.04;letter-spacing:-.04em;text-wrap:balance;font-size:clamp(34px,6.6vw,60px)}h2{font-size:clamp(26px,4vw,40px);margin:10px 0 16px}.logo{font:800 14px var(--font-mono);color:var(--primary);letter-spacing:.1em;display:flex;align-items:center;gap:12px;margin-bottom:16px}.sign{display:inline-flex;align-items:end;gap:3px;transform:skewX(-28deg);padding-left:4px}.sign>*{display:block;width:6px;background:var(--primary);height:10px}.sign i:nth-child(2){height:16px}.sign i:nth-child(3){height:22px}.tag,small,.help{font-size:14px;color:var(--muted-foreground)}.tag{color:var(--accent);font:650 13px var(--font-mono);letter-spacing:.04em;text-transform:uppercase}.intro{max-width:69ch;margin:12px 0 23px;color:var(--muted-foreground)}button,input,textarea{font:inherit}button{cursor:pointer;border:1px solid var(--border);background:var(--secondary);border-radius:var(--radius);padding:11px 15px;color:var(--foreground);font-weight:650}button[aria-pressed=true],button.main{background:var(--primary);color:var(--primary-foreground);border-color:transparent}button:hover{border-color:var(--accent)}button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}h2:focus{outline:none}article{scroll-margin:10px}button:disabled{opacity:.55;cursor:default}#topics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}#topics button{display:flex;align-items:center;gap:10px;text-align:left}kbd{font:700 14px var(--font-mono);border:1px solid currentColor;border-radius:4px;padding:1px 5px}#topics i{font-style:normal;margin-left:auto}.bar,.actions,.meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.bar,.meta{justify-content:space-between}.bar{margin:16px 0 14px}.bar button{font-size:14px;padding:7px 12px}.bar button[aria-pressed=true]{background:var(--accent)}.bar .transcript{font-size:14px}#clock{font:750 22px var(--font-mono);font-variant-numeric:tabular-nums}article{padding:clamp(18px,3vw,30px);background:var(--card);border-radius:var(--radius);border-top:4px solid var(--accent)}p+p{margin-top:13px}.scenario{font-size:clamp(17px,2.4vw,20px);line-height:1.5;max-width:72ch}.brief,.model,.note{background:var(--secondary);padding:15px 18px;border-radius:var(--radius);margin:18px 0}.brief{font-weight:620}.actions{margin-top:22px}.actions .main{flex:1}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px;margin-top:20px}label{display:block;font-weight:650}.entry span{font-size:15px;color:var(--muted-foreground)}input[type=text],textarea{width:100%;margin-top:6px;background:var(--background);color:var(--foreground);border:1px solid var(--border);border-radius:var(--radius);padding:10px 12px;font:500 17px/1.45 var(--font-sans)}input[type=text]{font:700 22px var(--font-mono)}textarea{min-height:110px;resize:vertical}.entry.wide{margin-top:16px}input[type=checkbox]{width:19px;height:19px;accent-color:var(--primary);flex-shrink:0}.pick{display:flex;align-items:baseline;gap:10px;margin-top:8px;padding:12px;background:var(--secondary);border:1px solid transparent;border-radius:var(--radius);cursor:pointer;font-size:16px;font-weight:450}.pick:has(:checked){border-color:var(--accent)}.good{color:var(--accent)}.warn{color:var(--destructive)}.model{border-left:4px solid var(--accent)}.note{border-left:4px solid var(--primary)}.mono{font-family:var(--font-mono)}.answer{white-space:pre-wrap;overflow-wrap:anywhere;max-height:180px;overflow:auto}#error{color:var(--destructive);font-weight:600;margin-top:8px}#error:empty{margin:0}.foot{border-top:1px solid var(--border);margin:24px 0 0;padding-top:15px;color:var(--muted-foreground);font-size:14px}.compact{padding:5px 10px;font-size:14px}.score{font-weight:700;color:var(--accent)}details{margin-top:14px}summary{cursor:pointer;font-weight:600}li+li{margin-top:6px}#travel{margin-top:18px}.summaryrow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;padding:10px 0;border-bottom:1px solid var(--border)}.summaryrow small{font-size:13px}#meta{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px}
+@media(max-width:680px){#topics{grid-template-columns:repeat(2,1fr)}#topics button{padding:9px;font-size:15px}.actions>button{flex:auto}.bar{gap:7px}.bar button{padding:7px 10px}.actions .main{flex-basis:100%}.meta .tag{font-size:12px}.scenario{font-size:17px}.bar small{font-size:13px}}
+#record{display:none}.review{border-top:1px solid var(--border);margin-top:20px;padding-top:16px}.review label{font-size:15px}.review select{font:inherit;margin-top:6px;max-width:100%;width:100%;display:block;padding:11px 8px;border:1px solid var(--border);border-radius:var(--radius);background:var(--background);color:var(--foreground)}select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.review textarea{min-height:64px}.review .grid{grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));margin-top:10px}.summaryrow b{min-width:110px}.summaryrow .result{flex:1 1 270px}.summaryrow .mono{font-size:14px}.summaryrow .result span{display:block;color:var(--foreground);font-weight:650}.review+p{margin-top:16px}.note,.brief,.scenario{overflow-wrap:anywhere}
+@media print{
+  :root{color-scheme:light}body{background:white;color:black;padding:0;max-width:none;font:11pt/1.35 Arial,sans-serif}
+  *{background:none!important;color:black!important;text-shadow:none!important}
+  header,.bar,.actions,#topics,button,.foot,#travel,.intro{display:none}article{border:1px solid black}
+  #record:not(:empty){display:block}main:has(#record:not(:empty)) #paper{display:none}
+  #record h1{font-size:20pt;letter-spacing:0}#record h2{border-top:1pt solid #000;padding:8pt 0 0;margin:13pt 0 5pt;font-size:14pt;letter-spacing:0;break-after:avoid}
+  #record p{margin:4pt 0;white-space:pre-wrap;overflow-wrap:anywhere;orphans:3;widows:3}
+  #record ul{padding-left:17pt;margin:6pt 0}#record li+li{margin:1pt 0}#record .checks{break-inside:avoid}
+  #record section{break-inside:avoid}#record .info{font-size:10pt}.answer{max-height:none;overflow:visible}
+}
+</style>
+</head>
+<body>
+<header><div class="logo"><span class="sign" aria-hidden="true"><i></i><i></i><i></i></span> AUFSTIEG &nbsp; / &nbsp; PRAXISCHECK</div>
+<h1>Was kannst du ohne Hilfe?</h1>
+<p class="intro">Löse je eine neue Aufgabe pro Fach. Erkläre deinen Weg, bevor du nachsiehst. Probiere die zweite Runde nach ein paar Tagen, ohne die erste zu wiederholen.</p></header>
+<main>
+<nav id="topics" aria-label="Fächer"></nav>
+<div class="bar"><div class="actions" style="margin:0" id="rounds" aria-label="Aufgabensatz"></div><small id="roundCount"></small></div>
+<article id="paper" aria-labelledby="task"></article>
+<div id="travel"></div>
+<div id="record"></div>
+</main>
+<footer class="foot">Eigene Übungsfälle für die BRP. Die Zeiten sind Vorschläge. Der Check ersetzt keine vollständige Prüfung. Drucke die abgeschlossenen Aufgaben der aktuellen Runde mit deinen Antworten, Selbsteinschätzungen und Notizen aus oder speichere sie vor dem Schließen als PDF. Alles läuft offline in diesem Fenster. Beim Neuladen gehen die Eingaben verloren. Q, W, E und R wechseln das Fach. Esc pausiert und setzt fort.</footer>
+<script>
+"use strict";
+const labels=["Mathematik","Deutsch","Englisch","BWRW"],keys=["Q","W","E","R"];
+const packs=[
+[
+{title:"Die Regenreserve",budget:"3 Minuten",type:"m",text:"Eine Tonne verliert gleichmäßig Wasser. Nach 2 Minuten enthält sie noch 74 Liter, nach 7 Minuten noch 59 Liter. Die Pumpe läuft unverändert weiter.",call:"Um wie viele Liter ändert sich der Inhalt je Minute? Gib die Änderung mit Vorzeichen und den Inhalt nach insgesamt 12 Minuten an. Erkläre das Vorzeichen.",fields:["Änderung in Litern pro Minute","Inhalt nach 12 Minuten in Litern"],values:[-3,44],
+options:["Der Inhalt nimmt in jeder Minute um 3 Liter zu.","Zu Beginn waren 80 Liter im Tank.","In Minute 10 beträgt der Inhalt genau 47 Liter.","In 6 Minuten werden 18 Liter abgepumpt.","Schon nach 9 Minuten sind weniger als 50 Liter übrig."],right:[1,3],
+proof:"Die Änderung ist (59 − 74) ÷ (7 − 2) = −3 Liter pro Minute. Das Minus steht für den sinkenden Inhalt. Nach Minute 7 bleiben noch fünf Minuten. 59 − 5 × 3 = 44 Liter.",
+explain:"B und D stimmen. Am Anfang waren es 74 + 2 × 3 = 80 Liter. In sechs Minuten verschwinden 18 Liter. In Minute 9 sind noch 53 Liter da, in Minute 10 genau 50.",
+rubric:["Ich habe die Differenzen in derselben Reihenfolge gebildet und die Einheit erklärt.","Ich konnte eine falsche Aussage mit einer eigenen Rechnung widerlegen."],practice:"Ringflug → Steigungen → W → Im Alltag. Danach Druckerei → Tempo am Radweg."},
+{title:"Längere Öffnungszeiten",budget:"5 Minuten",type:"d",text:"Das Viertelblatt titelt „Länger offen, alle lesen mehr!“ Die Bibliothek zählte am ersten verlängerten Donnerstag 120 Besuche. Am Donnerstag davor waren es 90. Diesmal gab es außerdem eine kostenlose Lesung. Ausleihen und Lesezeit wurden nicht erhoben.",call:"Schreibe als Anwohnerin oder Anwohner 70–100 Wörter an die Redaktion. Beziehe dich auf die Überschrift, prüfe die Schlussfolgerung und schlage eine bessere Messung vor.",follow:"Lies einen Satz vor. Formuliere ihn jetzt als neutrale Nachricht und begründe die Änderung.",
+proof:"Sehr geehrte Redaktion, die Überschrift „Länger offen, alle lesen mehr!“ geht über die vorliegenden Zahlen hinaus. Am ersten langen Donnerstag wurden 120 Besuche gezählt, am Donnerstag davor 90. Das sagt wenig darüber aus, wie lange oder wie viel die Menschen gelesen haben. Außerdem könnte die kostenlose Lesung zusätzliche Gäste angezogen haben. Vergleichen Sie doch über mehrere Wochen Tage mit und ohne verlängerte Öffnung und zählen Sie auch die Ausleihen. So lässt sich der Versuch besser beurteilen.",
+rubric:["Ich nenne den Anlass und die Zahlen korrekt und halte die Wortvorgabe ein.","Ich trenne Besuche von Lesen, erkläre eine andere mögliche Ursache und schlage einen Vergleich vor.","Ich kann den Unterschied zwischen meinem Leserbrief und einer neutralen Nachricht erklären."],practice:"Redaktion → Die letzte Bim und Die Schlagzeile kippt. Schreibe danach beide Texte eines vollständigen Aufgabenpakets."},
+{title:"A delayed shipment",budget:"90 Sekunden + Dialog",type:"e",text:"Your team needs 80 badges for a conference on Friday. The regular supplier can deliver 60 by Thursday and the rest on Monday. Another company can deliver all 80 by Thursday for an extra €95. Your budget for emergencies is €100.",call:"Brief your team in English for about 90 seconds. Compare the options, explain one risk, recommend a plan and say who should act next. Speak before revealing the follow-up.",follow:"Your manager interrupts. “I thought you guaranteed delivery for Thursday. We can only afford €50 extra now. What could we do instead?” Respond aloud and ask a question.",
+proof:"One option covers all 80 badges on time if the supplier delivers as promised. It leaves just €5 in reserve. With the new limit I would ask for a quote for the missing 20 only, then check whether we can print temporary badges on site. I haven’t confirmed either solution yet. Would the venue accept temporary badges?",
+rubric:["Ich habe ungefähr 90 Sekunden frei gesprochen und mich auf Zahlen aus dem Auftrag bezogen.","Ich habe Vor- und Nachteile verglichen, einen nächsten Schritt genannt und keine unbelegte Zusage gemacht.","Ich konnte spontan auf 50 € umplanen, das Missverständnis klären und eine Rückfrage stellen."],practice:"Bahnhof → The missing notebooks und Can we meet halfway? Danach mit einer Person vier Minuten zu neuem Material sprechen und nachfragen lassen."},
+{title:"Geld im Stand, Ware im Lager",budget:"4 Minuten",type:"b",text:"Du startest mit 500 € in der Kasse. Du zahlst vor dem ersten Verkauf 4 € für jedes der 100 Hefte und 120 € Standgebühr. 60 Hefte verkaufst du bar um je 7 €. Die restlichen Hefte bleiben im Lager. Fehlendes Bargeld darfst du vor Verkaufsbeginn zinsfrei leihen und zahlst es am Abend zurück. Es gibt keine Steuern oder weiteren Kosten.",call:"Rechne die Kasse am Tagesende und das Tagesergebnis aus. Erkläre, ob die 500 € vor dem ersten Verkauf ausreichen und warum Kasse und Ergebnis unterschiedlich ausfallen.",fields:["Kasse am Ende in €","Tagesergebnis in €"],values:[400,60],
+proof:"Vor dem ersten Verkauf fehlen 20 €. Nach dem Zurückzahlen der geliehenen 20 € bleiben 500 − 400 − 120 + 420 = 400 € in der Kasse. Das Ergebnis beträgt 420 − 60 × 4 − 120 = 60 €. Die übrigen 40 Hefte binden 160 € im Lager.",
+rubric:["Ich habe den Finanzierungsbedarf vor dem ersten Verkauf erkannt und eine Annahme offengelegt.","Ich habe nur die verkauften Hefte als Aufwand erfasst und den Bestand bewertet.","Ich kann erklären, weshalb ein positiver Erfolg bei weniger Bargeld möglich ist."],practice:"Handelshaus → Die letzte Kiste und Die leere Schublade. Übertrage es danach auf eine echte Annahme deines Projekts."}
+],
+[
+{title:"Der Kurier-Akku",budget:"3 Minuten",type:"m",text:"Bei einem Ladetest steigt der Ladestand gleichmäßig. Nach 3 Minuten zeigt die Anzeige 18 %, nach 11 Minuten 50 %. In den ersten 20 Minuten bleibt die Rate gleich.",call:"Wie viele Prozentpunkte gewinnt der Akku je Minute? Welchen Ladestand zeigt er nach insgesamt 16 Minuten an? Unterscheide Prozent von Prozentpunkten.",fields:["Prozentpunkte pro Minute","Ladestand nach 16 Minuten in %"],values:[4,70],
+options:["Der Ladestand steigt in 5 Minuten um 20 Prozentpunkte.","Der Akku war zu Beginn ganz leer.","In Minute 10 zeigt die Anzeige 46 %.","Nach 20 Minuten ist der Akku voll.","Von Minute 3 bis Minute 11 wächst der Ladestand um 32 % seines Ausgangswerts."],right:[0,2],
+proof:"(50 − 18) ÷ (11 − 3) ergibt +4 Prozentpunkte pro Minute. Nach weiteren fünf Minuten sind es 50 + 5 × 4 = 70 %. Der absolute Abstand zwischen den Anzeigen beträgt 32 Prozentpunkte.",
+explain:"A und C stimmen. Beim Start waren es 18 − 3 × 4 = 6 %. Nach 10 Minuten sind es 46 %, nach 20 Minuten 86 %. Ein relativer Zuwachs von 32 % auf 18 % ergäbe nur 23,76 %.",
+rubric:["Ich unterscheide die Änderung je Minute vom Ladestand nach mehreren Minuten.","Ich kann den Unterschied zwischen Prozentpunkten und relativem Zuwachs an den Zahlen erklären."],practice:"Ringflug → Steigungen und Prozente. Berechne anschließend die Änderung zweier Messwerte aus deinem Alltag."},
+{title:"Ein Versuch auf der Radroute",budget:"5 Minuten",type:"d",text:"Die Gemeinde meldet „Neue Route halbiert Unfälle“. Im Mai gab es dort vier gemeldete Unfälle, im Juni zwei. Im Juni blieb die Route wegen Bauarbeiten zehn Tage gesperrt. Die Anzahl der Fahrten ist für beide Monate unbekannt.",call:"Verfasse eine sachliche Meldung von 70–100 Wörtern für die Schulzeitung. Gib die Zahlen korrekt wieder, ordne die Behauptung ein und benenne eine fehlende Information.",follow:"Formuliere jetzt mündlich einen begründeten Appell für eine öffentliche Sitzung. Welche zwei Formulierungen würdest du ändern?",
+proof:"Auf der neuen Radroute wurden im Juni zwei Unfälle gemeldet, im Mai waren es vier. Die Gemeinde führt den Rückgang auf die neue Strecke zurück. Allerdings war die Route im Juni wegen Bauarbeiten zehn Tage lang gesperrt. Wie viele Fahrten in den beiden Monaten tatsächlich stattgefunden haben, ist unklar. Ob das Unfallrisiko pro Fahrt gesunken ist, lässt sich deshalb noch nicht beurteilen. Für einen Vergleich wären Verkehrszählungen über mehrere reguläre Monate hilfreich.",
+rubric:["Ich halte Ton, Textsorte und Wortvorgabe ein und gebe die Meldung in eigenen Worten wieder.","Ich unterscheide die Zahl der Unfälle vom Risiko pro Fahrt und benenne den Einfluss der Sperre.","Ich kann mündlich einen Appell formulieren und begründen, welche Wörter die Wirkung verändern."],practice:"Redaktion → Eine Meldung zu viel und Das Gespräch zur Klausur. Lass eine Person gegenlesen und nach einer Textstelle fragen."},
+{title:"A venue change",budget:"90 Sekunden + Dialog",type:"e",text:"Your team is planning a free workshop for 32 people. The local room seats 24 and costs €60. A larger room seats 40 and costs €115. You have €120, and eight guests can only attend in the afternoon.",call:"Present a recommendation in English for about 90 seconds. Compare cost and capacity, identify a risk and explain how you would confirm bookings.",follow:"A colleague says, “You told everyone the event was cancelled! Also, the larger room is only free in the morning. What can we do?” Respond aloud, clarify the misunderstanding and negotiate a solution.",
+proof:"I haven’t cancelled anything. The larger room fits everyone and leaves €5, but eight guests would miss a morning session. Could we book the smaller room twice for €60 per session and offer two groups of 16? I would check that it is available twice and that our speaker can stay before contacting participants.",
+rubric:["Ich spreche zusammenhängend, beziehe mich auf das Budget und vergleiche die Kapazitäten.","Ich kann auf die zeitliche Einschränkung reagieren und eine machbare Alternative begründen.","Ich kläre das Missverständnis und prüfe eine offene Annahme mit einer echten Rückfrage."],practice:"Bahnhof → A room before lunch und Four minutes on air. Bitte dein Gegenüber, eine weitere Bedingung zu ändern."},
+{title:"Reparatur auf Rechnung",budget:"4 Minuten",type:"b",text:"Du startest mit 700 € in der Kasse. Du bezahlst 360 € Material und 90 € Raummiete bar. Das gesamte Material verbrauchst du heute für einen abgeschlossenen Auftrag über 620 €. Der Kunde zahlt 200 € sofort, den Rest nächsten Monat. Es gibt keine Steuern und keine weiteren Kosten.",call:"Bestimme Endkasse und Tagesergebnis bei periodengerechter Gewinnermittlung. Welche Forderung bleibt offen? Erkläre, was sich beim späteren Zahlungseingang ändert.",fields:["Kasse am Ende in €","Tagesergebnis in €"],values:[450,170],
+proof:"Die Kasse beträgt 700 − 360 − 90 + 200 = 450 €. Der ganze Auftrag ist erbracht, deshalb beträgt das Ergebnis 620 − 360 − 90 = 170 €. Die Forderung von 420 € wird bei Zahlung zu Geld. Der Erlös entsteht dabei kein zweites Mal.",
+rubric:["Ich trenne die 200 € Einzahlung vom Umsatz von 620 €.","Ich ermittle die offene Forderung und die Liquiditätswirkung richtig.","Ich erkläre, weshalb die spätere Bezahlung des Restes keinen neuen Erlös erzeugt."],practice:"Handelshaus → Die Rechnung ist offen und Der späte Auftrag. Rechne danach eine eigene Rechnung aus deinem Projekt nach."}
+]
+];
+const $=id=>document.getElementById(id);
+const esc=value=>String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rows=Array.from({length:8},()=>({stage:0,values:["",""],text:"",ticks:0,started:null,chosen:[],criteria:[],hit:[],pair:null,help:0,note:"",day:""}));
+let subject=0,round=0;
+const task=()=>packs[round][subject],state=()=>rows[round*4+subject];
+function number(s){const t=s.trim().replace(/−/g,"-").replace(",",".");return /^[+\-]?(?:\d+|\d*\.\d+)$/.test(t)?Number(t):null}
+function duration(x){let s=Math.floor(x/1000);return Math.floor(s/60)+" min "+String(s%60).padStart(2,"0")+" s"}
+function readTime(r){return r.ticks+(r.started===null?0:performance.now()-r.started)}
+function stop(r){r.ticks=readTime(r);r.started=null}
+function run(r){r.started=performance.now()}
+function time(){const el=$("clock");if(el)el.textContent=duration(readTime(state()))}
+function pause(){const r=state();if(r.stage!==1&&r.stage!==2)return;if(r.started===null)run(r);else stop(r);render()}
+function select(s,turn=round){if(subject===s&&round===turn)return;stop(state());subject=s;round=turn;render()}
+function label(r){return r.stage===3?"✓":r.stage===0?"":"…"}
+function countWords(s){return s.trim()?s.trim().split(/\s+/).length:0}
+function fail(s){$("error").textContent=s}
+function checked(a,i){return a.includes(i)?" checked":""}
+function toggle(list,i){const k=list.indexOf(i);if(k<0)list.push(i);else list.splice(k,1)}
+function complete(){
+  const p=task(),r=state();
+  if(p.type==="m"){
+    if(r.chosen.length!==2){fail("Wähle genau zwei Aussagen.");return}
+    r.pair=p.right.every(i=>r.chosen.includes(i));
+  }
+  stop(r); r.stage=3; r.day=new Date().toLocaleDateString("de-AT"); render();
+}
+function verify(){
+  const p=task(),r=state();
+  if(r.stage===0){r.stage=1;run(r);render();return}
+  if(r.started===null){pause();return}
+  if(r.stage===2){complete();return}
+  if(p.fields){
+    if(r.values.some(v=>number(v)===null)){fail("Gib beide Zahlen mit Vorzeichen ein, falls nötig. Einheiten stehen bereits beim Feld.");return}
+    r.hit=r.values.map((v,i)=>number(v)===p.values[i]);
+  }
+  if(p.type==="d"&&countWords(r.text)===0){fail("Schreibe zuerst deinen eigenen Text.");return}
+  if(p.type==="b")complete();
+  else{r.stage=2;render()}
+}
+function total(r,i){
+  const n=r.hit.length?r.hit.filter(Boolean).length+" / 2 Zahlen"+(r.pair===null?"":r.pair?" · Auswahl richtig":" · Auswahl falsch"):"Selbstcheck";
+  return n+" · "+r.criteria.length+" / "+packs[round][i].rubric.length+" Kriterien";
+}
+const aid=["Noch nicht eingeschätzt","Ohne Hilfe","Mit Hilfe","Noch nicht gelungen"];
+function evidence(part){
+  const line=(label,value)=>'<p><b>'+esc(label)+'</b>  '+esc(value)+'</p>';
+  const items=part.map((r,i)=>{
+    if(r.stage!==3)return "";
+    const p=packs[round][i];
+    let body='<section><h2>'+esc(labels[i])+'   /   '+esc(p.title)+'</h2>';
+    body+='<p class="info">'+[r.day,duration(r.ticks),aid[r.help],total(r,i)].map(esc).join("   ·   ")+'</p>';
+    body+=line("Situation",p.text)+line("Auftrag",p.call);
+    if(p.follow)body+=line("Rückfrage",p.follow);
+    if(p.fields)body+=p.fields.map((name,n)=>line(name,r.values[n]+(r.hit[n]?"  (richtig)":"  (richtig wäre "+p.values[n]+")"))).join("");
+    if(p.options){
+      const letters=a=>a.slice().sort().map(j=>"ABCDE"[j]).join(" + ");
+      body+=line("Auswahl",letters(r.chosen)+"   /   Lösung "+letters(p.right));
+      body+=line("Aussagen",p.options.map((o,j)=>"ABCDE"[j]+". "+o).join("  "));
+    }
+    if(r.text.trim())body+=line(p.type==="d"?"Dein Text ("+countWords(r.text)+" Wörter)":"Deine Begründung",r.text);
+    body+='<div class="checks"><b>Selbst eingeschätzt</b><ul>'+p.rubric.map((c,j)=>'<li>'+(r.criteria.includes(j)?"Bestätigt":"Offen")+' · '+esc(c)+'</li>').join("")+'</ul></div>';
+    body+=line("Nächster Versuch",r.note.trim()||p.practice);
+    return body+'</section>';
+  }).join("");
+  $("record").innerHTML=items?'<h1>Aufstieg   /   Praxischeck   /   Runde '+(round+1)+'</h1><p class="info">Erste Abgabe. Zahlen und Auswahl wurden automatisch geprüft. Texte, Rechenwege und mündliche Antworten benötigen eine eigene oder externe Beurteilung. Die Zeiten umfassen die aktive Bearbeitung.</p>'+items:"";
+}
+function progress(){
+ let part=rows.slice(round*4,round*4+4);
+ $("roundCount").textContent=part.filter(r=>r.stage===3).length+" von 4 bearbeitet";
+ $("travel").innerHTML=part.some(r=>r.stage===3)?'<div class="tag">Ergebnis für Runde '+(round+1)+'</div>'+part.map((r,i)=>r.stage===3?'<div class="summaryrow"><b>'+labels[i]+'</b><small class="result"><span>'+aid[r.help]+'</span>'+total(r,i)+'</small><small class="mono">'+duration(r.ticks)+'</small></div>':"").join("")+'<p class="help">„Bearbeitet“ heißt, dass du es versucht hast. Eine Rechnung kann der Check prüfen. Wie gut du schreibst, sprichst oder begründest, beurteilst du mit einer zweiten Person.</p><div class="actions"><button id="print" class="compact">Runde drucken oder als PDF sichern</button></div>':"";
+ evidence(part);
+}
+function render(){
+  const p=task(),r=state(),started=r.stage>0,busy=started&&r.stage<3,paused=busy&&r.started===null;
+  $("topics").innerHTML=labels.map((v,i)=>'<button data-subject="'+i+'" aria-pressed="'+(i===subject)+'"><kbd>'+keys[i]+'</kbd> '+v+'<i>'+label(rows[i+4*round])+'</i></button>').join("");
+  $("rounds").innerHTML=["Heute","Nach einigen Tagen"].map((v,i)=>'<button data-round="'+i+'" aria-pressed="'+(i===round)+'">'+v+'</button>').join("");
+  let out='<div id="meta"><span class="tag">'+labels[subject]+' &nbsp; / &nbsp; Richtzeit '+p.budget+'</span>'+(started?'<span class="bar" style="margin:0"><span id="clock"></span>'+(busy&&!paused?'<button class="compact" id="pause">Pause</button>':"")+'</span>':"")+'</div><h2 id="task" tabindex="-1">'+esc(p.title)+'</h2>';
+  let focus="";
+  if(!started||paused){
+    out+='<p>'+(paused?"Der Timer steht. Deine bisherigen Eingaben sind noch da.":["Rechne zuerst selbst und erkläre deinen Weg. Danach wählst du zwei von fünf Aussagen aus. Beide Teile werden erst am Ende aufgelöst.","Schreibe ohne Vorlage. Danach bekommst du eine mündliche Rückfrage und einen Beispieltext zum Abgleichen.","Sprich laut auf Englisch. Ein zweiter Impuls erscheint erst nach deinem eigenen Vorschlag. Das Mikrofon bleibt aus.","Rechne zuerst selbst. Halte auch fest, was deine beiden Ergebnisse für eine Entscheidung bedeuten."][subject])+'</p><div class="actions"><button id="next" class="main">'+(paused?"Weiter":"Aufgabe starten")+' &nbsp; ›</button></div>';
+  }else if(r.stage!==3){
+    out+='<p class="scenario">'+esc(p.text)+'</p><div class="brief">'+esc(p.call)+'</div>';
+    if(r.stage===1){
+      if(p.fields)out+='<div class="grid">'+p.fields.map((v,i)=>'<label class="entry"><span>'+esc(v)+'</span><input id="v'+i+'" type="text" inputmode="decimal" autocomplete="off" maxlength="14" value="'+esc(r.values[i])+'"></label>').join("")+'</div>';
+      if(p.type!=="e"){
+        out+='<label class="entry wide"><span>'+(p.type==="d"?"Dein Text":"Begründung oder Notizen auf Papier")+'</span><textarea rows="'+(p.type==="d"?6:3)+'" maxlength="3000" id="text">'+esc(r.text)+'</textarea></label>';
+        if(p.type==="d")out+='<small id="wc">'+countWords(r.text)+' Wörter</small>';
+        focus=p.fields?"v0":"text";
+      }else out+='<p class="help">Sag zuerst, was du empfehlen würdest. Öffne dann die Rückfrage.</p>';
+    }else if(p.type==="m"){
+      out+='<div class="tag">Welche zwei Aussagen stimmen?</div>'+p.options.map((s,i)=>'<label class="pick"><input type="checkbox" data-choice="'+i+'"'+checked(r.chosen,i)+'><b>'+"ABCDE"[i]+'</b><span>'+esc(s)+'</span></label>').join("")+'<small id="picks">'+r.chosen.length+' / 2 gewählt</small>';
+    }else{
+      if(p.type==="d")out+='<p class="answer">'+esc(r.text)+'</p>';
+      out+='<div class="note"><div class="tag">Rückfrage &nbsp; / &nbsp; laut beantworten</div><p>'+esc(p.follow)+'</p></div>';
+    }
+    out+='<div class="actions"><button class="main" id="next">'+(r.stage===2||p.type==="b"?"Mit Lösung vergleichen":p.type==="m"?"Zur Auswahl":p.type==="e"?"Rückfrage aufdecken":"Zur mündlichen Aufgabe")+' &nbsp; ›</button></div>';
+  }else{
+    if(p.fields){
+      out+='<div class="grid">'+p.fields.map((v,i)=>'<div><small>'+esc(v)+'</small><p class="'+(r.hit[i]?"good":"warn")+'">'+(r.hit[i]?"✓ "+esc(r.values[i]):"Deine Zahl "+esc(r.values[i])+" · richtig "+p.values[i])+'</p></div>').join("")+'</div>';
+      if(p.type==="m")out+='<p class="'+(r.pair?"good":"warn")+'">Deine Auswahl &nbsp; '+r.chosen.slice().sort().map(i=>"ABCDE"[i]).join(" + ")+(r.pair?" &nbsp; ✓":" &nbsp; · &nbsp; falsch")+'</p>';
+    }
+    out+='<details><summary>Aufgabe und eigene Antwort ansehen</summary><p>'+esc(p.text)+'</p><p>'+esc(p.call)+'</p>'+(p.options?'<ol type="A">'+p.options.map(o=>'<li>'+esc(o)+'</li>').join("")+'</ol>':'<p>'+esc(p.follow||"")+'</p>')+'<p class="answer">'+esc(r.text)+'</p></details>';
+    out+='<div class="model"><div class="tag">'+(p.fields?"Rechenweg":"Ein mögliches Beispiel")+'</div><p>'+esc(p.proof)+'</p>'+(p.explain?'<p>'+esc(p.explain)+'</p>':"")+'</div>';
+    out+='<b>Was konntest du schon vor dem Nachsehen?</b>'+p.rubric.map((c,i)=>'<label class="pick"><input type="checkbox" data-self="'+i+'"'+checked(r.criteria,i)+'><span>'+esc(c)+'</span></label>').join("")+'<div class="note"><div class="tag">Im Spiel weiterüben</div>'+esc(p.practice)+'</div>';
+    out+='<div class="review"><b>Was nimmst du mit?</b><div class="grid"><label>Dein erster Versuch<select id="help">'+aid.map((v,i)=>'<option value="'+i+'"'+(r.help===i?" selected":"")+'>'+esc(v)+'</option>').join("")+'</select></label><label>Nächstes Mal achte ich auf …<textarea id="note" rows="2" maxlength="280" placeholder="Fehler, fehlende Hilfe oder Rückfrage">'+esc(r.note)+'</textarea></label></div></div>';
+    let next=[1,2,3].map(d=>(subject+d)%4).find(i=>rows[i+4*round].stage!==3);
+    out+=next===undefined?'<p>Vergleiche bei der nächsten Probe zuerst die richtigen Lösungen und deine Begründung. Betrachte die Zeit erst dann, wenn beides wieder gelingt.</p>':'<div class="actions"><button class="main" data-subject="'+next+'">Weiter zu '+labels[next]+' &nbsp; ›</button></div>';
+  }
+  $("paper").innerHTML=out+'<p id="error" role="status"></p>';
+  progress();time();
+  if(focus)$(focus).focus({preventScroll:true});
+  else if(started)$("task").focus({preventScroll:true});
+  if($("paper").getBoundingClientRect().top<-10)$("paper").scrollIntoView({block:"start"});
+}
+document.addEventListener("click",event=>{
+  const b=event.target.closest("button");if(!b)return;
+  if(b.id==="print"){if(state().started!==null)pause();window.print();}
+  else if(b.id==="next")verify();
+  else if(b.id==="pause")pause();
+  else if(b.dataset.subject!==undefined)select(+b.dataset.subject);
+  else if(b.dataset.round!==undefined)select(subject,+b.dataset.round);
+});
+document.addEventListener("input",event=>{
+  const e=event.target,r=state();
+  if(e.id==="text"){r.text=e.value;if($("wc"))$("wc").textContent=countWords(r.text)+" Wörter"}
+  else if(e.id==="v0"||e.id==="v1")r.values[Number(e.id[1])]=e.value;
+  else if(e.dataset.choice!==undefined){toggle(r.chosen,+e.dataset.choice);$("picks").textContent=r.chosen.length+" / 2 gewählt"}
+  else if(e.id==="note"){r.note=e.value;evidence(rows.slice(round*4,round*4+4))}
+  else if(e.id==="help"){r.help=Number(e.value);progress()}
+  else if(e.dataset.self!==undefined){toggle(r.criteria,+e.dataset.self);progress()}
+  fail("");
+});
+document.addEventListener("keydown",event=>{
+  if(event.ctrlKey||event.metaKey||event.altKey||event.repeat)return;
+  if(event.key==="Escape"){pause();return}
+  if(event.target.id==="v0"&&event.key==="Enter"){$("v1").focus();event.preventDefault();return}
+  if(event.target.id==="v1"&&event.key==="Enter"){$("text").focus();event.preventDefault();return}
+  if(event.target.matches("input,textarea,select")||event.target.isContentEditable)return;
+  const i=keys.indexOf(event.key.toUpperCase());
+  if(i>=0){event.preventDefault();select(i)}
+  if(event.key==="Enter"&&!event.target.matches("summary,button")&&$("next")){event.preventDefault();verify()}
+});
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&state().started!==null)pause()});
+setInterval(time,250);render();
+</script>
+</body></html>

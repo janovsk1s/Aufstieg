@@ -1,0 +1,614 @@
+[
+  {
+    "title": "The missing notebooks",
+    "skill": "Unternehmen · Eine Reklamation klären",
+    "intro": "At the Vienna station shop a teacher tells you, “I ordered 30 notebooks for my class. There were only 20 in the box.” Your receipt shows 30 paid for. How do you open the conversation?",
+    "choices": [
+      "I see twenty on the delivery note. Was that your order?",
+      "I’ll cancel the whole order and send the money back right away.",
+      "I’m sorry about that. Just to check, are ten notebooks missing?"
+    ],
+    "right": 2,
+    "feedback": [
+      "Du berufst dich auf einen Lieferschein, den du gar nicht vorliegen hast. Der Beleg bestätigt 30 bezahlte Hefte.",
+      "Du entscheidest über die gesamte Bestellung, bevor du weißt, was die Klasse morgen braucht.",
+      "Du nimmst den Ärger ernst und prüfst die Differenz. Die Lehrerin kann ein falsches Verständnis sofort korrigieren."
+    ],
+    "lesson": "„Just to check“ gibt dem Gegenüber Raum für eine Korrektur. Trenne bestellte, erhaltene und fehlende Stückzahl. Wenn die Fakten feststehen, hilft ein konkreter nächster Schritt mehr als eine dritte Rückfrage. Sag nur zu, was du einhalten kannst.",
+    "guide": "The teacher replies, “So you’re taking the twenty back?” You can reserve the missing stock for collection at noon. What do you say?",
+    "opts": [
+      "Yes, could you bring the twenty back so we can replace the whole order?",
+      "Please keep the twenty. Would collecting the other ten at noon work for you?",
+      "Keep the twenty. We’ll deliver the other ten to your school at noon."
+    ],
+    "correct": 1,
+    "hints": [
+      "Müsste sie wirklich etwas zurückbringen, wenn du den Rest reservieren kannst?",
+      "Prüfe, was mit den vorhandenen Heften passiert und wo die restlichen bereitliegen.",
+      "Ist Abholung im Geschäft dasselbe wie Lieferung an die Schule?"
+    ],
+    "solution": "„Please keep the twenty“ klärt das Missverständnis direkt. „Would … work for you?“ bietet eine Lösung an und lässt die Kundin über die Abholung entscheiden.",
+    "transfer": "A visitor paid for four workshop places and received two passes. “Do I have to pay again for the others?” You can issue two more at the desk now or email them by 6 pm. Reply aloud, agree on a next step and explain why it suits the visitor.",
+    "model": "I’m sorry for the confusion. You’ve paid for all four places, so there’s no extra charge. I can print the other two passes here now. Would that suit you? You’d have all four before you leave.",
+    "checks": [
+      "Ich kläre auf Englisch, wie viele Plätze bezahlt sind und ob Kosten entstehen.",
+      "Ich biete eine mögliche Lösung an und sichere die Zustimmung ab.",
+      "Ich begründe, warum der Schritt für den Gast praktisch ist."
+    ],
+    "review": "A client says, “I meant the delivery date was wrong, not the address.” How do you repair the misunderstanding?",
+    "answers": [
+      "Thanks for clarifying. Which date should I put down instead?",
+      "Thanks for explaining. Could you spell the street name again?",
+      "I see. I’ll have both the address and the date changed today."
+    ],
+    "key": 0,
+    "why": "Du greifst die Korrektur auf und fragst nur nach der fehlenden Angabe. Eine ungefragte Adressänderung würde einen neuen Fehler schaffen.",
+    "rival": "Missverständnis überhört",
+    "follow": [
+      "I’m already on the train. What can you do for me now?",
+      "My colleague is collecting them. How can we avoid another mix-up?",
+      "I need proof I won’t be charged again. What can you offer?"
+    ]
+  },
+  {
+    "title": "A room before lunch",
+    "skill": "Tourismus · Ein Angebot aushandeln",
+    "intro": "A guest arrives in Vienna at 9 am for a meeting at noon. Check-in starts at 3 pm. Your hotel offers free luggage storage and a lounge. The guest asks, “Can I get ready here?” How do you reply?",
+    "choices": [
+      "We can store your bags now. Would the lounge give you enough privacy?",
+      "I’ll get your room ready in ten minutes. Can you wait in the lounge?",
+      "We have nowhere for you to get ready or leave your bags before three."
+    ],
+    "right": 0,
+    "feedback": [
+      "Du bietest etwas Verfügbares an und klärst, was „get ready“ hier bedeutet.",
+      "Für ein früheres Zimmer hast du keine Zusage. Der Gast könnte dadurch Zeit verlieren.",
+      "Gepäckaufbewahrung und Lounge stehen schon vor dem Check-in zur Verfügung. Was hilft dem Gast vor dem Treffen?"
+    ],
+    "lesson": "Eine offene Frage zum Bedarf verhindert, dass du vorschnell eine Lösung auswählst. „Would … work?“ ist im Service höflich. Bei einer festen Grenze wie der Check-in-Zeit muss die Aussage eindeutig bleiben.",
+    "guide": "“I have to change into a suit.” A private changing room is available for €5, but the lounge is shared. Make a transparent offer.",
+    "opts": [
+      "There’s a private changing room for €5. Shall I book it for you?",
+      "You could change in the lounge. It’s usually empty at this time.",
+      "I’ve reserved our private room for you. We’ll add the fee at checkout."
+    ],
+    "correct": 0,
+    "hints": [
+      "Welche Information braucht der Gast vor einer Buchung?",
+      "Wäre ein fast leerer Raum wirklich privat?",
+      "Zu welchem Zeitpunkt erfährt der Gast den Preis?"
+    ],
+    "solution": "Die Formulierung nennt Ort, Preis und eine echte Wahl. Ein fast leerer Gemeinschaftsraum bietet keine garantierte Privatsphäre.",
+    "transfer": "You run a walking tour. A family has paid for a two-hour walk but needs to leave after one hour. You can arrange a free early exit near a tram stop or offer a full tour tomorrow for €8 extra. Talk to the family and justify your recommendation.",
+    "model": "You can leave after an hour at the tram stop at no extra cost. If you have time tomorrow, you could take the full tour for another eight euros. I’d suggest the early exit if your schedule is tight. Which option would you prefer?",
+    "checks": [
+      "Ich nenne beide Angebote und die jeweiligen Kosten korrekt.",
+      "Ich empfehle eine Option anhand der zeitlichen Bedürfnisse.",
+      "Ich lade die Familie zu einer Entscheidung ein."
+    ],
+    "review": "A museum has a quiet room available from 2 pm. A visitor needs one at 1 pm. What can you safely say?",
+    "answers": [
+      "I’ll put your name down for one. The room will be free by then.",
+      "It’s free from two. Shall I check for another room at one?",
+      "The museum is usually quiet at one. You won’t need a separate room."
+    ],
+    "key": 1,
+    "why": "Du trennst das bestätigte Zeitfenster von einem Angebot, weitere Möglichkeiten zu prüfen.",
+    "rival": "Versprechen ohne Zusage",
+    "follow": [
+      "We’re leaving Vienna tonight. Is the full tour still an option?",
+      "Could you explain why tomorrow costs more if we already paid?",
+      "My son can’t walk that far. How would you change your advice?"
+    ]
+  },
+  {
+    "title": "The last connection",
+    "skill": "Transport · Verbindungen vergleichen",
+    "intro": "A reporter at Wien Hauptbahnhof must arrive by 10 am and needs 20 minutes to set up before a 10.20 interview. The direct train arrives at 9.55. A cheaper bus arrives at 10.05. Which plan meets the deadline?",
+    "choices": [
+      "The bus still leaves enough time to set up before the interview.",
+      "The train gives you five minutes to spare before setup.",
+      "Either service gives you the full twenty minutes to set up."
+    ],
+    "right": 1,
+    "feedback": [
+      "Der Bus lässt nur 15 Minuten für 20 Minuten Aufbau. Das Interview würde sich verspäten.",
+      "Du unterscheidest Ankunft, Vorbereitung und Interview. Die Reserve ist knapp, aber vorhanden.",
+      "Die Ankünfte liegen zehn Minuten auseinander. Diese Differenz wirkt sich auf die verfügbare Zeit aus."
+    ],
+    "lesson": "Bei einem Vergleich kommt zuerst das unverzichtbare Kriterium. „Provided that“ führt eine Bedingung ein, „whereas“ stellt Unterschiede gegenüber. Fahrplanzeiten sind Annahmen. Bei knapper Reserve solltest du das Risiko ausdrücklich ansprechen.",
+    "guide": "The train is now expected ten minutes late. A colleague at the venue can start setting up at 10 am. Which update is accurate?",
+    "opts": [
+      "I’ll still be there by ten, so I can set up on my own.",
+      "Both arrive at 10.05 now. Could you start at ten?",
+      "I’ll take the bus. It now gets me there ten minutes earlier."
+    ],
+    "correct": 1,
+    "hints": [
+      "Wie viel Uhr ist es zehn Minuten nach 9.55 Uhr?",
+      "Rechne die Verspätung zur ursprünglichen Zugankunft dazu.",
+      "Vergleiche die erwarteten Ankünfte erneut. Welche Differenz bleibt?"
+    ],
+    "solution": "Beide Verbindungen kommen nun zu spät für den geplanten Aufbau an. Die konkrete Bitte an die Kollegin kann das Interview retten, sofern sie zusagt.",
+    "transfer": "A theatre group in Vienna can hire a van for €120 or buy six train tickets at €15 each. Both arrive in time. The train allows only hand luggage and two actors have large props. Explain both options aloud, recommend one and defend your choice.",
+    "model": "The train would cost €90, so it would save us €30. However, the props are too large for hand luggage. I’d take the van for €120, provided there’s room for six people and the props. Otherwise we’d need another way to move the equipment.",
+    "checks": [
+      "Ich vergleiche die Gesamtkosten für sechs Personen.",
+      "Ich berücksichtige die Gepäckregel und erkläre die Konsequenz.",
+      "Ich begründe meine Empfehlung und benenne eine offene Annahme."
+    ],
+    "review": "A courier needs a signature before 4 pm. Express delivery is expected at 3.50, standard at 4.10. What is the fairest comparison?",
+    "answers": [
+      "Both services are due in time for a signature by four.",
+      "With express you’re guaranteed a signature before four.",
+      "Only express is due in time, with ten minutes to spare."
+    ],
+    "key": 2,
+    "why": "Nur die erwartete Expressankunft liegt vor vier. Die Anwesenheit der unterschreibenden Person ist damit noch offen.",
+    "rival": "Auftrag überlesen",
+    "follow": [
+      "The theatre can lend us the props. What changes?",
+      "I can only spend €100. Can you suggest a workable alternative?",
+      "Would your advice change if two actors travelled separately?"
+    ]
+  },
+  {
+    "title": "The poster test",
+    "skill": "Marketing · Aussagen und Reichweite beurteilen",
+    "intro": "Your station café tests two posters. Twenty of 100 people who saw A scanned its code. Thirty of 300 who saw B scanned theirs. The manager wants the higher scan rate. Which poster wins?",
+    "choices": [
+      "B wins. It generated ten more scans overall than poster A.",
+      "They performed equally well because both reached over 90 people.",
+      "A wins. One in five scanned it, compared with one in ten for B."
+    ],
+    "right": 2,
+    "feedback": [
+      "Die höhere Anzahl ist richtig. Die Frage bezieht sich aber auf den Anteil der erreichten Personen.",
+      "Die Reichweiten überschreiten beide 90, unterscheiden sich aber um den Faktor drei.",
+      "Du normierst auf die Zahl der erreichten Personen. A erreicht 20 %, B 10 %."
+    ],
+    "lesson": "„Rate“ setzt eine Anzahl ins Verhältnis zur passenden Bezugsgruppe. „In total“ fragt nach der Summe. Ein Scan belegt Interesse am Code. Für Aussagen über Kaufentscheidungen oder Umsatz bräuchtest du zusätzliche Daten.",
+    "guide": "The editor wants to print “Poster A doubles sales.” Your only figures are the scans. Which replacement can you defend?",
+    "opts": [
+      "In this test, A’s scan rate was twice B’s.",
+      "A made twice as much money per customer.",
+      "Customers were twice as likely to buy after seeing A."
+    ],
+    "correct": 0,
+    "hints": [
+      "Welches Verhalten erfasst der Code tatsächlich?",
+      "Wo stehen Einnahmen und Kundenzahlen?",
+      "Ein Scan kann ohne Kauf enden. Welche Daten würden den Kauf belegen?"
+    ],
+    "solution": "„In this test“ begrenzt die Aussage. „Scan rate“ benennt genau die Messgröße, während Umsatz und Kaufwahrscheinlichkeit unbeobachtet bleiben.",
+    "transfer": "Your club sent email invitations to 200 people and 40 signed up. A social media post reached 500 people and brought 50 sign-ups. Present both results aloud. Recommend a channel for a small audience and justify your choice to the club chair.",
+    "model": "The post brought ten more sign-ups overall. Email converted 20 per cent of recipients, compared with 10 per cent for the post. With a small audience, I’d try email first because it made better use of each contact in this test. I’d check whether the audiences were similar.",
+    "checks": [
+      "Ich unterscheide Anmeldungen insgesamt von Anteilen.",
+      "Ich beziehe die Empfehlung auf ein begrenztes Publikum.",
+      "Ich erkläre die Aussagegrenze des Vergleichs."
+    ],
+    "review": "A site recorded 60 clicks from 300 page views on Monday and 50 clicks from 200 views on Tuesday. Which statement is accurate?",
+    "answers": [
+      "Monday had both more clicks and a higher rate.",
+      "The click rate stayed the same across both days.",
+      "Tuesday had fewer clicks but a higher click rate."
+    ],
+    "key": 2,
+    "why": "Montag ergibt 20 %, Dienstag 25 %. Die Zahl der Klicks und der Anteil führen zu verschiedenen Reihenfolgen.",
+    "rival": "Zu weit verallgemeinert",
+    "follow": [
+      "What if our only goal is to fill fifty seats by Friday?",
+      "Could the audience explain the difference?",
+      "How would you test the two channels more fairly?"
+    ]
+  },
+  {
+    "title": "Whose voice counts?",
+    "skill": "Menschenrechte · Teilhabe und Privatsphäre",
+    "intro": "Vienna’s youth council plans to broadcast a debate. A speaker says, “I’d like to take part, but I don’t want my name or face online.” How do you keep the discussion open?",
+    "choices": [
+      "We’ll take your name off the screen but still show you speaking live.",
+      "Could the chair read your statement without naming you, if you agree?",
+      "If you value privacy, you’ll have to give up your chance to speak."
+    ],
+    "right": 1,
+    "feedback": [
+      "Das Bild bleibt öffentlich. Nur ein Teil der Sorge wurde berücksichtigt.",
+      "Du greifst beide Anliegen auf und bittest um Zustimmung zur Alternative.",
+      "Du schließt die Person aus, obwohl eine alternative Beteiligung denkbar ist."
+    ],
+    "lesson": "„Would you feel comfortable with …?“ eröffnet ein Gespräch über Grenzen. Beschreibe, was sichtbar oder hörbar bleibt. Auch ein anonym vorgelesener Text kann persönliche Details enthalten. Prüfe deshalb, was der Person wichtig ist.",
+    "guide": "The speaker adds, “My story names my employer. Everyone would know it was me.” How can you respond?",
+    "opts": [
+      "Let’s use another name and keep the details about your employer.",
+      "Let’s keep the company name to give your account more credibility.",
+      "Could we cut those details and let you approve the version we read?"
+    ],
+    "correct": 2,
+    "hints": [
+      "Welches andere Detail könnte die Person erkennbar machen?",
+      "Wer entscheidet, welche persönlichen Angaben veröffentlicht werden?",
+      "Wer sollte die überarbeitete Fassung freigeben?"
+    ],
+    "solution": "„Approve the version“ gibt der Person Einfluss auf den Wortlaut zurück. Ein geänderter Name allein löst das Problem der indirekten Erkennbarkeit nicht.",
+    "transfer": "At a community centre, residents want notes from a meeting so people on night shifts can take part later. Two attendees shared personal experiences they want kept private. Speak to the group, propose a fair solution and explain its limits.",
+    "model": "Let’s share the decisions and open questions without names or personal stories. Night workers could send comments before our next vote. I’d ask those who shared stories to check the summary first. Some context may be lost, but no one should have to go public to join in.",
+    "checks": [
+      "Ich berücksichtige Mitsprache und Vertraulichkeit.",
+      "Ich schlage einen umsetzbaren Weg für beide Anliegen vor.",
+      "Ich erkläre einen Nachteil oder eine verbleibende Unsicherheit."
+    ],
+    "review": "A guest agrees to audio recording for staff training only. Your editor wants a public podcast. What do you say?",
+    "answers": [
+      "We need to ask the guest before changing the audience.",
+      "We made the recording, so we can decide who hears it.",
+      "We can publish the audio because we didn’t film the guest."
+    ],
+    "key": 0,
+    "why": "Die ursprüngliche Zustimmung galt nur für eine interne Verwendung. Vor einer anderen Nutzung klärst du den neuen Zweck ausdrücklich.",
+    "rival": "Missverständnis überhört",
+    "follow": [
+      "How could people on night shifts challenge an inaccurate summary?",
+      "Would you publish an anonymous quote if the speaker objected?",
+      "Who should decide which details count as personal?"
+    ]
+  },
+  {
+    "title": "The supply chain",
+    "skill": "Internationale Wirtschaft · Lieferketten abwägen",
+    "intro": "Your Vienna shop needs 100 bags in two weeks. A local supplier quotes €6 each with delivery included in ten days. An overseas supplier quotes €4 plus €150 shipping, with delivery in three weeks. Which offer meets the deadline?",
+    "choices": [
+      "The local one costs €600 and is due in time.",
+      "The overseas one costs €400 in total and arrives first.",
+      "Both are equally suitable because each can supply 100 bags."
+    ],
+    "right": 0,
+    "feedback": [
+      "Preis und Lieferzeit stimmen. Du berücksichtigst das Ziel der rechtzeitigen Lieferung.",
+      "Die Fracht fehlt. Außerdem sind drei Wochen länger als zwei.",
+      "Die richtige Stückzahl allein sichert den Veranstaltungstermin nicht."
+    ],
+    "lesson": "Verwende „including shipping“ für den vollständigen Lieferpreis und „due to arrive“ für einen erwarteten Termin. Internationale Beschaffung kann Stückkosten senken. Lieferzeiten, weitere Kosten und die Bedingungen der Herstellung solltest du getrennt prüfen.",
+    "guide": "The deadline moves back by two weeks. The overseas company now claims to offer better working conditions. Which reply checks the claim fairly?",
+    "opts": [
+      "Let’s use the higher price as evidence that the supplier pays fair wages.",
+      "Could both firms share independent reports on staff conditions?",
+      "Let’s use the lower price as evidence of poorer working conditions."
+    ],
+    "correct": 1,
+    "hints": [
+      "Kennst du die Aufteilung des Preises auf Lohn und andere Kosten?",
+      "Welche vergleichbaren Informationen könnten beide Betriebe liefern?",
+      "Welche anderen Gründe kann ein Betrieb für niedrigere Preise haben?"
+    ],
+    "solution": "Ein vergleichbarer Nachweis ist aussagekräftiger als ein Schluss vom Verkaufspreis auf die Löhne. Auch ein Bericht sollte aktuell sein und die betroffenen Standorte erfassen.",
+    "transfer": "A magazine can print abroad for €900 plus €180 delivery or nearby for €1,160 including delivery. Both meet the deadline. The nearby printer offers a tour, the other sends an independent labour report. Brief your editor and defend a purchasing strategy.",
+    "model": "Printing abroad would cost €1,080, saving €80. A tour may show how one site operates, while a recent report could cover more workers. I’d compare the report’s scope with evidence from the nearby printer before ordering. If conditions are comparable, I’d take the cheaper offer.",
+    "checks": [
+      "Ich berechne die vollständigen Kosten und den Unterschied.",
+      "Ich unterscheide eine Besichtigung von einer unabhängigen Prüfung.",
+      "Ich begründe eine Entscheidung mit nachvollziehbaren Bedingungen."
+    ],
+    "review": "One factory charges €800 plus €120 delivery. Another charges €900 delivered. Which conclusion follows?",
+    "answers": [
+      "The first quote is €100 cheaper after delivery.",
+      "Both options cost €900 once transport is added.",
+      "The second offer saves €20 on the stated costs."
+    ],
+    "key": 2,
+    "why": "Mit Lieferung kostet das erste Angebot 800 + 120 = 920 Euro. Beim zweiten sind die Lieferkosten bereits in den 900 Euro enthalten.",
+    "rival": "Zu weit verallgemeinert",
+    "follow": [
+      "What if the report covers a different factory?",
+      "How would supporting a local employer affect your decision?",
+      "Would you still choose the cheaper option if delivery became uncertain?"
+    ]
+  },
+  {
+    "title": "The evening course",
+    "skill": "Persönliches Umfeld · Grenzen und Ziele erklären",
+    "intro": "You work rotating shifts and want regular live English practice. A tutor offers a fixed Tuesday class or recorded sessions with a live call on a day you choose. You work every other Tuesday. What would you suggest?",
+    "choices": [
+      "I’ll sign up for Tuesdays and keep my current shifts.",
+      "I’ll study the videos on days off and practise by myself.",
+      "I’d choose the recordings and arrange a call around my shifts."
+    ],
+    "right": 2,
+    "feedback": [
+      "Die Zusage kollidiert jede zweite Woche mit deinem Dienst.",
+      "Videos liefern Sprachinput, aber keine Rückfragen zu deinen eigenen Aussagen.",
+      "Du sicherst sowohl den Zugang zum Stoff als auch echte Sprechpraxis."
+    ],
+    "lesson": "„I can commit to …“ klingt verlässlich, wenn die Zusage realistisch ist. Erkläre eine Grenze knapp und biete eine Alternative an. Wenn eine Pflichtveranstaltung fix ist, brauchst du vor einer Zusage eine Vereinbarung über deinen Dienst.",
+    "guide": "The tutor says, “Let’s talk at eight.” You finish work at 8 pm and need half an hour to get home. How do you clarify the plan?",
+    "opts": [
+      "Yes, eight works for me. I’ll ring when I get a chance.",
+      "Eight in the morning sounds good. I’ll put it in my diary.",
+      "Do you mean 8 pm? If so, could we make it half past eight?"
+    ],
+    "correct": 2,
+    "hints": [
+      "Weiß die Lehrkraft dann, wann sie mit dir rechnen kann?",
+      "Wo hat die Lehrkraft „am“ oder „pm“ bestätigt?",
+      "Welche Angabe ist noch mehrdeutig, und wann bist du daheim?"
+    ],
+    "solution": "„Do you mean …?“ klärt die Tageszeit. Der konkrete Gegenvorschlag ermöglicht eine feste Vereinbarung ohne lange Erklärung.",
+    "transfer": "Your friend wants to train for a charity run with you five evenings a week. You work three evenings and want one free evening for family. Speak to your friend, agree on a realistic routine and explain how you’ll keep it going during busy weeks.",
+    "model": "I’d love to train together. With three late shifts and a family evening, I can commit to two regular evening runs. Could we pick the days when my rota comes out? If work gets hectic, we could do a shorter run before lunch instead.",
+    "checks": [
+      "Ich formuliere meine zeitlichen Grenzen höflich und eindeutig.",
+      "Mein Vorschlag passt in eine Woche und lässt die Familienzeit frei.",
+      "Ich nenne eine praktikable Alternative für volle Wochen."
+    ],
+    "review": "You can cover only one Saturday a month. A colleague asks you to work every Saturday. Which reply sets a clear boundary?",
+    "answers": [
+      "Saturdays sound good. I’ll move my other plans around.",
+      "I can cover one Saturday a month. Which one would help most?",
+      "Weekends are tricky. Let’s see how the first few shifts go."
+    ],
+    "key": 1,
+    "why": "Die Antwort begrenzt die Zusage und lässt trotzdem Raum für die gemeinsame Planung.",
+    "rival": "Versprechen ohne Zusage",
+    "follow": [
+      "I only train on days when you work late. What could we do?",
+      "What would make you change your routine after a month?",
+      "How would you explain the same limit to a new manager?"
+    ]
+  },
+  {
+    "title": "The viral headline",
+    "skill": "Gesellschaft und Kultur · Quellen einordnen",
+    "intro": "A Vienna student paper polls 50 followers of its music account. Forty want more late concerts. The draft headline reads “Vienna wants later shows”. How would you edit it?",
+    "choices": [
+      "Four in five young people in Vienna want more late concerts.",
+      "Four in five respondents to our music poll want later concerts.",
+      "Ten music fans in our poll would prefer fewer concerts."
+    ],
+    "right": 1,
+    "feedback": [
+      "Alter, Wohnort und Auswahl der ganzen Zielgruppe sind ungeklärt.",
+      "Dein Titel nennt die Bezugsgruppe. Musikfans können andere Vorlieben haben als der Rest der Stadt.",
+      "Die übrigen zehn haben keine späteren Konzerte verlangt. Ob sie weniger Konzerte möchten, bleibt offen."
+    ],
+    "lesson": "„Among those who responded“ zeigt, für wen eine Aussage gilt. Eine große Zustimmung in einer freiwilligen Umfrage belegt eine Präferenz dieser Gruppe. Ob andere Menschen ähnlich denken, hängt auch von Auswahl und Fragestellung ab.",
+    "guide": "The editor says, “We’ll ask 500 more followers of the same account. That fixes it, right?” What should you reply?",
+    "opts": [
+      "More replies would still come from the same music audience.",
+      "Yes. With 550 replies we can report what the city wants.",
+      "Yes. With that many fans the age groups should balance out."
+    ],
+    "correct": 0,
+    "hints": [
+      "Wodurch unterscheidet sich die größere Gruppe noch immer von der Stadtbevölkerung?",
+      "Könnten 500 Fans dieselbe Vorliebe teilen?",
+      "Welche Altersangaben wurden erhoben? Wer aus Wien kann in dieser Stichprobe fehlen?"
+    ],
+    "solution": "Mehr Antworten können die Sicht der Fans genauer zeigen. Wer dem Konto nicht folgt, bleibt weiterhin außen vor.",
+    "transfer": "A short clip shows two tourists complaining about unfriendly staff at a station. A presenter asks, “Has customer service across Vienna got worse?” Give a live response, explain your reasoning and suggest what the newsroom should investigate.",
+    "model": "Those visitors clearly had a bad experience, and I’d ask the station to respond. Two accounts at one location can’t establish a citywide trend. We could compare feedback across several stations over the past year and talk to commuters as well as visitors.",
+    "checks": [
+      "Ich nehme die beiden Berichte ernst und beschreibe ihre Grenze.",
+      "Ich erkläre, warum Ort und Zeitraum bei der Frage wichtig sind.",
+      "Ich schlage eine konkrete Recherche vor."
+    ],
+    "review": "A poll of 200 museum members finds 150 prefer Sunday tours. What can you report?",
+    "answers": [
+      "Three in four members visited the museum on Sunday.",
+      "Sunday tours appeal to members alone, according to the poll.",
+      "Three in four members surveyed favoured Sunday tours."
+    ],
+    "key": 2,
+    "why": "150 von 200 sind drei Viertel der befragten Mitglieder. Ein Wunsch nach Führungen ist kein beobachteter Besuch.",
+    "rival": "Zu weit verallgemeinert",
+    "follow": [
+      "Would a million views make the clip stronger evidence?",
+      "How would you respond to a guest who feels dismissed?",
+      "What if complaints rose but passenger numbers doubled too?"
+    ]
+  },
+  {
+    "title": "The returnable cup",
+    "skill": "Wirtschaft und Ökologie · Zielkonflikte erklären",
+    "intro": "A Vienna café sold 200 drinks in returnable cups. Customers brought back 160 cups that day. The owner asks you to present the environmental results. Which statement can you support?",
+    "choices": [
+      "Four in five cups came back that day. We still need to track reuse.",
+      "Returnable cups cut emissions at our café by eighty per cent.",
+      "Forty customers threw away their cups after leaving the café."
+    ],
+    "right": 0,
+    "feedback": [
+      "Du nennst die gemessene Quote und eine offene Frage. Dieselbe Rückgabequote kann mit ganz verschiedenen Nutzungszahlen einhergehen.",
+      "Eine Rückgabe misst keine Emissionen. Herstellung, Reinigung und Transport fehlen.",
+      "Spätere Rückgaben sind möglich. Außerdem können einzelne Personen mehrere Becher haben."
+    ],
+    "lesson": "„So far“ begrenzt ein Zwischenergebnis zeitlich. Unterscheide Rückgabe, Wiederverwendung und Umweltwirkung. Für einen fairen Vergleich brauchst du dieselbe Zahl ausgegebener Getränke und Angaben zur Herstellung, Reinigung und Nutzung.",
+    "guide": "The team suggests a second return point across the street. What would help you judge whether it works?",
+    "opts": [
+      "Count visits to the new point and ignore returns at the original one.",
+      "Compare overall return rates for equal periods and count extra trips.",
+      "Ask staff to compare the colour of the new sign with the old one."
+    ],
+    "correct": 1,
+    "hints": [
+      "Könnten dieselben Menschen ihre Rückgabe nur verlagern?",
+      "Welcher zusätzliche Aufwand könnte den Nutzen verringern?",
+      "Was verrät die Farbe über die Zahl der Wege oder die Rückgabequote?"
+    ],
+    "solution": "Vergleichbare Beobachtungszeiten machen Quoten aussagekräftiger. Zusätzliche Fahrten gehören in die Beurteilung, wenn die Umweltwirkung Teil der Frage ist.",
+    "transfer": "A shop can replace 1,000 single-use delivery boxes a month with reusable crates. Each crate costs more and must be collected. Speak to the owner, propose a small trial and justify how you would decide whether to expand it.",
+    "model": "I’d start with one route for a month and compare it with a similar route using boxes. We could track cost per delivery, how often crates are reused and extra kilometres driven. I’d expand if the costs were manageable and the waste savings justified the extra travel.",
+    "checks": [
+      "Ich schlage einen begrenzten Versuch mit einer Vergleichsmöglichkeit vor.",
+      "Ich betrachte wirtschaftliche und ökologische Folgen.",
+      "Ich erkläre, nach welchen Ergebnissen ich über die Ausweitung entscheiden würde."
+    ],
+    "review": "A library lent out 100 tools. Does that prove 100 people avoided buying a new one?",
+    "answers": [
+      "No. What would people have done without the loan?",
+      "Yes. Each loan replaces one planned purchase.",
+      "Yes. Lower borrowing costs imply a purchase was avoided."
+    ],
+    "key": 0,
+    "why": "Eine Ausleihe kann einen Kauf ersetzen. Manche hätten das Werkzeug aber auch von Bekannten geborgt oder darauf verzichtet.",
+    "rival": "Zu weit verallgemeinert",
+    "follow": [
+      "What if the driver can collect crates on the usual route?",
+      "How long should we wait for missing crates before counting losses?",
+      "Could a cheaper trial still be worse for the environment?"
+    ]
+  },
+  {
+    "title": "The night shift interview",
+    "skill": "Arbeitswelt · Im Bewerbungsgespräch überzeugen",
+    "intro": "At a job interview for a station desk, the manager asks, “Tell me about a time you helped a team under pressure.” You once reorganised a queue when a printer failed. How do you begin?",
+    "choices": [
+      "I stay calm under pressure and work well with colleagues.",
+      "When the printer failed, I split the queue to keep collections moving.",
+      "Our printer was past its best. Management should have replaced it sooner."
+    ],
+    "right": 1,
+    "feedback": [
+      "Die Selbsteinschätzung bleibt ohne Beispiel. Die Frage zielt auf eine bestimmte Situation.",
+      "Die Situation und dein eigener Beitrag sind konkret. Nun kannst du die beobachtete Folge schildern.",
+      "Du erklärst einen möglichen Grund für den Defekt. Deine Zusammenarbeit bleibt unsichtbar."
+    ],
+    "lesson": "Erzähle kurz, was los war, welche Aufgabe du hattest, was du selbst getan hast und was danach geschah. Ein beobachtbares Ergebnis ist auch ohne Zahl überzeugend. Erfinde keine Messwerte, wenn du den Effekt nur beschreiben kannst.",
+    "guide": "The interviewer asks, “How did you know it helped?” You saw the collection queue clear before the repair, but you have no timing records. Choose an honest answer.",
+    "opts": [
+      "By the time it was fixed, the collection queue was empty.",
+      "Waiting times fell by 73 per cent, according to my calculations.",
+      "The shorter queue improved customer satisfaction."
+    ],
+    "correct": 0,
+    "hints": [
+      "Welchen Ablauf konntest du selbst beobachten?",
+      "Welche Messung wäre für eine Prozentangabe nötig?",
+      "Wurden die Wartenden überhaupt nach ihrer Zufriedenheit gefragt?"
+    ],
+    "solution": "„By the time“ verbindet die beobachtete Folge mit dem Zeitpunkt der Reparatur. Es ist nachvollziehbar, was sich verbessert hat.",
+    "transfer": "At an interview for a hotel job, you are asked about a mistake. On a practice shift, an old note led you to give a guest the wrong breakfast time. You called back before breakfast and updated the team’s note. Answer aloud and explain what you would change next time.",
+    "model": "I gave a guest the wrong breakfast time because I used an old note. I called back before breakfast to correct it and updated the note for the team. Next time I’d check the current timetable before answering so the guest can plan with confidence.",
+    "checks": [
+      "Ich übernehme Verantwortung für den konkreten Fehler.",
+      "Ich erkläre meine Korrektur und die Folge für das Team.",
+      "Ich begründe eine konkrete Veränderung für die Zukunft."
+    ],
+    "review": "An interviewer asks how you dealt with a disagreement. Which answer includes action and outcome?",
+    "answers": [
+      "I usually get on well with people, even when our opinions differ.",
+      "I heard both sides and we agreed to try a new rota.",
+      "Disagreements over shifts are common where I work."
+    ],
+    "key": 1,
+    "why": "Die Antwort verbindet eine eigene Handlung mit einem konkreten Ergebnis. Allgemeine Einstellungen liefern dieses Beispiel noch nicht.",
+    "rival": "Behauptung ohne Beleg",
+    "follow": [
+      "What if the guest had already missed breakfast?",
+      "How would you react if a colleague refused to change the note?",
+      "Could you tell the same story in twenty seconds?"
+    ]
+  },
+  {
+    "title": "Four minutes on air",
+    "skill": "Monolog B2 · Einen Zahlenimpuls auswerten",
+    "intro": "Your briefing card shows rail journeys to a trade fair rising from 300 to 420. Total visits rose from 600 to 840, with one recorded journey per visit. Your topic is the share travelling by rail. Which opening fits?",
+    "choices": [
+      "Rail journeys rose, yet rail still accounted for half of all visits.",
+      "The share of visits by rail rose by 120 percentage points.",
+      "At the second fair, everyone had switched to travelling by rail."
+    ],
+    "right": 0,
+    "feedback": [
+      "Beide Anteile ergeben die Hälfte. Die Zahl der Bahnfahrten nahm trotzdem um 120 zu.",
+      "120 ist die zusätzliche Anzahl, keine Veränderung in Prozentpunkten.",
+      "Die Hälfte der Besuche entfällt weiterhin auf andere Verkehrsmittel."
+    ],
+    "lesson": "In einem Monolog über Daten brauchst du einen roten Faden. Benenne die Leitfrage, erläutere einen aussagekräftigen Vergleich und entwickle eine begründete Position. „This may reflect …“ markiert eine mögliche Erklärung. Das Diagramm allein belegt sie selten.",
+    "guide": "Your next task is to recommend one transport measure. Which transition links your observation to a proposal without inventing a cause?",
+    "opts": [
+      "Cheaper tickets brought in more visitors. Let’s cut fares again.",
+      "Those are the figures. Let me talk you through them once more.",
+      "Given the extra 120 rail trips, I’d check train capacity."
+    ],
+    "correct": 2,
+    "hints": [
+      "Wo nennt die Quelle einen Ticketpreis oder einen Zusammenhang mit der Besucherzahl?",
+      "An welcher Stelle kommt eine Empfehlung vor?",
+      "Welche zusätzliche Nachfrage zeigt die Karte wirklich?"
+    ],
+    "solution": "Ein Anstieg der absoluten Nachfrage rechtfertigt eine Kapazitätsprüfung, auch wenn der Anteil gleich geblieben ist. Die Ursache des Anstiegs bleibt offen.",
+    "transfer": "Prepare a four-minute talk for a local business network. A repair café fixed 60 of 100 items last year and 90 of 180 this year. Explain what changed, discuss one possible reason and recommend how to spend a small grant. Defend your recommendation.",
+    "model": "More items were repaired, yet the success rate fell from 60 to 50 per cent. The team may have received harder cases. I’d record the main reasons repairs fail before funding a workshop on the most common problem. A larger workload alone doesn’t tell us which skill is missing.",
+    "checks": [
+      "Ich spreche ungefähr vier Minuten frei und strukturiere meine Stellungnahme.",
+      "Ich erkläre Anzahl und Quote korrekt und kennzeichne Vermutungen.",
+      "Ich begründe die Verwendung des Geldes und benenne eine offene Frage."
+    ],
+    "review": "A venue filled 80 of 100 seats last month and 90 of 150 this month. Which summary is accurate?",
+    "answers": [
+      "Ten more people came. Occupancy fell from 80% to 60%.",
+      "Ten more people came, so the occupancy rate also rose.",
+      "Attendance was down by twenty in the larger venue."
+    ],
+    "key": 0,
+    "why": "Die absolute Besucherzahl steigt, die Auslastung sinkt um 20 Prozentpunkte. Der größere Saal verändert die Bezugsgröße.",
+    "rival": "Auftrag überlesen",
+    "follow": [
+      "Would you reward the team for this year’s performance?",
+      "Why not spend all the money on spare parts?",
+      "How would you explain the figures to someone who dislikes percentages?"
+    ]
+  },
+  {
+    "title": "Can we meet halfway?",
+    "skill": "Dialog B2 · Auf einen Einwand spontan reagieren",
+    "intro": "Your co-editor says, “I’m not against publishing interviews. I’m worried we won’t get them checked before Friday.” Which reply moves the conversation forward?",
+    "choices": [
+      "What makes you so keen to keep interviews out of the paper?",
+      "Good. We can put the interviews online this afternoon.",
+      "So the deadline is the issue. Could we check one interview today?"
+    ],
+    "right": 2,
+    "feedback": [
+      "Die Person hat gerade ausdrücklich gesagt, dass sie kein Problem mit Interviews an sich hat.",
+      "Du deutest Zustimmung zur Idee als Freigabe zur Veröffentlichung. Die Prüfung der Texte bleibt offen.",
+      "Du greifst den tatsächlichen Einwand auf und bietest einen überschaubaren ersten Schritt an."
+    ],
+    "lesson": "Mit „If I understand you correctly …“ kannst du die Gegenposition prüfen. Formuliere dann einen Vorschlag, auf den dein Gegenüber Einfluss hat. Hat die Person deine Zusammenfassung korrigiert, greif diese Korrektur im nächsten Satz auf.",
+    "guide": "Your colleague says, “Actually, I need a second reader. I can finish my own checks in time.” How do you adjust?",
+    "opts": [
+      "I see. Let’s move the deadline to Monday so you can finish your checks.",
+      "You need another pair of eyes. Shall I check the first piece today?",
+      "Great, we can publish as soon as you’ve finished your own checks."
+    ],
+    "correct": 1,
+    "hints": [
+      "Welche Aussage hat die Kollegin gerade korrigiert?",
+      "Welche konkrete Aufgabe ist noch unbesetzt?",
+      "Wer hat die zweite Prüfung schon durchgeführt?"
+    ],
+    "solution": "„Another pair of eyes“ ist im Team eine natürliche Umschreibung für eine zweite prüfende Person. In einem formellen Gespräch wäre „a second reviewer“ eindeutiger.",
+    "transfer": "You want to hold a community meeting online. A neighbour replies, “My internet works fine. I’m worried that I won’t get a chance to speak.” Respond aloud, negotiate a practical arrangement and explain why it would address the objection.",
+    "model": "If I understand you correctly, you’re concerned about getting a turn. Could we give everyone two minutes before opening the discussion? That way the most confident speakers can’t take all the time. Would you prefer to speak early or later?",
+    "checks": [
+      "Ich greife den konkreten Einwand in eigenen Worten auf.",
+      "Ich biete eine umsetzbare Vereinbarung an und erkläre ihre Wirkung.",
+      "Ich stelle eine echte Rückfrage, die eine Änderung der Lösung zulässt."
+    ],
+    "review": "A colleague says, “I can work late, but I need some notice.” Which reply checks the real constraint?",
+    "answers": [
+      "What rules out evening work for you altogether?",
+      "How far in advance would you need the rota?",
+      "Thanks. I’ll call you at the end of each shift."
+    ],
+    "key": 1,
+    "why": "Es geht um Vorlaufzeit. Die Rückfrage klärt, wie früh die Person ihren Dienst erfahren muss.",
+    "rival": "Missverständnis überhört",
+    "follow": [
+      "Two minutes won’t be enough for my proposal. Can we change the plan?",
+      "What happens if someone keeps interrupting me?",
+      "I’d rather send my view in writing. How would that work?"
+    ]
+  }
+]

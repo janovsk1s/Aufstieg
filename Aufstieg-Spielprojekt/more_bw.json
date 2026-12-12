@@ -1,0 +1,192 @@
+[
+  {
+    "review": "Ein Kiosk hat 420 € bar. Er kauft 30 Stadtpläne sofort um je 6 € und verkauft 24 davon bar um je 10 €. Die übrigen bleiben im Regal. Welche Zahlen stimmen ohne Steuern und weitere Kosten?",
+    "answers": [
+      "60 € Rohertrag, 480 € Kasse",
+      "96 € Rohertrag, 480 € Kasse",
+      "96 € Rohertrag, 516 € Kasse"
+    ],
+    "key": 1,
+    "why": "24 × 4 € Spanne ergeben 96 € Rohertrag. Die Kasse enthält 420 − 180 + 240 = 480 €. Die sechs unverkauften Pläne binden 36 €."
+  },
+  {
+    "review": "Ein Hotel braucht pro Tag 12 Stück Seife. Der Lieferant fährt nach 5 vollen Verbrauchstagen vor. Für Notfälle bleiben 18 Stück als Reserve. Bei welchem Bestand soll die Rezeption bestellen?",
+    "answers": [
+      "18 Stück",
+      "60 Stück",
+      "78 Stück"
+    ],
+    "key": 2,
+    "why": "Bis zur Lieferung werden 5 × 12 = 60 Stück gebraucht. Die gewünschte Reserve von 18 Stück erhöht den Meldebestand auf 78 Stück."
+  },
+  {
+    "review": "Eine Schneiderei hat 30 m blauen Stoff bestellt. Die Rolle trägt das richtige Etikett, bei der Eingangskontrolle misst du 26 m. Wie klärst du die Abweichung vor dem Zuschnitt?",
+    "answers": [
+      "Nachmessen, Messung und Etikett sichern, fehlende 4 m reklamieren.",
+      "30 m verbuchen, weil das Etikett die Bestellmenge bestätigt.",
+      "26 m verarbeiten und den Lieferschein ohne Rücksprache ändern."
+    ],
+    "key": 0,
+    "why": "Die bestätigte Bestellung und die dokumentierte Messung belegen die Differenz. Vor dem Zuschnitt lässt sich der Befund leichter gemeinsam prüfen."
+  },
+  {
+    "review": "Eine Sprachschule will möglichst viele bezahlte Kurse je Werbe-Euro. Ein Podcast kostet 360 € und bringt 18 Buchungen, eine Anzeige 210 € und 14 Buchungen. Was empfiehlst du?",
+    "answers": [
+      "Podcast, weil 18 mehr als 14 sind.",
+      "Beide Wege sind gleich effizient.",
+      "Anzeige mit 15 € statt 20 € je Buchung."
+    ],
+    "key": 2,
+    "why": "Eine bezahlte Buchung kostet bei der Anzeige 210 ÷ 14 = 15 €, beim Podcast 360 ÷ 18 = 20 €. Das Ziel ist die günstigere Buchung."
+  },
+  {
+    "review": "Im Kino müssen von 18 bis 20 Uhr Kassa und Vorführraum besetzt sein. Nur Ina kann Filme starten. Max kann kassieren bis 19 Uhr, Eli ab 19 Uhr. Wie planst du?",
+    "answers": [
+      "Ina im Vorführraum, Max und Eli lösen einander an der Kassa ab.",
+      "Max startet den Film, Ina kassiert bis Eli kommt.",
+      "Ina und Max kassieren bis 19 Uhr, Eli übernimmt danach die Vorführung."
+    ],
+    "key": 0,
+    "why": "Ina deckt den einzigen Einsatz mit besonderer Qualifikation durchgehend ab. Der Wechsel um 19 Uhr hält die Kassa besetzt."
+  },
+  {
+    "review": "Für eine Bühnenkraft sind im Übungsmodell 480 € brutto vereinbart. Vorgegebene eigene Abzüge 90 €, zusätzliche Kosten der Bühne 110 €. Welche Beträge stimmen?",
+    "answers": [
+      "280 € Auszahlung und 480 € Aufwand",
+      "390 € Auszahlung und 590 € Aufwand",
+      "390 € Auszahlung und 680 € Aufwand"
+    ],
+    "key": 1,
+    "why": "Die Bühnenkraft erhält 480 − 90 = 390 €. Die Bühne kalkuliert 480 + 110 = 590 €. Die 90 € sind schon im Brutto enthalten."
+  },
+  {
+    "review": "Ein Fotostudio hat den Erlös einer Aufnahme auf Ziel bereits gegen eine Forderung gebucht. Der Kunde überweist die offenen 350 € vollständig. Welcher Satz passt ohne Steuern?",
+    "answers": [
+      "Forderungen an Bank 350 €",
+      "Bank an Forderungen 350 €",
+      "Bank an Leistungserlöse 350 €"
+    ],
+    "key": 1,
+    "why": "Das Bankguthaben steigt im Soll. Die Forderung sinkt im Haben. Den Leistungserlös beim Zahlungseingang nochmals zu buchen würde ihn verdoppeln."
+  },
+  {
+    "review": "Ein Atelier stellt einer Kundin 660 € inklusive vorgegebener 20 % Umsatzsteuer auf Ziel in Rechnung. Wie wird die Leistung beim Atelier gebucht?",
+    "answers": [
+      "Forderungen 660 € an Erlöse 550 € und Umsatzsteuer 110 €",
+      "Forderungen 660 € an Erlöse 528 € und Umsatzsteuer 132 €",
+      "Forderungen 550 € und Vorsteuer 110 € an Erlöse 660 €"
+    ],
+    "key": 0,
+    "why": "660 € entsprechen 120 % des Nettopreises. 660 ÷ 1,20 = 550 €, dazu kommen 110 € Umsatzsteuer. Die Kundin schuldet den vollen Betrag."
+  },
+  {
+    "review": "Ein Lieferrad kostet 3.600 €. Nach vier vollen Jahren soll ein Restwert von 400 € bleiben. Wie hoch ist der Buchwert nach drei vollen Jahren im linearen Planmodell?",
+    "answers": [
+      "900 €",
+      "2.400 €",
+      "1.200 €"
+    ],
+    "key": 2,
+    "why": "Die jährliche Abschreibung beträgt (3.600 − 400) ÷ 4 = 800 €. Nach drei Jahren bleiben 3.600 − 2.400 = 1.200 € Buchwert."
+  },
+  {
+    "review": "Ein Sportverein erhält am 1. September 1.200 € für zwölf gleichwertige Monatskurse im Voraus und bucht alles als Erlös. Wie ist am 31. Dezember für die restlichen Kurse abzugrenzen?",
+    "answers": [
+      "800 € passiv",
+      "400 € aktiv",
+      "400 € passiv"
+    ],
+    "key": 0,
+    "why": "September bis Dezember sind vier erbrachte Monate. Die 800 € für die übrigen acht Monate gehören ins Folgejahr. Die Vorauszahlung des Kunden führt zur passiven Abgrenzung."
+  },
+  {
+    "review": "Ein Busbetrieb kann eine Extrafahrt um 540 € anbieten. Sie kostet zusätzlich 310 €. Dafür entfiele eine andere Fahrt mit 260 € Deckungsbeitrag. Wie verändert sich das Ergebnis beim Tausch?",
+    "answers": [
+      "Es steigt um 230 €.",
+      "Es fällt um 30 €.",
+      "Es steigt um 30 €."
+    ],
+    "key": 1,
+    "why": "Der neue Auftrag bringt 540 − 310 = 230 €. Dafür entgehen 260 €. Gegenüber dem bisherigen Plan fehlen 30 €."
+  },
+  {
+    "review": "Eine Gemeinschaftspraxis verteilt 1.800 € Reinigungskosten nach belegter Fläche. Die Räume umfassen 150 m², die Physiotherapie belegt davon 35 m². Welchen Anteil trägt sie?",
+    "answers": [
+      "630 €",
+      "12 €",
+      "420 €"
+    ],
+    "key": 2,
+    "why": "Je Quadratmeter fallen 1.800 ÷ 150 = 12 € an. Die Physiotherapie trägt für ihre 35 m² insgesamt 420 €."
+  },
+  {
+    "review": "Eine Werkstatt hat 60.000 € Vermögen und 18.000 € Eigenkapital. Die Eigentümerin zahlt dauerhaft 12.000 € zusätzlich ein. Welche Eigenkapitalquote ergibt sich unmittelbar danach?",
+    "answers": [
+      "25 %",
+      "50 %",
+      "Rund 41,7 %"
+    ],
+    "key": 2,
+    "why": "Die Einlage erhöht das Eigenkapital auf 30.000 € und die Bilanzsumme auf 72.000 €. Die neue Quote beträgt 30.000 ÷ 72.000 ≈ 41,7 %."
+  },
+  {
+    "review": "Eine Gärtnerei investiert 7.000 € in eine Bewässerung. Netto spart sie am Ende der ersten drei Jahre 2.000 €, 3.000 € und 2.500 €. Wann ist der Einsatz erstmals vollständig zurückgeflossen, ohne Zinsen?",
+    "answers": [
+      "Am Ende des dritten Jahres",
+      "Am Ende des zweiten Jahres",
+      "Erst nach dem vierten Jahr"
+    ],
+    "key": 0,
+    "why": "Nach zwei Jahren sind 5.000 € zurückgeflossen. Mit der dritten Einsparung sind es 7.500 €. Bei wechselnden Beträgen zählt die zeitliche Summe."
+  },
+  {
+    "review": "Eine Bäckerei stellt für 14 Tage je Sorte gebackene und abends übrig gebliebene Stückzahlen bereit. Welcher Projektauftrag ist damit nachvollziehbar bearbeitbar?",
+    "answers": [
+      "Die Motive aller Käuferinnen und Käufer erklären.",
+      "Je Sorte die Restquote bestimmen und einen Mengentest vorschlagen.",
+      "Die Umsatzentwicklung des kommenden Jahres verlässlich vorhersagen."
+    ],
+    "key": 1,
+    "why": "Die Restquote ist aus Restmenge und Produktionsmenge berechenbar. Ein Test lässt sich planen. Kaufmotive oder ein ganzes Folgejahr sind durch diese Daten nicht abgesichert."
+  },
+  {
+    "review": "Für einen Webshop braucht die Fotografin 2 Tage für Aufnahmen, danach 3 für die Bearbeitung. Ein Kollege schreibt parallel ab Tag 1 in 4 Tagen die Texte. Die gemeinsame Endprüfung dauert 1 Tag. Wann ist alles fertig?",
+    "answers": [
+      "Ende Tag 5",
+      "Ende Tag 10",
+      "Ende Tag 6"
+    ],
+    "key": 2,
+    "why": "Die Bilder brauchen 5 Tage, der Text 4. Die gemeinsame Kontrolle beginnt, sobald beides vorliegt. Sie endet am sechsten Tag."
+  },
+  {
+    "review": "Ein Museum verzeichnet vor einer neuen Beschilderung 12 Rückfragen bei 200 Gästen, danach 9 bei 100 Gästen. Gleichzeitig änderten sich die Führungen. Welche Aussage hält einer Prüfung stand?",
+    "answers": [
+      "Die Rate sank, weil drei Fragen weniger gestellt wurden.",
+      "Die Rate stieg von 6 auf 9 je 100 Gäste. Die Ursache bleibt offen.",
+      "Die neuen Schilder verursachten eindeutig mehr Fragen je Gast."
+    ],
+    "key": 1,
+    "why": "Vergleiche gleich große Besuchergruppen. 12 ÷ 200 = 6 % und 9 ÷ 100 = 9 %. Auch die geänderten Führungen könnten einen Einfluss haben."
+  },
+  {
+    "review": "Bei der Projektpräsentation fragt die Kommission, ob 70 Zusatzverkäufe mit je 5 € Deckungsbeitrag eine einmalige Aktion um 380 € rechtfertigen. Welche Antwort verteidigst du?",
+    "answers": [
+      "Es fehlen 30 €. Bei 76 Stück wären die Aktionskosten gedeckt.",
+      "Die Aktion ist positiv, weil jeder Verkauf 5 € beiträgt.",
+      "Bei 70 Stück bleiben nach der Aktion 350 € übrig."
+    ],
+    "key": 0,
+    "why": "70 × 5 − 380 = −30 €. Für Kostendeckung braucht es 380 ÷ 5 = 76 Stück, sofern der Beitrag pro Stück gleich bleibt."
+  },
+  {
+    "review": "Die Schlussfassung einer Lieferantenanalyse enthält alle Pflichtteile bis auf den Scan. Vorhanden ist nur ein Plagiats- und KI-Scan der früheren Fassung ohne Praxisteil. Was tust du vor der Abgabe?",
+    "answers": [
+      "Den Scan des Entwurfs beilegen, weil der Titel unverändert ist.",
+      "Die vollständige Endfassung prüfen und den zugehörigen Scan beilegen.",
+      "Den Scan durch eine Danksagung ersetzen."
+    ],
+    "key": 1,
+    "why": "Der Befund muss sich auf die abgegebene Arbeit beziehen. Der alte Scan umfasst den Praxisteil nicht. Eine Danksagung ist laut VBS-Checkliste freiwillig."
+  }
+]

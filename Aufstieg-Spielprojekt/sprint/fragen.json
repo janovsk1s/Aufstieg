@@ -1,0 +1,480 @@
+{
+  "ma0": [
+    ["Der Lift kostet 2 € Startpreis und 3 € pro Kiste. Du lieferst vier Kisten. Was zahlst du?","14 €","20 €","12 €","Der Startpreis zählt einmal. 2 + 4 × 3 ergibt 14 €.",14],
+    ["Bike A kostet 4 € plus 1 € pro km. Bike B kostet 2 € pro km. Bei wie vielen km kosten beide gleich viel?","4 km","2 km","6 km","B kostet pro Kilometer 1 € mehr. Nach 4 km ist der Startunterschied von 4 € ausgeglichen.",4],
+    ["Express kostet 9 € plus 2 € je Paket. Standard kostet 3 € plus 3 € je Paket. Ab wie vielen ganzen Paketen ist Express billiger?","7 Pakete","6 Pakete","5 Pakete","Bei 6 Paketen kosten beide 21 €. Erst mit dem siebten Paket ist Express um 1 € günstiger.",7],
+    ["Ein Lastenrad kostet 7 € Grundgebühr und 2,50 € pro Stunde. Auf dem Beleg stehen 22 €. Wie viele Stunden sind verrechnet?","6 h","8,8 h","15 h","Ziehe die fixe Gebühr zuerst ab. 22 − 7 = 15 €, danach 15 ÷ 2,50 = 6 Stunden.",6],
+    ["Ein Spind kostet bis einschließlich zwei Stunden pauschal 3 €, danach 2 € je angefangene weitere Stunde. Was zahlst du für 2 h 1 min?","5 €","3 €","7 €","Die erste Minute nach zwei Stunden beginnt den ersten Zusatzblock. Es gilt 3 € + 2 € = 5 €.",5],
+    ["Ein Tank enthält nach 2 Minuten noch 49 Liter, nach 6 Minuten 37 Liter. Bestimme die konstante Änderungsrate mit Vorzeichen.","−3 l/min","3 l/min","−12 l/min","In vier Minuten sinkt der Inhalt um 12 Liter. Die Rate ist (37 − 49) ÷ (6 − 2) = −3 Liter pro Minute.",-3],
+    ["Ein Entwurf zeigt die Kurven y = x² und y = 2x + 3. Welchen x-Wert hat ihr rechter Schnittpunkt?","3","−1","1","Gleichsetzen ergibt x² − 2x − 3 = (x − 3)(x + 1) = 0. Von −1 und 3 liegt 3 weiter rechts.",3],
+    ["Ein Laden verkauft x Stück zu je 8 €. Seine Kosten sind K(x) = 60 + 2x + 0,0005x³ in Euro. Welcher Gewinn bleibt bei 20 Stück?","56 €","60 €","104 €","Erlös E(20) = 160 €. Die Kosten betragen 60 + 40 + 0,0005 × 8 000 = 104 €. Gewinn G = E − K, also 56 €.",56]
+  ],
+  "ma1": [
+    ["Für den Dachgarten brauchst du 2,5 m³ Wasser. Wie viele Liter sind das?","2 500 l","250 l","25 000 l","Ein Kubikmeter fasst 1 000 Liter. Multipliziere 2,5 mit 1 000.",2500],
+    ["Deine Route ist 4,2 km lang. Nach 800 m wechselst du den Akku. Wie viele Meter bleiben?","3 400 m","3 200 m","2 600 m","4,2 km sind 4 200 m. Ziehe davon die 800 m ab, die du schon geschafft hast.",3400],
+    ["Der Scanner sendet alle 0,003 Sekunden. Wie heißt dieser Abstand in wissenschaftlicher Schreibweise?","3 × 10⁻³ s","3 × 10³ s","3 × 10⁻² s","Das Komma wandert von der 3 aus drei Stellen nach links. Deshalb ist der Exponent −3."],
+    ["Ein Bauteil weicht um −0,00072 m vom Soll ab. Welcher Exponent steht in −7,2 × 10ⁿ?","−4","−3","4","Von 7,2 zu 0,00072 wandert das Komma vier Stellen nach links. Das Minus vor 7,2 gibt die Richtung der Abweichung an.",-4],
+    ["Ein Kunststofffilm ist 250 Mikrometer dick. Wie viele dieser Schichten ergeben ohne Luftspalt 1 cm?","40","4","400","1 cm sind 10 mm oder 10 000 Mikrometer. 10 000 ÷ 250 ergibt 40 Schichten.",40]
+  ],
+  "ma2": [
+    ["Ein neuer Helm kostet 80 €. Du bekommst 25 % Rabatt. Wie viel zahlst du?","60 €","55 €","20 €","25 % von 80 € sind 20 €. Den Rabatt ziehst du vom bisherigen Preis ab.",60],
+    ["Nach 20 % Rabatt zahlst du 48 € für den Akku. Was hat er vorher gekostet?","60 €","57,60 €","38,40 €","48 € sind 80 % des ursprünglichen Preises. Teile durch 0,8, um den Grundwert zu finden.",60],
+    ["Der Preis von 100 € sinkt zweimal nacheinander um 10 %. Was steht auf der Rechnung?","81 €","80 €","90 €","Beim zweiten Rabatt ist die Basis schon kleiner. 100 × 0,9 × 0,9 ergibt 81 €.",81],
+    ["Bei der Kontrolle fallen 15 von 3 000 Etiketten durch. Wie viele Promille sind das?","5 ‰","0,5 ‰","0,005 ‰","15 ÷ 3 000 = 0,005. Pro Tausend sind das 5, pro Hundert 0,5.",5]
+  ],
+  "ma3": [
+    ["Zehn Tickets bringen 36 €. Erwachsene zahlen 5 €, Kinder 3 €. Wie viele Erwachsene fahren mit?","3","6","7","Zehn Kindertickets wären 30 €. Die 6 € Differenz kommen von drei Aufpreisen zu je 2 €.",3],
+    ["Acht Pakete wiegen zusammen 26 kg. Kleine wiegen 2 kg, große 4 kg. Wie viele sind groß?","5","3","4","Acht kleine Pakete wiegen 16 kg. Die fehlenden 10 kg entsprechen fünf Mal dem Unterschied von 2 kg.",5],
+    ["Zwei Shuttles haben zusammen 42 Plätze. Das größere hat 8 Plätze mehr. Wie viele hat das kleinere?","17","21","25","Ziehe die 8 zusätzlichen Plätze ab. Die restlichen 34 verteilen sich gleichmäßig auf beide Shuttles.",17],
+    ["Zwei Tarife kosten 6 + 2x und 10 + 2x Euro. Wie viele gemeinsame Punkte haben ihre Geraden?","0","1","2","Beide Preise steigen pro Einheit um 2 €. Die zweite Gerade liegt immer 4 € höher. Beim Gleichsetzen bliebe 6 = 10.",0]
+  ],
+  "ma4": [
+    ["Der Umfang eines kreisrunden Tunnels beträgt 10π Meter. Wie groß ist der Radius?","5 m","10 m","20 m","Der Umfang ist 2πr. Teile 10π durch 2π und du erhältst 5 m.",5],
+    ["Ein zylindrischer Tank hat 36π m³ Volumen und 3 m Radius. Welche Höhe hat er?","4 m","12 m","6 m","Die Grundfläche ist π × 3² = 9π m². Volumen durch Grundfläche ergibt die Höhe.",4],
+    ["Ein runder Landeplatz hat eine Fläche von 49π m². Wie groß ist sein Durchmesser?","14 m","7 m","3,5 m","Der Radius ist die positive Wurzel aus 49, also 7 m. Der Durchmesser ist doppelt so groß.",14],
+    ["Ein Kegel mit Radius 3 cm und Höhe 8 cm wird ausgegossen. Sein Volumen ist ein Vielfaches von π cm³. Welcher Faktor steht vor π?","24","72","216","Multipliziere die Grundfläche 9π cm² mit der Höhe und teile durch drei. So erhältst du 24π cm³.",24],
+    ["Ein zylindrischer Behälter soll bei gleicher Füllmenge doppelt so breit werden. Durch welchen Faktor teilst du die bisherige Füllhöhe?","4","2","0,25","Aus V = πr²h folgt h = V ÷ (πr²). Beim doppelten Radius wird die Grundfläche viermal so groß. Ein Viertel der Höhe reicht.",4]
+  ],
+  "ma5": [
+    ["Ein rechteckiges Dach hat 48 m² Fläche. Es ist 2 m länger als breit. Wie breit ist es?","6 m","8 m","4 m","Für die Breite x gilt x(x + 2) = 48. Nur x = 6 ist positiv und ergibt mit 8 m Länge die korrekte Fläche.",6],
+    ["Das quadratische Solarfeld wächst von x auf x + 1 Meter Seitenlänge. Die neue Fläche beträgt 81 m². Wie groß war x?","8 m","9 m","10 m","Eine positive Seitenlänge mit Quadrat 81 ist 9. Vor dem Ausbau war die Seite um 1 m kürzer.",8],
+    ["Ein Signalball steigt nach h(t) = −t² + 6t Metern. Nach wie vielen Sekunden erreicht er wieder die Starthöhe?","6 s","3 s","0 s","Aus t(6 − t) = 0 folgen die Zeiten 0 und 6. Gesucht ist die Rückkehr nach dem Start.",6],
+    ["Eine Abrechnung enthält den Term (x² − 9) ÷ (x − 3). Welcher Wert bleibt auch nach dem Kürzen ausgeschlossen?","3","−3","0","Der Nenner darf nie null sein. Aus (x − 3)(x + 3) ÷ (x − 3) wird x + 3. Das gilt nur für x ≠ 3.",3],
+    ["Eine rechteckige Platte ist 2 m länger als breit und hat 24 m² Fläche. Berechne die Breite.","4 m","−6 m","6 m","x(x + 2) = 24 ergibt (x − 4)(x + 6) = 0. Nur x = 4 ist als Länge möglich. Probe mit 4 × 6 = 24.",4],
+    ["Die Höhe eines Wasserstrahls über dem Boden ist h(t) = −t² + 3t + 4 in Metern. Nach wie vielen Sekunden trifft er den Boden?","4 s","−1 s","3 s","Setze h(t) = 0. Aus −(t − 4)(t + 1) = 0 erhältst du 4 und −1. Nur 4 liegt nach dem Start.",4]
+  ],
+  "ma6": [
+    ["Die Rampe steigt auf 10 m waagrechter Strecke um 10 m. Welchen Winkel bildet sie mit dem Boden?","45°","90°","30°","Höhenunterschied durch waagrechte Länge ergibt 1. Der Winkel mit Tangens 1 beträgt 45°.",45],
+    ["Eine 12 m lange schräge Bahn steigt unter 30° zum Boden. Wie hoch liegt ihr Ende über dem Start?","6 m","10,4 m","12 m","Die Bahn ist die Hypotenuse. Die Höhe ist 12 × sin(30°) = 6 m.",6],
+    ["Eine Rampe steigt 4 m auf 7 m waagrechter Strecke. Wie berechnest du den Steigungswinkel α?","α = arctan(4/7)","α = arcsin(4/7)","α = arctan(7/4)","Die 4 m sind die Gegenkathete, die 7 m die Ankathete. Ihr Verhältnis ist der Tangens des Winkels."],
+    ["Eine Rampe steigt auf 12 m waagrechter Strecke um 1,2 m an. Welchen Steigungswinkel hat sie ungefähr? Runde auf eine Dezimalstelle.","5,7°","10°","84,3°","tan(α) = Höhe ÷ waagrechte Länge = 0,1. Im Gradmodus ist arctan(0,1) ungefähr 5,7°.",5.7]
+  ],
+  "ma7": [
+    ["An drei Tagen gehen 50, 60 und 72 Bestellungen ein. Um wie viel Prozent steigt die Zahl jeweils?","20 %","10 %","12 %","60 ÷ 50 und 72 ÷ 60 ergeben jeweils 1,2. Der Faktor bleibt gleich, die Zuwächse verändern sich.",20],
+    ["Die Kabine startet bei 5 m und gewinnt jede Sekunde 3 m. Welche Höhe erreicht sie nach t Sekunden?","5 + 3t","5 × 3ᵗ","3 + 5t","Die Anfangshöhe ist der konstante Term. Für jede Sekunde kommen exakt 3 m dazu."],
+    ["Dein Akku verliert pro Stunde 10 % seiner jeweils vorhandenen Energie. Wie viel bleibt nach zwei Stunden von 100 Wh?","81 Wh","80 Wh","19 Wh","Du multiplizierst zweimal mit dem Faktor 0,9. Der zweite Verlust beträgt nur 9 Wh.",81],
+    ["Ein Ofen kühlt nach T(t) = 20 + 80 × 0,5ᵗ ab, t in Stunden. Wie warm ist er nach 2 Stunden?","40 °C","25 °C","20 °C","Bei t = 2 bleibt ein Viertel der anfänglichen Differenz zu 20 °C. 20 + 80 ÷ 4 = 40 °C.",40],
+    ["Ein Zähler zeigt bei gleichen Zeitabständen 100, 120, 144 und 173. Welches einfache Modell passt trotz Rundung am besten?","Jeweils rund 20 % Zuwachs","Je Intervall 24 Einheiten mehr","Jeweils rund 24 % Zuwachs","Die Quotienten sind 1,2, 1,2 und rund 1,201. Die Differenzen 20, 24 und 29 wechseln. 144 × 1,2 = 172,8 passt zur Rundung."]
+  ],
+  "ma8": [
+    ["Der Datensatz startet mit 5 MB und verdoppelt sich jede Minute. Wann hat er 40 MB?","Nach 3 min","Nach 4 min","Nach 8 min","Von 5 über 10 und 20 auf 40 MB sind es drei Verdopplungen. 40 ÷ 5 = 2³.",3],
+    ["Die Signalstärke halbiert sich pro Tunnelabschnitt. Nach wie vielen Abschnitten sind noch 12,5 % übrig?","3","4","8","100 %, 50 %, 25 %, 12,5 %. Bei jedem Schritt bleibt die Hälfte des vorigen Werts.",3],
+    ["Die Dateien wachsen nach 20 × 1,5ᵗ = 100. Welche Eingabe berechnet die Zeit t?","ln(5) / ln(1,5)","ln(1,5) / ln(5)","ln(80) / ln(1,5)","Teile zuerst durch 20. Aus 1,5ᵗ = 5 folgt t × ln(1,5) = ln(5)."],
+    ["Ein Farbstoff verliert pro Stunde 20 % seiner Konzentration. Nach wie vielen Stunden sind von 100 mg/l genau 51,2 mg/l übrig?","3 h","2 h","4 h","Der verbleibende Anteil ist 0,8. Löse 0,8ᵗ = 0,512, etwa mit ln(0,512) ÷ ln(0,8). Probe mit 100 × 0,8³ = 51,2.",3]
+  ],
+  "ma9": [
+    ["Die Gondel dreht sich um ein Viertel einer vollen Runde. Wie groß ist dieser Winkel im Bogenmaß?","π/2","π/4","π","Eine volle Drehung hat 2π Radiant. Ein Viertel davon ist π/2."],
+    ["Die Höhe einer Gondel ist h(t) = 20 + 15 sin(t) Meter. Wie hoch kommt sie maximal?","35 m","20 m","30 m","Der Sinus erreicht höchstens 1. Addiere die Amplitude 15 zur mittleren Höhe 20.",35],
+    ["Ein Signal folgt sin(πt/6), t in Sekunden. Nach wie vielen Sekunden wiederholt sich eine ganze Periode?","12 s","6 s","3 s","Das Argument muss um 2π wachsen. Aus πT/6 = 2π folgt T = 12.",12],
+    ["Ein Rad dreht sich aus der positiven x-Richtung gegen den Uhrzeigersinn um 3π/2. Welche y-Koordinate hat der Punkt am Einheitskreis?","−1","0","1","3π/2 im Bogenmaß sind 270°. Der Radius zeigt nach unten. Der Punkt ist (0 | −1), die y-Koordinate ist der Sinus.",-1]
+  ],
+  "ma10": [
+    ["Die Anzeige steigt zwischen Sekunde 2 und 5 von 10 m auf 28 m. Welche mittlere Geschwindigkeit ergibt sich?","6 m/s","5,6 m/s","3,6 m/s","Teile die Wegdifferenz 18 m durch die Zeitdifferenz von 3 Sekunden.",6],
+    ["Der Weg nach t Sekunden ist s(t) = t² Meter. Wie schnell bist du genau bei t = 4?","8 m/s","4 m/s","16 m/s","Die momentane Geschwindigkeit ist die Ableitung s′(t) = 2t. Für t = 4 erhältst du 8 m/s.",8],
+    ["Der Pegel fällt in 4 Stunden von 7 m auf 5 m. Wie groß ist die mittlere Änderungsrate mit Vorzeichen?","−0,5 m/h","+0,5 m/h","−2 m/h","Endwert minus Startwert ergibt −2 m. Teile die Abnahme durch 4 Stunden.",-0.5],
+    ["Im Lager fährt der Lift 3 m nach unten, während 3 Sekunden vergehen. Wie groß ist die mittlere Höhenänderung pro Sekunde mit Vorzeichen?","−1 m/s","1 m/s","−3 m/s","Nach unten bedeutet Δy = −3 m. Die Zeit läuft vorwärts, also Δt = 3 s. Teile −3 durch 3. In jeder Sekunde sinkt die Höhe im Mittel um einen Meter.",-1]
+  ],
+  "ma11": [
+    ["Die Leistung ist P(x) = −x² + 8x. Bei welchem x liegt das Maximum?","4","8","2","P′(x) = −2x + 8 ist bei x = 4 null. Die Parabel ist nach unten geöffnet.",4],
+    ["Die Kosten sind K(x) = (x − 3)² + 7. Welcher Kostenwert ist minimal?","7","3","0","Das Quadrat kann nicht negativ werden. Bei x = 3 ist es null, dann bleiben 7 Kosteneinheiten.",7],
+    ["Für eine glatte Funktion gilt f′(5) = 0 und f″(5) < 0. Was folgt an der Stelle 5?","Lokales Maximum","Lokales Minimum","Sicher ein Wendepunkt","Die Tangente ist waagrecht und der Graph nach unten gekrümmt. Damit liegt ein lokaler Hochpunkt vor."],
+    ["Ein Querschnitt folgt f(x) = (x − 2)² − 9. Wo liegt die Symmetrieachse? Gib den x-Wert an.","2","−2","−9","Wenn x = 2 ist, wird das Quadrat null. Punkte mit gleichem Abstand zu 2 haben dieselbe Höhe. Die Achse ist x = 2.",2],
+    ["Ein Sensorsignal ist f(t) = (t + 3) × e^(−2t). Bestimme die momentane Änderungsrate f′(0).","−5","1","−6","Produktregel und Kettenregel ergeben f′(t) = e^(−2t) − 2(t + 3)e^(−2t). Bei null bleibt 1 − 6 = −5.",-5],
+    ["Ein Wegprofil lautet h(x) = x³ − 6x² + 10x. An welcher x-Stelle wechselt die Krümmung?","2","4","0","h′(x) = 3x² − 12x + 10, h″(x) = 6x − 12. Bei 2 wechselt h″ von negativ zu positiv. Das ist die Wendestelle.",2]
+  ],
+  "ma12": [
+    ["Im Tank sind 30 l. Drei Minuten lang fließen konstant 4 l pro Minute zu. Wie viel ist jetzt im Tank?","42 l","12 l","34 l","Die zusätzliche Menge ist Rate mal Dauer, also 12 l. Addiere diese zum Anfangsbestand.",42],
+    ["Die Laderate steigt in 4 h linear von 2 auf 6 kW. Wie viel Energie kommt in dieser Zeit dazu?","16 kWh","4 kWh","8 kWh","Bei linearer Änderung beträgt die mittlere Leistung (2 + 6) ÷ 2 = 4 kW. Vier Stunden ergeben 16 kWh.",16],
+    ["Der Bestand ändert sich mit r(t) = 2t Stück pro Stunde. Wie viele Stück kommen von t = 0 bis t = 3 dazu?","9 Stück","6 Stück","18 Stück","Die Stammfunktion ist t². Ihre Differenz von 0 bis 3 ist 9. Die Endrate allein ist noch kein Bestand.",9],
+    ["Zwei Tanks haben dieselbe Zuflussrate f(t) = 2t + 1 und keinen Abfluss. A startet mit 12 l, B mit 5 l. Wie viel mehr enthält A nach 3 Minuten?","7 l","12 l","19 l","Beide Bestände haben dieselbe Ableitung. Die Differenz bleibt gleich dem Anfangsunterschied von 12 − 5 = 7 Litern.",7],
+    ["Für die Produktion gilt F′(t) = 3t² + 2 und F(0) = 5. Wie groß ist F(2)?","17","12","13","Eine Stammfunktion ist F(t) = t³ + 2t + C. Der Anfangswert legt C = 5 fest, also F(2) = 8 + 4 + 5 = 17.",17],
+    ["Der Zulauf beträgt f(t) = 2t Liter pro Minute. Schätze die Menge von Minute 0 bis 2 mit zwei gleich breiten Rechtecken und jeweils dem linken Rand.","2 l","4 l","6 l","Die Breite ist eine Minute. Die linken Höhen sind f(0) = 0 und f(1) = 2. Die Summe ist 0 × 1 + 2 × 1 = 2 Liter.",2],
+    ["Drei Minuten lang fließen 4 l pro Minute in einen Tank, danach zwei Minuten lang 5 l pro Minute heraus. Wie groß ist die Nettoänderung mit Vorzeichen?","2 l","22 l","−2 l","Zufluss ist positiv, Abfluss negativ. Das orientierte Integral der Rate ergibt 3 × 4 − 2 × 5 = 2 Liter.",2]
+  ],
+  "ma13": [
+    ["Deine fünf Lieferzeiten in Minuten sind 4, 17, 7, 6 und 5. Wie groß ist der Median?","6 min","7 min","7,8 min","Sortiere zu 4, 5, 6, 7, 17. Der mittlere Wert ist 6. Die lange Fahrt verändert den Median hier kaum.",6],
+    ["Vier Fahrten dauern 6, 8, 8 und 14 Minuten. Wie lange dauert eine Fahrt im arithmetischen Mittel?","9 min","8 min","10 min","Die Fahrten dauern zusammen 36 Minuten. Teile durch die vier beobachteten Fahrten.",9],
+    ["Von 120 Sendungen kommen 18 verspätet an. Wie groß ist die relative Häufigkeit der Verspätungen?","15 %","0,15 %","12 %","Die relative Häufigkeit ist die Zahl der betroffenen Sendungen geteilt durch die Gesamtzahl. 18 ÷ 120 = 0,15.",15],
+    ["In einer Umfrage fahren 45 von 180 Personen mit dem Rad. Wie groß muss der zugehörige Winkel im Kreisdiagramm sein?","90°","25°","45°","Der Anteil ist 45 ÷ 180 = 0,25. Multipliziere ihn mit dem vollen Kreis von 360°. Das ergibt 90°.",90],
+    ["Lieferzeiten in Minuten sind 2, 4, 6, 8, 10, 12, 14, 20. Nutze als Quartile die Mediane der beiden Hälften. Wie breit ist die Box im Boxplot?","8 min","9 min","18 min","Die untere Hälfte hat den Median (4 + 6) ÷ 2 = 5, die obere (12 + 14) ÷ 2 = 13. Die Boxbreite ist Q3 − Q1 = 8 Minuten.",8]
+  ],
+  "ma14": [
+    ["Im Beutel sind drei blaue und zwei rote Chips. Du ziehst zweimal ohne Zurücklegen. Wie viel Prozent beträgt die Chance auf zweimal Blau?","30 %","36 %","60 %","Nach dem ersten blauen Chip bleiben zwei blaue unter vier Chips. Multipliziere 3/5 mit 2/4.",30],
+    ["Zwei unabhängige Scanner funktionieren jeweils mit 90 % Wahrscheinlichkeit. Wie hoch ist die Chance in Prozent, dass beide funktionieren?","81 %","1 %","80 %","Bei unabhängigen Ereignissen multiplizierst du die Wahrscheinlichkeiten. 0,9 × 0,9 ergibt 0,81.",81],
+    ["Im Fach liegen 5 grüne und 3 gelbe Karten. Eine gelbe wird entnommen. Wie groß ist die Chance auf Grün beim nächsten zufälligen Zug?","5/7","5/8","4/7","Alle fünf grünen Karten liegen noch da. Die Gesamtzahl ist durch die Entnahme auf sieben gesunken."],
+    ["Ein fairer Würfel zeigt bei 60 Würfen 14-mal eine Sechs. Wie viele Sechsen sind bei 60 Würfen nach dem Modell im Mittel zu erwarten?","10","14","50","Die Chance pro Wurf beträgt 1/6. Also ist der Erwartungswert 60 × 1/6 = 10. Einzelne Versuche können davon abweichen.",10],
+    ["In einem Beutel liegen 3 blaue und 2 rote Tickets. Du ziehst zweimal ohne Zurücklegen. Wie groß ist die Chance auf genau ein rotes Ticket?","60 %","30 %","48 %","Rot und dann Blau ergibt 2/5 × 3/4 = 0,3. Blau und dann Rot ergibt 3/5 × 2/4 = 0,3. Addiere die beiden Pfade.",60]
+  ],
+  "ma15": [
+    ["Zwei unabhängige Zustellungen gelingen jeweils mit 80 % Wahrscheinlichkeit. Mit wie viel Prozent gelingt mindestens eine?","96 %","64 %","40 %","Nur zwei Fehlschläge verhindern den Erfolg. 1 − 0,2² = 0,96.",96],
+    ["Drei unabhängige Münzwürfe mit einer fairen Münze. Wie wahrscheinlich kommt genau einmal Kopf?","3/8","1/8","1/2","Es gibt acht gleich wahrscheinliche Folgen. Genau ein Kopf kann an drei verschiedenen Positionen stehen."],
+    ["Von 50 unabhängigen Paketen ist jedes mit 4 % Wahrscheinlichkeit beschädigt. Welche Anzahl erwartest du im Mittel?","2","4","12,5","Der Erwartungswert einer Binomialverteilung ist n × p. Hier sind das 50 × 0,04 = 2.",2],
+    ["Bei vier unabhängigen Tests ist die Chance auf Erfolg jeweils 50 %. Wie groß ist die Wahrscheinlichkeit für mindestens drei Erfolge?","31,25 %","25 %","6,25 %","Von 16 gleich wahrscheinlichen Folgen haben vier genau drei Erfolge und eine hat vier. Also sind es 5 ÷ 16 = 31,25 %.",31.25]
+  ],
+  "ma16": [
+    ["Füllmengen sind normalverteilt mit Mittelwert 500 ml. Wie viel Prozent liegen unter 500 ml?","50 %","68 %","95 %","Die Normalverteilung ist symmetrisch. Ihr Mittelwert teilt die Fläche unter der Dichte in zwei gleich große Hälften.",50],
+    ["Die Lieferzeit ist normalverteilt. Ihr 90-%-Quantil beträgt 24 Minuten. Wie viel Prozent der Fahrten dauern länger?","10 %","90 %","24 %","90 % sind spätestens nach 24 Minuten beendet. Der übrige Anteil beträgt 10 %.",10],
+    ["Der Mittelwert liegt bei 50 g, die Standardabweichung bei 2 g. Wie viele Standardabweichungen liegt 56 g darüber?","3","6","28","Der Abstand ist 6 g. Dividiere durch 2 g pro Standardabweichung.",3],
+    ["Eine normalverteilte Lieferzeit liegt zu 90 % in einem Intervall symmetrisch um den Mittelwert. Wie viel Prozent liegen oberhalb dieses Intervalls?","5 %","10 %","95 %","Außerhalb liegen 100 − 90 = 10 %. Die beiden Randbereiche sind gleich groß, also bleiben oben 5 %.",5]
+  ],
+  "ma17": [
+    ["18 Personen buchen ein Rad, 12 eine Bahnfahrt, 5 beides. Wie viele verschiedene Personen buchen mindestens eines?","25","30","35","In der Summe 18 + 12 sind die fünf Doppelbuchungen zweimal enthalten. Ziehe sie einmal ab.",25],
+    ["Von 40 Gästen trinken 23 Tee, 20 Kaffee und 9 beides. Wie viele trinken keines von beiden?","6","3","9","23 + 20 − 9 ergibt 34 Gäste mit mindestens einem der Getränke. Sechs bleiben übrig.",6],
+    ["Im Team tragen 15 Personen Helm, 11 eine Weste und 8 beides. Wie viele tragen nur Helm?","7","3","4","Ziehe von den 15 mit Helm alle acht ab, die zusätzlich eine Weste tragen.",7],
+    ["Von 80 Gästen haben 42 eine Bahnkarte, 30 eine Radkarte und 12 beide. Wie viele haben nur eine Bahnkarte?","30","42","60","Von den 42 mit Bahnkarte haben 12 auch eine Radkarte. Die Differenzmenge Bahn ohne Rad enthält 42 − 12 = 30 Personen.",30]
+  ],
+  "ma18": [
+    ["Die Drohne fliegt 3 km nach Osten und 4 km nach Norden. Wie weit ist sie direkt vom Start entfernt?","5 km","7 km","1 km","Die Richtungen stehen senkrecht aufeinander. Die Distanz ist die Wurzel aus 3² + 4² = 25.",5],
+    ["Deine beiden Teilstrecken haben die Vektoren (3, −2) und (−1, 5). Welcher Vektor führt vom Start direkt zum Ziel?","(2, 3)","(4, −7)","(2, 7)","Addiere die Komponenten getrennt. 3 − 1 ergibt 2 und −2 + 5 ergibt 3."],
+    ["Wie stehen die Richtungen (2, 1) und (1, −2) zueinander?","Senkrecht","Parallel","Entgegengesetzt","Das Skalarprodukt ist 2 × 1 + 1 × (−2) = 0. Die beiden Vektoren mit positiver Länge sind orthogonal."],
+    ["Ein Weg verläuft in Richtung (3 | 4). Wie groß ist die x-Komponente des zugehörigen Einheitsvektors?","0,6","0,75","3","Die Länge ist √(3² + 4²) = 5. Teile jede Komponente durch 5. Die x-Komponente ist 3/5 = 0,6.",0.6]
+  ],
+  "ma19": [
+    ["Welche Regel verbindet zwei bekannte Seiten und ihren eingeschlossenen Winkel direkt mit der dritten Seite?","Kosinussatz","Sinussatz allein","Strahlensatz","Im Kosinussatz kommt genau der eingeschlossene Winkel zwischen den zwei bekannten Seiten vor."],
+    ["Zwei 8 m lange Streben schließen 60° ein. Wie weit liegen ihre freien Enden auseinander?","8 m","16 m","4 m","Nach dem Kosinussatz ist der Abstand zum Quadrat 64 + 64 − 128 × cos(60°) = 64.",8],
+    ["Einem Winkel von 30° liegen 5 m gegenüber. Welche Seite liegt im selben Dreieck dem Winkel von 90° gegenüber?","10 m","2,5 m","7,5 m","Nach dem Sinussatz ist die gesuchte Länge 5 × sin(90°) ÷ sin(30°) = 10 m.",10],
+    ["Ein dreieckiges Segel hat Seiten von 6 m und 8 m mit einem eingeschlossenen Winkel von 30°. Wie groß ist seine Fläche?","12 m²","24 m²","48 m²","Fläche = ½ × 6 × 8 × sin(30°) = 12 m². Die zur 8-m-Seite gehörende Höhe ist 6 × 0,5 = 3 m.",12]
+  ],
+  "ma20": [
+    ["Eine 12 cm × 8 cm große Platte verliert an jeder Ecke ein Quadrat der Seite x. Wie groß ist das Volumen nach dem Hochfalten?","x(12 − 2x)(8 − 2x)","x(12 − x)(8 − x)","2x(12 − 2x)(8 − 2x)","Jede Kante wird an beiden Enden um x kürzer. Die neue Höhe beträgt x."],
+    ["Für ein Paket gilt V(x) = x(10 − 2x)². Wie groß ist das Volumen für x = 2 cm?","72 cm³","36 cm³","128 cm³","Die Seiten der Grundfläche sind jeweils 6 cm lang. Multipliziere 36 cm² mit 2 cm Höhe.",72],
+    ["Die Form folgt f(x) = 2x²(3 − x)². Welchen Grad hat das Polynom ausmultipliziert?","4","2","6","Das höchste Produkt ist 2x² × x² = 2x⁴. Der höchste vorkommende Exponent ist 4.",4],
+    ["Die Höhe eines Torbogens in Metern folgt h(x) = 4 − x⁴/4 für −2 ≤ x ≤ 2. Wie hoch ist der Bogen einen Meter neben der Mitte?","3,75 m","3 m","0,25 m","Setze x = 1 ein. Die vierte Potenz ist 1. Ziehe 1/4 von 4 ab. Auf der anderen Seite ergibt x = −1 denselben Wert.",3.75]
+  ],
+  "ma21": [
+    ["Die erste Sitzreihe hat 12 Plätze. Jede weitere hat 3 mehr. Wie viele Plätze hat Reihe 6?","27","30","72","Bis zur sechsten Reihe gibt es fünf Zuwächse. Rechne 12 + 5 × 3.",27],
+    ["Eine Folge beginnt mit 3 und verdoppelt sich bei jedem Schritt. Welches ist das fünfte Glied?","48","24","15","Nach dem Startwert folgen vier Verdopplungen. 3 × 2⁴ = 48.",48],
+    ["Eine Tribüne hat 5 Reihen mit 10, 12, 14, 16 und 18 Plätzen. Wie viele Plätze sind es insgesamt?","70","14","60","Das Mittel der ersten und letzten Reihe ist 14. Bei konstanter Differenz ergibt 5 × 14 die Summe.",70],
+    ["Ein Bestand startet mit a₀ = 80. Jeden Monat gilt aₙ₊₁ = 0,75 × aₙ. Wie groß ist a₂?","45","40","60","Von 80 bleiben zuerst 60, dann drei Viertel davon, also 45. Direkt geht es mit 80 × 0,75².",45]
+  ],
+  "ma22": [
+    ["Ein Pegel wird mit f(x) = 8 + 4 × log₂(x) berechnet. Wie groß ist f(8)?","20","12","11","Weil 2³ = 8 ist, gilt log₂(8) = 3. Damit folgt 8 + 4 × 3 = 20.",20],
+    ["Für einen Sensor gilt y = log₁₀(x). Der Sensor zeigt 3. Welcher Eingangswert x gehört dazu?","1 000","30","100","Die Umkehrung des Zehnerlogarithmus ist eine Potenz zur Basis 10. Gesucht ist 10³.",1000],
+    ["Die Anzeige ist y = log₂(x). Um wie viel steigt y, wenn sich der positive Wert x vervierfacht?","Um 2","Um 4","Um 1","log₂(4x) = log₂(4) + log₂(x). Der zusätzliche Term hat den Wert 2.",2],
+    ["Eine Skala verwendet log₁₀(a ÷ b). Für zwei positive Messwerte gilt log₁₀(a) = 5 und log₁₀(b) = 2. Was zeigt sie?","3","2,5","7","Für positive Werte gilt log₁₀(a ÷ b) = log₁₀(a) − log₁₀(b). Hier ist das 5 − 2 = 3.",3],
+    ["Ein Messgerät zeigt L = 10 × log₁₀(I/I₀). Die Intensität I steigt auf das Hundertfache. Um wie viel steigt L?","20","100","10","log₁₀(100) = 2. Der zusätzliche Faktor 100 im Argument addiert 2 zum Logarithmus und damit 20 zur Anzeige.",20]
+  ],
+  "ma23": [
+    ["Die Brücke wird durch f(x) = ax² + bx + c beschrieben. Sie beginnt bei (0, 4). Welcher Koeffizient steht fest?","c = 4","a = 4","b = 4","Beim Einsetzen von x = 0 fallen beide Terme mit x weg. Nur der konstante Term c bleibt übrig."],
+    ["Eine Rampe hat bei x = 3 eine waagrechte Tangente. Welche Gleichung beschreibt das?","f′(3) = 0","f(3) = 0","f″(3) = 0","Die erste Ableitung gibt die Steigung an. Eine waagrechte Tangente hat die Steigung null."],
+    ["Das Höhenprofil lautet f(x) = ax² + 2. Der Punkt (2, 14) liegt darauf. Wie groß ist a?","3","6","4","Setze 14 = 4a + 2. Nach dem Abziehen von 2 teilst du 12 durch 4.",3],
+    ["Ein symmetrisches Profil f(x) = ax⁴ + bx² + 2 hat am Ursprung die zweite Ableitung 6. Wie groß ist b?","3","6","1,5","f′(x) = 4ax³ + 2bx und f″(x) = 12ax² + 2b. Bei x = 0 folgt 2b = 6, also b = 3.",3]
+  ],
+  "ma24": [
+    ["Die Prognose lautet y = 6 + 2x Bestellungen. Was sagt sie für x = 8 voraus?","22","16","14","Die Regressionsgerade enthält den Ausgangswert 6. Bei x = 8 kommen 16 dazu.",22],
+    ["Die Korrelation zwischen Regen und Bestellungen ist r = 0,85. Was darfst du daraus schließen?","Positiver linearer Zusammenhang","Mehr Regen bewirkt mehr Bestellungen","Bei Regen bestellen 85 % der Kundschaft","Das Vorzeichen gibt die Richtung der linearen Beziehung an. Eine Ursache ist damit noch nicht belegt."],
+    ["Die Messwerte für x liegen zwischen 1 und 8. Du nutzt die Regressionsgerade bei x = 30. Was tust du?","Extrapolieren","Interpolieren","Den Median bestimmen","Die Vorhersage geht weit über den beobachteten Bereich hinaus. Prüfe, ob der Zusammenhang dort noch plausibel ist."],
+    ["Bei x = 0, 1, 2, 3 liegen Messwerte 3, 6, 12, 24 vor. Welches einfache Modell der Form f(x) = a × bˣ passt?","3 × 2ˣ","2 × 3ˣ","3 + 3x","Der Startwert bei null ist 3. Jeder Quotient zweier aufeinanderfolgender Werte ist 2. Die Kurve 3 × 2ˣ trifft alle vier Punkte."]
+  ],
+  "ma25": [
+    ["Bei der Lieferung erhältst du mit 25 % Wahrscheinlichkeit 8 € Bonus, sonst 0 €. Was ist der erwartete Bonus?","2 €","4 €","6 €","Gewichte die beiden Auszahlungen mit ihren Wahrscheinlichkeiten. 8 × 0,25 + 0 × 0,75 ergibt 2 €.",2],
+    ["Die Verteilungsfunktion der Lieferzeit T in Minuten hat F(12) = 0,7. Was bedeutet das?","70 % brauchen höchstens 12 min","70 % brauchen genau 12 min","30 % brauchen höchstens 12 min","F(12) steht für P(T ≤ 12). Alle Zeiten bis einschließlich 12 Minuten zählen mit."],
+    ["X kann nur 0, 1 oder 2 sein. P(X = 0) = 0,2 und P(X = 1) = 0,3. Wie groß ist P(X = 2) als Dezimalzahl?","0,5","0,06","0,1","Die drei Wahrscheinlichkeiten müssen zusammen 1 ergeben. Ziehe 0,2 und 0,3 ab.",0.5],
+    ["Spiel A zahlt immer 5 Punkte. Spiel B zahlt mit gleicher Chance 0 oder 10 Punkte. Wie groß ist die Varianz der Punkte bei B?","25","5","0","Der Erwartungswert von B ist 5. Beide Abweichungen vom Mittel sind im Quadrat 25. Die gewichtete Summe ist 0,5 × 25 + 0,5 × 25 = 25.",25]
+  ],
+  "ma26": [
+    ["Betrachte natürliche, ganze und rationale Zahlen. Welche dieser Mengen ist die kleinste, die −4 enthält?","Ganze Zahlen","Natürliche Zahlen","Rationale Zahlen","−4 ist ganz und negativ. Es ist auch rational, aber die ganzen Zahlen bilden hier die kleinere passende Menge."],
+    ["Von den Zahlen √2, −7 und 0,125 ist eine irrational. Welche?","√2","0,125","−7","√2 ist irrational. 0,125 ist 1/8 und −7 lässt sich als −7/1 schreiben."],
+    ["Welche der Zahlen −0,8, 0,1 und −1,2 liegt auf der Zahlengeraden am weitesten links?","−1,2","−0,8","0,1","Weiter links bedeutet kleiner. Von den beiden negativen Zahlen ist −1,2 weiter von null entfernt.",-1.2],
+    ["Ein Sensor zeigt −√12 an. Welche ganze Zahl liegt auf der Zahlengeraden direkt links davon?","−4","−3","4","9 < 12 < 16, also 3 < √12 < 4. Mit Minus liegt der Wert zwischen −4 und −3. Links steht die kleinere Zahl.",-4]
+  ],
+  "ma27": [
+    ["49 Akkus kosten jeweils 21 €. Überschlage mit auf Zehner gerundeten Faktoren.","1 000 €","700 €","1 500 €","49 wird zu 50 und 21 zu 20. Das Produkt der gerundeten Faktoren ist 1 000 €.",1000],
+    ["Der errechnete Paketpreis ist 14,675 €. Runde kaufmännisch auf Cent.","14,68 €","14,67 €","14,70 €","Die dritte Nachkommastelle ist 5. Daher steigt die zweite Nachkommastelle von 7 auf 8.",14.68],
+    ["Die Route ist 27,946 km lang. Runde auf eine Nachkommastelle.","27,9 km","28,0 km","27,95 km","Prüfe direkt die Hundertstelstelle. Die 4 lässt die Zehntelstelle unverändert. Runde nur einmal.",27.9],
+    ["Die Werkstatt berechnet pro Stück 1,275 € und rundet erst die Gesamtsumme auf Cent. Was kosten acht Stück?","10,20 €","10,24 €","10,16 €","Rechne 1,275 × 8 = 10,20. Der Überschlag 1,25 × 8 = 10 € passt dazu.",10.2]
+  ],
+  "ma28": [
+    ["Die Kabine fährt von Ebene −3 auf Ebene 5. Um wie viele Ebenen steigt sie?","8","2","−8","Der Abstand beträgt 5 − (−3), also 8. Ein Abstand kann nicht negativ sein.",8],
+    ["Das Sollgewicht ist 50 g. Das Paket wiegt 47,5 g. Wie groß ist die absolute Abweichung?","2,5 g","−2,5 g","5 g","Die Differenz ist −2,5 g. Ihr Betrag lässt das Vorzeichen weg.",2.5],
+    ["Der Abstand von x zur Zahl 3 beträgt genau 5. Welche beiden Werte kann x haben?","−2 und 8","2 und 8","−5 und 5","Gehe von 3 aus fünf Einheiten in beide Richtungen. Du landest bei −2 und 8."],
+    ["Im Kühlraum sind −7 °C vorgesehen, gemessen werden −10 °C. Wie groß ist der Betrag der Abweichung?","3 °C","−3 °C","17 °C","Gemessen minus Soll ergibt −10 − (−7) = −3. Der Abstand auf der Zahlengeraden ist |−3| = 3.",3]
+  ],
+  "ma29": [
+    ["Ein Gerät zeigt 16^(1/2). Welcher Wert ist gemeint?","4","8","256","Die Potenz mit Exponent 1/2 entspricht der Quadratwurzel. 4 × 4 ergibt 16.",4],
+    ["Der Code lautet 2⁻³. Welcher Bruch öffnet das Tor?","1/8","−1/8","−6","Ein negativer Exponent kehrt den Wert der Potenz um. Aus 2³ = 8 wird 1/8."],
+    ["Wie groß ist 27^(2/3)?","9","6","3","Ziehe die dritte Wurzel und quadriere anschließend. Die dritte Wurzel aus 27 ist 3.",9],
+    ["Die Laufzeit einer Maschine folgt dem Faktor 27^(−2/3). Welcher Bruch ist das?","1/9","1/6","−9","Der Nenner 3 im Exponenten bedeutet dritte Wurzel. Die dritte Wurzel von 27 ist 3. Quadrieren gibt 9, das Minus bildet den Kehrwert."]
+  ],
+  "ma30": [
+    ["Für drei Liefermengen gilt x + y = 9, y + z = 7 und x + z = 8. Wie groß ist x + y + z?","12","24","16","Addiere die drei Gleichungen. Jede Menge kommt zweimal vor. Halbiere daher 9 + 7 + 8.",12],
+    ["Drei Fahrradtypen kosten zusammen 90 €. A und B kosten 55 €, B und C 65 €. Wie viel kostet B?","30 €","35 €","25 €","Die beiden Paarsummen enthalten B zweimal. Ziehe die Gesamtsumme von 120 € ab.",30],
+    ["Gegeben sind x + y + z = 14, y + z = 9 und y − z = 3. Wie groß ist x?","5","6","3","Ziehe die zweite Gleichung von der ersten ab. y und z fallen weg. Für x bleibt 14 − 9.",5],
+    ["Drei Kisten A, B, C wiegen paarweise A + B = 9 kg, A + C = 11 kg und B + C = 12 kg. Wie viel wiegt A?","4 kg","8 kg","16 kg","Addiere die ersten zwei Gleichungen und ziehe die dritte ab. Dann bleibt 2A = 9 + 11 − 12 = 8. Also A = 4 kg.",4]
+  ],
+  "ma31": [
+    ["Der Rechner meldet für eine Fahrzeit t die Lösungen −2 und 5. Welche passt für Sekunden nach dem Start?","5 s","−2 s","Beide","Zeit nach dem Start kann hier nicht negativ sein. Prüfe rechnerische Ergebnisse am Sachverhalt."],
+    ["Du suchst rechnerisch den Schnittpunkt von f und g. Welche Gleichung soll der Rechner lösen?","f(x) − g(x) = 0","f(x) + g(x) = 0","f′(x) = 0","An der Schnittstelle haben beide Funktionen denselben Wert. Ihre Differenz ist dort null."],
+    ["Für x² = 9 zeigt der Rechner nur x = 3. Es gibt keine Einschränkung auf positive Zahlen. Was fehlt?","x = −3","x = 0","Keine weitere Lösung","Setze −3 ein. Das Quadrat ist ebenfalls 9. Ein numerischer Startwert kann nur zu einer der beiden Lösungen führen."],
+    ["Eine Maschine läuft für 0 ≤ t ≤ 2π. Bei sin(t) = 0,5 erfolgt eine Markierung. Wie viele Zeitpunkte muss der Gleichungslöser finden?","2","1","3","Im Bogenmaß liegen π/6 und 5π/6 im gesuchten Intervall. Beide liefern 0,5. An den Rändern ist der Sinus null.",2]
+  ],
+  "ma32": [
+    ["Gleich schnelle Teams teilen dieselbe Arbeit perfekt auf. Vier Teams brauchen 6 h. Wie lange brauchen acht Teams?","3 h","12 h","4 h","Die Arbeit entspricht 24 Teamstunden. Acht Teams teilen sich diese Arbeit in drei Stunden.",3],
+    ["Der Bremsweg im Modell ist proportional zu v². Wie verändert er sich bei doppelter Geschwindigkeit?","Er vervierfacht sich.","Er verdoppelt sich.","Er halbiert sich.","Setze 2v ein. Das Quadrat liefert den Faktor 2² = 4."],
+    ["Die Zeit ist proportional zu √s. Die Strecke verneunfacht sich. Mit welchem Faktor ändert sich die Zeit?","3","9","81","Beim Ziehen der Wurzel wird der Faktor 9 zu √9 = 3.",3],
+    ["Drei gleich schnelle Pumpen leeren ein Becken in 8 Stunden. Wie lange brauchen vier davon bei unveränderter Leistung?","6 h","7 h","10,67 h","Die Gesamtarbeit beträgt 3 × 8 = 24 Pumpenstunden. Für n Pumpen gilt t = 24/n, bei vier Pumpen also 6 h.",6]
+  ],
+  "ma33": [
+    ["Bei 5 km springt der Tarif von 4 auf 6 €. Wie verhält sich die Preisfunktion an dieser Stelle?","Sie ist unstetig.","Sie ist stetig.","Sie ist dort differenzierbar.","Der linksseitige und der rechtsseitige Grenzwert unterscheiden sich. Der Sprung verhindert Stetigkeit."],
+    ["Links und rechts von x = 2 nähert sich f dem Wert 7. Welcher Funktionswert macht f dort stetig?","f(2) = 7","f(2) = 2","f(2) = 0","Für Stetigkeit muss der Funktionswert gleich dem gemeinsamen Grenzwert sein."],
+    ["Ein Sensor liefert f(t) = (t − 4) ÷ (√t − 2) für t ≥ 0 mit t ≠ 4. Welchem Wert nähert sich f(t) für t gegen 4?","4","0","2","Zerlege t − 4 = (√t − 2)(√t + 2). Für t ≠ 4 bleibt nach dem Kürzen √t + 2. Der Grenzwert ist 2 + 2 = 4.",4],
+    ["Ein Sensor berechnet (t² − 4) ÷ (t − 2). Welchem Wert nähert sich die Ausgabe, wenn t gegen 2 geht?","4","0","2","Für t ≠ 2 kürzt sich (t − 2) aus (t − 2)(t + 2). Der verbleibende Ausdruck t + 2 nähert sich von beiden Seiten 4.",4]
+  ],
+  "de0": [
+    ["Eure letzte Bim fährt zu früh. Du schreibst an die Zeitung. Welcher Satz verlangt eine überprüfbare Änderung?","Bitte testen Sie eine Fahrt um 23 Uhr.","Ein späterer Fahrplan wäre schön.","Die letzte Fahrt geht seit Mai zu früh.","Die Uhrzeit und der Test machen die Forderung überprüfbar. Die anderen Sätze lassen die gewünschte Änderung offen."],
+    ["Du antwortest per Leserbrief auf einen Artikel. Welcher Einstieg macht den Bezug am deutlichsten?","Ihr Bericht „Spätschicht“ vom 4. Mai …","In Ihrer Zeitung las ich vor Kurzem …","Zum Thema Schichtarbeit möchte ich …","Titel und Datum helfen der Redaktion und dem Publikum, deine Antwort dem Beitrag zuzuordnen."],
+    ["Dein Brief soll für einen späteren Bus werben. Welche Begründung passt zu diesem Anliegen?","Der Spätdienst endet erst nach Abfahrt.","Am Busterminal fehlt ein Wartehäuschen.","Früher fuhr die Linie durch den Park.","Die Lücke zwischen Dienstende und Abfahrt begründet, weshalb eine spätere Verbindung helfen würde."],
+    ["Ein Blatt lobt am 8. Mai im Artikel „Freier Platz“ die Fläche vor der Schule. Du vermisst die Bänke. Wie stellst du im Leserbrief den Bezug zum Artikel her?","Ihr Beitrag „Freier Platz“ vom 8. Mai …","Seit vielen Jahren lese ich Ihr Blatt …","Ich hätte einen Wunsch an die Schule …","Titel und Datum machen den Anlass auffindbar. Verbinde ihn danach mit deiner Erfahrung und deinem konkreten Anliegen."]
+  ],
+  "de1": [
+    ["Im Bericht steht „Der Lift steht bis Freitag still. Die Treppe bleibt offen.“ Welche Meldung bleibt bei den Fakten?","Lift bis Freitag außer Betrieb","Station bis Freitag gesperrt","Wieder versagt der Lift!","Der Ausfall betrifft nur den Lift. Eine Sperre der ganzen Station und ein Vorwurf gehen über die Quelle hinaus."],
+    ["80 Personen wurden befragt. 50 wünschen einen Nachtbus. Welcher Satz fasst das Ergebnis genau zusammen?","50 von 80 Befragten sind dafür.","62,5 % der Stadt sind dafür.","Die Stadt richtet die Linie nun ein.","Die Umfrage belegt eine Meinung in dieser Gruppe. Sie belegt weder eine Entscheidung noch die Meinung der ganzen Stadt."],
+    ["Die Meldung nennt mehr Fahrgäste, aber keine Ursache. Welcher Satz passt in eine neutrale Zusammenfassung?","Die Fahrgastzahl ist gestiegen.","Die Werbung war ein voller Erfolg.","Wegen des Regens fuhren mehr mit.","Beschreibe die beobachtete Entwicklung. Eine Ursache darfst du nur übernehmen, wenn die Quelle sie nennt."],
+    ["Ein Protokoll trennt Beschluss und offenen Punkt. „Wir fragen bis Freitag Preise an. Gekauft wird erst nach Freigabe.“ Was ist bereits beschlossen?","Bis Freitag Angebote einholen","Am Freitag den Einkauf freigeben","Die Bestellung sofort aufgeben","Verbindlich ist die Preisanfrage. Die Freigabe ist eine Bedingung für den späteren Kauf. Über ihren Zeitpunkt steht hier nichts."],
+    ["Laut Verein erwägen 12 von 20 befragten Mitgliedern eine Fahrgemeinschaft. Welcher Satz gibt die Meldung inhaltlich korrekt wieder?","Zwölf Befragte ziehen es in Betracht.","Zwölf Mitglieder fahren bereits mit.","Der ganze Verein plant den Umstieg.","Zwölf ist die berichtete Zahl. „In Betracht ziehen“ erhält den Unterschied zwischen Absicht und tatsächlicher Teilnahme."]
+  ],
+  "de2": [
+    ["Du schreibst einen Kommentar zur autofreien Zone. Welcher Satz bezieht eindeutig Stellung?","Die Zone sollte bleiben.","Die Zone ist 400 Meter lang.","Wann endet der Test?","Die Formulierung „sollte bleiben“ enthält ein Urteil. Die Zahl ist eine Angabe, die Frage lässt die Position offen."],
+    ["These „Mehr Bänke erleichtern älteren Gästen den Weg.“ Welcher Beleg stützt sie am besten?","Ältere Gäste brauchen laut Umfrage Pausen.","Der Bezirk hat 30 neue Bänke bestellt.","Der Weg gilt als beliebte Spazierroute.","Die Umfrage belegt das Bedürfnis nach Pausen. Verbinde diesen Befund im Kommentar mit deiner Forderung."],
+    ["Du willst im Kommentar eine Gegenposition fair einführen. Welcher Satz eignet sich?","Anrainer fürchten mehr Lärm.","Die Anrainer übertreiben den Lärm.","Niemand kann ernsthaft dagegen sein.","Die Sorge ist sachlich benannt. Du kannst im nächsten Satz begründet darauf eingehen, ohne Personen abzuwerten."],
+    ["Ein Firmenvideo zeigt nur das Siegerteam einer Überstundenaktion. Welche Stimme brauchst du, um Folgen für die übrige Belegschaft zu beurteilen?","Beschäftigte ohne Teilnahme","Die Leitung der Werbeagentur","Das ausgezeichnete Team noch einmal","Wie die Aktion auf Nichtteilnehmende wirkte, ist im Film offen. Suche nach abweichenden Erfahrungen und vergleiche die Interessen der Quellen."],
+    ["Seit der Bus später fährt, verpassen 18 von 30 Befragten ihren Anschluss. Welche Zeile verbindet eine Haltung mit dem belegten Problem?","Den Anschluss für diese 18 sichern!","Niemand kommt jetzt mehr zur Arbeit.","Das Unternehmen spart absichtlich.","Die Forderung nimmt die 18 Betroffenen ernst und bleibt bei der befragten Gruppe. Für die Absicht des Unternehmens fehlt ein Beleg."]
+  ],
+  "de3": [
+    ["Nachts fahren mehr Züge. Welcher Satz stellt in einer Erörterung zwei Folgen zur Abwägung gegenüber?","Mehr Mobilität steht gegen mehr Lärm.","Spätzüge nützen allen Nachtschichten.","Lärm ist das wichtigste Kriterium.","Eine Abwägung stellt Folgen gegenüber. Im nächsten Schritt gewichtest du sie anhand eines Kriteriums."],
+    ["Du prüfst verlängerte Öffnungszeiten. Welches Gegenargument ist konkret und überprüfbar?","Zwei Spätschichten erhöhen die Kosten.","Das passt nicht zum Charakter des Orts.","Die längeren Stunden könnten stören.","Die Zahl der Schichten und ihre Kosten kannst du prüfen und dem Nutzen längerer Öffnungszeiten gegenüberstellen."],
+    ["Wie schließt du die Erörterung zum teuren Nachtbus mit einem begründeten Urteil?","Die Nachfrage rechtfertigt einen Test.","Für den Bus sprechen mehrere Punkte.","Unklar bleibt, wie viel der Bus kostet.","Das Urteil knüpft an ein Kriterium an. Die Daten zur Nachfrage solltest du zuvor im Hauptteil belegt haben."],
+    ["Eine Bibliothek prüft Sonntagsöffnung. 70 Gäste wünschen sie, zwei Dienste sind unbesetzt. Welcher Schritt macht aus den Fakten eine Abwägung?","Nutzen und Besetzbarkeit vergleichen","Alle 70 Wünsche einzeln aufführen","Die zwei offenen Dienste beschreiben","Eine Erörterung gewichtet Gründe. Die Nachfrage spricht für längere Zeiten. Die Personalfrage entscheidet mit, ob der Vorschlag tragfähig ist."]
+  ],
+  "de4": [
+    ["Auf dem Plakat steht „Wir laufen. Wir liefern. Wir bleiben.“ Wie heißt die Wiederholung desselben Wortes am Satzanfang?","Anapher","Epipher","Alliteration","„Wir“ wird am Beginn mehrerer Sätze wiederholt. Diese Anapher kann den Zusammenhalt des Teams betonen."],
+    ["„Die Stadt schläft.“ Was macht dieser Satz sprachlich mit der Stadt?","Er vermenschlicht sie.","Er spricht die Stadt direkt an.","Er vergleicht zwei Orte.","Schlafen ist hier eine menschliche Tätigkeit, die der Stadt zugeschrieben wird. Das ist eine Personifikation."],
+    ["„Leicht wie eine Feder.“ Welche Beobachtung verbindet Mittel und Wirkung am besten?","Der Vergleich macht das Gewicht fühlbar.","Eine Steigerung betont die Größe.","Die Wiederholung verstärkt den Klang.","„Wie“ verbindet das Produkt mit einem vertrauten Bild. Die Analyse erklärt, wie der Eindruck von Leichtigkeit entsteht."],
+    ["Ein Anbieter titelt „Fahrzeit halbiert“. Im Kleingedruckten steht „Nachtfahrt ohne Zwischenhalte im Vergleich zur Tageslinie“. Was prüfst du zuerst?","Vergleichbare Uhrzeiten und Halte","Die Zahl aller verkauften Fahrkarten","Den Fahrpreis in der Nacht","Unterschiedliche Stopps und Verkehrszeiten können die Differenz erklären. Der Vergleich trägt noch keine Aussage über deine übliche Fahrt."],
+    ["„Wir warten auf den Bus. Wir warten auf die Antwort.“ Welches Stilmittel steht an beiden Satzanfängen?","Eine Anapher","Ein Vergleich","Eine Übertreibung","Die Wörter „Wir warten“ kehren am Satzanfang wieder. Das ist eine Anapher. Die parallele Form verbindet das Verkehrsproblem mit dem politischen Warten."]
+  ],
+  "de5": [
+    ["Eine Figur hält den Schlüssel fest, öffnet aber nicht. Welche Deutung bleibt am Text?","Das Zögern kann auf Angst hindeuten.","Die Figur hat den Schlüssel gestohlen.","Hinter der Tür lauert sicher Gefahr.","Das Zögern ist beobachtbar. „Kann“ markiert Angst als mögliche Deutung. Für Diebstahl oder Gefahr fehlt im Ausschnitt ein Beleg."],
+    ["In der Erzählung bleibt die Tür erst zu, am Ende öffnet sie sich. Was stützt die Deutung „Aufbruch“ besonders?","Der Wechsel von geschlossen zu offen","Der Wechsel von direkter zu indirekter Rede","Die genaue Beschreibung der Türfarbe","Der Wandel des Motivs begleitet die Veränderung der Figur. Zeige beide Textstellen, um die Deutung abzusichern."],
+    ["Zwei Lesarten des Endes widersprechen sich. Wie prüfst du sie?","Für beide passende Textstellen suchen","Nur die Absicht des Autors vermuten","Die häufigere Deutung übernehmen","Vergleiche, welche Details jede Deutung erklärt und wo der Text ihr widerspricht."],
+    ["„Sie stieg ein. Als die Türen zugingen, winkte sie dem leeren Bahnsteig.“ Welche Lesart lässt das Bild zu, ohne eine Vorgeschichte zu erfinden?","Ein Abschied trotz Abwesenheit","Ein verpasster Anschluss in Wien","Ein heimlicher Streit mit dem Bruder","Die Geste passt zu einem Abschied, der leere Bahnsteig lässt die angesprochene Person offen. Mehrere Deutungen sind möglich."]
+  ],
+  "de6": [
+    ["Du sprichst vor dem Bezirk. Welcher Schluss fordert die Zuhörenden direkt zum Handeln auf?","Stimmen Sie heute für den Radweg!","Wir hoffen auf einen neuen Radweg.","Vielen Dank für Ihre Unterstützung.","Der Appell nennt eine Handlung und den Zeitpunkt. Ein Dank allein fordert keine Entscheidung."],
+    ["Welche Frage lädt das Publikum direkt dazu ein, eigene Erfahrungen mit langen Wartezeiten einzubringen?","Wer von Ihnen hat hier schon gewartet?","Wie lang ist die durchschnittliche Wartezeit?","Wann baut die Stadt die Station aus?","Die direkte Anrede aktiviert eigene Erfahrungen der Zuhörenden und stellt einen Bezug zum Thema her."],
+    ["„Wir können den Platz verändern.“ Was bewirkt das inklusive „wir“ in der Rede am ehesten?","Es bezieht das Publikum ein.","Es zitiert die Verwaltung.","Es grenzt die Rednerin ab.","Mit „wir“ schließt die Rednerin das Publikum in eine gemeinsame Handlungsmöglichkeit ein."],
+    ["In einer Teambesprechung reden zwei Personen durcheinander. A will ein Risiko ansprechen, B hat einen Vorschlag. Wie gibst du beiden jetzt Raum für ihren Beitrag?","Erst A zum Risiko, dann B zur Lösung.","B, was folgt aus dem Risiko von A?","A, was hältst du von der Lösung?","Mit Reihenfolge und Aufgabe bekommen beide einen klaren Redeauftrag. Fasse anschließend zusammen und frage, ob du beide richtig verstanden hast."],
+    ["Du willst bei der Versammlung eine Abstimmung über Leihgeräte erreichen. Welcher Satz benennt die Entscheidung, die heute ansteht?","Stimmen wir heute für zwei Leihgeräte!","Wer besitzt eigentlich schon ein Gerät?","Zwei Geräte wären sicher interessant.","Ein Appell verknüpft die angesprochene Gruppe mit einer Handlung, einem Zeitpunkt und einem konkreten Gegenstand."]
+  ],
+  "de7": [
+    ["Der Auftrag lautet „Vergleichen Sie die beiden Routen“. Was gehört in die Antwort?","Gemeinsamkeiten und Unterschiede","Nur die schnellere Route bewerten","Beide Wegbeschreibungen abschreiben","Wähle gemeinsame Kriterien wie Zeit und Preis. Stelle daran fest, worin sich beide Routen ähneln oder unterscheiden."],
+    ["„Begründen Sie Ihre Wahl.“ Welche Antwort erfüllt den Auftrag?","Ich nehme B, weil der Weg kürzer ist.","Ich nehme B, wie schon angekündigt.","Ich habe beide Routen berücksichtigt.","Neben der Entscheidung brauchst du einen sachlich passenden Grund. Hier ist es die Weglänge."],
+    ["„Geben Sie die Hauptaussage wieder und nehmen Sie Stellung.“ Was musst du leisten?","Kernaussage und eigenes Urteil","Inhalt und Aufbau des Texts","Eigene Meinung und Gegenargument","Der Auftrag enthält zwei Tätigkeiten. Trenne die sachliche Wiedergabe von deinem begründeten Urteil."],
+    ["Ein Auftrag verlangt „Beschreiben Sie die Grafik und begründen Sie eine Maßnahme“. Du hast die Werte erklärt. Welcher Schritt fehlt?","Eine Maßnahme aus den Daten ableiten","Die Werte noch einmal sortieren","Die Farben der Grafik erklären","Mit „begründen“ musst du zeigen, warum dein Vorschlag zu einer Beobachtung passt. Ein weiterer beschreibender Satz genügt dafür noch nicht."]
+  ],
+  "de8": [
+    ["In der mündlichen Probe fragt jemand nach einem Beleg für dein Urteil. Wie reagierst du?","Eine passende Stelle nennen und erklären","Den Inhalt der Quelle zusammenfassen","Meine Meinung ausführlicher formulieren","Die Stelle liefert den Beleg. Erkläre anschließend die Verbindung zu deiner These."],
+    ["Du erhältst den Einwand „Das trifft nur für die Innenstadt zu“. Welcher erste Schritt zeigt, dass du zuhörst?","Sie bezweifeln die Übertragbarkeit?","Ich komme jetzt zum nächsten Beispiel.","Ich begründe meine These noch einmal.","Die Rückfrage klärt die Reichweite des Einwands. Danach kannst du deine Aussage einschränken oder verteidigen."],
+    ["Wie leitest du vom Textbefund zu deiner eigenen Bewertung über?","„Daraus schließe ich …“","„Die Autorin schreibt …“","„Im zweiten Absatz steht …“","„Ich schließe“ markiert deine Folgerung. Die anderen Einstiege kündigen eine Wiedergabe der Quelle an."],
+    ["In deiner Klausur steht „Der Kurs ist beliebter“. Belegt sind nur 90 statt 70 Anmeldungen. Welche Größe kannst du auf der Folie sicher nennen?","20 Anmeldungen mehr","20 zusätzliche Abschlüsse","20 zufriedenere Teilnehmende","Die Zahl der Anmeldungen stieg von 70 auf 90. Zufriedenheit und Abschlüsse müssten gesondert erhoben werden."]
+  ],
+  "de9": [
+    ["Du schreibst „Ich warte bis die Bahn kommt“. Wo gehört das Komma hin?","Ich warte, bis die Bahn kommt.","Ich warte bis, die Bahn kommt.","Ich warte bis die Bahn kommt.","„Bis die Bahn kommt“ ist ein Nebensatz. Das Komma steht vor dem einleitenden „bis“."],
+    ["Mira trifft Anna. Mira bringt ein Paket, das Anna gehört. Wie schreibst du das eindeutig?","Mira bringt Annas Paket.","Mira bringt ihr Paket.","Sie bringt ihr Paket.","Das Possessivpronomen kann sich hier auf zwei Personen beziehen. Der Name beseitigt die Mehrdeutigkeit."],
+    ["Welche Schreibweise passt in „Ich hoffe, … der Lift fährt“?","dass","das","daß","Ein Nebensatz ergänzt hier „hoffe“. Die Konjunktion „dass“ lässt sich nicht durch „dieses“ oder „welches“ ersetzen."],
+    ["Du schreibst einer bisher unbekannten Kundin. Welche Formulierung bittet in förmlicher Standardsprache korrekt um eine Rückmeldung?","Könnten Sie uns kurz antworten?","Könntest du uns kurz antworten?","Könnten sie uns kurz antworten?","Bei der direkten förmlichen Anrede wird „Sie“ großgeschrieben. Die Frage im Konjunktiv macht aus der Aufforderung eine höfliche Bitte."]
+  ],
+  "de10": [
+    ["Eine Aufgabe verlangt 270 bis 330 Wörter. Du hast 248. Wie viele fehlen zum Minimum?","22","82","32","Die Untergrenze ist 270. Ergänze mindestens 22 inhaltlich sinnvolle Wörter und prüfe dann den Gesamtumfang.",22],
+    ["Du hast 90 Minuten. Für Planung und Korrektur reservierst du zusammen 20. Wie viel Schreibzeit bleibt für jeden von zwei gleich langen Texten?","35 min","45 min","25 min","Von 90 Minuten bleiben 70 zum Schreiben. Auf zwei gleich lange Texte verteilt sind das je 35 Minuten.",35],
+    ["Ein Text hat 522 Wörter. Erlaubt sind 405 bis 495. Wie viele Wörter musst du mindestens streichen?","27","17","37","522 minus 495 ergibt 27. Kürze Wiederholungen und erhalte die verlangten Inhalte.",27],
+    ["Zwei Texte sollen je 405–495 Wörter haben. Text A hat 520, B hat 428. Wie viele Wörter musst du aus A mindestens streichen?","25","20","0","520 − 495 = 25. Die zulässige Gesamtzahl hebt die Einzelgrenzen nicht auf. B liegt bereits im eigenen Bereich.",25]
+  ],
+  "de11": [
+    ["„Vielleicht fährt am Freitag ein Extrazug.“ Welche Wiedergabe bewahrt den Grad der Sicherheit?","Ein Extrazug ist möglich.","Der Extrazug ist bestätigt.","Es fährt kein Extrazug.","„Vielleicht“ markiert Unsicherheit. Eine Bestätigung oder eine Absage wäre eine stärkere Aussage."],
+    ["Am Funk hörst du „Treffen nach der Schicht“. Welche Rückfrage klärt die fehlende Zeit?","Um wie viel Uhr genau?","Ist die Schicht heute lang?","Treffen wir uns beim Ausgang?","„Nach der Schicht“ lässt die Uhrzeit offen. Eine präzise Zeitfrage schließt genau diese Lücke."],
+    ["„Nur der Eingang am Kanal ist zu.“ Was hast du sicher gehört?","Der Kanaleingang ist geschlossen.","Das ganze Haus ist geschlossen.","Das Gebäude hat nur einen Eingang.","„Nur“ schränkt den Umfang der Schließung ein. Die Aussage lässt sich nicht auf das gesamte Haus ausweiten."],
+    ["„Die Bim fährt voraussichtlich ab Montag wieder, falls die Abnahme klappt.“ Mit welcher Rückfrage prüfst du, ob der Termin sicher ist?","Ist die Abnahme schon bestätigt?","Um wie viel Uhr fährt sie am Montag?","Weshalb wurde die Fahrt abgesagt?","„Voraussichtlich“ und „falls“ lassen den Start offen. Kläre zuerst die Bedingung, bevor du den Fahrplan weitergibst."]
+  ],
+  "en0": [
+    ["A rider says, “Two parcels are missing.” You need the order number. How do you ask politely?","Could I have your order number, please?","Could you confirm your address, please?","Can I offer a refund for that order?","Ask for the detail needed to find this order. A delivery address alone may match several orders, and a refund is premature."],
+    ["“We ordered 30 and received 24.” Which reply confirms the exact problem?","So six are missing, is that right?","So you received six, correct?","You ordered 24, didn’t you?","The difference is six. Repeating it as a question lets the customer correct you."],
+    ["A client wants a replacement. You must check stock first. What can you promise now?","I’ll check what we have in stock.","I’ll have one with you this afternoon.","A replacement is already on its way.","Commit to an action you control. Availability and delivery time have not been confirmed."],
+    ["Your start-up rents tools to students. A potential partner asks about your revenue model. What do you explain first?","How users pay for each rental","How many tools are in the store","How the repair team is organised","A revenue model explains who pays for what and how often. A rental fee, a subscription or a combination could each work here."]
+  ],
+  "en1": [
+    ["A guest arrives at noon. Rooms are ready at three. Luggage storage is free. Make an offer that fits the facts.","We can store your bags until three.","Your room is ready for an early check-in.","We can store your bags for a small fee.","Offer the service that is available and state when it ends. This gives the guest a useful alternative."],
+    ["A visitor asks for a quiet room. A room facing the courtyard costs €10 extra. Ask for consent.","Would the extra €10 be okay?","We’ve upgraded you for an extra €10.","The extra €10 is on your bill now.","The visitor needs to accept the price before you change the reservation."],
+    ["A guest says, “I’d rather stay near the station.” What matters most to them?","The location","The size of the room","The breakfast menu","“I’d rather” expresses a preference. “Near the station” identifies the location they prefer."],
+    ["A town records 500 guest nights across 200 individual guest stays. What was the average length of a stay?","2.5 nights","0.4 nights","3 nights","Divide guest nights by stays. 500 ÷ 200 = 2.5. An average can include a fraction even if people book whole nights.",2.5]
+  ],
+  "en2": [
+    ["The express takes 40 minutes. The local takes 55 and costs €4 less. Compare them accurately.","The express saves 15 minutes.","The express is €4 cheaper.","The local saves 15 minutes.","Subtract the journey times. The faster train is the more expensive one here."],
+    ["Your passenger can leave no earlier than 6 pm. The trains leave at 5:50, 6:10 and 6:35. Offer the first possible service.","The 6:10 would work.","Try the 5:50.","Only the 6:35 is possible.","“No earlier than 6” rules out 5:50. Of the remaining departures, 6:10 is first."],
+    ["“It’s a direct service.” What can you tell the traveller?","You won’t need to change trains.","There are no stops on the way.","You can board any train on the line.","A direct train may still stop at stations. The passenger can stay on the same train throughout the journey."],
+    ["A return train ticket costs €70. A shared car costs €108 in total, plus €12 to park. Two colleagues split the bill equally. What is the car cost per person?","€60","€54","€66","First add the common costs, then split them. (€108 + €12) ÷ 2 = €60 per traveller. Check whether both prices include the return trip.",60]
+  ],
+  "en3": [
+    ["A campaign reached 1,000 people. Fifty of them placed an order. What percentage of those reached placed an order?","5 %","50 %","0.5 %","Divide 50 customers by 1,000 people. The rate is 0.05, or 5 percent.",5],
+    ["Your post got 900 views. There is no sales data. Which claim can you support?","The post received 900 views.","We reached 900 different people.","We won 900 new customers.","One person can view a post more than once. A view count alone tells you neither the number of people nor the number of purchases."],
+    ["You want to compare two headlines fairly. What should you change between the two ads?","Only the headline","The headline and the price","The product and the audience","Keep the rest of the ad and the testing conditions comparable so the headline is the difference you are testing."],
+    ["Of 600 visits to a website, 24 resulted in an order. What percentage of visits led to an order?","4%","2.5%","40%","24 ÷ 600 = 0.04. Multiply by 100 to get 4%. State the base when reporting a conversion rate.",4]
+  ],
+  "en4": [
+    ["A teammate says, “Please leave my name out of the story.” What is the most respectful reply?","I’ll remove your name before we publish.","I’ll use just your first name instead.","I’ll move your name to the credits.","Acknowledge the request and explain the action you will take. Other identifying details may also need checking."],
+    ["Everyone should help shape the decision at tomorrow’s meeting, even if they cannot attend. What helps?","Invite written comments in advance.","Take a vote by a show of hands.","Set aside more time for live questions.","A second way to contribute gives people who cannot attend a chance to have their views heard."],
+    ["A visitor cannot hear a recorded announcement. What is a useful alternative?","A written copy of the message","A slower recording of the message","A repeat announcement on the radio","Changing the format gives the visitor access to the information without relying on hearing."],
+    ["A student wants to take part in a public debate without having their image streamed. What would let them speak and keep their face off camera?","Arrange an audio-only contribution.","Use initials on the live video feed.","Send the recording the next day.","An audio link allows a live contribution without showing the speaker. Ask whether they also need protection against recognition by voice."]
+  ],
+  "en5": [
+    ["A supplier warns of a possible delay. Which update preserves that uncertainty?","The shipment may arrive late.","The shipment is going to be late.","The shipment has already been delayed.","“May” keeps the delay uncertain. The other versions present it as a fact."],
+    ["A local supplier charges more but delivers in two days instead of ten. Explain the trade-off.","It costs more but arrives sooner.","It’s cheaper and faster.","It’s slower and more expensive.","“But” connects an advantage with a drawback. Both parts match the facts given."],
+    ["Your only supplier has stopped shipping. Which long-term change reduces reliance on a single source?","Qualify a second supplier.","Negotiate a longer contract with them.","Order more from them in advance.","A second qualified source gives you another option when the first one cannot deliver."],
+    ["An overseas supplier quotes €12 per item for 40 items plus €80 delivery. What is the delivered cost per item?","€14","€12","€20","The goods cost €480. Add €80 and divide the €560 total by 40. The delivered price is €14 each.",14]
+  ],
+  "en6": [
+    ["You can cover a shift until six, but no later. Set a clear boundary.","I can stay until six.","I’ll stay as long as it takes.","I might turn up at six.","“Until” gives the end of your availability. “At six” would describe a point in time, such as your arrival."],
+    ["You want to make a measurable study plan for this week. Which goal can you check?","I’ll record two talks by Friday.","I’ll improve my talks by Friday.","I’ll speak more confidently this week.","The number of talks and the deadline give you a clear way to check the goal."],
+    ["“I used to work nights.” What does the speaker normally mean?","Night shifts were a past routine.","I’m starting nights next week.","I’m used to working nights now.","“Used to” plus a base verb describes a past habit. “Be used to” means something feels familiar."],
+    ["A night-shift worker says, “I’d take the course if I could attend remotely.” What does that tell you about the decision?","Remote access could make it possible.","They have enrolled in an online course.","They have ruled out studying this year.","The conditional identifies a possible way forward. The speaker has given a condition for taking the course, without confirming a booking."]
+  ],
+  "en7": [
+    ["A viral post claims that “everyone in Vienna agrees”. The survey asked 20 cyclists. What is the main issue?","The sample cannot stand for everyone.","The survey must include every resident.","The views of cyclists cannot be measured.","A small group of cyclists may have very different views from the wider population. Limit the claim to the people surveyed."],
+    ["A friend shares a photo of a “flood today”. Which check best tests whether the photo is current?","Find its earliest dated appearance.","Check how often it has been shared.","Check where the photo was taken.","An older copy could disprove the date in the post. Neither the location nor the number of shares tells you when it was taken."],
+    ["A headline says sales doubled. What information would help you judge the size of the change?","The starting and final sales figures","The total number of people employed","The percentage rise in the share price","Doubling could mean a rise from one to two or from thousands to twice as many. The original figures supply scale."],
+    ["A post says “9 out of 10 residents agree.” Ten people answered a poll in one neighbourhood group. Which description keeps the claim within the evidence?","Nine of the ten respondents agreed.","Nine in ten local households agreed.","Nine residents in each street agreed.","The poll tells us about its ten respondents. It gives no reliable count for the whole area or for individual streets."]
+  ],
+  "en8": [
+    ["A reusable cup needs washing and replaces single-use cups. What should you compare to assess its impact?","Uses, washing and production","Purchase price and packaging alone","Only the water used for washing","A fair comparison includes the resources used to make and clean the cup and how often it is reused."],
+    ["Your team cut waste from 100 kg to 80 kg a week. Describe the change precisely.","Waste fell by 20 percent.","Waste fell to 20 percent.","Waste rose by 20 percent.","“By” describes the size of the change. “To” would describe the final level, which is 80 percent of the original."],
+    ["You have no data on the new bag yet. Which sentence is appropriately cautious?","It could reduce waste if reused.","It always prevents all waste.","It has already cut waste by half.","“Could” and “if” express a possible benefit and its condition. A precise past result would require evidence."],
+    ["A café cuts packaging from 10 g to 8 g per order. Sales rise from 100 to 150 orders. How much packaging is used in the second period?","1 200 g","800 g","1 000 g","Multiply the new packaging weight by the new number of orders. 8 × 150 = 1,200 g. Total use rose despite the smaller package.",1200]
+  ],
+  "en9": [
+    ["An interviewer asks how you handled a late delivery. Which reply gives a concrete example?","I called the client and arranged pickup.","I normally let the client know quickly.","I would offer another delivery slot.","“I called” and “arranged” describe actions in a specific past incident. A habit or a hypothetical response does not give that example."],
+    ["A job advert says “occasional weekend work”. Which question clarifies the schedule?","How often are weekend shifts required?","How much do weekend shifts pay?","Can part-time staff work weekends?","“How often” asks about frequency, which is the unclear part of “occasional”."],
+    ["You can start on 1 June. Which reply is both precise and professional?","I’m available from 1 June.","I should be free early next month.","I’m available until 1 June.","“Available from” names the first date you can work. It gives the employer a clear answer."],
+    ["An applicant says, “I trained the new team.” Which follow-up asks for an observable result?","What could they do on their own afterwards?","Which room did you book for the training?","How many slides did you show the team?","Independent performance provides evidence of learning. Room bookings and slide counts describe how the session was organised."]
+  ],
+  "en10": [
+    ["A chart rises from 20 % to 35 %. How do you report the absolute difference in a talk?","Up 15 percentage points","Up 15 percent","Up 35 percentage points","Subtract the two percentages to get 15 percentage points. The relative increase is 15 divided by 20, or 75 percent."],
+    ["Which phrase signals a contrast between two bars in a chart?","By contrast, the second group …","Similarly, the second group …","To summarise both groups …","“By contrast” signals a difference. “Similarly” signals a likeness and “to summarise” introduces a recap."],
+    ["You see a rise in passenger numbers. The chart gives no reason. Which sentence separates a fact from a possible cause?","Numbers rose. Lower fares may be why.","Lower fares definitely caused it.","Numbers rose because fares fell.","State the observation first. “May” marks the explanation as a hypothesis that needs more evidence."],
+    ["In 2025, 40 of 100 commuters cycled. In 2026, 60 of 200 did. By how many percentage points did the share fall?","10","20","30","The share went from 40% to 30%, a drop of 10 percentage points. The number of cyclists increased by 20.",10]
+  ],
+  "en11": [
+    ["You want to meet at four. Sam prefers six. Suggest a time halfway between.","How about five?","Let’s stick to four.","I’ve booked it for six.","“How about” invites a response. Five is one hour away from each person’s first choice."],
+    ["“I’m worried the route is too expensive.” Which reply acknowledges the concern and invites a solution?","I see. What budget would work?","I see. We’ll stick to the current plan.","Would you like to pay the price now?","A short acknowledgement and an open question keep the negotiation moving."],
+    ["A caller says, “Let’s meet by the bank.” There are two banks nearby. What should you ask?","Which bank do you mean?","Are we meeting at noon?","Should I wait outside?","A clarification question targets the exact ambiguity. It helps both people agree on the same place."],
+    ["During a meeting someone says, “I’m fine with the cost. I just can’t sign by Friday.” Which question checks the actual obstacle?","When would you be able to sign?","What discount would you need?","Why are you rejecting our offer?","The concern is timing. Asking for an alternative date checks whether the agreement can go ahead."]
+  ],
+  "bw0": [
+    ["Du kaufst zehn Hefte zu je 4 € und verkaufst alle zu je 7 €. Wie hoch ist der Rohertrag vor weiteren Kosten?","30 €","70 €","40 €","Der Verkauf bringt 70 €. Ziehe den Wareneinsatz der verkauften Hefte von 40 € ab.",30],
+    ["Dein Stand hat 200 € in der Kasse. Du kaufst 20 Hefte zu je 3 € bar und verkaufst noch nichts. Wie viel Bargeld bleibt?","140 €","200 €","60 €","Der Einkauf bindet 60 € im Lager. Die Kasse sinkt sofort auf 140 €, auch wenn die Ware noch da ist.",140],
+    ["Einkauf 6 €, Verkauf 10 € je Packung. Wie hoch ist die Handelsspanne in Prozent des Verkaufspreises?","40 %","66,7 %","60 %","Der Unterschied von 4 € wird durch den Verkaufspreis von 10 € geteilt. Mit dem Einkaufspreis würdest du den Aufschlag berechnen.",40]
+  ],
+  "bw1": [
+    ["Du verbrauchst täglich 6 Rollen. Nachschub dauert 4 Tage. 10 Rollen sind Reserve. Bei welchem Bestand bestellst du?","34 Rollen","24 Rollen","10 Rollen","Der Bedarf während der Lieferzeit beträgt 24 Rollen. Addiere den Sicherheitsbestand von 10 Rollen.",34],
+    ["Der Meldebestand liegt bei 50 Stück, davon sind 10 Reserve. Täglich gehen 8 Stück weg. Welche Lieferzeit ist eingerechnet?","5 Tage","6,25 Tage","7,5 Tage","Ohne Reserve bleiben 40 Stück für die Lieferzeit. 40 ÷ 8 ergibt fünf Tage.",5],
+    ["Der Bedarf steigt von 5 auf 8 Stück täglich. Lieferzeit und Reserve bleiben gleich. Um wie viele Stück steigt der Meldebestand bei 3 Tagen Lieferzeit?","9 Stück","3 Stück","24 Stück","Pro Tag brauchst du 3 Stück mehr. Über die drei Tage bis zur Lieferung sind das 9 Stück zusätzlich.",9],
+    ["Du verbrauchst täglich 18 Kartons. Die Wiederbeschaffung dauert fünf Tage, der Sicherheitsbestand ist 25. Bei welchem Bestand bestellst du nach?","115","90","43","Der Meldebestand ist Verbrauch während der Lieferzeit plus Reserve. Das ergibt 18 × 5 + 25 = 115 Kartons.",115]
+  ],
+  "bw2": [
+    ["Bestellt waren 25 blaue Hefte. Im Paket liegen 25 rote. Welcher Vermerk hält die Abweichung genau fest?","25 rote statt 25 blauer Hefte","25 rote Hefte zu viel","25 blaue Hefte fehlen, sonst alles korrekt","Halte Soll und Ist getrennt fest. Die Stückzahl stimmt hier, die vereinbarte Farbe weicht ab."],
+    ["Auf dem Lieferschein stehen 80 Stück, du zählst 74. Womit belegst du die Abweichung im Team am besten?","Zählprotokoll und Lieferschein","Auftragsbestätigung und Rechnung","Bestellformular und Lieferschein","Das Protokoll dokumentiert den tatsächlichen Eingang. Der Lieferschein zeigt die aufgeführte Menge."],
+    ["Bei Auftrag 318 sind drei Leuchten defekt. Du willst Ersatz. Welche Reklamation nennt alle nötigen Angaben?","Auftrag 318, drei defekt. Bitte tauschen.","Auftrag 318, drei defekte Leuchten.","Bitte tauschen Sie die Leuchten aus.","Auftragsnummer, Menge, Problem und gewünschter nächster Schritt machen die Nachricht bearbeitbar."],
+    ["Eine Privatkundin kauft im Geschäft eine neue Lampe. Sie ist bei Übergabe defekt. Wie heißt die gesetzliche Haftung für diesen Mangel?","Gewährleistung","Freiwillige Garantie","Zahlungsverzug","Bei einer schon bei Übergabe mangelhaften Ware ist im Verbraucherkauf die gesetzliche Gewährleistung zu prüfen. Dokumentiere den Mangel und die Vereinbarung."]
+  ],
+  "bw3": [
+    ["Ziel sind Buchungen. Anzeige A bringt 100 Klicks und 4 Buchungen, B bringt 50 Klicks und 6 Buchungen. Wer erreicht mehr Buchungen?","Anzeige B","Anzeige A","Beide gleich viele","Zähle die Buchungen. B bringt zwei mehr, obwohl A mehr Klicks erhält."],
+    ["Eine Aktion kostet 120 € und bringt 8 neue Gäste. Wie hoch sind die Kosten pro neuem Gast?","15 €","8 €","0,07 €","Teile die gesamten Aktionskosten von 120 € durch acht gewonnene Gäste.",15],
+    ["Die Kaufquote soll steigen. 12 von 200 Besuchenden kaufen. Wie hoch ist diese Quote in Prozent?","6 %","12 %","16,7 %","12 Käufe unter 200 Besuchen entsprechen 12 ÷ 200 = 0,06 und damit 6 %.",6],
+    ["Ziel sind neue zahlende Kunden. Eine Aktion kostet 900 € und bringt 30 Erstkäufe. Wie viel kostet ein Erstkauf im Mittel?","30 €","27 €","300 €","Teile die Aktionskosten durch die zugerechneten Erstkäufe. 900 ÷ 30 = 30 €. Damit ist noch offen, wie viele Käufe auch ohne Werbung erfolgt wären.",30]
+  ],
+  "bw4": [
+    ["Nur Leni darf die Maschine bedienen und muss beim Druck dort bleiben. Leni und Sam können verpacken. Wer verpackt, während die Maschine läuft?","Sam","Leni","Beide gleichzeitig","Halte Leni für die einzige Aufgabe frei, die nur sie übernehmen kann. So kann der Druck weiterlaufen."],
+    ["Der Druck schafft 50 Hefte je Stunde, die Bindung 30, der Versand 40. Was begrenzt den laufenden Durchsatz?","Die Bindung","Der Versand","Der Druck","Jedes Heft muss alle Stationen durchlaufen. Die langsamste Station begrenzt den Durchsatz auf 30 Hefte pro Stunde."],
+    ["Die Schicht braucht 12 Arbeitsstunden. Zwei gleich schnelle Personen haben je 5 Stunden Zeit. Wie viele Arbeitsstunden fehlen?","2 h","7 h","1 h","Zusammen stehen 10 Arbeitsstunden zur Verfügung. 12 − 10 ergibt die noch offene Arbeit.",2],
+    ["Das Team soll drei Schichtpläne entwerfen. Alle diskutieren sie, die Leitung entscheidet anschließend nach offengelegten Kriterien. Welcher Führungsstil passt am besten?","Kooperativ","Rein autoritär","Laissez-faire","Die Beteiligten gestalten die Entscheidung mit. Die Leitung setzt einen Rahmen und übernimmt die Verantwortung für die Auswahl."]
+  ],
+  "bw5": [
+    ["In der Übungsabrechnung stehen 2 000 € brutto und insgesamt 420 € Abzüge. Welche Auszahlung ergibt sich?","1 580 €","1 160 €","420 €","Von den Bruttobezügen werden die angegebenen Abzüge abgezogen. Übrig bleibt der Nettobetrag.",1580],
+    ["Die Abrechnung zeigt 1 800 € brutto und 360 € zusätzliche Kosten des Betriebs. Wie hoch ist sein gesamter Personalaufwand?","2 160 €","1 440 €","1 800 €","Zum Bruttobetrag kommen im Beispiel noch 360 € Aufwand auf Betriebsseite hinzu.",2160],
+    ["Der Betrieb überweist 1 520 € an die Mitarbeiterin. Der vereinbarte Bruttobezug ist höher. Wie heißt der Betrag auf ihrem Konto hier?","Nettoauszahlung","Gesamter Personalaufwand","Bruttobezug","Die Mitarbeiterin erhält nach den Abzügen den Nettobetrag. Der betriebliche Aufwand kann höher sein."],
+    ["Übungsabrechnung mit erfundenen Beträgen. Brutto 2 400 €, Abzüge der Person 480 €, Zusatzkosten des Betriebs 570 €. Wie hoch ist der Personalaufwand?","2 970 €","1 920 €","2 490 €","Im Modell trägt der Betrieb Brutto plus seine Zusatzkosten. Das sind 2 400 + 570 = 2 970 €. Die Abzüge der Person stecken bereits im Brutto.",2970]
+  ],
+  "bw6": [
+    ["Du kaufst Material auf Ziel. Bezahlt wird erst nächsten Monat. Was entsteht beim Einkauf?","Eine Verbindlichkeit","Ein sofortiger Bankabgang","Eine Forderung an den Lieferanten","Der Lieferant hat noch Geld zu bekommen. Du hast eine offene Verpflichtung, während die Bank unverändert bleibt."],
+    ["Eine bereits gebuchte Lieferantenrechnung über 300 € wird per Überweisung bezahlt. Welche Posten sinken?","Bank und Verbindlichkeiten","Bank und Materialaufwand","Forderungen und Verbindlichkeiten","Die Überweisung reduziert Bankguthaben und offene Schuld. Derselbe Einkauf wird nicht nochmals als Aufwand gebucht."],
+    ["Ein Kunde bezahlt eine bereits verbuchte offene Rechnung per Überweisung. Was passiert mit deiner Forderung?","Sie sinkt.","Sie steigt.","Sie bleibt unverändert.","Der Geldeingang löst die offene Forderung ab. Das Bankguthaben steigt im selben Umfang."],
+    ["Eine bereits als Verbindlichkeit erfasste Rechnung über 720 € geht per Banküberweisung ab. Welcher Buchungssatz passt ohne Skonto?","Verbindlichkeiten an Bank","Bank an Verbindlichkeiten","Reparaturaufwand an Bank","Die Schuld sinkt im Soll, das Bankguthaben im Haben. Der Aufwand wurde mit dem Rechnungseingang erfasst. Eine zweite Erfassung würde ihn doppelt zählen."]
+  ],
+  "bw7": [
+    ["Der Nettopreis beträgt 50 €. Im Beispiel kommen 20 % Umsatzsteuer dazu. Wie hoch ist der Bruttopreis?","60 €","10 €","40 €","20 % von 50 € sind 10 €. Zusammen mit dem Nettopreis macht das 60 €.",60],
+    ["Ein Paket kostet brutto 144 € bei angenommenen 20 % Umsatzsteuer. Wie hoch ist der Nettopreis?","120 €","115,20 €","24 €","Der Bruttopreis entspricht 120 % des Nettopreises. Dividiere 144 durch 1,2.",120],
+    ["Eine Rechnung beträgt 90 € brutto. Der angenommene Steuersatz ist 20 %. Wie viel Steuer steckt im Preis?","15 €","18 €","20 €","Der Nettowert ist 90 ÷ 1,2 = 75 €. Die Differenz von 15 € ist der Steueranteil.",15]
+  ],
+  "bw8": [
+    ["Ein Drucker kostet 2 400 € und wird ohne Restwert über 4 volle Jahre linear abgeschrieben. Wie viel pro Jahr?","600 €","1 200 €","2 400 €","Verteile die Anschaffungskosten gleichmäßig auf die vier Nutzungsjahre. 2 400 ÷ 4 = 600.",600],
+    ["Ein Gerät startet mit 3 000 € Buchwert. Die lineare Abschreibung beträgt 500 € pro Jahr. Welcher Buchwert bleibt nach drei vollen Jahren?","1 500 €","2 500 €","2 000 €","In drei Jahren fallen 3 × 500 € Abschreibung an. Ziehe diese 1 500 € vom Startwert ab.",1500],
+    ["Ein Scanner kostet 1 100 €. Nach 5 vollen Jahren rechnest du mit 100 € Restwert. Wie hoch ist deine lineare Abschreibung im Planmodell?","200 €","220 €","240 €","Im Plan ziehst du den vorgegebenen Restwert ab. Damit verteilen sich 1 000 € auf fünf Jahre. Prüfe bei Steueraufgaben die dort geltenden Regeln.",200],
+    ["Eine Maschine geht am 1. Oktober in Betrieb. Kalenderjahr, reguläre lineare Steuer-AfA in Österreich, Jahresbetrag 800 €. Was gilt für das erste Jahr?","400 €","800 €","200 €","Die Nutzung im ersten Wirtschaftsjahr dauert höchstens sechs Monate. Im Regelfall gilt die halbe Jahres-AfA. Das ergibt 800 ÷ 2 = 400 €.",400]
+  ],
+  "bw9": [
+    ["Im Dezember zahlst du 300 € Miete für Dezember bis Februar zu gleichen Teilen. Wie viel Aufwand gehört ins nächste Jahr?","200 €","100 €","0 €","Von drei Monaten liegen zwei im nächsten Jahr. Januar und Februar erhalten zusammen 200 € Aufwand.",200],
+    ["Du zahlst 600 € im Voraus für sechs gleiche Monate ab Oktober. Welcher Anteil gehört noch in dieses Kalenderjahr?","300 €","600 €","200 €","Oktober, November und Dezember sind drei Monate. Die Hälfte der Zahlung gehört damit ins laufende Jahr.",300],
+    ["Du zahlst im Dezember die gesamte Jännermiete vorab. Welche Abgrenzung passt zum noch ausstehenden Nutzen?","Aktive Rechnungsabgrenzung","Passive Rechnungsabgrenzung","Ein neuer Umsatzerlös","Die Zahlung ist bereits erfolgt, der Aufwand betrifft erst Jänner. Ein aktiver Abgrenzungsposten verschiebt den Aufwand."]
+  ],
+  "bw10": [
+    ["Der Paketpreis beträgt 12 €, die variablen Kosten 7 €. Wie hoch ist der Deckungsbeitrag je Paket?","5 €","19 €","7 €","Vom Verkaufspreis bleiben nach den variablen Kosten 5 € zur Deckung der Fixkosten übrig.",5],
+    ["Ein Zusatzauftrag bringt 80 € und erfordert 62 € zusätzliche Kosten. Die Kapazität ist frei. Um wie viel steigt das Ergebnis?","18 €","62 €","142 €","Ohne verdrängte Aufträge oder weitere Kosten zählen die zusätzlichen Erlöse abzüglich der zusätzlichen Kosten.",18],
+    ["Zwei Produkte teilen eine knappe Maschine. A bringt 6 € Deckungsbeitrag in 3 Minuten, B bringt 5 € in 2 Minuten. Wer bringt mehr pro Minute?","Produkt B","Produkt A","Beide gleich viel","A bringt 2 € je Minute, B bringt 2,50 €. Bei knapper Maschinenzeit entscheidet der Beitrag je Minute."]
+  ],
+  "bw11": [
+    ["1 200 € Werkstattkosten werden nach 60 Maschinenstunden verteilt. Wie hoch ist der Satz je Stunde?","20 €","72 €","12 €","Gemeinkosten geteilt durch Bezugsgröße ergibt den Satz. 1 200 ÷ 60 = 20.",20],
+    ["Der Zuschlag beträgt 15 % der Materialeinzelkosten. Der Auftrag nutzt Material für 400 €. Welcher Zuschlag entfällt auf ihn?","60 €","40 €","15 €","15 % von 400 € sind 60 €. Die 460 € enthalten bereits Material und Zuschlag zusammen.",60],
+    ["Zwei Aufträge brauchen 2 und 6 Maschinenstunden. 160 € werden nach Maschinenzeit verteilt. Welcher Betrag gehört zum längeren Auftrag?","120 €","80 €","40 €","Der längere Auftrag benötigt 6 von 8 Stunden und trägt damit drei Viertel von 160 €.",120],
+    ["Im Betriebsabrechnungsbogen verteilst du 6 000 € Raumkosten nach Fläche. Auf die Werkstatt entfallen 120 von 300 m². Welchen Betrag bekommt sie?","2 400 €","3 600 €","20 €","Pro Quadratmeter sind es 6 000 ÷ 300 = 20 €. Multipliziere mit 120 m². Die Werkstatt trägt 2 400 €.",2400]
+  ],
+  "bw12": [
+    ["Ein Kredit von 5 000 € geht vollständig am Bankkonto ein. Was steigt in der Bilanz?","Bank und Fremdkapital","Bank und Umsatzerlöse","Nur das Eigenkapital","Zum höheren Bankguthaben kommt eine gleich hohe Schuld. Durch die Auszahlung allein entsteht kein Gewinn."],
+    ["Der Betrieb kauft eine Maschine und bezahlt sofort vom Bankkonto. Ignoriere die Steuer. Was beschreibt den Vorgang?","Aktivtausch","Bilanzverlängerung","Passivtausch","Die Maschine nimmt auf der Aktivseite zu und das Bankguthaben im selben Betrag ab. Die Bilanzsumme bleibt gleich."],
+    ["Du tilgst 400 € Kredit vom Bankkonto. Zinsen fallen in diesem Beispiel nicht an. Was passiert mit der Bilanzsumme?","Sie sinkt um 400 €.","Sie bleibt gleich.","Sie steigt um 400 €.","Bank und Kreditschuld nehmen beide ab. Die Bilanz verkürzt sich um 400 €."],
+    ["Eine Maschine kostet 30 000 €. Der Betrieb setzt 12 000 € eigene Mittel ein und finanziert den Rest über einen Kredit. Wie hoch ist der Fremdanteil am Kaufpreis?","60 %","40 %","150 %","Der Kredit beträgt 30 000 − 12 000 = 18 000 €. Bezogen auf 30 000 € ergibt das 60 %. Das ist die Finanzierung dieses Kaufs.",60]
+  ],
+  "bw13": [
+    ["Eine Anlage kostet 6 000 €. Jährlich fließen konstant 1 500 € zurück. Nach wie vielen Jahren ist der Einsatz statisch zurückverdient?","4 Jahre","3 Jahre","6 Jahre","Teile den Einsatz durch den konstanten jährlichen Rückfluss. 6 000 ÷ 1 500 = 4.",4],
+    ["A kostet 9 000 € und bringt jährlich 3 000 € zurück. B kostet 8 000 € und bringt 2 000 € zurück. Welche Anlage amortisiert sich früher?","A nach 3 Jahren","B nach 2 Jahren","Beide nach 4 Jahren","A braucht 9 000 ÷ 3 000 = 3 Jahre. B braucht trotz kleinerem Einsatz 8 000 ÷ 2 000 = 4 Jahre."],
+    ["Die Anfangsausgabe und die Amortisationsdauer sind bekannt. Welche Information fehlt für den Vergleich der gesamten Laufzeit?","Rückflüsse nach der Amortisation","Höhe des ursprünglichen Einsatzes","Dauer bis zur Amortisation","Die Kennzahl endet mit dem Rückverdienen des Einsatzes. Spätere Überschüsse können die Gesamtbeurteilung verändern."]
+  ],
+  "bw14": [
+    ["Die Lieferliste enthält Soll- und Ist-Termine für Mai. Welche Projektfrage lässt sich damit direkt prüfen?","Wie oft kamen Mai-Pakete zu spät?","Wie viele Kunden wechselten zur Konkurrenz?","Wie häufig gab es im April Verspätungen?","Für jedes Mai-Paket kannst du den Ist-Termin mit dem Soll-Termin vergleichen. Daten zum April oder zur Kundentreue fehlen."],
+    ["Dein Projekt soll die Übergabe am Stand verbessern. Welches Ergebnis lässt sich am Ende konkret übergeben?","Eine getestete Übergabecheckliste","Eine schnellere Übergabe am Stand","Eine höhere Zufriedenheit im Team","Die Checkliste ist greifbar. Die Testprotokolle zeigen, wie du sie geprüft und verbessert hast."],
+    ["Du willst die Wartezeit von aktuell 12 Minuten senken. Welches Ziel ist messbar und terminiert?","Im Juni im Mittel unter 9 Minuten","Im Juni die Wartezeit spürbar senken","Auf Dauer im Mittel unter 9 Minuten","Eine Zeitgrenze, eine Messgröße und ein Bezugsmonat ermöglichen einen späteren Soll-Ist-Vergleich."]
+  ],
+  "bw15": [
+    ["Welche Formulierung ist ein Meilenstein im Projekt?","Pilotbetrieb am 8. Mai freigegeben","Zwei Wochen lang Daten sammeln","Jeden Morgen E-Mails lesen","Ein Meilenstein markiert einen überprüfbaren Zustand zu einem Zeitpunkt. Die Datensammlung ist eine Tätigkeit mit Dauer."],
+    ["Zwei Tests brauchen gleichzeitig den einzigen Scanner im Betrieb. Was liegt vor?","Ein Ressourcenkonflikt","Eine Kostenersparnis","Ein freier Zeitpuffer","Beide Tests beanspruchen gleichzeitig dieselbe knappe Ressource. Verschiebe einen Test oder organisiere ein zweites Gerät."],
+    ["Die Auswertung kann erst nach der Befragung beginnen. Die Befragung endet zwei Tage später. Es gibt keinen Puffer. Was folgt?","Die Auswertung startet zwei Tage später.","Der Testlauf verkürzt sich um zwei Tage.","Der Start bleibt trotz Verzögerung gleich.","Die Auswertung hängt vom Ende der Befragung ab. Ohne Puffer verschiebt sich der frühestmögliche Start um zwei Tage."],
+    ["Für die Lageranalyse brauchst du 8 Stunden à 25 € und 60 € Material. Wie hoch sind die geplanten Gesamtkosten?","260 €","200 €","85 €","Die Arbeitszeit kostet 8 × 25 = 200 €. Das Material fällt einmal an. Mit 60 € dazu ergibt sich ein Planwert von 260 €.",260]
+  ],
+  "bw16": [
+    ["Welche Notiz macht einen Messwert im Projekt nachvollziehbar?","Ort, Datum, Messweg und Wert mit Einheit","Datum, Endwert und Name der Teamleitung","Methode, Planwert und Datum der Abgabe","Wer die Erhebung nachvollziehen will, braucht Kontext, Methode und Ergebnis einschließlich Einheit."],
+    ["Du vergleichst die Lieferzeit vor und nach einer Umstellung. Was macht den Vergleich fairer?","Beide Male dieselben Start- und Endpunkte","Nur später langsame Fälle streichen","Die zweite Messung früher beenden","Nur bei gleicher Zeitdefinition sind die Werte direkt vergleichbar. Prüfe zusätzlich, ob die Aufträge ähnlich waren."],
+    ["Ein Anbieter nennt sein Produkt „das schnellste“. Was stärkt den Beleg für deinen Vergleich?","Eine unabhängige Messung mit Methode","Der neueste Produktprospekt des Anbieters","Eine Liste seiner größten Auftraggeber","Eine dokumentierte Messung macht die Behauptung prüfbar. Achte auch auf Testbedingungen und Aktualität."],
+    ["Für deine Projektarbeit behauptest du, die mittlere Abholzeit sei gesunken. Welche Unterlagen erlauben einen fairen Vergleich?","Zeitprotokolle gleichartiger Aufträge","Die geplanten Zeiten im Auftrag","Nur die schnellsten zehn Abholungen","Verwende denselben Start- und Endpunkt, vergleichbare Auftragsarten und einen klaren Zeitraum. Dokumentiere fehlende Werte und die Auswahlregel."]
+  ],
+  "bw17": [
+    ["Im Fachgespräch heißt es „Ihre Stichprobe ist klein“. Welche Antwort geht sachlich darauf ein?","Ich grenze die Aussage auf den Test ein.","Ich rechne die kleine Gruppe auf Wien hoch.","Ich zeige das Ergebnis nur in Prozent.","Benenne die Grenze offen. Erkläre dann, welche Aussage deine Daten dennoch erlauben."],
+    ["Du hast eine Minute für die Kernaussage. Womit beginnst du am besten?","Problem, Ergebnis und Empfehlung","Mit der vollständigen Terminplanung","Mit der gesamten Entstehungsgeschichte","Eine knappe Aussage verbindet Ausgangslage und Befund mit der vorgeschlagenen Handlung. Details kannst du auf Nachfrage erläutern."],
+    ["Jemand fragt, warum du den Median verwendet hast. Einzelne Fahrten waren extrem lang. Was begründet die Wahl?","Der Median reagiert wenig auf Ausreißer.","Der Median lässt Extremwerte einfach weg.","Der Median gewichtet lange Fahrten stärker.","Der mittlere Rang ist robuster gegenüber einzelnen Extremwerten. Die Beobachtungen bleiben trotzdem Teil der Stichprobe."],
+    ["Deine Projektpräsentation zeigt eine gesunkene Retourenquote. Welche Angabe macht eine Folie mit „von 8 % auf 5 %“ nachvollziehbar?","Zeiträume und Anzahl der Lieferungen","Die Dauer der PowerPoint-Erstellung","Die Namen aller Projektmitglieder","Eine Quote braucht einen Nenner und einen Zeitraum. Nenne außerdem, wie eine Retoure gezählt wurde. Prüfe, ob beide Gruppen vergleichbar sind."],
+    ["Im Fachgespräch geht es um einen Auftrag zu 4 000 € mit 30 Tagen Zahlungsziel. Die Ware ist heute geliefert, der Kunde zahlt später. Was erklärt die fehlende Einzahlung?","Es besteht noch eine Forderung.","Die Ware ist noch nicht geliefert.","Der Kunde hat schon bar bezahlt.","Eine Lieferung auf Ziel kann einen Erlös und eine Forderung erzeugen, obwohl auf der Bank noch nichts eingegangen ist. Die Zahlung baut später die Forderung ab."]
+  ],
+  "bw18": [
+    ["Auf deiner Projektliste steht „Quellen im Text und Verzeichnis abgleichen“. Was prüfst du?","Ob jeder Kurzbeleg einen Eintrag hat","Ob alle Einträge gleich viele Zeilen haben","Ob im Anhang alle Seiten nummeriert sind","Ein Kurzbeleg soll eindeutig zu einer vollständigen Quellenangabe führen. Prüfe auch die Zuordnung in Gegenrichtung."],
+    ["Beim PDF-Export ist eine Tabelle abgeschnitten. Was ist vor dem Abgeben sinnvoll?","Layout reparieren und neue PDF prüfen","Die Tabelle nur im Original verkleinern","Die PDF mit höherer Auflösung drucken","Entscheidend ist die tatsächlich abgegebene Datei. Prüfe nach dem erneuten Export alle betroffenen Seiten."],
+    ["Die persönliche Abgabeliste verlangt einen Anhang mit dem Messbogen. Der Verweis ist da, der Bogen fehlt. Was ist noch offen?","Messbogen beilegen und Verweis prüfen","Nur die Seitenzahlen neu berechnen","Den Verweis aus dem Haupttext streichen","Ein Verweis ersetzt den geforderten Inhalt nicht. Vergleiche die endgültigen Dateien mit deiner bestätigten Abgabeliste."],
+    ["Dein Projektprotokoll nennt Datum, Tätigkeit und Dauer aller Schritte. Welche Angabe verlangt die VBS auf der letzten Protokollseite zusätzlich?","Die Summe der geleisteten Stunden","Die geplanten Kosten je Meilenstein","Die Namen aller befragten Kunden","Addiere die protokollierte Dauer über alle Seiten. Der Wert lässt sich dann mit den einzelnen Tätigkeiten abgleichen."]
+  ]
+}

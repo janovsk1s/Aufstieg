@@ -1,0 +1,122 @@
+[
+  {
+    "review": "A hotel guest says, “I asked for a quiet room, not a smaller one.” You have a room of the same size facing the garden. How do you respond?",
+    "answers": [
+      "Sorry about that. Shall I move you to a smaller room on a quiet floor?",
+      "Sorry. Would an equally large room facing the garden suit you?",
+      "I’m sorry. I’ll cancel your stay now and arrange a full refund."
+    ],
+    "key": 1,
+    "why": "Du klärst die Verwechslung und bietest eine passende Alternative an, ohne einen Zimmerwechsel aufzuzwingen."
+  },
+  {
+    "review": "A tourist wants to leave a suitcase at your gallery. Small bags are free, suitcases cost €4 at a nearby locker. What should you say?",
+    "answers": [
+      "You can leave it here for free. We take bags of any size.",
+      "Let me take it to a locker. I’ll check the cost once it’s inside.",
+      "There’s a locker nearby for €4. Would you like directions?"
+    ],
+    "key": 2,
+    "why": "Das Angebot nennt den passenden Ort und den Preis vor der Entscheidung. Die Gratisregel gilt nur für kleine Taschen."
+  },
+  {
+    "review": "You must be at the harbour by 8.40 for a ferry leaving at 9. The tram arrives at 8.35 and the cheaper shuttle at 8.50. Which recommendation respects the boarding rule?",
+    "answers": [
+      "Take the tram. You’ll be there five minutes before check-in closes.",
+      "Take the shuttle. You’ll still be there ten minutes before the ferry leaves.",
+      "Either works, since both arrive before the ferry is due to leave."
+    ],
+    "key": 0,
+    "why": "Die verbindliche Ankunftszeit ist 8.40 Uhr. Nur die Straßenbahn ist laut Fahrplan rechtzeitig dort."
+  },
+  {
+    "review": "An advert brought 30 orders from 150 clicks. A second brought 50 orders from 500 clicks. Which claim about the order rate is accurate?",
+    "answers": [
+      "The first had twice the order rate of the second.",
+      "The second had a higher rate with fifty orders.",
+      "The first brought twice as many orders in total."
+    ],
+    "key": 0,
+    "why": "30 von 150 sind 20 Prozent, 50 von 500 sind 10 Prozent. Absolute Bestellzahl und Anteil beantworten verschiedene Fragen."
+  },
+  {
+    "review": "A wheelchair user wants to join a public workshop upstairs. The lift is out of service. A ground-floor room is free. How can the organiser maintain equal participation?",
+    "answers": [
+      "We could send you the notes and the result of the vote afterwards.",
+      "Could someone attend the workshop upstairs and vote on your behalf?",
+      "Could we hold the whole workshop downstairs so everyone can join?"
+    ],
+    "key": 2,
+    "why": "Der Raumwechsel ermöglicht eine eigene Teilnahme an der Diskussion und Abstimmung. Eine Mitschrift bietet diese Möglichkeit nicht."
+  },
+  {
+    "review": "A supplier abroad offers a lamp for €70 plus €15 shipping. A local supplier asks €82 including delivery. Both meet your deadline. Which conclusion is justified?",
+    "answers": [
+      "The overseas offer saves €12 overall.",
+      "The local offer saves €3 on the costs listed.",
+      "The local price proves that staff earn more."
+    ],
+    "key": 1,
+    "why": "Der Gesamtpreis im Ausland beträgt 85 Euro. Die Differenz von drei Euro sagt nichts über die Arbeitsbedingungen aus."
+  },
+  {
+    "review": "You need one free evening for study. A neighbour wants you to coach a team on both your evenings off, Monday and Thursday. Which answer sets a realistic boundary?",
+    "answers": [
+      "I can do both evenings and still have a free evening for study.",
+      "Let’s put down both nights for now and see which ones I can make.",
+      "I can do one night. Would Monday or Thursday suit you?"
+    ],
+    "key": 2,
+    "why": "Die Zusage schützt den freien Lernabend und gibt der anderen Person zwei konkrete Möglichkeiten zur Auswahl."
+  },
+  {
+    "review": "A film club asks its 40 members about streaming. Thirty prefer watching at home. Which headline respects the evidence?",
+    "answers": [
+      "Three in four members of the film club prefer watching at home.",
+      "The film club now sells three in four cinema tickets online.",
+      "Local cinemas have lost three quarters of their audience."
+    ],
+    "key": 0,
+    "why": "Die Befragung zeigt eine Vorliebe in einem Verein. Sie erfasst weder Ticketkäufe noch einen Rückgang des Kinopublikums."
+  },
+  {
+    "review": "A bakery donated 50 unsold loaves last week. The owner says, “That proves we cut our food waste in half.” What should you ask first?",
+    "answers": [
+      "Which local charity was able to collect the most bread last week?",
+      "How much bread did we discard before and after the change?",
+      "Did giving away those loaves halve our electricity bill as well?"
+    ],
+    "key": 1,
+    "why": "Die Zahl gespendeter Brote reicht für eine Aussage über die Verringerung des Abfalls nicht aus. Dafür brauchst du vergleichbare Abfallmengen."
+  },
+  {
+    "review": "An interviewer asks how you improved a routine at work. Which answer links your own action to an observed result?",
+    "answers": [
+      "I labelled shelves and new staff found items unaided.",
+      "Organised workplaces are extremely important to everyone.",
+      "My supervisor’s labels helped new staff find stock faster."
+    ],
+    "key": 0,
+    "why": "Beschriftete Regale und weniger Nachfragen verbinden eigene Handlung mit beobachtetem Ergebnis. Beim Vorschlag der Führungskraft bleibt dein Anteil offen."
+  },
+  {
+    "review": "Your talk compares course completion. In spring 30 out of 50 finished, in autumn 45 out of 90. Which sentence would you use to explain both figures?",
+    "answers": [
+      "Fifteen more people finished. The rate rose by 15 percentage points.",
+      "More people finished in autumn. The rate fell from 60% to 50%.",
+      "Fewer people finished in autumn because the percentage dropped."
+    ],
+    "key": 1,
+    "why": "Die Anzahl steigt um 15, die Quote sinkt um zehn Prozentpunkte. Ein guter Vortrag hält diese beiden Aussagen auseinander."
+  },
+  {
+    "review": "Your flatmate says, “I’m happy to clean, but mornings are hard for me.” Which response checks the concern and offers a compromise?",
+    "answers": [
+      "Why won’t you help me keep the kitchen clean this week?",
+      "Good. Let’s split the kitchen chores at six tomorrow morning.",
+      "Is it the timing? How about you do evenings and I do mornings?"
+    ],
+    "key": 2,
+    "why": "Die Antwort trennt die Bereitschaft von der Tageszeit und lädt zu einer fairen Aufteilung ein."
+  }
+]

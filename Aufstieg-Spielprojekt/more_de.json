@@ -1,0 +1,122 @@
+[
+  {
+    "review": "Ein Blatt schreibt „Endlich autofrei“, weil der Marktplatz am Samstag für Autos sperrt. Welche Zeile eröffnet einen kritischen Leserbrief aus Sicht einer Standlerin mit erkennbarem Bezug?",
+    "answers": [
+      "Der Marktplatz wird am Samstag für den Autoverkehr gesperrt.",
+      "Ihre Zeitung hat die Verkehrsplanung schon oft zu Recht kritisiert.",
+      "„Endlich autofrei“, schreiben Sie. Wie liefere ich mein Obst an?"
+    ],
+    "key": 2,
+    "why": "Das Zitat benennt den Anlass. Die konkrete Frage zeigt, warum die Standlerin die neue Regel anders beurteilt als die Redaktion."
+  },
+  {
+    "review": "Laut Museumsdirektorin soll der Eintritt für Lehrlinge ab Herbst entfallen, falls der Rat zustimmt. Was muss eine sachliche Kurzfassung bewahren?",
+    "answers": [
+      "Sie plane freien Eintritt für Lehrlinge ab Herbst, sofern der Rat zustimmt.",
+      "Ab Herbst werde der Eintritt erfreulicherweise für alle Jugendlichen frei.",
+      "Der Rat habe freien Eintritt für Lehrlinge ab Herbst beschlossen."
+    ],
+    "key": 0,
+    "why": "Zielgruppe, Termin und offene Zustimmung bleiben erhalten. Die indirekte Rede signalisiert die Wiedergabe einer fremden Aussage."
+  },
+  {
+    "review": "Für das Stadtblatt sollst du die Vergabe aller 20 Schattenplätze an Dauergäste kommentieren. Welche Zeile setzt eine belegbare Pointe mit klarer Haltung?",
+    "answers": [
+      "Das Bad vergibt alle 20 Plätze im Schatten an seine Dauergäste.",
+      "Schatten nur im Abo? Einige Plätze sollten für Tagesgäste frei bleiben.",
+      "Mit den 20 Schattenplätzen will die Leitung Tagesgäste vertreiben."
+    ],
+    "key": 1,
+    "why": "Die Frage spitzt die Verteilung zu und die Forderung zeigt eine Haltung. Ein unbelegtes Motiv der Badleitung braucht es dafür nicht."
+  },
+  {
+    "review": "Ein Betrieb will Besprechungen auf den frühen Morgen legen. Die Frühschicht könnte teilnehmen, die Spätschicht wäre ausgeschlossen. Welches Urteil wägt die Folgen ab?",
+    "answers": [
+      "Der frühe Termin passt gut, weil das Team der Frühschicht dann vor Ort ist.",
+      "Das hilft der Frühschicht. Wechselnde Termine geben allen eine Stimme.",
+      "Die Frühschicht arbeitet am Morgen, die Spätschicht erst am Nachmittag."
+    ],
+    "key": 1,
+    "why": "Der Wechsel verbindet den Vorteil mit einer Antwort auf den Einwand. Mitsprache wird als Kriterium sichtbar."
+  },
+  {
+    "review": "Ein Aufruf lautet „Kein Licht. Kein Weg. Keine Chance.“ Welche Analyse verknüpft Form und beabsichtigte Wirkung?",
+    "answers": [
+      "Die Satzfragmente steigern das Problem von Dunkelheit zu Ausweglosigkeit.",
+      "Das Wort „Licht“ steht am Ende des ersten der drei Satzfragmente.",
+      "Die kurzen Sätze erzählen, wie der Autor im Dunkeln den Weg verlor."
+    ],
+    "key": 0,
+    "why": "Die knappe Reihung steigert die Tragweite der Aussagen. Eine reine Positionsangabe lässt die Funktion offen."
+  },
+  {
+    "review": "„Sie packte den Koffer. Den Fahrplan legte sie aufgeschlagen aufs Bett. Am Morgen saß sie noch da.“ Welche Deutung greift den Bruch am Schluss auf?",
+    "answers": [
+      "Ihre Reise ist nachweislich an einem Bahnstreik gescheitert.",
+      "Der gepackte Koffer beweist, dass sie längst abgefahren ist.",
+      "Trotz der Vorbereitungen scheint sie vor der Abreise zu zögern."
+    ],
+    "key": 2,
+    "why": "Der Koffer signalisiert Aufbruch, das Bleiben am Morgen stellt ihn infrage. Über den Grund erfahren wir nichts Sicheres."
+  },
+  {
+    "review": "Die Vollversammlung kann einen ruhigen Lesetag pro Woche beschließen. Welcher Schluss einer Meinungsrede nutzt gemeinsame Erfahrung und fordert einen konkreten Schritt?",
+    "answers": [
+      "Wir kennen den Lärm. Stimmen wir für einen ruhigen Mittwoch!",
+      "Auch ich kenne den Lärm. Hoffen wir auf ruhigere Zeiten im nächsten Jahr.",
+      "Lasst uns überlegen, wie andere Bibliotheken mit dem Lärm umgehen."
+    ],
+    "key": 0,
+    "why": "„Wir“ bindet die Zuhörenden ein. Der Mittwoch macht aus dem Anliegen einen abstimmbaren Vorschlag."
+  },
+  {
+    "review": "„Fassen Sie die Kritik zusammen und nehmen Sie zu einer Forderung Stellung.“ Welche Lösung erfüllt beide Aufträge?",
+    "answers": [
+      "Alle Forderungen auflisten und ein weiteres Zitat ergänzen.",
+      "Die Einwände bündeln und eine Forderung begründet beurteilen.",
+      "Zwei Forderungen nach Aufbau vergleichen und sprachlich analysieren."
+    ],
+    "key": 1,
+    "why": "Eine Stellungnahme verlangt ein eigenes begründetes Urteil. Analyse oder eine längere Liste decken diesen Teil nicht ab."
+  },
+  {
+    "review": "Du hast in der Klausur aus mehr Anmeldungen auf höhere Zufriedenheit geschlossen. Die Prüferin fragt nach deinem Beleg. Was ist fachlich überzeugend?",
+    "answers": [
+      "Mehr Anmeldungen belegen, dass mein Urteil über die Zufriedenheit zutrifft.",
+      "Ich lese den Absatz samt Zahlen vor. Dann wird mein Schluss deutlicher.",
+      "Ich belege nur Zuwachs. Zur Zufriedenheit bräuchte ich eine Umfrage."
+    ],
+    "key": 2,
+    "why": "Die Antwort geht auf den Einwand ein, begrenzt die Aussage und nennt eine passende zusätzliche Quelle."
+  },
+  {
+    "review": "Selma reicht auf Wunsch von Pia einen Plan ein. Welcher Satz macht die Rollen eindeutig und ist korrekt geschrieben?",
+    "answers": [
+      "Pia bittet Selma den Plan, einzureichen.",
+      "Pia bittet Selma, den Plan einzureichen.",
+      "Selma bittet Pia, den Plan einzureichen."
+    ],
+    "key": 1,
+    "why": "Die bittende Person ist Pia. Selma soll handeln. Das Komma trennt die erweiterte Infinitivgruppe vom Hauptsatz."
+  },
+  {
+    "review": "Bei der Schreibprobe sind noch 25 Minuten übrig. Text A hat 325 Wörter bei 270–330, Text B 535 bei 540–660. In B fehlt ein Arbeitsauftrag. Wie gehst du vor?",
+    "answers": [
+      "Ich verlängere A um zehn Wörter, damit die Summe höher wird.",
+      "Ich ändere nur die Überschriften, weil die Gesamtzahl im Bereich liegt.",
+      "Ich hole den Auftrag in B nach und prüfe dann beide Texte."
+    ],
+    "key": 2,
+    "why": "B braucht eine inhaltliche Ergänzung. A ist bereits nahe an der oberen Grenze. Die Gesamtzahl allein sagt zu wenig aus."
+  },
+  {
+    "review": "Im Interview heißt es „Wir prüfen bis Montag, ob wir im August liefern können.“ Welche Rückfrage klärt die Zusage, ohne sie vorwegzunehmen?",
+    "answers": [
+      "Wissen wir am Montag, ob Sie im August liefern können?",
+      "Was hat Sie bewogen, schon am kommenden Montag zu liefern?",
+      "Warum haben Sie die für August geplante Lieferung abgesagt?"
+    ],
+    "key": 0,
+    "why": "Am Montag soll die Prüfung abgeschlossen sein. Ob im August geliefert wird, ist noch offen."
+  }
+]

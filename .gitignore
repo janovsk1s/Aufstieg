@@ -1,0 +1,27 @@
+# Local builds and release attachments
+*.exe
+*.pck
+*.zip
+*.mp4
+*.avi
+*.partial
+
+# Godot caches and local settings
+.godot/
+export_credentials.cfg
+.env
+.env.*
+*.key
+*.pfx
+*.p12
+
+# Player profiles and test output
+stand.json
+flux.json
+flux2.json
+*.bak
+*.tmp
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db

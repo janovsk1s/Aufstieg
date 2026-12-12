@@ -1,0 +1,452 @@
+[
+  [
+    "Die letzte Bim",
+    "Laut Fahrplan fährt die letzte Bim ab Samstag um 23.40 Uhr. Das Angebot gilt vorerst nur am Wochenende.",
+    "Ab *Donnerstag fährt die letzte Bim um *23.04 Uhr. Das neue Angebot gilt vorerst nur am *Werktag.",
+    [
+      [
+        "Samstag",
+        "Montag",
+        "Dienstag",
+        "Der Fahrplan nennt Samstag als ersten Tag. Verändere den Beginn der Regelung in der Meldung nicht."
+      ],
+      [
+        "23.40",
+        "23.14",
+        "23.45",
+        "Achte auf die Reihenfolge der Minutenziffern. Aus vierzig Minuten wurden im Entwurf vier."
+      ],
+      [
+        "Wochenende.",
+        "Mittwoch.",
+        "Feiertag.",
+        "Der Zusatz „nur am Wochenende“ begrenzt das Angebot. Werktage sind eine andere Gruppe von Tagen."
+      ]
+    ]
+  ],
+  [
+    "Die Passage öffnet",
+    "Drei Stellen betreffen die Zeichensetzung und die Konjunktion im Nebensatz.",
+    "Wer die Passage *nutzt spart Zeit. Der Bezirk *meldet *das der Weg ab heute frei ist.",
+    [
+      [
+        "nutzt,",
+        "nutzt.",
+        "nutzt:",
+        "„Wer die Passage nutzt“ ist ein vorangestellter Nebensatz. Das Komma trennt ihn vom Hauptsatz."
+      ],
+      [
+        "meldet,",
+        "meldet;",
+        "meldet –",
+        "Vor dem mit „dass“ eingeleiteten Nebensatz steht ein Komma."
+      ],
+      [
+        "dass",
+        "daß",
+        "dieses",
+        "Die Konjunktion „dass“ leitet den Inhalt der Meldung ein. Du kannst sie hier nicht durch „dieses“ ersetzen."
+      ]
+    ]
+  ],
+  [
+    "Lange Warteschlange",
+    "90 Reisende beantworteten die Umfrage. 54 davon wünschen sich mehr Schalter. Es gibt noch keinen Beschluss.",
+    "Von 90 *Mitarbeitenden wünschen sich *45 mehr Schalter. Ob weitere Schalter öffnen, ist *entschieden.",
+    [
+      [
+        "Reisenden",
+        "Beschäftigten",
+        "Anrainern",
+        "Die Befragten waren Reisende. Für andere Gruppen gibt die Umfrage keinen Befund her."
+      ],
+      [
+        "54",
+        "60",
+        "50",
+        "54 der 90 Befragten haben so geantwortet. 60 wäre der Prozentanteil, nicht die Anzahl."
+      ],
+      [
+        "offen.",
+        "geklärt.",
+        "bekannt.",
+        "Eine Umfrage zeigt Wünsche. Ob die Schalter wirklich kommen, wurde noch nicht entschieden."
+      ]
+    ]
+  ],
+  [
+    "Ein Bus für die Nacht",
+    "Du redigierst einen neutralen Bericht. Die Stadt prüft einen Nachtbus. Der Test könnte im Mai starten.",
+    "Die Stadt *beschließt einen Nachtbus. Der Test *muss laut Stadt im *Juni starten.",
+    [
+      [
+        "prüft",
+        "bestellt",
+        "eröffnet",
+        "Eine Prüfung ist eine frühe Phase. Ein Beschluss oder eine Bestellung würde mehr voraussetzen."
+      ],
+      [
+        "könnte",
+        "wird",
+        "sollte",
+        "„Könnte“ erhält den Grad der Unsicherheit. Eine Pflicht oder Empfehlung steht nicht in der Quelle."
+      ],
+      [
+        "Mai",
+        "April",
+        "Juli",
+        "Übernimm den möglichen Startmonat Mai, auch wenn der Beginn noch unter Vorbehalt steht."
+      ]
+    ]
+  ],
+  [
+    "Am Fluss",
+    "Prüfe Groß- und Kleinschreibung. Achte auf Nomen und substantivierte Ausdrücke.",
+    "Beim *laufen am Kanal gibt es viel *neues zu sehen. Besonders schön ist das *licht am frühen Morgen.",
+    [
+      [
+        "Laufen",
+        "LAUFEN",
+        "läufen",
+        "„Beim“ enthält den Artikel „dem“. Der Infinitiv wird hier wie ein Nomen gebraucht und großgeschrieben."
+      ],
+      [
+        "Neues",
+        "neues,",
+        "neue",
+        "Nach „viel“ steht ein substantiviertes Adjektiv ohne folgendes Nomen. Es heißt „viel Neues“."
+      ],
+      [
+        "Licht",
+        "licht,",
+        "lichte",
+        "Der Artikel „das“ gehört hier zum Nomen „Licht“."
+      ]
+    ]
+  ],
+  [
+    "Nach dem Regen",
+    "Nur der Zugang am Kai ist gesperrt. Die Station bleibt offen. Der Ersatzweg führt über den Markt.",
+    "Der Zugang am *Park ist gesperrt. Die Station bleibt *geschlossen. Der Ersatzweg führt über den *Steg.",
+    [
+      [
+        "Kai",
+        "Ring",
+        "Turm",
+        "Die Sperre betrifft ausdrücklich den Zugang am Kai. Die Ortsangabe entscheidet über die richtige Route."
+      ],
+      [
+        "offen.",
+        "gesperrt.",
+        "unzugänglich.",
+        "Eine gesperrte Tür bedeutet keine Sperre der ganzen Station. Hier bleibt sie geöffnet."
+      ],
+      [
+        "Markt.",
+        "Hof.",
+        "Platz.",
+        "Der Ersatzweg führt laut Quelle über den Markt. Ein anderer Ort würde Reisende fehlleiten."
+      ]
+    ]
+  ],
+  [
+    "Die Eröffnung",
+    "Achte auf die Übereinstimmung von Subjekt und Verb. Wer tut jeweils etwas?",
+    "Die beiden Türen *öffnet gleichzeitig. Die Reisegruppe *betreten den Saal. Die Musikerin und ihr Team *beginnt pünktlich.",
+    [
+      [
+        "öffnen",
+        "öffnest",
+        "öffnete",
+        "„Die beiden Türen“ steht im Plural. Dazu passt die Form „öffnen“."
+      ],
+      [
+        "betritt",
+        "betretet",
+        "betrittst",
+        "„Die Reisegruppe“ ist das Subjekt im Singular. Darum steht auch das Verb im Singular."
+      ],
+      [
+        "beginnen",
+        "beginnst",
+        "beginne",
+        "Zwei eigenständige Subjekte sind mit „und“ verbunden. Das Verb steht im Plural."
+      ]
+    ]
+  ],
+  [
+    "Auf den Dächern",
+    "Setze „seit“ und „seid“ passend ein. Gemeint ist eine Nachricht der Crew an zwei Gäste.",
+    "„Ihr *seit heute zum ersten Mal dabei. *Seid Montag trainieren wir hier. Wann *seit ihr wieder in Wien?“",
+    [
+      [
+        "seid",
+        "seit,",
+        "seiet",
+        "Das Verb „sein“ lautet in der zweiten Person Plural „ihr seid“."
+      ],
+      [
+        "Seit",
+        "Seid,",
+        "Seiet",
+        "Mit „seit“ beginnt eine Zeitangabe. Am Satzanfang schreibst du das Wort groß."
+      ],
+      [
+        "seid",
+        "seit,",
+        "sind",
+        "Die Frage lässt sich in „Ihr seid wieder in Wien“ zurückverwandeln. Gesucht ist die Verbform."
+      ]
+    ]
+  ],
+  [
+    "Der neue Radweg",
+    "Redigiere die indirekte Rede im Konjunktiv I. Die Sprecherin sagte „Ich bin bereit. Ich habe Zeit. Ich komme morgen.“",
+    "Die Sprecherin erklärte, sie *ist bereit. Sie *hat Zeit und *kommt am nächsten Tag.",
+    [
+      [
+        "sei",
+        "wäre",
+        "wird",
+        "„Sei“ ist der Konjunktiv I von „sein“. Der Auftrag verlangt ausdrücklich diese Form der indirekten Rede."
+      ],
+      [
+        "habe",
+        "hätte",
+        "hatte",
+        "Der Konjunktiv I von „haben“ in der dritten Person Singular lautet „habe“."
+      ],
+      [
+        "komme",
+        "käme",
+        "kam",
+        "Aus „ich komme“ wird „sie komme“. „Käme“ gehört zum Konjunktiv II."
+      ]
+    ]
+  ],
+  [
+    "Mehr Licht im Park",
+    "Eine Leserin schreibt höflich an die Redaktion. Der Brief richtet sich durchgehend an „Sie“.",
+    "Vielen Dank für *deinen Bericht. Ich bitte *euch um eine Ergänzung. Könnten *sie auch die Anrainer befragen?",
+    [
+      [
+        "Ihren",
+        "euren",
+        "ihrem",
+        "Der Brief richtet sich förmlich an die Redaktion. „Bericht“ steht hier im Akkusativ, daher „Ihren Bericht“."
+      ],
+      [
+        "Sie",
+        "euch,",
+        "du",
+        "Die förmliche Anrede lautet im Akkusativ „Sie“. Bleibe bei derselben Anrede."
+      ],
+      [
+        "Sie",
+        "ihr",
+        "du",
+        "Die Höflichkeitsanrede „Sie“ schreibt man groß, auch mitten im Satz."
+      ]
+    ]
+  ],
+  [
+    "Die neue Linie",
+    "Im April nutzten 200 Personen den Bus, im Mai 250. Die Ursache des Anstiegs ist noch unbekannt.",
+    "Im Mai stieg die Zahl von *2000 auf 250. Das ist ein Plus von *50 Prozent. Der Grund dafür ist *bekannt.",
+    [
+      [
+        "200",
+        "150",
+        "205",
+        "April ist der Ausgangsmonat mit 200 Personen. Eine zusätzliche Null kehrt die Richtung des Vergleichs um."
+      ],
+      [
+        "25",
+        "20",
+        "5",
+        "50 zusätzliche Personen geteilt durch 200 Personen im April ergeben 0,25. Das entspricht 25 Prozent."
+      ],
+      [
+        "unbekannt.",
+        "bestätigt.",
+        "bewiesen.",
+        "Die Daten zeigen einen Anstieg. Laut Quelle ist seine Ursache noch unbekannt."
+      ]
+    ]
+  ],
+  [
+    "Der stille Platz",
+    "Ein Kommentar fordert längere Öffnungszeiten für den Markt. Er begründet das mit der Nachfrage und räumt Lärm als Einwand ein.",
+    "Der Markt sollte *früher schließen. *Dagegen spricht die starke Nachfrage am Abend. Der mögliche Lärm ist ein *Vorteil.",
+    [
+      [
+        "später",
+        "sofort",
+        "mittags",
+        "Längere Öffnungszeiten am Abend bedeuten, den Markt später zu schließen."
+      ],
+      [
+        "Dafür",
+        "Dagegen,",
+        "Dennoch",
+        "Die starke Nachfrage stützt die Forderung. „Dafür“ macht den Zusammenhang klar."
+      ],
+      [
+        "Einwand.",
+        "Erfolg.",
+        "Beweis.",
+        "Der Lärm ist ein möglicher Nachteil, den der Kommentar als Gegenargument berücksichtigt."
+      ]
+    ]
+  ],
+  [
+    "Nach der Vorstellung",
+    "Prüfe die Fälle nach „mit“, „für“ und „aus“. Die Form des Artikels muss zur Präposition passen.",
+    "Mit *den letzten Zug kommt die Band zurück. Für *dem Aufbau fehlt Personal aus *das Team.",
+    [
+      [
+        "dem",
+        "der",
+        "das",
+        "„Mit“ verlangt den Dativ. Im Singular heißt es „mit dem letzten Zug“."
+      ],
+      [
+        "den",
+        "der",
+        "des",
+        "„Für“ regiert den Akkusativ. Das maskuline Nomen erhält den Artikel „den“."
+      ],
+      [
+        "dem",
+        "den",
+        "des",
+        "„Aus“ steht mit dem Dativ. Zu „Team“ passt „aus dem Team“."
+      ]
+    ]
+  ],
+  [
+    "Die erste Probe",
+    "Prüfe die Zeitformen. Der gesamte Bericht steht im Präteritum.",
+    "Die Crew *beginnt am Morgen. Der erste Zug *fährt um sechs Uhr ein. Dann *schreiben alle ihre Eindrücke auf.",
+    [
+      [
+        "begann",
+        "beginne",
+        "beginnen",
+        "Die Vergangenheitsform von „beginnen“ lautet in der dritten Person Singular „begann“."
+      ],
+      [
+        "fuhr",
+        "fahre",
+        "fahren",
+        "Die Präteritumform von „einfahren“ ist „fuhr ein“. Der Verbzusatz bleibt am Satzende."
+      ],
+      [
+        "schrieben",
+        "schrieb",
+        "schreibt",
+        "„Alle“ verlangt den Plural. Die passende Vergangenheitsform lautet „schrieben“."
+      ]
+    ]
+  ],
+  [
+    "Der große Test",
+    "In einem Kommentar steht „Wir warten. Wir hoffen. Wir handeln.“ Untersuche das wiederholte Wort an den Satzanfängen.",
+    "Das Wort *„handeln“ steht jeweils am *Satzende. Diese Wiederholung heißt *Epipher.",
+    [
+      [
+        "„Wir“",
+        "„warten“",
+        "„hoffen“",
+        "Nur „Wir“ kommt in allen drei Sätzen vor. Zitiere genau die Wiederholung."
+      ],
+      [
+        "Satzanfang.",
+        "Absatzende.",
+        "Textende.",
+        "In jedem Satz steht „Wir“ gleich an erster Stelle. Der Ort im Satz bestimmt den Fachbegriff."
+      ],
+      [
+        "Anapher.",
+        "Metapher.",
+        "Ironie.",
+        "Die Wiederholung am Anfang aufeinanderfolgender Sätze nennt man Anapher. Eine Epipher stünde am Schluss."
+      ]
+    ]
+  ],
+  [
+    "Ein unsicheres Ende",
+    "Im Text steht nur „Sie zögerte. Dann steckte sie den Schlüssel wieder ein.“ Eine Interpretation muss am Text bleiben.",
+    "Die Figur *jubelt und *verliert den Schlüssel. Angst ist als Erklärung *bewiesen.",
+    [
+      [
+        "zögert",
+        "lächelt",
+        "flieht",
+        "Zögern ist die einzige beschriebene Reaktion. Andere Gefühle wären zusätzliche Annahmen."
+      ],
+      [
+        "verstaut",
+        "zerbricht",
+        "übergibt",
+        "Den Schlüssel einzustecken bedeutet hier, ihn zu verstauen. Für einen Verlust gibt es keinen Beleg."
+      ],
+      [
+        "denkbar.",
+        "gewiss.",
+        "belegt.",
+        "Das Zögern erlaubt mehrere Lesarten. Angst ist eine mögliche Erklärung, aber keine gesicherte Beobachtung."
+      ]
+    ]
+  ],
+  [
+    "Die Freigabe",
+    "Eine Eilmeldung soll neutral klingen. Die Behörde bestätigt den Neubau. Weder Kosten noch Termin sind bekannt.",
+    "Die Behörde *bestreitet den Neubau. Kosten und Termin sind *fixiert. Weitere *fantastische Details fehlen.",
+    [
+      [
+        "bestätigt",
+        "bezweifelt",
+        "verhindert",
+        "Die Behörde bestätigt das Vorhaben. Übernimm diese Aussage, ohne ihre Bedeutung zu ändern."
+      ],
+      [
+        "offen.",
+        "beschlossen.",
+        "veröffentlicht.",
+        "Weder zu den Kosten noch zum Termin liegt eine belastbare Angabe vor."
+      ],
+      [
+        "konkrete",
+        "großartige",
+        "skandalöse",
+        "„Konkrete Details“ beschreibt den Informationsstand. Die anderen Adjektive bewerten das Projekt."
+      ]
+    ]
+  ],
+  [
+    "Freie Plätze",
+    "Der Veranstalter nennt 120 Plätze, 90 Reservierungen und 30 freie Plätze. Die Meldung soll diese Zahlen wiedergeben.",
+    "Der Saal bietet *90 Plätze. Davon sind *30 reserviert. Noch *120 Plätze stehen zur Verfügung.",
+    [
+      [
+        "120",
+        "150",
+        "60",
+        "Die Gesamtzahl ist die Summe aus reservierten und freien Plätzen. Sie beträgt 120."
+      ],
+      [
+        "90",
+        "60",
+        "120",
+        "Die Reservierungen umfassen 90 Plätze. Sie sind von den noch freien Plätzen zu unterscheiden."
+      ],
+      [
+        "30",
+        "90",
+        "60",
+        "120 Plätze insgesamt abzüglich 90 Reservierungen ergeben 30 freie Plätze."
+      ]
+    ]
+  ]
+]

@@ -1,0 +1,434 @@
+[
+  [
+    "Missing parcel",
+    "Mira",
+    "ma",
+    "Kläre eine fehlende Lieferung.",
+    [
+      [
+        "We ordered twelve notebooks. Only ten came this morning. Can you sort this out?",
+        "Just to check, two are missing?",
+        "Yes, it was order thirty-one. I still need the other two by Friday. Can you guarantee that?",
+        "I’ll check stock and call you back today.",
+        "Thanks. Where should I send a photo of the package?"
+      ],
+      [
+        "So you ordered ten and received twelve?",
+        "It was the other way round. Twelve were on the order.",
+        "You’ll have both by Friday, guaranteed.",
+        "How can you be sure before you’ve checked the stock?"
+      ],
+      [
+        "I’m sorry that all twelve went missing.",
+        "Ten of them are here. Could you check how many are missing?",
+        "I’ll just cancel the whole order for you.",
+        "I still need the notebooks. Could you check stock first?"
+      ]
+    ],
+    [
+      "Please send",
+      "the photo",
+      "to our",
+      "support desk."
+    ],
+    "from our",
+    "Check quantities before promising delivery. “I’ll check” commits you to an action you can take.",
+    "I’ll send it now. Thanks for getting back to me."
+  ],
+  [
+    "Early arrival",
+    "Greta",
+    "bw",
+    "Biete eine Lösung vor dem Check-in an.",
+    [
+      [
+        "My room isn’t ready until three. Can I leave my bags here for free? Your website says I can.",
+        "Yes, we can store them until check-in.",
+        "Great. Is there a quiet room available? I saw one facing the courtyard for ten euros extra.",
+        "Would you like that room for an extra ten euros?",
+        "Yes, please. Can I pay when I leave?"
+      ],
+      [
+        "Your room is ready to use right now.",
+        "The front desk said three. I just need a place for my bags.",
+        "I’ve added the fee to your bill already.",
+        "Please ask me before you change the booking."
+      ],
+      [
+        "Storage is ten euros per bag today.",
+        "The website says storage is free. Could you check that?",
+        "The courtyard room is included in your rate.",
+        "The listing says there’s an extra charge. What would it be?"
+      ]
+    ],
+    [
+      "You can",
+      "pay when",
+      "you check",
+      "out."
+    ],
+    "off.",
+    "“Would you like …?” lets a guest decide before you change a booking. “Check out” means leaving the hotel.",
+    "Perfect. I’ll collect my bags at three."
+  ],
+  [
+    "Last connection",
+    "Sam",
+    "en",
+    "Finde die früheste passende Verbindung.",
+    [
+      [
+        "I can’t leave before six. There are trains at five fifty, six ten and six forty. Which is the first I can take?",
+        "The six ten is your first option.",
+        "It’s marked as direct. Will I need to change trains?",
+        "No, you can stay on the same train.",
+        "Brilliant. What time should I be on the platform? Tell me to get there ten minutes early."
+      ],
+      [
+        "The five fifty should work for you.",
+        "That leaves before six. I’ll still be at work.",
+        "Yes, you’ll need a different train halfway.",
+        "Why would I need to change if the service is direct?"
+      ],
+      [
+        "Only the six forty leaves after six.",
+        "Isn’t there an earlier one just after six?",
+        "No, and it won’t stop at any stations.",
+        "I can see two stops on the timetable. Does direct really mean non-stop?"
+      ]
+    ],
+    [
+      "Please be",
+      "on the",
+      "platform by",
+      "six o’clock."
+    ],
+    "six twenty.",
+    "“By” sets the latest time. A direct train can make several stops without requiring a change.",
+    "Six it is. See you there."
+  ],
+  [
+    "Poster test",
+    "Otto",
+    "de",
+    "Unterscheide Aufrufe und Verkäufe.",
+    [
+      [
+        "Our advert got nine hundred views. Can I say nine hundred different people saw it?",
+        "We can report views. People may watch twice.",
+        "How can we test whether a new headline gets more clicks?",
+        "Keep everything else the same and change the headline.",
+        "What measure should we compare if the ads have different numbers of views?"
+      ],
+      [
+        "Yes. A view always means a different person.",
+        "I watched it three times myself. Would that count as three people?",
+        "Change the price and the headline together.",
+        "Then how would I know which change made the difference?"
+      ],
+      [
+        "It means we sold nine hundred tickets.",
+        "I only have viewing data. We haven’t started selling tickets.",
+        "Show each headline to a different age group.",
+        "Wouldn’t the age difference also affect the result?"
+      ]
+    ],
+    [
+      "Compare the",
+      "number of clicks",
+      "per hundred",
+      "views."
+    ],
+    "orders.",
+    "Views count displays, and several may belong to one person. Use the same denominator when comparing rates.",
+    "That’s the click rate. I can put that in the report."
+  ],
+  [
+    "No names",
+    "Mira",
+    "ma",
+    "Achte auf Zustimmung und Privatsphäre.",
+    [
+      [
+        "I’m happy to describe my experience, but I don’t want my name in the article. Is that possible?",
+        "Yes. I’ll leave your name out of the story.",
+        "Someone might recognise me from my job title. Could we check that too?",
+        "Let’s remove any details that could identify you.",
+        "Could I see the revised text before you publish it?"
+      ],
+      [
+        "Of course. We’ll use just your first name.",
+        "That’s still my name. Please leave it out completely.",
+        "We can keep it since your name is gone.",
+        "I’m the only person with that title here. It would give me away."
+      ],
+      [
+        "I’ll put your name only in the credits.",
+        "I’d prefer it to appear nowhere in the article.",
+        "I’ll include your photograph instead.",
+        "A photo would make it even easier to recognise me."
+      ]
+    ],
+    [
+      "I’ll send",
+      "you a copy",
+      "before we",
+      "publish it."
+    ],
+    "after we",
+    "Confirm the exact request. Even after removing a name, other details can still reveal someone’s identity.",
+    "Thank you. I’ll look it over tonight."
+  ],
+  [
+    "Supply route",
+    "Greta",
+    "bw",
+    "Erkläre eine mögliche Verzögerung.",
+    [
+      [
+        "The supplier says our paper might arrive late. What should the customer update say?",
+        "The delivery may be delayed.",
+        "We can use a local company instead. It costs more but takes two days instead of ten. What’s the trade-off?",
+        "It saves time, but the price is higher.",
+        "Can you suggest how to rely less on a single company in future?"
+      ],
+      [
+        "The shipment has already been delayed.",
+        "They only said it might be late. Can we keep that uncertainty?",
+        "The local option is faster and cheaper.",
+        "I wish it were cheaper. Their quote is actually higher."
+      ],
+      [
+        "The supplier has cancelled the order.",
+        "The order is still active. The delivery date is uncertain.",
+        "The local option adds eight days to the wait.",
+        "Two days is quicker than ten. How would you describe the difference?"
+      ]
+    ],
+    [
+      "We could",
+      "work with",
+      "a second",
+      "supplier."
+    ],
+    "just one",
+    "“May” keeps the update accurate. Explain both the gain and the cost before recommending an alternative.",
+    "I’ll request another quote. Thanks."
+  ],
+  [
+    "Shift swap",
+    "Sam",
+    "en",
+    "Vereinbare einen zeitlich passenden Dienst.",
+    [
+      [
+        "I can cover your shift until six, but I have class after that. When will you take over?",
+        "I’ll be there by six so you can leave.",
+        "I’ve got two talks to practise. Can you suggest a clear goal for Friday?",
+        "Record both talks by Friday afternoon.",
+        "Good idea. Ask me how the practice went on Friday evening."
+      ],
+      [
+        "I’ll get there shortly after six.",
+        "I need to leave at six. Can you get here any earlier?",
+        "Just try to feel confident by Friday.",
+        "How would I check if I’d met that goal?"
+      ],
+      [
+        "Great, then you can stay for the whole evening.",
+        "I have a class. Six is the latest I can stay.",
+        "Record a few talks sometime next week.",
+        "My deadline is this Friday. Could we make the target more specific?"
+      ]
+    ],
+    [
+      "How did",
+      "your practice",
+      "go on",
+      "Friday?"
+    ],
+    "went on",
+    "Use the base form after “did”. A clear goal specifies an action and a deadline.",
+    "It went well. I finished both recordings."
+  ],
+  [
+    "Viral post",
+    "Otto",
+    "de",
+    "Ordne eine Behauptung kritisch ein.",
+    [
+      [
+        "A headline says everyone in Vienna agrees. They asked twenty cyclists. Is that enough?",
+        "We can only report what those cyclists said.",
+        "The post also uses a photo of flooding and says it was taken today. How can we check that?",
+        "Look for an earlier dated copy of the image.",
+        "I found the photo in last year’s paper. What can we tell our readers?"
+      ],
+      [
+        "Yes, twenty answers represent the whole city.",
+        "All twenty came from one cycling club. What about everyone else?",
+        "Check how many likes the post received.",
+        "Can likes tell us when someone took the picture?"
+      ],
+      [
+        "It proves all cyclists in Austria agree.",
+        "We only asked people from one club in Vienna.",
+        "Find out which part of Vienna it shows.",
+        "We know the place. It’s the date that worries me."
+      ]
+    ],
+    [
+      "The photo",
+      "was already",
+      "in circulation",
+      "last year."
+    ],
+    "next year.",
+    "Limit the claim to the evidence. An earlier publication disproves the claim that the picture was taken today.",
+    "I’ll correct the date and narrow that headline."
+  ],
+  [
+    "Returnable cups",
+    "Greta",
+    "bw",
+    "Beschreibe eine Änderung präzise.",
+    [
+      [
+        "We used to throw away a hundred kilos a week. Now it’s eighty. How much has the amount fallen?",
+        "It has fallen by twenty percent.",
+        "Can we say our new cups always reduce environmental impact? We haven’t counted washing or production yet.",
+        "We need to include washing, production and reuse.",
+        "How could we describe the possible benefit without making a promise?"
+      ],
+      [
+        "It has fallen to twenty percent of the original.",
+        "We still have eighty kilos. Have you mixed up “by” and “to”?",
+        "Yes, because reusable cups have no impact.",
+        "They take energy to make and clean. Can you include that?"
+      ],
+      [
+        "It has fallen by eighty percent.",
+        "That would leave us with twenty kilos. We have eighty.",
+        "The price alone tells us the impact.",
+        "Our question is about resources. What else do we need to measure?"
+      ]
+    ],
+    [
+      "The cups",
+      "could cut waste",
+      "if we",
+      "reuse them."
+    ],
+    "will always",
+    "“By” tells you the size of the change. “Could” and “if” express a possible result and its condition.",
+    "That sounds fair. I’ll count how often each cup is used."
+  ],
+  [
+    "On the night shift",
+    "Otto",
+    "de",
+    "Gib ein konkretes Beispiel im Bewerbungsgespräch.",
+    [
+      [
+        "Can you give me an example of a time you handled a late delivery?",
+        "I called the client and arranged a collection.",
+        "The advert mentions occasional weekends. What would you like to clarify about the schedule?",
+        "How often would I work at weekends?",
+        "Usually once a month. Tell me you can start on the first of June."
+      ],
+      [
+        "I’m usually good at dealing with delays.",
+        "Could you describe a specific thing you did?",
+        "Is the weekend rate higher?",
+        "That’s about pay. What would you like to know about the schedule?"
+      ],
+      [
+        "I would contact the customer if that happened.",
+        "I’m asking about a past situation. What did you actually do?",
+        "Is the office near a station?",
+        "Location is a different question. What do you need to know about weekends?"
+      ]
+    ],
+    [
+      "I’m available",
+      "to start",
+      "on the first",
+      "of June."
+    ],
+    "until the first",
+    "A past example is more informative than a general habit. “How often” asks about frequency.",
+    "Thanks. I’ll note your start date."
+  ],
+  [
+    "Live figures",
+    "Mira",
+    "ma",
+    "Trenne Zahlen, Vergleich und Vermutung.",
+    [
+      [
+        "Our share went up from twenty to thirty-five percent. What is the absolute change?",
+        "It went up by fifteen percentage points.",
+        "Could lower fares explain it? The chart only gives numbers.",
+        "They might. The chart doesn’t establish the cause.",
+        "The other group fell. How would you introduce that contrast?"
+      ],
+      [
+        "It went up by fifteen percent.",
+        "Fifteen percent of twenty would only add three. What unit do we need?",
+        "The chart proves the price cut caused it.",
+        "I can’t see a cause on this chart. Could you make that less certain?"
+      ],
+      [
+        "It rose by thirty-five percentage points.",
+        "Thirty-five is the final level. How much did we gain?",
+        "The price change cannot have affected it.",
+        "We can’t rule it out either. Could you suggest it as a possibility?"
+      ]
+    ],
+    [
+      "By contrast,",
+      "the other",
+      "group saw",
+      "a decline."
+    ],
+    "Similarly,",
+    "Use percentage points for the absolute gap between two rates. “By contrast” introduces an opposing trend.",
+    "That will make the two trends easy to follow."
+  ],
+  [
+    "Meet halfway",
+    "Sam",
+    "en",
+    "Handle einen gemeinsamen Treffpunkt aus.",
+    [
+      [
+        "Four o’clock is too early and six is too late. Could we meet halfway between those times?",
+        "Would five o’clock work for you?",
+        "Five is fine. I’m worried the fast train is too expensive.",
+        "I understand. What budget would work for you?",
+        "Ten euros. Let’s meet by the bank. Wait, there are two banks. What do you need to ask me?"
+      ],
+      [
+        "Could we keep it at four?",
+        "Four is still too early. What’s halfway between four and six?",
+        "I’ve booked the expensive train already.",
+        "Could we talk about what I can afford before you book?"
+      ],
+      [
+        "I’ll see you at half past six.",
+        "That’s even later. Could we meet between four and six?",
+        "You shouldn’t worry about the cost.",
+        "It matters to me. Could you ask how much I can spend?"
+      ]
+    ],
+    [
+      "Which bank",
+      "do you",
+      "mean",
+      "exactly?"
+    ],
+    "does you",
+    "Ask an open question about the budget. A precise follow-up prevents you from waiting at different places.",
+    "The one opposite the station. See you at five."
+  ]
+]

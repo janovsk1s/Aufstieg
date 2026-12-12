@@ -1,0 +1,614 @@
+[
+  {
+    "title": "Die letzte Bim",
+    "skill": "Leserbrief · Wirkung und Zielgruppe",
+    "intro": "Die Wiener Redaktion hat zwei Titel. A „Ab Montag fährt die letzte Bim um 23 Uhr statt um 24 Uhr.“ B „Eine Stunde gestrichen! Ab Montag fährt die letzte Bim schon um 23 statt um 24 Uhr.“ Was ändert B?",
+    "choices": [
+      "B meldet erstmals, dass ab Montag eine Fahrt entfällt.",
+      "B lässt dieselbe Änderung als Verlust erscheinen.",
+      "A spricht Fahrgäste direkt an, B bleibt sachlich."
+    ],
+    "right": 1,
+    "feedback": [
+      "Beide Titel nennen Beginn und Zeiten. Über die Gesamtzahl der Fahrten steht nichts da.",
+      "„Schon“ und das Rufzeichen machen den Einschnitt spürbar. Die Zeiten bleiben gleich.",
+      "Wo steht in A „du“ oder „Sie“? B enthält die stärkeren Wertungen."
+    ],
+    "lesson": "„Schon“ kann Enttäuschung ausdrücken, weil man mit einer späteren Abfahrt rechnet. Wer die Bim nur in der Früh nimmt, empfindet das womöglich anders. Für einen Fahrplanaushang zählen Uhrzeiten, in einem Leserbrief darfst du Folgen aus deiner Sicht bewerten.",
+    "guide": "Schreib B für Kolleginnen und Kollegen mit Dienstschluss um 23.15 Uhr um. Welcher Satz nennt die konkrete Folge und bleibt bei den belegten Fakten?",
+    "opts": [
+      "Ab Montag ist die letzte Bim um 23 Uhr bei Dienstschluss um 23.15 Uhr weg.",
+      "Ab Montag brauchen wir nach Dienstschluss ein Taxi nach Hause.",
+      "Die Änderung betrifft ab Montag auch die Strecke zur Arbeit."
+    ],
+    "correct": 0,
+    "hints": [
+      "Vergleiche die beiden Uhrzeiten.",
+      "Welche anderen Heimwege hast du wirklich überprüft?",
+      "Kann das Team aus diesem Satz ablesen, ob es die Bim erwischt?"
+    ],
+    "solution": "Um 23.15 Uhr ist die letzte Bim von 23 Uhr weg. Ob Bus, Rad oder Taxi infrage kommen, bleibt offen.",
+    "transfer": "Die Bezirkszeitung titelt „Mehr Ruhe im Grätzl“. Der Lesesaal sperrt ab März um 17 statt 20 Uhr zu. Dein Kurs endet um 18 Uhr. Schreib als Kursteilnehmerin oder Kursteilnehmer einen kurzen Leserbrief an die Redaktion. Erkläre danach mündlich, wie zwei Formulierungen wirken sollen.",
+    "model": "Sehr geehrte Redaktion, Ihr Beitrag „Mehr Ruhe im Grätzl“ lässt uns Abendlernende aus. Um 18 Uhr endet unser Kurs. Ab März stehen wir dann vor verschlossener Tür. Könnte der Saal an zwei Abenden länger offen bleiben? Mit freundlichen Grüßen, Alex. „Uns“ schafft Nähe, die Frage lädt zum Gespräch ein.",
+    "checks": [
+      "Ich spreche die Redaktion an und greife den Titel auf.",
+      "Mein Anliegen ergibt sich aus der Zeitänderung und dem Kursende.",
+      "Ich erkläre die Wirkung zweier eigener Formulierungen."
+    ],
+    "review": "Ein Aushang soll Eltern neutral über die neue Abholzeit informieren. Welche Fassung passt?",
+    "answers": [
+      "Die Betreuung endet viel zu früh, nämlich bereits um 16 Uhr.",
+      "Endlich ist es so weit! Ab 2. Mai endet die Betreuung um 16 statt um 17 Uhr.",
+      "Ab 2. Mai endet die Betreuung um 16 statt um 17 Uhr."
+    ],
+    "key": 2,
+    "why": "Datum und beide Zeiten ermöglichen Planung. „Viel zu früh“ und „endlich“ geben eine Wertung vor.",
+    "rival": "Ton verfehlt",
+    "follow": [
+      "Ein Elternteil begrüßt die Ruhe. Wie antworten Sie ihm?",
+      "Welche Stelle würden Sie für einen amtlichen Aushang ändern?",
+      "Wieso sollte die Redaktion Ihren Vorschlag drucken?"
+    ]
+  },
+  {
+    "title": "Eine Meldung zu viel",
+    "skill": "Zusammenfassung · Kernaussagen bündeln",
+    "intro": "Im Stationsblatt schreibt Eva Kern in „Lernzeit“ vom 4. April, 18 von 30 Befragten wünschten längere Öffnungszeiten, zwölf seien zufrieden. Wie beginnt die sachliche Zusammenfassung?",
+    "choices": [
+      "Im Bezirk wünscht sich die Mehrheit längere Öffnungszeiten.",
+      "Erfreulicherweise verlangt eine klare Mehrheit längere Öffnungszeiten.",
+      "Kern berichtet, 18 der 30 Befragten wollten mehr Öffnungszeit."
+    ],
+    "right": 2,
+    "feedback": [
+      "Die Befragten müssen den Bezirk nicht repräsentieren. Nenne die Quelle und bleibe bei der befragten Gruppe.",
+      "„Erfreulicherweise“ macht deine eigene Haltung zum Teil der Meldung.",
+      "Quelle, Zahl und Wunsch sind erkennbar. Für den Einstieg fehlen noch die Angaben zum Artikel."
+    ],
+    "lesson": "Eine Zusammenfassung verdichtet fremde Aussagen entlang des Auftrags. Titel, Quelle und verfügbare Angaben zu Person und Datum machen sie zuordenbar. Indirekte Rede schafft Abstand. Zahlen dürfen beim Kürzen ihre Bezugsgruppe nicht verlieren.",
+    "guide": "Im selben Artikel steht, die Leiterin prüfe einen Test im Herbst, das Geld sei noch offen. Was gehört unter „geplante Schritte“ in deine Zusammenfassung?",
+    "opts": [
+      "Laut Leiterin sei der Test im Herbst beschlossen und bereits finanziert.",
+      "Für einen Test im Herbst sollte die Leiterin rasch Fördermittel beantragen.",
+      "Die Leiterin prüfe einen Herbsttest. Das Geld sei noch offen."
+    ],
+    "correct": 2,
+    "hints": [
+      "Wie würde ein sicher finanzierter Test im Artikel angekündigt?",
+      "Wessen Vorschlag ist der Förderantrag?",
+      "Hat sie den Test schon beschlossen?"
+    ],
+    "solution": "„Prüfen“ hält das Ergebnis offen. Die fehlende Finanzierungszusage ist eine wesentliche Einschränkung.",
+    "transfer": "Im Werkstattblatt vom 9. Mai schreibt Ali Aydin in „Teilen“ über acht Betriebe. Fünf wollen Werkzeug gemeinsam nutzen. Ein Probelauf hängt vom Lagerraum ab. Der Fotograf liebt die roten Kisten. Fasse in zwei Sätzen für den Innungsrat das Vorhaben zusammen und begründe anschließend eine Auslassung.",
+    "model": "Im Beitrag „Teilen“ im Werkstattblatt vom 9. Mai berichtet Ali Aydin, fünf von acht Betrieben wollten Werkzeug gemeinsam nutzen. Ein Probelauf hänge von einem Lagerraum ab. Die Farbe der Kisten habe ich ausgelassen, weil sie für die Durchführbarkeit nichts erklärt.",
+    "checks": [
+      "Ich nenne den Beitrag und ordne die Aussage zu.",
+      "Ich erhalte Bezugsgruppe, Zahlen und Bedingung ohne eigene Wertung.",
+      "Ich begründe eine Auslassung getrennt von der Zusammenfassung."
+    ],
+    "review": "Eine Studie meldet, 24 von 40 teilnehmenden Geschäften überlegten eine Zustellung. Welche Kurzmeldung trifft zu?",
+    "answers": [
+      "24 der 40 befragten Geschäfte denken über eine Zustellung nach.",
+      "60 Prozent aller Geschäfte im Bezirk liefern bereits nach Hause.",
+      "24 der 40 befragten Geschäfte sprechen sich gegen eine Zustellung aus."
+    ],
+    "key": 0,
+    "why": "Teilnahmegruppe und Absicht sind entscheidend. Eine Überlegung garantiert noch keine Einführung.",
+    "rival": "Quelle verwechselt",
+    "follow": [
+      "Welches Wort signalisiert am deutlichsten die Unsicherheit?",
+      "Wie würden Sie für ein jüngeres Publikum kürzen?",
+      "Was würde sich ändern, wenn der Lagerraum gesichert wäre?"
+    ]
+  },
+  {
+    "title": "Die Schlagzeile kippt",
+    "skill": "Kommentar · Eine Position pointiert begründen",
+    "intro": "Am Bahnhof stehen 60 neue Radbügel im Regen, der Unterstand bleibt leer. Die Redaktion will einen kritischen Kommentar zur Platzwahl. Welcher Einstieg setzt eine belegbare Pointe?",
+    "choices": [
+      "Ein Dach für leere Flächen. Warum stehen alle 60 Bügel im Regen?",
+      "60 nasse Radbügel zeigen, wie wenig die Planer vom Radfahren halten.",
+      "Am Bahnhof stehen 60 neue Radbügel neben dem leeren Unterstand."
+    ],
+    "right": 0,
+    "feedback": [
+      "Der Gegensatz lenkt die Kritik auf den Standort. Warum der Unterstand leer ist, muss die Redaktion noch klären.",
+      "Die 60 Bügel stehen im Regen. Was die Planer über das Radfahren denken, lässt sich daraus nicht ableiten.",
+      "Das ist eine gute Meldung. Welche Position bezieht die Redaktion?"
+    ],
+    "lesson": "Ein Kommentar macht eine Wertung durch überprüfbare Gründe nachvollziehbar. Eine Pointe kann Aufmerksamkeit lenken. Sobald sie unbelegte Motive oder Zahlen als Tatsachen ausgibt, schwächt sie die eigene Position.",
+    "guide": "Der Unterstand dient als Fluchtweg. Wie reagierst du in der Schlussredaktion, ohne den Anspruch auf Regenschutz aufzugeben?",
+    "opts": [
+      "Der Fluchtweg muss frei bleiben. Prüft ein Dach über den Bügeln!",
+      "Der leere Platz beweist, dass der Unterstand überflüssig ist.",
+      "Bei Regen fährt hier ohnehin niemand Rad. Wozu also ein weiteres Dach?"
+    ],
+    "correct": 0,
+    "hints": [
+      "Welche Lösung erfüllt beide Anliegen?",
+      "Wann muss ein Fluchtweg frei sein?",
+      "Weshalb sollten alle bei Regen auf das Rad verzichten?"
+    ],
+    "solution": "Der neue Befund entkräftet den Standortvorschlag. Die Forderung nach Wetterschutz lässt sich durch eine Alternative retten.",
+    "transfer": "Im Stadtbad liegen die einzigen zehn gratis Liegestühle ab 7 Uhr unter Handtüchern. Um 10 Uhr sind davon acht unbenutzt. Verfasse für das Bezirksblatt einen vier Sätze langen Kommentar mit Überschrift zur Vergabe und begründe deine Wortwahl danach mündlich.",
+    "model": "Handtücher auf Urlaub. Um zehn liegen auf acht der zehn Gratisliegen nur Handtücher. So belohnt das Bad frühes Reservieren. Eine kurze Schwimmpause muss drin sein. Nach einer Stunde ohne Nutzung sollte das Personal die Liege freigeben dürfen. Die Überschrift macht den Widerspruch anschaulich.",
+    "checks": [
+      "Ich verbinde eine pointierte Überschrift mit einem erkennbaren Urteil.",
+      "Meine Begründung nutzt die Beobachtung und vermeidet erfundene Motive.",
+      "Ich kann eine Formulierung und ihre beabsichtigte Wirkung verteidigen."
+    ],
+    "review": "Der Park hat 40 neue Lampen, die Zufahrt ist weiter dunkel. Welche Zeile kritisiert die Verteilung mit belegtem Kontrast?",
+    "answers": [
+      "Mit den neuen Lampen will der Bezirk vor allem Radfahrer fernhalten.",
+      "40 neue Lampen für den Park. Ausgerechnet die Zufahrt bleibt dunkel.",
+      "Bei der Beleuchtung des Parks kommt es auf eine gute Planung an."
+    ],
+    "key": 1,
+    "why": "Der Kontrast benennt die Lücke. Die anderen Zeilen unterstellen eine Absicht oder bleiben austauschbar.",
+    "rival": "Behauptung ohne Beleg",
+    "follow": [
+      "Was entgegnen Sie einer Person, die lange Bahnen schwimmt?",
+      "Woran ließe sich der Erfolg Ihrer Regel erkennen?",
+      "Was müsste für eine neutrale Nachricht aus Ihrem Text verschwinden?"
+    ]
+  },
+  {
+    "title": "Nachtöffnung auf Probe",
+    "skill": "Erörterung · Gegensätze abwägen",
+    "intro": "Die Lernstation könnte länger öffnen. 40 Personen würden bleiben, der Abenddienst wäre aber allein. Die Redaktion verlangt eine Erörterung. Wo setzt du an?",
+    "choices": [
+      "40 Interessierte sind für mich Grund genug, den Abenddienst zu verlängern.",
+      "Ich wäge den Bedarf gegen die mögliche Besetzung ab.",
+      "Ich schildere, wie ich den letzten Abenddienst allein bewältigt habe."
+    ],
+    "right": 1,
+    "feedback": [
+      "Die Nachfrage ist belegt. Wer den Betrieb übernimmt, bleibt ungeklärt.",
+      "Damit lässt sich prüfen, unter welchen Bedingungen eine Öffnung vertretbar wäre.",
+      "Die Erfahrung kann einen Grund illustrieren, aber die Frage braucht eine Abwägung."
+    ],
+    "lesson": "Eine Erörterung verbindet Thesen mit Gründen und Belegen. Lege offen, welches Kriterium bei einem Konflikt stärker zählt. Gleich viele Argumente auf beiden Seiten ergeben noch kein Urteil.",
+    "guide": "Zwei Beschäftigte bieten donnerstags gemeinsam Dienst an. Die Station verlangt immer eine Doppelbesetzung. Welche Folgerung hält stand?",
+    "opts": [
+      "Die Nachfrage reicht aus, um die Station an allen Abenden zu öffnen.",
+      "Eine einzige mögliche Nacht beweist, dass der Versuch sinnlos ist.",
+      "Am Donnerstag ist ein Test möglich. Die übrigen Tage bleiben offen."
+    ],
+    "correct": 2,
+    "hints": [
+      "Wird die Personalfrage durch zusätzliche Gäste gelöst?",
+      "Was ließe sich bereits an einem Abend beobachten?",
+      "Für welche Tage ist die Vorgabe erfüllt?"
+    ],
+    "solution": "Die Zusage gilt für einen Wochentag. Ein befristeter Test könnte Auslastung und Aufwand zeigen, ohne die restliche Woche vorwegzunehmen.",
+    "transfer": "Eine Berufsschule erwägt ausschließlich digitale Skripten. 80 von 100 Befragten haben ein eigenes Gerät, die übrigen 20 teilen eines. Ausdrucke kosten die Schule jährlich 900 Euro. Erörtere die Entscheidung in einem kurzen Absatz und begründe, was für dich den Ausschlag gibt.",
+    "model": "Digitale Unterlagen könnten Druckkosten sparen. Wer ein Gerät teilt, kann aber womöglich gerade vor der Prüfung nicht üben. Der Zugang wiegt für mich schwerer als die mögliche Ersparnis. Bis Leihgeräte verfügbar sind, sollten Ausdrucke auf Wunsch bleiben.",
+    "checks": [
+      "Ich greife beide Befunde korrekt auf.",
+      "Ich zeige eine Folge je Seite und benenne mein entscheidendes Kriterium.",
+      "Mein Urteil folgt logisch aus der Abwägung."
+    ],
+    "review": "Ein Jugendzentrum will die Werkstatt öffnen. Nachfrage gibt es täglich, Aufsicht nur samstags. Aufsicht ist Pflicht. Welche Empfehlung ist tragfähig?",
+    "answers": [
+      "Werktags mit Voranmeldung und kleiner Gruppe öffnen.",
+      "Samstags starten und Bedarf sowie Aufwand festhalten.",
+      "Nach einer Umfrage die beiden beliebtesten Tage öffnen."
+    ],
+    "key": 1,
+    "why": "Nur am Samstag ist die vorgeschriebene Aufsicht verfügbar. Eine kleine Gruppe oder eine Umfrage löst die Personalfrage für die übrigen Tage nicht.",
+    "rival": "Behauptung ohne Beleg",
+    "follow": [
+      "Was wäre, wenn alle ein Gerät erhalten?",
+      "Wie weit trägt eine Befragung von 100 Personen?",
+      "Wie würden Sie die Gegenposition möglichst stark formulieren?"
+    ]
+  },
+  {
+    "title": "Das Plakat spricht",
+    "skill": "Textanalyse · Mittel, Beleg und Funktion",
+    "intro": "Am Ausgang hängt ein Plakat. „Du wartest. Du frierst. Du verdienst ein Dach.“ Die Redaktion fragt, wie der Text Zustimmung erzeugen will. Was triffst du am genauesten?",
+    "choices": [
+      "Das wiederholte „Du“ spricht Wartende an und bindet sie in die Forderung ein.",
+      "Die dreifache Anrede kündigt den Wartenden den Bau eines Dachs an.",
+      "Das dreifache „Du“ belegt den Rückhalt für ein Dach bei allen Wartenden."
+    ],
+    "right": 0,
+    "feedback": [
+      "Der gleiche Satzanfang ist eine Anapher. Die Leserinnen und Leser erscheinen selbst als Betroffene.",
+      "„Verdienst“ fordert etwas ein. Es gibt keine Bauzusage.",
+      "Eine beabsichtigte Wirkung lässt sich am Text zeigen. Die tatsächliche Zustimmung müsste man erheben."
+    ],
+    "lesson": "Bei Sachtexten verknüpfst du ein sprachliches Merkmal mit einer kurzen Textstelle und ihrer Funktion im Zusammenhang. Mehrere Lesarten sind möglich. Eine beobachtete Form allein beweist weder Absicht noch Erfolg.",
+    "guide": "Unter dem Plakat steht „Noch ein Winter im Regen?“ Wie führst du die Analyse fort?",
+    "opts": [
+      "Die Frage kündigt an, dass es im kommenden Winter wieder viel regnet.",
+      "Das erwartete Nein macht die Forderung dringlich.",
+      "Auf die drei Aussagesätze folgt ein Fragesatz aus fünf Wörtern."
+    ],
+    "correct": 1,
+    "hints": [
+      "Welche Messwerte wären für eine Vorhersage nötig?",
+      "Welche Antwort erwartet ein Verein, der ein Dach fordert?",
+      "Was tut diese Frage mit dem Publikum?"
+    ],
+    "solution": "Die Frage erwartet hier kaum eine Auskunft. Das Wort „noch“ erinnert an die bisherige Belastung und lässt weiteres Warten unzumutbar erscheinen.",
+    "transfer": "In einem Aufruf der Wiener Stadtteilküche steht „Gestern blieb ein Teller leer. Heute bleiben zehn leer. Wer füllt morgen den elften?“ Analysiere in einem kurzen Absatz, wie Aufbau und Sprache zum Mitmachen anregen. Begründe deine Lesart.",
+    "model": "Die Abfolge „Gestern“, „Heute“, „morgen“ rückt den Bedarf in die unmittelbare Zukunft. Von einem auf zehn Teller wächst die geschilderte Not. Die Schlussfrage lässt offen, wer handelt. So können sich Lesende selbst als Helfende angesprochen fühlen.",
+    "checks": [
+      "Ich belege eine Beobachtung zum Aufbau mit Textstellen.",
+      "Ich erkläre ein sprachliches Mittel im Zusammenhang mit dem Aufruf.",
+      "Ich trenne die mögliche Wirkung von einer behaupteten tatsächlichen Reaktion."
+    ],
+    "review": "Eine Werbung fragt „Wie viel Zeit willst du noch verlieren?“ Welche Analyse erklärt die Wirkung am Wortlaut?",
+    "answers": [
+      "Die Frage beginnt mit „Wie viel“ und endet mit einem Fragezeichen.",
+      "Das Wort „noch“ belegt, dass man mit dem Angebot sofort Zeit spart.",
+      "„Noch“ unterstellt Zeitverlust und drängt zum Handeln."
+    ],
+    "key": 2,
+    "why": "Die Partikel „noch“ stellt ein Problem als bereits gegeben dar. Eine reale Zeitersparnis belegt sie nicht.",
+    "rival": "Quelle verwechselt",
+    "follow": [
+      "Könnte der Aufruf auch abschrecken?",
+      "Wozu dienen die konkreten Zahlen?",
+      "Wie verändert eine direkte Bitte die Schlusswirkung?"
+    ]
+  },
+  {
+    "title": "Ein Schlüssel im Schloss",
+    "skill": "Textinterpretation · Mehrdeutigkeit am Text prüfen",
+    "intro": "Eine Miniatur fürs Feuilleton. „Mira sperrte die leere Wohnung ab. Unten strich sie im Vorbeigehen ihren Namen vom Schild. Den Schlüssel behielt sie.“ Welche Lesart trägt der Schluss?",
+    "choices": [
+      "Die leere Wohnung zeigt, dass Mira sie bereits verkauft hat.",
+      "Der Autor schildert mit Miras Abschied die eigene Trennung.",
+      "Mira vollzieht den Abschied und hält zugleich etwas fest."
+    ],
+    "right": 2,
+    "feedback": [
+      "Weder Kauf noch Verkauf werden erzählt. Der leere Raum allein reicht dafür nicht.",
+      "Über das Leben der Person, die das Stück geschrieben hat, wissen wir nichts.",
+      "Das Entfernen des Namens und der behaltene Schlüssel setzen gegensätzliche Zeichen."
+    ],
+    "lesson": "Eine Interpretation ist eine begründete Deutung. Erzählsicht, Bilder und auffällige Gegensätze liefern Anhaltspunkte. Prüfe, welche Details einer ersten Lesart widersprechen. Eine Figur und die schreibende Person sind zu unterscheiden.",
+    "guide": "Die Redaktion ersetzt den Schluss durch „Den Schlüssel warf sie in den Kanal.“ Welche Wirkung lässt sich begründen?",
+    "opts": [
+      "Der Wurf lässt den Abschied endgültiger wirken.",
+      "Mit der neuen Geste erzählt Mira als Ich-Erzählerin.",
+      "Durch den Kanal lässt sich die Szene in Venedig verorten."
+    ],
+    "correct": 0,
+    "hints": [
+      "Welche Rückkehr ist mit Schlüssel leichter?",
+      "Welche Person verwendet der Text für Mira?",
+      "Gibt es nur in einer Stadt einen Kanal?"
+    ],
+    "solution": "Das Wegwerfen erschwert die Rückkehr. Diese Handlung stützt eine Deutung als bewussten Bruch, ohne Miras Gefühle vollständig offenzulegen.",
+    "transfer": "„Jeden Freitag deckte er für zwei. Heute stellte er die zweite Tasse zurück. Dann nahm er sie wieder aus dem Kasten.“ Schreibe eine kurze Interpretation und verteidige mündlich, warum deine Deutung besser zum Schluss passt als eine denkbare Alternative.",
+    "model": "Das freitägliche Ritual steht für eine Bindung. „Heute“ markiert den Versuch, es zu ändern. Dass er die Tasse wieder herausnimmt, lässt mich an seinem Entschluss zweifeln. Eine rein praktische Erklärung bleibt möglich, erklärt aber den betonten Bruch mit der Gewohnheit schlechter.",
+    "checks": [
+      "Ich formuliere eine Deutung und stütze sie mit mindestens zwei Textdetails.",
+      "Ich erkläre die Bedeutung der letzten Handlung für den Text.",
+      "Ich erwäge eine weitere Lesart, ohne eine Vorgeschichte zu erfinden."
+    ],
+    "review": "„Er lachte. Seine Hand unter dem Tisch zitterte.“ Welche Deutung nutzt beide Sätze?",
+    "answers": [
+      "Sein Lachen verrät, wie sehr er die Gesellschaft genießt.",
+      "Das Zittern lässt am fröhlichen Eindruck zweifeln.",
+      "Seine Hände zittern wegen der Kälte im Raum."
+    ],
+    "key": 1,
+    "why": "Das Lachen wirkt fröhlich. Die zitternde Hand passt auch zu Unsicherheit. Genaueres über die Gesellschaft oder die Raumtemperatur steht hier nicht.",
+    "rival": "Behauptung ohne Beleg",
+    "follow": [
+      "Würde eine Erzählung in der Ich-Form Ihre Deutung sicherer machen?",
+      "Was ändert sich, wenn der letzte Satz fehlt?",
+      "Welche Funktion hat die Wiederholung im Alltag der Figur?"
+    ]
+  },
+  {
+    "title": "Drei Minuten am Mikro",
+    "skill": "Meinungsrede · Publikum zum Handeln bewegen",
+    "intro": "Bei der Stationsversammlung sollen Kolleginnen und Kollegen über einen ruhigen Pausenraum abstimmen. Welcher Einstieg macht das Anliegen unmittelbar erlebbar?",
+    "choices": [
+      "Hiermit erfolgt eine Information zum Sachverhalt Raumplanung.",
+      "Liebes Team, wer hat heute in der Pause jedes Telefon mitgehört?",
+      "Liebe Fahrgäste, wo warten Sie heute zwischen zwei Fahrten auf die Bim?"
+    ],
+    "right": 1,
+    "feedback": [
+      "Die abstrakten Hauptwörter verdecken, was für das Team auf dem Spiel steht.",
+      "Die Anrede und eine gemeinsame Erfahrung holen das Team in die Rede.",
+      "Du sprichst die falsche Gruppe an. Worüber entscheidet das Team?"
+    ],
+    "lesson": "Eine Meinungsrede richtet sich an ein konkretes Publikum. Greif den Anlass auf, begründe deine Position und schließe mit einem umsetzbaren Appell. Eine Frage lenkt die Aufmerksamkeit, sie ersetzt keinen Beleg.",
+    "guide": "Die Schichtliste zeigt einen freien Nebenraum von 12 bis 14 Uhr. Welche Passage macht aus der Beobachtung ein Argument?",
+    "opts": [
+      "Der freie Raum zeigt, dass unsere Pausen derzeit zu kurz sind.",
+      "Mittags ist er frei. Dort können wir ohne Telefonlärm Pause machen.",
+      "Das Team hat lange genug gewartet. Nutzen wir die Chance jetzt!"
+    ],
+    "correct": 1,
+    "hints": [
+      "Welche Information fehlt für eine Aussage zur Pausendauer?",
+      "Welches Problem löst der Raum genau?",
+      "Was erfahren wir über die Eignung des Raums?"
+    ],
+    "solution": "Der freie Zeitraum macht den Vorschlag für die Mittagsschicht umsetzbar. Für das Abendteam brauchst du noch eine Lösung.",
+    "transfer": "Im Jugendrat geht es um ein abgesperrtes Sportfeld. Die Schule meldet, dass es samstags von 9 bis 12 Uhr frei ist. Der Rat kann einen Probebetrieb beantragen. Halte eine kurze Meinungsrede. Begründe anschließend, weshalb du genau diesen Schluss gewählt hast.",
+    "model": "Liebe Mitglieder des Jugendrats, wozu ein leeres Spielfeld, wenn wir am Tor warten? Laut Schule ist der Platz am Samstagvormittag frei. Ein Versuch von 9 bis 12 Uhr stört also den Unterricht nicht. Beantragen wir heute vier Probesamstage! Der Schluss nennt einen Beschluss, den der Rat tatsächlich fassen kann.",
+    "checks": [
+      "Ich spreche den Rat direkt an und nenne den Anlass.",
+      "Ich verbinde eine klare Position mit der Mitteilung der Schule.",
+      "Ich schließe mit einem möglichen Beschluss und begründe ihn mündlich."
+    ],
+    "review": "Ein Verein darf über die Verwendung seines Budgets abstimmen. Welcher Schluss nutzt diese konkrete Handlungsmöglichkeit?",
+    "answers": [
+      "Stimmen wir heute dafür, aus dem Budget zwei Leihgeräte zu bezahlen!",
+      "Fordern wir die Stadt auf, das nächste Leihgerät zu bezahlen!",
+      "Technik sollte im kommenden Jahr ganz oben auf unserer Liste stehen."
+    ],
+    "key": 0,
+    "why": "Ein Antrag mit konkretem Gegenstand macht die Entscheidung für das Publikum greifbar.",
+    "rival": "Ton verfehlt",
+    "follow": [
+      "Wie reagieren Sie auf Beschwerden wegen Lärms?",
+      "Wie sprächen Sie vor skeptischen Eltern?",
+      "Welche Wirkung hätte eine Behauptung anstelle der Eingangsfrage?"
+    ]
+  },
+  {
+    "title": "Drei Verben, drei Aufträge",
+    "skill": "Operatoren · Aufgaben vollständig erfassen",
+    "intro": "In der Redaktionskonferenz lautet der Auftrag „Geben Sie die Forderung wieder, erläutern Sie eine Folge und bewerten Sie den Vorschlag.“ Ein Entwurf nennt Forderung und Folge samt Erklärung. Was fehlt?",
+    "choices": [
+      "Ein begründetes Urteil nach einem klaren Maßstab.",
+      "Eine ausführlichere Wiedergabe der Forderung.",
+      "Die Erläuterung einer weiteren möglichen Folge."
+    ],
+    "right": 0,
+    "feedback": [
+      "Die Bewertung beantwortet, wie überzeugend der Vorschlag ist und warum.",
+      "Der erste Auftrag ist bereits erledigt. Mehr Umfang schließt die Lücke nicht.",
+      "Gefordert ist eine erläuterte Folge. Eine zusätzliche Folge ersetzt kein Urteil."
+    ],
+    "lesson": "Operatoren verraten, welche Denkleistung sichtbar werden soll. Bei „wiedergeben“ steht die fremde Aussage im Mittelpunkt, bei „erläutern“ der erklärende Zusammenhang, bei „bewerten“ das begründete Urteil. Prüfe auch Anzahl, Gegenstand und Adressaten.",
+    "guide": "„Vergleichen Sie die beiden Zugänge zur Station hinsichtlich der Barrierefreiheit.“ Welcher Satz erfüllt den Auftrag?",
+    "opts": [
+      "Der Nordweg führt über zwölf Stufen direkt zum Bahnsteig.",
+      "Der Südweg ist heller, der Nordweg dafür erheblich kürzer.",
+      "Am Nordweg gibt es Stufen, im Süden eine stufenlose Rampe."
+    ],
+    "correct": 2,
+    "hints": [
+      "Was erfahren wir über den zweiten Weg?",
+      "Wo erkennt man den geforderten Vergleichsmaßstab?",
+      "Welches gemeinsame Merkmal wird hier gegenübergestellt?"
+    ],
+    "solution": "Beide Wege werden am selben Merkmal gemessen. Ob die Rampe auch alle weiteren Anforderungen erfüllt, bleibt offen.",
+    "transfer": "Ein Betrieb will den Dienstplan künftig vier Wochen statt zwei Tage im Voraus veröffentlichen. Gib den Vorschlag wieder, erläutere eine Folge für Beschäftigte mit Kindern und bewerte die Änderung aus Sicht der Einsatzleitung. Begründe deine Einschätzung.",
+    "model": "Der Betrieb plant vier Wochen Vorlauf statt zweier Tage. Eltern könnten die Betreuung früher abstimmen, weil sie die Dienste kennen. Für die Einsatzleitung halte ich den Plan für sinnvoll, sofern bei Ausfällen kurzfristige Tausche möglich bleiben.",
+    "checks": [
+      "Ich gebe beide Fristen und den geplanten Wechsel korrekt wieder.",
+      "Ich erkläre den Zusammenhang zwischen Plan und Betreuung.",
+      "Ich werte aus Sicht der Einsatzleitung und nenne einen Grund."
+    ],
+    "review": "„Nennen Sie zwei Gründe und erläutern Sie einen davon.“ Was ist vollständig?",
+    "answers": [
+      "Einen Grund ausführlich erläutern und ein Urteil abgeben.",
+      "Zwei Gründe nennen und einen davon erklären.",
+      "Drei Gründe nach ihrer Bedeutung anordnen."
+    ],
+    "key": 1,
+    "why": "Die Zahlen beziehen sich auf verschiedene Tätigkeiten. Eine zusätzliche Nennung ersetzt die geforderte Erläuterung nicht.",
+    "rival": "Auftrag überlesen",
+    "follow": [
+      "Welcher Satz ist Ihre Wertung?",
+      "Was ändert sich aus Sicht der Eltern?",
+      "Wie unterscheiden sich Wiedergeben und Beurteilen an Ihrem eigenen Beispiel?"
+    ]
+  },
+  {
+    "title": "Das Gespräch zur Klausur",
+    "skill": "Mündlich · Präsentieren und Kritik beantworten",
+    "intro": "Die VBS-Präsentation dauert etwa fünf Minuten. Der Impulstext nennt 12 Beschwerden über Lärm im Mai, 8 im Juni. Eine Kollegin titelt „Der Bahnhof ist leiser“. Welche erste Folie hält einer Rückfrage stand?",
+    "choices": [
+      "Der Lärm am Bahnhof nahm von Mai bis Juni um ein Drittel ab.",
+      "Die neue Hausordnung senkte die Zahl der Beschwerden auf acht.",
+      "Im Juni gab es acht Lärmbeschwerden, im Mai zwölf."
+    ],
+    "right": 2,
+    "feedback": [
+      "Beschwerden sind zählbar, die Lautstärke wurde hier nicht gemessen.",
+      "Wann wurde die Regel überhaupt eingeführt? Ein zeitlicher Zusammenhang wäre auch noch kein Beweis.",
+      "Die Folie trennt Beobachtung und Deutung. Im Vortrag kannst du die Grenze erklären."
+    ],
+    "lesson": "Für die Präsentation am VBS-Laptop helfen wenige Folien, auf denen die Aufgabe erkennbar beantwortet wird. In der anschließenden Diskussion über die eigene Klausur solltest du Passagen erklären, Einwände aufnehmen und eine zu starke These präzisieren können.",
+    "guide": "In deiner Klausur steht „Alle fühlen sich sicherer“. Die Prüferin fragt, wie du das belegen kannst. Dir liegen nur die Lärmbeschwerden vor. Wie antwortest du?",
+    "opts": [
+      "„Alle“ geht zu weit. Weniger Beschwerden sagen wenig über Sicherheit.",
+      "Ich wollte den Text spannender machen. Das reicht als Begründung.",
+      "Acht Meldungen zeigen, dass sich acht Menschen am Bahnhof unsicher fühlen."
+    ],
+    "correct": 0,
+    "hints": [
+      "Welches Merkmal wurde tatsächlich erfasst?",
+      "Kann eine lebendige Formulierung einen fehlenden Beleg ersetzen?",
+      "Sind Meldungen und meldende Personen immer gleich viele?"
+    ],
+    "solution": "Die korrigierte Aussage zeigt, dass du die Reichweite der Quelle erkennst. Präzisiere bei einer Rückfrage genau das strittige Wort.",
+    "transfer": "Ein Vereinsbericht nennt 90 Ausleihen im April und 135 im Mai. Deine Klausur behauptet „Der Lesekreis wächst“. Skizziere drei Folien, trage deine Kernaussage frei vor und verteidige oder korrigiere den Klausursatz vor der Prüferin. Begründe dein Vorgehen.",
+    "model": "Folie 1 fragt, wie sich die Nutzung verändert. Folie 2 zeigt April 90, Mai 135. Folie 3 fragt nach der Zahl aktiver Mitglieder. Ich korrigiere „wächst“, weil dieselbe Gruppe öfter ausleihen könnte. Sicher sind 45 Ausleihen mehr.",
+    "checks": [
+      "Ich strukturiere drei Folien mit einer nachvollziehbaren Aussage.",
+      "Ich spreche frei und vergleiche die Zahlen korrekt.",
+      "Ich diskutiere meinen Klausursatz und erkläre die Beleggrenze."
+    ],
+    "review": "Eine Folie zeigt 200 verkaufte Karten. Die Prüferin fragt, ob 200 Menschen im Saal waren. Welche Antwort trägt?",
+    "answers": [
+      "Jede Karte entspricht zwingend einer anwesenden Person.",
+      "Bei mehr Vortragszeit hätte ich erklärt, wie der Verkauf lief.",
+      "Belegt sind 200 Verkäufe. Ich müsste die Einlässe prüfen."
+    ],
+    "key": 2,
+    "why": "Verkauf und Eintritt sind verschiedene Ereignisse. Eine Verkürzung im Vortrag darf sie nicht gleichsetzen.",
+    "rival": "Quelle verwechselt",
+    "follow": [
+      "Wie kämen Sie zu einer belastbaren Aussage über Mitglieder?",
+      "Welche Folie würden Sie bei Zeitmangel kürzen und warum?",
+      "Was würden Sie in Ihrer Klausur wörtlich ändern?"
+    ]
+  },
+  {
+    "title": "Kurz vor Redaktionsschluss",
+    "skill": "Sprachrichtigkeit · Bezüge und Kommas prüfen",
+    "intro": "Im Stationsblatt steht „Als Nora Lea anrief, sagte sie den Termin ab.“ Nora hat abgesagt. Welche Fassung ist eindeutig und korrekt?",
+    "choices": [
+      "Nora rief Lea an und sagte den Termin ab.",
+      "Als Nora Lea anrief, sagte sie ab.",
+      "Nora rief Lea an um den Termin abzusagen."
+    ],
+    "right": 0,
+    "feedback": [
+      "Beide Tätigkeiten haben nun dasselbe klare Subjekt. Das missverständliche Pronomen fällt weg.",
+      "„Sie“ kann noch immer auf beide Personen verweisen.",
+      "Die Absicht wird klar, vor der mit „um“ eingeleiteten Infinitivgruppe fehlt ein Komma."
+    ],
+    "lesson": "Lies einen Satz so, als kennst du die Beteiligten nicht. Wenn zwei Namen zu „sie“ passen, ändere die Satzstruktur oder wiederhole den Namen. Bei einer Infinitivgruppe mit „um … zu“ setzt du ein Komma. Eine Sprechpause allein ist kein verlässliches Satzzeichen.",
+    "guide": "Der Redakteur bittet um eine korrekte Version für den Aushang. Welcher Satz kann in Druck gehen?",
+    "opts": [
+      "Das Team hofft das der Bus wartet.",
+      "Das Team, hofft dass der Bus wartet.",
+      "Das Team hofft, dass der Bus wartet."
+    ],
+    "correct": 2,
+    "hints": [
+      "Lässt sich „das“ hier durch „dieses“ ersetzen? Wo beginnt der Nebensatz?",
+      "Warum sollten Subjekt und Prädikat getrennt sein?",
+      "Welche Form leitet den Nebensatz ein?"
+    ],
+    "solution": "Nach „hofft“ beginnt der Nebensatz mit der Konjunktion „dass“. Das Komma kennzeichnet die Satzgrenze.",
+    "transfer": "„Mila schrieb Anna, dass sie früher komme um das Lager aufzusperren.“ Mila will früher kommen. Überarbeite die Nachricht für eine neue Kollegin. Lass klar erkennen, wer wem schreibt. Begründe zwei Eingriffe.",
+    "model": "„Ich komme früher, um das Lager aufzusperren“, schrieb Mila an Anna. In der direkten Rede bezieht sich „ich“ eindeutig auf Mila. Das Komma vor „um“ trennt die Infinitivgruppe vom Hauptsatz.",
+    "checks": [
+      "Ich erhalte Mila als Absenderin und Anna als Empfängerin.",
+      "Man erkennt eindeutig, dass Mila früher kommt.",
+      "Ich setze die Kommas richtig und erkläre zwei Eingriffe."
+    ],
+    "review": "Die Technik meldet, dass das Tor offen ist. Welcher Satz gibt die Meldung korrekt wieder?",
+    "answers": [
+      "Die Technik bestätigt, dass das Tor offen ist.",
+      "Die Technik bestätigt das, dass Tor offen ist.",
+      "Die Technik bestätigt dass, das Tor offen ist."
+    ],
+    "key": 0,
+    "why": "„Dass“ leitet den Nebensatz ein, „das“ gehört als Artikel zu „Tor“. Das Komma steht vor dem Nebensatz.",
+    "rival": "Bezug verwechselt",
+    "follow": [
+      "Wie würden Sie denselben Inhalt in zwei Sätzen ausdrücken?",
+      "Wann ist eine Namenswiederholung sinnvoll?",
+      "Welche Information wäre nach dem Streichen des letzten Satzteils weg?"
+    ]
+  },
+  {
+    "title": "Zwei Texte, eine Uhr",
+    "skill": "Klausurtechnik · Zeit und Wortvorgaben prüfen",
+    "intro": "In einer Übung gelten 405–495 Wörter pro Text. Deine Entwürfe haben 540 und 360 Wörter, noch 30 Minuten. Welche Strategie trifft beide Arbeitsaufträge am besten?",
+    "choices": [
+      "Zusammen sind es 900. Ich kontrolliere nur die Rechtschreibung.",
+      "Den zweiten Text mit 90 Füllwörtern ergänzen und beide Korrektur lesen.",
+      "Text 1 gezielt kürzen, Text 2 inhaltlich ausbauen, beide nachlesen."
+    ],
+    "right": 2,
+    "feedback": [
+      "Die Summe passt. Die zwei einzelnen Richtwerte sind trotzdem verfehlt.",
+      "Text 1 bleibt zu lang. Füllwörter kosten zusätzlich Klarheit.",
+      "Beide Texte brauchen eine Änderung. Die Schlusskontrolle schützt vor neuen Lücken."
+    ],
+    "lesson": "In 300 Minuten bearbeitest du zwei gleich gewichtete Texte eines Themenpakets. Für Deutsch gilt zusammen der Richtwert 900 Wörter ±10 %. Prüfe zusätzlich die jeweilige Angabe. Plane Lesezeit und Schlusskorrektur ein. Gleiche Gewichtung verlangt keine identischen Textlängen.",
+    "guide": "Ein Übungspaket fordert 270–330 und 540–660 Wörter. Du hast 315 und 510. Wie viele zusätzliche Wörter braucht der zweite Text mindestens, um seinen Bereich zu erreichen?",
+    "opts": [
+      "0",
+      "30",
+      "15"
+    ],
+    "correct": 1,
+    "hints": [
+      "Welche Einzelvorgabe bleibt unerfüllt?",
+      "Welcher Wert ist die Untergrenze der zweiten Aufgabe?",
+      "Beim ersten Text wären noch 15 Wörter möglich. Wie weit liegt der zweite unter seinem Minimum?"
+    ],
+    "solution": "Im zweiten Text fehlen bis zu 540 noch 30 Wörter. Ergänze einen sachlichen Grund oder Beleg, falls er bislang zu knapp blieb.",
+    "transfer": "In einer Probeklausur sind noch 45 Minuten übrig. Die Meinungsrede umfasst 585 Wörter bei 540–660. Der Leserbrief hat 260 bei 270–330. Im Brief fehlt die geforderte Stellungnahme. Entwickle einen Zeitplan bis zur Abgabe und begründe deine Prioritäten.",
+    "model": "Ich verwende 15 Minuten für eine begründete Stellungnahme im Brief und prüfe seine Länge erneut. Dann kontrolliere ich je 12 Minuten pro Text die Arbeitsaufträge, Übergänge und Sprache. Sechs Minuten bleiben für die Endkontrolle. Der Brief hat die größte inhaltliche Lücke.",
+    "checks": [
+      "Ich verplane höchstens 45 Minuten und prüfe beide Texte.",
+      "Ich ergänze die Stellungnahme und berücksichtige die Wortbereiche.",
+      "Ich erkläre, warum die größte Lücke zuerst bearbeitet wird."
+    ],
+    "review": "Eine Aufgabe verlangt 405–495 Wörter. Bei 480 Wörtern fehlt ein Schluss von 35 Wörtern. Wie viele Wörter musst du mindestens an anderer Stelle einsparen?",
+    "answers": [
+      "15",
+      "35",
+      "20"
+    ],
+    "key": 2,
+    "why": "480 plus 35 ergibt 515. Bis zur Obergrenze von 495 sind 20 Wörter einzusparen.",
+    "rival": "Auftrag überlesen",
+    "follow": [
+      "Was streichen Sie, wenn die Stellungnahme zu lang wird?",
+      "Welches Risiko entsteht, wenn Sie nur den längeren Text prüfen?",
+      "Wie kontrollieren Sie die Aufträge unter Zeitdruck?"
+    ]
+  },
+  {
+    "title": "Zwischen den Zeilen",
+    "skill": "Zuhören · Aussagen präzisieren und rückfragen",
+    "intro": "Im Interview sagt die Leiterin „Derzeit könnten wir am Freitag öffnen, sofern wir bis Mittwoch eine Vertretung finden.“ Welche Rückfrage klärt die entscheidende Unsicherheit?",
+    "choices": [
+      "Warum haben Sie die Freitagsöffnung endgültig beschlossen?",
+      "Gibt es bereits eine Zusage für die Vertretung am Freitag?",
+      "Wieso öffnen Sie ab Mittwoch jeden Tag?"
+    ],
+    "right": 1,
+    "feedback": [
+      "Ein Beschluss steht noch aus. Die Frage legt dem Gegenüber eine Entscheidung in den Mund.",
+      "Du knüpfst an die Bedingung an. Nun kann dein Gegenüber den Plan konkretisieren.",
+      "Mittwoch ist die Frist für die Zusage. Freitag ist der mögliche Öffnungstag."
+    ],
+    "lesson": "Aktives Zuhören heißt auch, Gewisses und Bedingtes zu unterscheiden. Greif das Gehörte in eigenen Worten auf und lass offene Punkte bestätigen. Ein zögerlicher Ton kann ein Hinweis sein. Er reicht allein nicht für ein Urteil über die Person.",
+    "guide": "Die Leiterin ergänzt „Eine Kollegin hat Interesse, entscheiden kann sie morgen.“ Was meldest du im Teamfunk?",
+    "opts": [
+      "Die Kollegin überlegt noch. Morgen erwarten wir ihre Entscheidung.",
+      "Die Zusage der Kollegin steht. Wir können am Freitag öffnen.",
+      "Die Kollegin hat abgesagt. Wir brauchen eine neue Vertretung."
+    ],
+    "correct": 0,
+    "hints": [
+      "Welche Stufe der Zusage ist erreicht?",
+      "Ist Interesse bereits eine feste Verpflichtung?",
+      "Wo wurde ein Nein ausgesprochen?"
+    ],
+    "solution": "Die Antwort kündigt eine spätere Entscheidung an. Erst eine Zusage klärt die Personalfrage.",
+    "transfer": "In einem Gespräch hörst du „Wir stellen euch den Hof im Juli zur Verfügung, wenn die Baustelle fertig ist. Für das Fest selbst gibt es noch kein Budget.“ Gib die Aussage mündlich an das Organisationsteam weiter. Stelle dann eine Rückfrage und begründe deine Wahl.",
+    "model": "Der Hof wäre im Juli nutzbar, falls die Baustelle abgeschlossen ist. Die Finanzierung des Fests ist offen. Wann können Sie uns verbindlich sagen, ob der Hof frei ist? Das kläre ich zuerst, weil wir sonst zu spät einen Ersatzort suchen.",
+    "checks": [
+      "Ich erhalte Termin und Bedingung des Angebots.",
+      "Ich berichte über die Finanzierung ohne eine Absage zu erfinden.",
+      "Ich formuliere eine offene Rückfrage und begründe ihre Priorität."
+    ],
+    "review": "„Die Lieferung kommt frühestens am Dienstag.“ Welche Nachfrage klärt die Planung am besten?",
+    "answers": [
+      "Bis wann rechnen Sie spätestens mit der Lieferung?",
+      "Wann genau ist die Lieferung am Dienstag bei uns garantiert?",
+      "Warum wurde der Montag bestätigt?"
+    ],
+    "key": 0,
+    "why": "„Frühestens“ setzt die untere Grenze. Für die Planung fehlt noch der späteste erwartbare Termin.",
+    "rival": "Bezug verwechselt",
+    "follow": [
+      "Wie geben Sie das in einer Sprachnachricht von zehn Sekunden wieder?",
+      "Was ändern Sie bei einer festen Zusage für den Hof?",
+      "Welche Aussage wäre als Überschrift zu sicher formuliert?"
+    ]
+  }
+]

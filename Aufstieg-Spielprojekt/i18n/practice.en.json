@@ -1,0 +1,308 @@
+{
+  "ma-0": {
+    "topic": "A 1.1 · Number sets and the number line",
+    "gap": "Place fractions, roots and negative numbers on a number line. Explain which sets they belong to.",
+    "change": "The next sensor reads −√16. Choose the smallest suitable set from the natural numbers, integers and rational numbers. Which one fits and why?",
+    "reason": "−√16 = −4. This is a negative integer. It is also rational because −4 = −4/1. Of these three sets, the integers are the smallest one that fits."
+  },
+  "ma-1": {
+    "topic": "A 1.2 · Fixed-point and scientific notation",
+    "gap": "Write very small and negative values in both forms. Check the exponent.",
+    "change": "Give the signed deviation in millimeters. What does it mean if deviation is defined as actual length minus target length?",
+    "reason": "−0.00072 × 1 000 = −0.72 mm. The part is 0.72 mm shorter than planned. Changing units preserves the direction."
+  },
+  "ma-2": {
+    "topic": "A 1.3 · Quantities and units",
+    "gap": "Practice prefixes from nano to tera, areas, volumes and compound units.",
+    "change": "A 2 m² piece of the same film is melted down. What volume in liters does it give if it neither shrinks nor expands?",
+    "reason": "250 micrometers = 0.00025 m. Area times thickness is 2 × 0.00025 = 0.0005 m³. A cubic meter holds 1 000 liters, so the film has a volume of 0.5 liters."
+  },
+  "ma-3": {
+    "topic": "A 1.4 · Estimation and rounding",
+    "gap": "Estimate first. Explain the precision you need and round half up only at the end.",
+    "change": "The workshop now rounds each unit price to cents, rounding a half cent up. How many cents more do eight items cost?",
+    "reason": "Each item now costs €1.28. Eight items cost €10.24 instead of €10.20. The difference is 4 cents. Check the rounding rule before comparing."
+  },
+  "ma-4": {
+    "topic": "A 1.5 · Percent and parts per thousand",
+    "gap": "Convert parts per thousand to percent. Find missing base amounts when the reference changes.",
+    "change": "In another order, 18 labels are faulty. That is 0.6%. How many labels were inspected altogether?",
+    "reason": "0.6% = 0.006. The total is 18 ÷ 0.006 = 3 000. Check that 0.006 × 3 000 = 18."
+  },
+  "ma-5": {
+    "topic": "A 1.6 · Absolute value",
+    "gap": "Use absolute values for distances and deviations in either direction.",
+    "change": "The target stays at −7 °C. The display warns exactly when |T + 7| > 2. What temperature range causes no warning?",
+    "reason": "The distance from −7 can be at most 2. That gives −9 ≤ T ≤ −5 in °C. Both endpoints are allowed because the warning requires a greater distance."
+  },
+  "ma-6": {
+    "topic": "A 2.1 · Rearranging expressions",
+    "gap": "Factor expressions, simplify algebraic fractions and check allowed variable values.",
+    "change": "Another model uses (x² − 4x) ÷ x. Simplify the expression. What should a spreadsheet report at x = 0?",
+    "reason": "Factor x out of the numerator. For x ≠ 0, x(x − 4) ÷ x = x − 4. At zero the original quotient 0 ÷ 0 is undefined. The spreadsheet should show a division error there."
+  },
+  "ma-7": {
+    "topic": "A 2.2 · Exponent rules and roots",
+    "gap": "Write roots as powers with rational exponents and explain negative exponents.",
+    "change": "The next model uses t = 80 × 16^(−3/4). Calculate the time in seconds and check whether it is below 80.",
+    "reason": "The fourth root of 16 is 2. Cubing gives 8. The negative exponent gives the reciprocal 1/8, so 80 ÷ 8 = 10 seconds, below 80."
+  },
+  "ma-8": {
+    "topic": "A 2.3 · Logarithm rules",
+    "gap": "Use separate examples to explain the product, quotient and power rules. Include the domain.",
+    "change": "With the same values, find log₁₀(a² × b). Explain why the measurements are positive here.",
+    "reason": "A logarithm turns a product into a sum. The exponent becomes a factor, giving 2 × 5 + 2 = 12. The real logarithms of a and b require both to be positive."
+  },
+  "ma-9": {
+    "topic": "A 2.4 · Linear equations",
+    "gap": "Write and solve an equation with one unknown. Check the solution in context.",
+    "change": "The same rental company now charges for every hour or part of an hour. What actual rental times could give a receipt for €22?",
+    "reason": "The bill represents six charged hours. Any duration over five hours and up to and including six fits. Exactly five hours would only be billed as five."
+  },
+  "ma-10": {
+    "topic": "A 2.5 · Basic geometry",
+    "gap": "Sketch similar shapes, plane figures, prisms, pyramids, cones and spheres.",
+    "change": "A pyramid also has height 8 cm and base area 9π cm². Compare its volume with a sphere of radius 3 cm. Give the ratio of sphere volume to pyramid volume.",
+    "reason": "The pyramid’s volume is base area times height divided by three, or 24π cm³. The sphere has V = 4πr³/3 = 36π cm³. The ratio is 36/24 = 1.5. The sphere has 50% more volume."
+  },
+  "ma-11": {
+    "topic": "A 2.6 · Formulas and relationships",
+    "gap": "Rearrange an unfamiliar formula from technology or business. Explain the effect of doubling a variable.",
+    "change": "Suppose the radius grows by 20% instead. If the liquid was 36 cm deep, how deep is it now in cm?",
+    "reason": "The radius grows by a factor of 1.2. The base area grows by 1.2² = 1.44. Divide 36 cm by 1.44 to get 25 cm. Check that 25 × 1.44 = 36."
+  },
+  "ma-12": {
+    "topic": "A 2.7 · Linear systems with two unknowns",
+    "gap": "Draw pairs of lines with one, no or infinitely many intersections. Explain each case.",
+    "change": "A provider now writes its price as 2y − 4x = 12. Compare it with y = 6 + 2x. How many solutions are there and what does that mean for choosing a plan?",
+    "reason": "Dividing by two and rearranging gives y = 2x + 6. Both equations describe the same line. With x unrestricted there are infinitely many common points. Neither plan has a price advantage."
+  },
+  "ma-13": {
+    "topic": "A 2.8 · Linear systems with several unknowns",
+    "gap": "Model three unknowns, solve using permitted technology and check each condition.",
+    "change": "The second scale read 2 kg too high. A + C is actually 9 kg. Find the corrected weight of A and check all three equations.",
+    "reason": "2A = 9 + 9 − 12 = 6, so A = 3 kg. Then B = 6 kg and C = 6 kg. The sums are 9, 9 and 12 kg. Record the three inputs even if you use a solver."
+  },
+  "ma-14": {
+    "topic": "A 2.9 · Quadratic equations",
+    "gap": "Explore equations with two, one or no real solutions and check which values the model permits.",
+    "change": "You have 16 m of edging for a rectangle of area 17 m². Can you do it? Show why without guessing dimensions.",
+    "reason": "With perimeter 16 m, the length is 8 − x. Area x(8 − x) = 16 − (x − 4)² is at most 16 m². A square with 4 m sides reaches that maximum. There is no real solution for 17 m²."
+  },
+  "ma-15": {
+    "topic": "A 2.10 · Exponential equations",
+    "gap": "Find a time under exponential decay and check it by substitution.",
+    "change": "You measure only on the hour, starting after one hour. Which reading is the first below 50 mg/L?",
+    "reason": "After three hours there are still 51.2 mg/L. After 4 hours there are 40.96 mg/L. Reading 4 is the first below the limit. The exact crossing time falls between readings."
+  },
+  "ma-16": {
+    "topic": "A 2.11 · Solving equations with technology",
+    "gap": "Use your exam device to solve polynomial, exponential and trigonometric equations on the relevant interval.",
+    "change": "Solve the same equation for 0 ≤ t ≤ 4π on your exam device. Record the angle mode, equation, interval and results. How many solutions do you find?",
+    "reason": "In radians, y = 0.5 intersects sine twice per cycle. The solutions are π/6, 5π/6, 13π/6 and 17π/6, giving 4 in total. Check by substitution and on the graph."
+  },
+  "ma-17": {
+    "topic": "A 2.12 · Right triangles",
+    "gap": "Find missing angles from side ratios. Check degree mode and how you labeled the sides.",
+    "change": "For the same rise you want exactly a 5% grade. How many horizontal meters does the model require?",
+    "reason": "A 5% grade means rise ÷ horizontal run = 0.05. So the run is 1.2 ÷ 0.05 = 24 m. The sloping surface is slightly longer."
+  },
+  "ma-18": {
+    "topic": "A 3.1 · Functions and domains",
+    "gap": "Graph piecewise functions on your device. Interpret transitions, units and endpoint values.",
+    "change": "Sketch the price through the fourth hour. Which rental times match a €7 bill? Show which endpoints are included.",
+    "reason": "For 0 < t ≤ 2 h the price is €3. For 2 < t ≤ 3 h it is €5. For 3 < t ≤ 4 h it is €7. Each step is open on the left and closed on the right."
+  },
+  "ma-19": {
+    "topic": "A 3.2 · Linear functions",
+    "gap": "Derive the slope and intercept from two readings. Connect a straight-line equation to function notation.",
+    "change": "How much was in the tank at minute zero if the same rate applied earlier? Write the equation and explain where it stops working.",
+    "reason": "Go back two minutes and add 6 liters. The initial amount was 55 liters. V(t) = 55 − 3t fits both readings. The model ends at the latest when the tank empties after 55/3 minutes."
+  },
+  "ma-20": {
+    "topic": "A 3.3 · Power and root functions",
+    "gap": "Sketch functions with positive and negative exponents. Check symmetry, vertical asymptotes and ranges.",
+    "change": "Compare t(n) = 24/n with the side length s(n) = √(24/n) of a square filter of area 24/n m². What happens with four times as many pumps? Which n are possible?",
+    "reason": "t(4n) = t(n)/4. The side length only halves because √(1/4) = 1/2. Sketch both decreasing curves for n > 0. Only positive integers make sense as pump counts."
+  },
+  "ma-21": {
+    "topic": "A 3.4 · Properties of polynomials",
+    "gap": "Sketch the curve, roots, extrema and inflection points. Explain how a parabola’s parameters affect its shape.",
+    "change": "The profile becomes narrower and is now g(x) = 4(x − 2)² − 9. Find the right root and explain what happens to the vertex.",
+    "reason": "4(x − 2)² = 9 gives x = 2 ± 1.5. The right root is 3.5. The vertex stays at (2, −9) because the stretch affects only the squared term."
+  },
+  "ma-22": {
+    "topic": "A 3.5 · Exponential models",
+    "gap": "Graph shifted exponential functions and explain half-life, doubling time and model parameters.",
+    "change": "The room is now at 25 °C and the oven starts at 100 °C again. The excess temperature still halves each hour. How hot is the oven after one hour?",
+    "reason": "The initial excess is 100 − 25 = 75 °C. That gives T(t) = 25 + 75 × 0.5ᵗ. After one hour the temperature is 25 + 37.5 = 62.5 °C."
+  },
+  "ma-23": {
+    "topic": "A 3.6 · Linear or exponential model",
+    "gap": "Compare differences and ratios in noisy data. Explain the limits of each model.",
+    "change": "Before rounding, the fourth reading would be 172.8. Predict the next one to the nearest whole unit. What could rule it out in a warehouse with limited space?",
+    "reason": "172.8 × 1.2 = 207.36, rounded to 207. With only 200 storage slots that prediction is impossible. Check whether the growth assumption still holds."
+  },
+  "ma-24": {
+    "topic": "A 3.7 · Roots of functions",
+    "gap": "Use technology to find roots of different types of functions. Explain what they mean.",
+    "change": "At what time t > 0 does the water return to a height of 4 m? Give t in seconds. How can you tell the water is moving down then?",
+    "reason": "Set h(t) = 4. This gives t(3 − t) = 0. The water starts at t = 0 and reaches that height again at t = 3. The derivative h′(3) = −3 confirms it is moving down."
+  },
+  "ma-25": {
+    "topic": "A 3.8 · Intersections",
+    "gap": "Find multiple intersections of two nonlinear graphs and choose solutions that fit the situation.",
+    "change": "Construction is only allowed on 0 ≤ x ≤ 2. How many of the two intersections lie in that section? Use the graph to explain.",
+    "reason": "The intersections are (−1, 1) and (3, 9). Both are outside the section. The line stays above the parabola in the allowed range. They have 0 common points there."
+  },
+  "ma-26": {
+    "topic": "A 3.9 · Applied models",
+    "gap": "Connect cost, revenue and profit functions up to degree three. Build a compound interest model too.",
+    "change": "For comparison, suppose the shop invests €1 000 for two years at 3% interest compounded annually. How many euros does it earn, ignoring tax and fees?",
+    "reason": "The factor 1.03 applies to each new balance. 1 000 × 1.03² = €1 060.90. Subtract the starting amount. Earnings of €60.90 include €0.90 interest on the first year’s interest."
+  },
+  "ma-27": {
+    "topic": "A 3.10 · Trigonometry and radians",
+    "gap": "Explain sine, cosine and tangent on the unit circle. Sketch the graphs and their vertical asymptotes.",
+    "change": "A measurement program tries to show the tangent of that exact angle. What do you expect, and how would you spot a rounding issue?",
+    "reason": "tan(x) = sin(x) ÷ cos(x). Here the denominator is zero. The tangent is undefined. A very large finite value can appear if the device uses an approximation for π."
+  },
+  "ma-28": {
+    "topic": "A 4.1 · Limits and continuity",
+    "gap": "Compare left and right behavior at gaps and jumps in a graph.",
+    "change": "The sensor now always reports 5 at t = 2. Is the curve continuous? What value should the software put there instead?",
+    "reason": "The limit on both sides is still 4. A function value of 5 creates a removable discontinuity. A value of 4 makes the function value and limit agree."
+  },
+  "ma-29": {
+    "topic": "A 4.2 · Rates of change",
+    "gap": "Connect position, velocity and acceleration. Explain secants and tangents with their units.",
+    "change": "Another lift follows h(t) = 10 − t² for 0 ≤ t ≤ 3. What is its instantaneous change in height in m/s at t = 2? Compare it with the average over the first two seconds.",
+    "reason": "h′(t) = −2t, giving −4 m/s at 2 s. The secant from 0 to 2 s has slope (6 − 10) ÷ 2 = −2 m/s. At the end the lift is descending faster than the average."
+  },
+  "ma-30": {
+    "topic": "A 4.3 · Differentiation rules",
+    "gap": "Use the product and chain rules with composite power and exponential functions.",
+    "change": "A signal amplifier now gives g(t) = t × (2t + 1)³. Find g′(1) and name the two rules you use.",
+    "reason": "The product rule gives g′(t) = (2t + 1)³ + t × 3(2t + 1)² × 2. The final 2 is the inner derivative from the chain rule. At t = 1 this gives 27 + 54 = 81."
+  },
+  "ma-31": {
+    "topic": "A 4.4 · Curve shape and extrema",
+    "gap": "Find angles of inclination, curvature and inflection points. Justify your findings with derivatives.",
+    "change": "Find the slope at the inflection point. Is there also a maximum or minimum there? Graph the tangent on your device.",
+    "reason": "h(2) = 4. Substituting 2 in h′ gives 3 × 4 − 24 + 10 = −2. The tangent y = 4 − 2(x − 2) falls. Its slope is nonzero, so there is no extremum there."
+  },
+  "ma-32": {
+    "topic": "A 4.5 · Functions, derivatives and antiderivatives",
+    "gap": "Sketch a derivative from the original graph and compare different antiderivatives.",
+    "change": "Find the volume in tank B after 4 minutes in liters. Sketch both volume curves and show where their tangents are parallel.",
+    "reason": "An antiderivative of 2t + 1 is t² + t. So B(4) = 5 + 16 + 4 = 25. A always holds 7 liters more. At every matching time the two tangents have equal slopes."
+  },
+  "ma-33": {
+    "topic": "A 4.6 · Antiderivatives",
+    "gap": "Integrate higher-degree polynomials with a constant of integration. Check by differentiating.",
+    "change": "A second order has rate 4t³ − 2t, with F(1) = 6. Find F(2) and check your result by differentiating.",
+    "reason": "F(t) = t⁴ − t² + C. At 1 the two powers cancel, so C = 6. F(2) = 16 − 4 + 6 = 18. Differentiating gives 4t³ − 2t again."
+  },
+  "ma-34": {
+    "topic": "A 4.7 · The integral as a limit of sums",
+    "gap": "Form sums of products on shorter and shorter intervals. Explain how they approach the integral.",
+    "change": "Halve the interval width. What is the new left sum in liters? Explain what happens as you use finer and finer subdivisions.",
+    "reason": "The four heights are 0, 1, 2 and 3. Multiply their sum by 0.5 minutes to get 3 liters. Since the rate rises, the left sum stays below the integral. The limit is 2² − 0² = 4 liters."
+  },
+  "ma-35": {
+    "topic": "A 4.8 · Signed area",
+    "gap": "Separate regions where the sign changes. Compare net change with total area.",
+    "change": "The pump counts every liter moved, including outflow as positive. How many liters does it show after the test? How does that differ from the final volume in the tank?",
+    "reason": "Integrating the absolute rate gives 12 + 10 = 22 liters. The volume in the tank increases by only 2 liters. To find the final volume you also need the starting volume."
+  },
+  "ma-36": {
+    "topic": "A 5.1 · Frequencies and charts",
+    "gap": "Create pie charts and bar charts from raw data. Spot misleading axes and reference groups.",
+    "change": "A chart compares 25% with 30%. Its bars start at 20%. How tall does the second bar look compared with the first? What is the actual relative increase?",
+    "reason": "The visible heights of 5 and 10 make the second bar look twice as tall. The share rose by 5 percentage points. Relative to 25, that is an increase of 5 ÷ 25 = 20%."
+  },
+  "ma-37": {
+    "topic": "A 5.2 · Center, spread and box plots",
+    "gap": "Calculate quartiles, range, interquartile range, variance and standard deviation. Compare box plots.",
+    "change": "The last delivery takes 60 minutes instead of 20. Enter the new range in minutes. Use your device to find variance and standard deviation for all eight times with divisor 8. What stays the same in the box?",
+    "reason": "Range is 60 − 2 = 58 min. With mean 14.5 min, the mean squared deviation is 309.75 min². Its square root is σ ≈ 17.60 min. Q1 = 5, median = 9 and Q3 = 13 stay the same because only the maximum changed."
+  },
+  "ma-38": {
+    "topic": "A 5.3 · Equally likely outcomes and frequencies",
+    "gap": "Compare a theoretical model with equally likely outcomes against observed frequencies.",
+    "change": "Calculate the observed relative frequency as a percentage to one decimal place. Must the next roll correct the difference?",
+    "reason": "14 ÷ 60 × 100 rounds to 23.3%. For independent rolls of a fair die, the chance of six stays at 1/6. Previous results do not force a correction."
+  },
+  "ma-39": {
+    "topic": "A 5.4 · Tree diagrams and path rules",
+    "gap": "Draw complete trees with and without replacement. Combine all qualifying paths.",
+    "change": "This time you replace the first ticket and mix the bag. Draw the new tree. What is the probability of exactly one red ticket in percent?",
+    "reason": "Both stages now have the same proportions. Red–blue and blue–red each give 2/5 × 3/5 = 0.24. Together they give 48%. Compare the second branches with the first tree."
+  },
+  "ma-40": {
+    "topic": "A 5.5 · Binomial distribution",
+    "gap": "Use your device for interval probabilities. Explain when independence could fail.",
+    "change": "Each of 40 independent tests has success probability 0.8. What is the probability of 30 to 35 successes inclusive? Use your device. Round the percentage to one decimal place and give one limit of the model.",
+    "reason": "X is binomial with n = 40 and p = 0.8. With F(k) = P(X ≤ k), we have P(30 ≤ X ≤ 35) = F(35) − F(29) ≈ 0.763316, or 76.3%. A shared defect could make the tests dependent."
+  },
+  "ma-41": {
+    "topic": "A 5.6 · Normal distribution",
+    "gap": "Find two-sided intervals and quantiles on your device. Explain density and cumulative probability separately.",
+    "change": "The symmetric 90% interval runs from 12 to 28 minutes. Use your device to find the standard deviation σ in minutes to two decimal places. Which standard normal quantile do you need?",
+    "reason": "The center is 20 min. The share below 28 min is 95%. The standard normal 0.95 quantile is about 1.64485. From 28 = 20 + 1.64485 × σ we get σ ≈ 4.86 min. The 95% is area under the density curve."
+  },
+  "ma-42": {
+    "topic": "B_P_1.1 · Sets and Venn diagrams",
+    "gap": "Draw set differences and complements. Use set notation and justify proper subsets.",
+    "change": "Draw a Venn diagram and find how many guests have neither pass. Is the group with both passes a proper subset of the rail pass group?",
+    "reason": "Rail only is 30, both is 12 and bike only is 18. That leaves 80 − 60 = 20 with neither. Everyone with both has a rail pass. Another 30 have only a rail pass, making the subset proper."
+  },
+  "ma-43": {
+    "topic": "B_P_2.1 · Vectors in the plane",
+    "gap": "Practice decomposition, scaling, position vectors, unit vectors, normals, opposite vectors and angles other than 90°.",
+    "change": "Rotate the signpost 90° counterclockwise. Give the new x-component at unit length and check with the dot product.",
+    "reason": "The vector (0.6, 0.8) becomes (−0.8, 0.6). The dot product 0.6 × (−0.8) + 0.8 × 0.6 = 0 confirms a right angle. The length stays 1."
+  },
+  "ma-44": {
+    "topic": "B_P_2.2 · General triangles",
+    "gap": "Find areas, check for ambiguous angles and justify which rule you use.",
+    "change": "Do the two sides and area uniquely determine the angle? Give the second possible angle in degrees and explain how the third side changes.",
+    "reason": "150° also has sine 0.5, so the area is the same. In the cosine rule, cos(α) changes sign. The opposite side is longer at 150° than at 30°."
+  },
+  "ma-45": {
+    "topic": "B_P_3.1 · Polynomial models up to degree four",
+    "gap": "Build a fourth-degree model and interpret its graph in the allowed range.",
+    "change": "Model a 5 m high arch that touches the ground at x = ±2 using h(x) = 5 − a × x⁴. Find a and check both endpoints.",
+    "reason": "At an endpoint 0 = 5 − a × 16, so a = 5/16 = 0.3125. Both endpoints have the same fourth power, so the symmetric arch reaches the ground at both. The model ends there."
+  },
+  "ma-46": {
+    "topic": "B_P_3.2 · Arithmetic and geometric sequences",
+    "gap": "Write recursive and explicit formulas for both sequence types. Explain your choice for unfamiliar data.",
+    "change": "Another stock level also starts at 80 but loses exactly 20 items each month. Write recursive and explicit formulas. When do the two models first differ?",
+    "reason": "b₀ = 80, bₙ₊₁ = bₙ − 20 and bₙ = 80 − 20n. At n = 1 both give 60. At n = 2 the values are 40 and 45. For stock, the linear model must stop at zero."
+  },
+  "ma-47": {
+    "topic": "B_P_3.3 · Logarithmic functions",
+    "gap": "Graph logarithms to bases e and 10 with their inverses. Interpret a measurement scale.",
+    "change": "Another meter displays y = ln(x). By what factor must you multiply x for y to rise by exactly 2? Round to two decimal places.",
+    "reason": "Find k such that ln(kx) − ln(x) = ln(k) = 2. The inverse is the exponential function with base e, so k = e² ≈ 7.39. This meter uses a different base from the first one."
+  },
+  "ma-48": {
+    "topic": "B_P_4.1 · Polynomials from constraints",
+    "gap": "Find a quartic polynomial using independent conditions on position, slope and curvature.",
+    "change": "The same curve passes through (1, 4). Find a. Then check whether the extra condition f′(1) = 2 fits your model.",
+    "reason": "Substitute to get f(1) = a + 3 + 2 = 4, so a = −1. The derivative is −4x³ + 6x, giving 2 at 1. The extra condition fits. The original form already accounts for symmetry."
+  },
+  "ma-49": {
+    "topic": "B_P_5.1 · Regression and correlation",
+    "gap": "Compare polynomial, exponential and logarithmic regression on your device. Calculate and interpret Pearson’s r.",
+    "change": "Find the fitted line and Pearson’s r for all four pairs on your device. Enter the exponential model’s prediction for x = 4. Does a large r prove the relationship is linear here?",
+    "reason": "3 × 2⁴ = 48. The line y = 6.9x + 0.9 predicts 28.5. Even with r ≈ 0.959, only the exponential curve fits all four points exactly. Both forecasts go beyond the measured range. More data would help."
+  },
+  "ma-50": {
+    "topic": "B_P_5.2 · Discrete random variables",
+    "gap": "Draw the full cumulative distribution function. Compare two cases with the same mean using variance.",
+    "change": "Which game more often reaches at least 4 points? Compare their cumulative distribution functions at x = 4. Which game would you choose for a fixed minimum target?",
+    "reason": "F(4) is the chance of at most 4 points. It is zero for A and 0.5 for B. Neither pays exactly 4, so 100% in A and 50% in B meet the target. For that minimum I’d choose A. Both have the same mean."
+  }
+}

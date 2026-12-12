@@ -1,0 +1,887 @@
+[
+  {
+    "f": "ma",
+    "topic": "A 1.1 · Zahlenmengen und Zahlengerade",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      26
+    ],
+    "gap": "Ordne Brüche, Wurzeln und negative Zahlen auf einer Zahlengeraden ein. Begründe ihre Mengenzugehörigkeit."
+  },
+  {
+    "f": "ma",
+    "topic": "A 1.2 · Festkomma und Gleitkomma",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      1
+    ],
+    "gap": "Schreibe sehr kleine und negative Werte in beiden Darstellungen und prüfe den Exponenten."
+  },
+  {
+    "f": "ma",
+    "topic": "A 1.3 · Größen und Einheiten",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      1
+    ],
+    "gap": "Übe Vorsilben von Nano bis Tera, Flächen, Volumen und zusammengesetzte Einheiten."
+  },
+  {
+    "f": "ma",
+    "topic": "A 1.4 · Überschlag und Rundung",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      27
+    ],
+    "gap": "Schätze zuerst. Begründe anschließend die nötige Genauigkeit und runde erst am Ende kaufmännisch."
+  },
+  {
+    "f": "ma",
+    "topic": "A 1.5 · Prozent und Promille",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      2
+    ],
+    "gap": "Rechne Promille in Prozent um und bestimme unbekannte Grundwerte bei wechselnden Bezugsgrößen."
+  },
+  {
+    "f": "ma",
+    "topic": "A 1.6 · Betrag einer Zahl",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      28
+    ],
+    "gap": "Gib Abstände und positive wie negative Abweichungen mit Beträgen an."
+  },
+  {
+    "f": "ma",
+    "topic": "A 2.1 · Terme umformen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      5,
+      20
+    ],
+    "gap": "Klammere aus, kürze Bruchterme und prüfe die zulässigen Variablenwerte."
+  },
+  {
+    "f": "ma",
+    "topic": "A 2.2 · Potenzregeln und Wurzeln",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      29
+    ],
+    "gap": "Forme Wurzeln in Potenzen mit rationalem Exponenten um und erkläre negative Exponenten."
+  },
+  {
+    "f": "ma",
+    "topic": "A 2.3 · Logarithmengesetze",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      8,
+      22
+    ],
+    "gap": "Begründe Produkt-, Quotienten- und Potenzregel an getrennten Beispielen samt Definitionsbereich."
+  },
+  {
+    "f": "ma",
+    "topic": "A 2.4 · Lineare Gleichungen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      0
+    ],
+    "gap": "Formuliere selbst eine Gleichung mit einer Unbekannten, löse sie und prüfe das Ergebnis im Kontext."
+  },
+  {
+    "f": "ma",
+    "topic": "A 2.5 · Elementare Geometrie",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      1,
+      4,
+      5,
+      18
+    ],
+    "gap": "Übe Ähnlichkeit, ebene Figuren, Prismen, Pyramide, Kegel und Kugel mit Skizzen."
+  },
+  {
+    "f": "ma",
+    "topic": "A 2.6 · Formeln und Abhängigkeiten",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      4
+    ],
+    "gap": "Stelle eine unbekannte Formel aus Technik oder Wirtschaft um. Erkläre, was eine Verdopplung ändert."
+  },
+  {
+    "f": "ma",
+    "topic": "A 2.7 · Lineare Systeme mit zwei Unbekannten",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      3
+    ],
+    "gap": "Zeichne Geraden mit einem, keinem und unendlich vielen Schnittpunkten. Deute jede Lösungslage."
+  },
+  {
+    "f": "ma",
+    "topic": "A 2.8 · Lineare Systeme mit mehreren Unbekannten",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      30
+    ],
+    "gap": "Modelliere drei Unbekannte, löse mit zugelassener Technologie und kontrolliere alle Bedingungen."
+  },
+  {
+    "f": "ma",
+    "topic": "A 2.9 · Quadratische Gleichungen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      5
+    ],
+    "gap": "Untersuche Fälle mit zwei, einer und keiner reellen Lösung und prüfe, was im Modell zulässig bleibt."
+  },
+  {
+    "f": "ma",
+    "topic": "A 2.10 · Exponentialgleichungen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      8
+    ],
+    "gap": "Bestimme eine Zeit bei exponentiellem Zerfall und prüfe die Lösung durch Einsetzen."
+  },
+  {
+    "f": "ma",
+    "topic": "A 2.11 · Gleichungen mit Technologie lösen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      31
+    ],
+    "gap": "Löse Polynom-, Exponential- und trigonometrische Gleichungen am Prüfungsgerät im relevanten Intervall."
+  },
+  {
+    "f": "ma",
+    "topic": "A 2.12 · Rechtwinkeliges Dreieck",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      6
+    ],
+    "gap": "Berechne fehlende Winkel aus Seitenverhältnissen und prüfe Gradmodus sowie Seitenzuordnung."
+  },
+  {
+    "f": "ma",
+    "topic": "A 3.1 · Funktionen und Definitionsbereiche",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      0,
+      20
+    ],
+    "gap": "Zeichne abschnittsweise definierte Funktionen am Gerät. Deute Übergänge, Einheiten und Randwerte."
+  },
+  {
+    "f": "ma",
+    "topic": "A 3.2 · Lineare Funktionen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      0,
+      7
+    ],
+    "gap": "Leite Steigung und Anfangswert aus zwei Messpunkten her. Verbinde Geradengleichung und Funktionsform."
+  },
+  {
+    "f": "ma",
+    "topic": "A 3.3 · Potenz- und Wurzelfunktionen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      32
+    ],
+    "gap": "Skizziere Funktionen mit positiven und negativen Exponenten. Prüfe Symmetrie, Polstellen und Wertebereiche."
+  },
+  {
+    "f": "ma",
+    "topic": "A 3.4 · Eigenschaften von Polynomen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      5,
+      11
+    ],
+    "gap": "Skizziere Verlauf, Null-, Extrem- und Wendestellen. Erkläre den Einfluss der Parameter einer Parabel."
+  },
+  {
+    "f": "ma",
+    "topic": "A 3.5 · Exponentielle Modelle",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      7,
+      8
+    ],
+    "gap": "Zeichne verschobene Exponentialfunktionen und erkläre Halbwertszeit, Verdoppelungszeit und Parameter."
+  },
+  {
+    "f": "ma",
+    "topic": "A 3.6 · Lineares oder exponentielles Modell",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      7
+    ],
+    "gap": "Vergleiche bei ungenauen Messreihen Differenzen und Quotienten. Begründe Grenzen beider Modelle."
+  },
+  {
+    "f": "ma",
+    "topic": "A 3.7 · Nullstellen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      5,
+      23
+    ],
+    "gap": "Bestimme Nullstellen mehrerer Funktionstypen mit Technologie und begründe ihre Bedeutung."
+  },
+  {
+    "f": "ma",
+    "topic": "A 3.8 · Schnittpunkte",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      0
+    ],
+    "gap": "Bestimme mehrere Schnittpunkte zweier nichtlinearer Graphen und wähle passende Lösungen aus."
+  },
+  {
+    "f": "ma",
+    "topic": "A 3.9 · Anwendungsmodelle",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      0,
+      7,
+      20
+    ],
+    "gap": "Verknüpfe Kosten, Erlös und Gewinn bis Grad drei. Erstelle zusätzlich ein Zinseszinsmodell."
+  },
+  {
+    "f": "ma",
+    "topic": "A 3.10 · Winkelfunktionen und Bogenmaß",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      9
+    ],
+    "gap": "Erkläre Sinus, Kosinus und Tangens am Einheitskreis. Skizziere die Graphen inklusive Polstellen."
+  },
+  {
+    "f": "ma",
+    "topic": "A 4.1 · Grenzwerte und Stetigkeit",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      33
+    ],
+    "gap": "Vergleiche links- und rechtsseitiges Verhalten an Lücken und Sprüngen eines Graphen."
+  },
+  {
+    "f": "ma",
+    "topic": "A 4.2 · Änderungsraten",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      10
+    ],
+    "gap": "Verbinde Weg, Geschwindigkeit und Beschleunigung. Erkläre Sekante und Tangente samt Einheiten."
+  },
+  {
+    "f": "ma",
+    "topic": "A 4.3 · Ableitungsregeln",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      10,
+      11
+    ],
+    "gap": "Wende Produkt- und Kettenregel auf zusammengesetzte Potenz- und Exponentialfunktionen an."
+  },
+  {
+    "f": "ma",
+    "topic": "A 4.4 · Kurvenverlauf und Extremwerte",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      11
+    ],
+    "gap": "Ermittle Steigungswinkel, Krümmung und Wendepunkte. Begründe die Ergebnisse mit Ableitungen."
+  },
+  {
+    "f": "ma",
+    "topic": "A 4.5 · Funktion, Ableitung und Stammfunktion",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      10,
+      12
+    ],
+    "gap": "Skizziere eine Ableitung aus dem Ausgangsgraphen und vergleiche verschiedene Stammfunktionen."
+  },
+  {
+    "f": "ma",
+    "topic": "A 4.6 · Stammfunktionen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      12
+    ],
+    "gap": "Berechne Stammfunktionen höherer Polynome mit Integrationskonstante. Kontrolliere durch Ableiten."
+  },
+  {
+    "f": "ma",
+    "topic": "A 4.7 · Integral als Grenzwert von Summen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      12
+    ],
+    "gap": "Bilde Produktsummen für immer kürzere Intervalle und erkläre den Übergang zum Integral."
+  },
+  {
+    "f": "ma",
+    "topic": "A 4.8 · Orientierter Flächeninhalt",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      12
+    ],
+    "gap": "Trenne Teilflächen mit wechselndem Vorzeichen. Vergleiche Nettoänderung und gesamte Fläche."
+  },
+  {
+    "f": "ma",
+    "topic": "A 5.1 · Häufigkeiten und Diagramme",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      13
+    ],
+    "gap": "Erstelle Kreis- und Balkendiagramme aus Rohdaten. Erkenne verzerrte Achsen und Bezugsgruppen."
+  },
+  {
+    "f": "ma",
+    "topic": "A 5.2 · Lage, Streuung und Boxplot",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      13
+    ],
+    "gap": "Berechne Quartile, Spannweite, Quartilsabstand, Varianz und Standardabweichung. Vergleiche Boxplots."
+  },
+  {
+    "f": "ma",
+    "topic": "A 5.3 · Laplace und relative Häufigkeit",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      14
+    ],
+    "gap": "Vergleiche ein theoretisches Modell gleich wahrscheinlicher Ergebnisse mit beobachteten Häufigkeiten."
+  },
+  {
+    "f": "ma",
+    "topic": "A 5.4 · Baumdiagramme und Pfadregeln",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      14
+    ],
+    "gap": "Zeichne vollständige Bäume mit und ohne Zurücklegen und fasse mehrere passende Pfade zusammen."
+  },
+  {
+    "f": "ma",
+    "topic": "A 5.5 · Binomialverteilung",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      15
+    ],
+    "gap": "Berechne Intervallwahrscheinlichkeiten am Gerät und erkläre, wann die Unabhängigkeit scheitert."
+  },
+  {
+    "f": "ma",
+    "topic": "A 5.6 · Normalverteilung",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=4484&t=f&token=044fcdf214f745850b93d0130e904acde131d75d",
+    "cases": [
+      16
+    ],
+    "gap": "Bestimme beidseitige Intervalle und Quantile am Gerät. Erkläre Dichte und Verteilungsfunktion getrennt."
+  },
+  {
+    "f": "ma",
+    "topic": "B_P_1.1 · Mengen und Venn-Diagramme",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=1269&t=f&token=b46424379c0647c32e5bb40706248c44a65b4f58",
+    "cases": [
+      17
+    ],
+    "gap": "Zeichne Differenz und Komplement, verwende Mengensymbole und begründe echte Teilmengen."
+  },
+  {
+    "f": "ma",
+    "topic": "B_P_2.1 · Vektoren in der Ebene",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=1269&t=f&token=b46424379c0647c32e5bb40706248c44a65b4f58",
+    "cases": [
+      18
+    ],
+    "gap": "Übe Zerlegung, Skalierung, Orts-, Einheits-, Normal- und Gegenvektor sowie Winkel außerhalb von 90 Grad."
+  },
+  {
+    "f": "ma",
+    "topic": "B_P_2.2 · Allgemeines Dreieck",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=1269&t=f&token=b46424379c0647c32e5bb40706248c44a65b4f58",
+    "cases": [
+      19
+    ],
+    "gap": "Bestimme Flächen, prüfe mehrdeutige Winkellösungen und begründe die Wahl des passenden Satzes."
+  },
+  {
+    "f": "ma",
+    "topic": "B_P_3.1 · Polynommodelle bis Grad vier",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=1269&t=f&token=b46424379c0647c32e5bb40706248c44a65b4f58",
+    "cases": [
+      20
+    ],
+    "gap": "Entwickle ein Modell vierten Grades und interpretiere seinen Graphen im zulässigen Bereich."
+  },
+  {
+    "f": "ma",
+    "topic": "B_P_3.2 · Arithmetische und geometrische Folgen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=1269&t=f&token=b46424379c0647c32e5bb40706248c44a65b4f58",
+    "cases": [
+      21
+    ],
+    "gap": "Formuliere beide Folgentypen rekursiv und explizit. Begründe die Wahl bei unbekannten Daten."
+  },
+  {
+    "f": "ma",
+    "topic": "B_P_3.3 · Logarithmusfunktionen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=1269&t=f&token=b46424379c0647c32e5bb40706248c44a65b4f58",
+    "cases": [
+      22
+    ],
+    "gap": "Zeichne Logarithmen zur Basis e und 10 mit den Umkehrfunktionen und interpretiere eine Messskala."
+  },
+  {
+    "f": "ma",
+    "topic": "B_P_4.1 · Polynome aus Bedingungen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=1269&t=f&token=b46424379c0647c32e5bb40706248c44a65b4f58",
+    "cases": [
+      23
+    ],
+    "gap": "Ermittle ein Polynom vierten Grades aus unabhängigen Punkt-, Steigungs- und Krümmungsbedingungen."
+  },
+  {
+    "f": "ma",
+    "topic": "B_P_5.1 · Regression und Korrelation",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=1269&t=f&token=b46424379c0647c32e5bb40706248c44a65b4f58",
+    "cases": [
+      24
+    ],
+    "gap": "Vergleiche polynomiale, exponentielle und logarithmische Regression am Gerät. Bestimme und deute Pearson-r."
+  },
+  {
+    "f": "ma",
+    "topic": "B_P_5.2 · Diskrete Zufallsvariablen",
+    "source": "https://www.matura.gv.at/index.php?eID=dumpFile&f=1269&t=f&token=b46424379c0647c32e5bb40706248c44a65b4f58",
+    "cases": [
+      25
+    ],
+    "gap": "Zeichne die gesamte Verteilungsfunktion. Vergleiche zwei Fälle mit gleichem Mittelwert über die Varianz."
+  },
+  {
+    "f": "de",
+    "topic": "Zuhören · Anlage 1, Abschnitt 1",
+    "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006670",
+    "cases": [
+      11
+    ],
+    "gap": "Höre einen unbekannten Beitrag ohne Transkript. Erkenne Absicht, Tonfall und Gestik und hake gezielt nach."
+  },
+  {
+    "f": "de",
+    "topic": "Sprechen · Anlage 1, Abschnitte 2–4",
+    "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006670",
+    "cases": [
+      0,
+      6,
+      8,
+      11
+    ],
+    "gap": "Moderiere eine Diskussion, gib Feedback und übe Aussprache, Körpersprache, freie Rede und Registerwechsel."
+  },
+  {
+    "f": "de",
+    "topic": "Lesen · Anlage 1, Abschnitte 5–9",
+    "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006670",
+    "cases": [
+      0,
+      1,
+      4,
+      5,
+      7
+    ],
+    "gap": "Lies längere Beilagen quer und im Detail. Prüfe Interessen, Diagramme, Textbezüge und mögliche Weltbilder."
+  },
+  {
+    "f": "de",
+    "topic": "Schreiben · Anlage 1, Abschnitte 10–13",
+    "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006670",
+    "cases": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "gap": "Trainiere Mitschrift, Quellenbelege, grafische Vorlagen, geschlechtergerechte Formulierungen und Redaktion."
+  },
+  {
+    "f": "de",
+    "topic": "Integratives Sprachbewusstsein · Abschnitte 14–18",
+    "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006670",
+    "cases": [
+      0,
+      9
+    ],
+    "gap": "Übe Satzbau, Flexion, Rechtschreibung, Fachwortschatz, Mehrsprachigkeit, Sprachwandel und Wörterbucharbeit."
+  },
+  {
+    "f": "de",
+    "topic": "Reflexion und kreative Ausdrucksformen · Abschnitte 19–23",
+    "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006670",
+    "cases": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "gap": "Vergleiche Medien und Populärkultur. Reflektiere Arbeitswelt, Gesellschaft und öffentliche Meinungsbildung."
+  },
+  {
+    "f": "de",
+    "topic": "Erörterung",
+    "source": "https://www.matura.gv.at/downloads/download/Textsortenkatalog%20SRDP%20Unterrichtssprache",
+    "cases": [
+      3
+    ],
+    "gap": "Schreibe eine vollständige Erörterung zu mehreren Textbeilagen und prüfe Einwände sowie Schlussfolgerung."
+  },
+  {
+    "f": "de",
+    "topic": "Kommentar",
+    "source": "https://www.matura.gv.at/downloads/download/Textsortenkatalog%20SRDP%20Unterrichtssprache",
+    "cases": [
+      2
+    ],
+    "gap": "Verfasse einen ganzen Kommentar. Prüfe Titel, klaren Standpunkt, Belege und Wirkung des Schlusses."
+  },
+  {
+    "f": "de",
+    "topic": "Leserbrief",
+    "source": "https://www.matura.gv.at/downloads/download/Textsortenkatalog%20SRDP%20Unterrichtssprache",
+    "cases": [
+      0
+    ],
+    "gap": "Reagiere auf einen vollständigen Artikel. Prüfe Bezug zum Medium, Form, eigenes Anliegen und Ton."
+  },
+  {
+    "f": "de",
+    "topic": "Meinungsrede",
+    "source": "https://www.matura.gv.at/downloads/download/Textsortenkatalog%20SRDP%20Unterrichtssprache",
+    "cases": [
+      6
+    ],
+    "gap": "Verfasse die komplette Druckfassung und teste die Wirkung beim freien Vortrag vor Publikum."
+  },
+  {
+    "f": "de",
+    "topic": "Textanalyse",
+    "source": "https://www.matura.gv.at/downloads/download/Textsortenkatalog%20SRDP%20Unterrichtssprache",
+    "cases": [
+      4
+    ],
+    "gap": "Analysiere einen längeren Sachtext mit Aufbau, Gedankenführung, sprachlichen Belegen und Funktion."
+  },
+  {
+    "f": "de",
+    "topic": "Textinterpretation",
+    "source": "https://www.matura.gv.at/downloads/download/Textsortenkatalog%20SRDP%20Unterrichtssprache",
+    "cases": [
+      5
+    ],
+    "gap": "Deute einen längeren literarischen Text und ein Gedicht mit Formbelegen und alternativen Lesarten."
+  },
+  {
+    "f": "de",
+    "topic": "Zusammenfassung",
+    "source": "https://www.matura.gv.at/downloads/download/Textsortenkatalog%20SRDP%20Unterrichtssprache",
+    "cases": [
+      1
+    ],
+    "gap": "Fasse einen ganzen Beitrag nach mehreren Aufträgen zusammen. Kontrolliere Auswahl, Distanz und Aufbau."
+  },
+  {
+    "f": "de",
+    "topic": "Operatoren und Arbeitsaufträge",
+    "source": "https://www.matura.gv.at/downloads/download/Operatorenkatalog%20zur%20SRDP%20in%20Deutsch",
+    "cases": [
+      7
+    ],
+    "gap": "Ordne jedem Auftrag im vollständigen Themenpaket passende Absätze zu und kontrolliere alle Teilfragen."
+  },
+  {
+    "f": "de",
+    "topic": "Themenpaket, Zeit und Umfang",
+    "source": "https://www.matura.gv.at/srdp/unterrichtssprache",
+    "cases": [
+      10
+    ],
+    "gap": "Schreibe zwei Texte in 300 Minuten. Prüfe die einzelnen Wortvorgaben und die Gesamtzahl."
+  },
+  {
+    "f": "de",
+    "topic": "VBS · Präsentation und Klausurdiskussion",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2022/06/tipps-fuer-d-mndl-brp.pdf",
+    "cases": [
+      8
+    ],
+    "gap": "Präsentiere etwa fünf Minuten mit Folien und verteidige anschließend Passagen deiner eigenen Klausur."
+  },
+  {
+    "f": "en",
+    "topic": "1 · Tourismus",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2026/02/brp-enws-externisten-info-ab-6-2019.pdf",
+    "cases": [
+      1
+    ],
+    "gap": "Erkläre die regionale Bedeutung des Tourismus, Geschäftsreisen und ökologische Folgen an einem neuen Impuls."
+  },
+  {
+    "f": "en",
+    "topic": "2 · Transport",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2026/02/brp-enws-externisten-info-ab-6-2019.pdf",
+    "cases": [
+      2,
+      10
+    ],
+    "gap": "Vergleiche Verkehrsmittel wirtschaftlich und ökologisch und diskutiere eine aktuelle Entwicklung."
+  },
+  {
+    "f": "en",
+    "topic": "3 · Marketing",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2026/02/brp-enws-externisten-info-ab-6-2019.pdf",
+    "cases": [
+      3
+    ],
+    "gap": "Entwickle eine Werbestrategie und verteidige die Wahl zwischen Messe, Öffentlichkeitsarbeit und anderen Medien."
+  },
+  {
+    "f": "en",
+    "topic": "4 · Menschenrechte und gesellschaftliche Teilhabe",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2026/02/brp-enws-externisten-info-ab-6-2019.pdf",
+    "cases": [
+      4
+    ],
+    "gap": "Diskutiere einen weiteren Menschenrechtskonflikt. Erkläre mehrere Perspektiven und reagiere auf Widerspruch."
+  },
+  {
+    "f": "en",
+    "topic": "5 · Internationale Wirtschaft",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2026/02/brp-enws-externisten-info-ab-6-2019.pdf",
+    "cases": [
+      5
+    ],
+    "gap": "Erkläre globale Unternehmen, Wirtschaftsorganisationen, soziale Verantwortung und nationale Auswirkungen."
+  },
+  {
+    "f": "en",
+    "topic": "6 · Unternehmen",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2026/02/brp-enws-externisten-info-ab-6-2019.pdf",
+    "cases": [
+      0
+    ],
+    "gap": "Stelle Firmenprofil, Unternehmensformen, Leistungen und Gründungsidee vor. Übe interkulturelle Geschäftskontakte."
+  },
+  {
+    "f": "en",
+    "topic": "7 · Persönliches Umfeld",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2026/02/brp-enws-externisten-info-ab-6-2019.pdf",
+    "cases": [
+      6
+    ],
+    "gap": "Vergleiche Lebensgewohnheiten, Bildungswege und Karrierepläne und verteidige eigene Prioritäten."
+  },
+  {
+    "f": "en",
+    "topic": "8 · Gesellschaft und Kultur",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2026/02/brp-enws-externisten-info-ab-6-2019.pdf",
+    "cases": [
+      7,
+      11
+    ],
+    "gap": "Besprich Vielfalt, interkulturelle Begegnungen, gesellschaftlichen Wandel und den Einfluss sozialer Medien."
+  },
+  {
+    "f": "en",
+    "topic": "9 · Wirtschaft und Ökologie",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2026/02/brp-enws-externisten-info-ab-6-2019.pdf",
+    "cases": [
+      8,
+      10
+    ],
+    "gap": "Erkläre einen Zielkonflikt zwischen Umweltschutz und Kosten und verteidige eine Alternative."
+  },
+  {
+    "f": "en",
+    "topic": "10 · Arbeitswelt",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2026/02/brp-enws-externisten-info-ab-6-2019.pdf",
+    "cases": [
+      9
+    ],
+    "gap": "Erörtere Arbeitsmarkttrends, Einstellungen zur Arbeit und Karrierewege in einem unbekannten Gespräch."
+  },
+  {
+    "f": "en",
+    "topic": "VBS · Monolog mit Impulsmaterial",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2026/02/brp-enws-externisten-info-ab-6-2019.pdf",
+    "cases": [
+      10
+    ],
+    "gap": "Ziehe zwei Themen, wähle eines, bereite dich rund 30 Minuten vor und sprich etwa vier Minuten ohne Eingriff."
+  },
+  {
+    "f": "en",
+    "topic": "B2 · Interaktion und Verständigung",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2018/03/definition-B2-laut-GERS.pdf",
+    "cases": [
+      0,
+      4,
+      6,
+      11
+    ],
+    "gap": "Führe spontan ein längeres Gespräch auf Englisch. Lass Aussprache, Flüssigkeit, Register und Reparaturen prüfen."
+  },
+  {
+    "f": "bw",
+    "topic": "Projekthandbuch und Projektauftrag",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+    "cases": [
+      14,
+      15,
+      16
+    ],
+    "gap": "Erstelle Auftrag, Kontext- und Umweltanalyse, Struktur, Meilensteine, Ressourcen, Kosten und Tätigkeitsprotokoll."
+  },
+  {
+    "f": "bw",
+    "topic": "Schriftliche Projektarbeit",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+    "cases": [
+      14,
+      16
+    ],
+    "gap": "Verbinde eigene Praxisdaten und Literatur. Prüfe Nutzen, Grenzen, Umfang und ausgewogene Theorie- und Praxisteile."
+  },
+  {
+    "f": "bw",
+    "topic": "Abgabe und Dokumentation",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/externisten-checklist-abgabe-fachbereich-bwrw-projektarbeit.pdf",
+    "cases": [
+      18
+    ],
+    "gap": "Prüfe alle Bestandteile am eigenen Dokument mit der VBS-Checkliste und plane Bindung und Scan rechtzeitig ein."
+  },
+  {
+    "f": "bw",
+    "topic": "Präsentation der Projektarbeit",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+    "cases": [
+      17
+    ],
+    "gap": "Präsentiere das eigene Projekt frei mit Folien in fünf bis sechs Minuten und übe Blickkontakt."
+  },
+  {
+    "f": "bw",
+    "topic": "Mündlicher Fachbereichsteil",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+    "cases": [
+      17
+    ],
+    "gap": "Simuliere ein vollständiges Fachgespräch mit unbekannten Nachfragen aus den vier RW- und fünf BW-Kapiteln."
+  },
+  {
+    "f": "bw",
+    "topic": "RW 1 · Buchungssätze",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+    "cases": [
+      6,
+      7
+    ],
+    "gap": "Verbuche zusammenhängende Belege mit Zahlung, Rabatt, Skonto und Steuer. Kontrolliere die Konten."
+  },
+  {
+    "f": "bw",
+    "topic": "RW 2 · Jahresabschluss",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+    "cases": [
+      8,
+      9
+    ],
+    "gap": "Bearbeite einen vollständigen Modellabschluss mit Bewertungsfragen, Vorräten, Rückstellungen und Abgrenzung."
+  },
+  {
+    "f": "bw",
+    "topic": "RW 3 · Kostenrechnung",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+    "cases": [
+      10,
+      11
+    ],
+    "gap": "Verbinde Kostenarten, Kostenstellen und Kostenträger. Übe Vollkosten, Teilkosten und Gewinnschwelle."
+  },
+  {
+    "f": "bw",
+    "topic": "RW 4 · Personalverrechnung",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+    "cases": [
+      5
+    ],
+    "gap": "Rechne einen vollständigen Übungslohnzettel mit aktuellen Kursunterlagen durch und verbuche ihn."
+  },
+  {
+    "f": "bw",
+    "topic": "BW 1 · Kaufvertrag",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+    "cases": [
+      2
+    ],
+    "gap": "Begründe Zustandekommen, Erfüllung und Folgen von Vertragsstörungen anhand der aktuellen Fachunterlagen."
+  },
+  {
+    "f": "bw",
+    "topic": "BW 2 · Management und Personal",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+    "cases": [
+      4,
+      15
+    ],
+    "gap": "Vergleiche Führungsstile, Organisation, Personalbedarf, Auswahl, Entwicklung und Kontrolle."
+  },
+  {
+    "f": "bw",
+    "topic": "BW 3 · Einkauf und Lager",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+    "cases": [
+      0,
+      1
+    ],
+    "gap": "Beurteile Lieferangebote, Bestellmengen, Lagerkennzahlen, Kosten und schwankenden Verbrauch gemeinsam."
+  },
+  {
+    "f": "bw",
+    "topic": "BW 4 · Marketing",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+    "cases": [
+      3
+    ],
+    "gap": "Leite aus einer Marktanalyse Zielgruppen und Maßnahmen für Produkt, Preis, Vertrieb und Kommunikation ab."
+  },
+  {
+    "f": "bw",
+    "topic": "BW 5 · Bilanz, Finanzierung und Investition",
+    "source": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+    "cases": [
+      0,
+      12,
+      13
+    ],
+    "gap": "Interpretiere eine vollständige Bilanz. Vergleiche Finanzierungsformen, Kapitalbedarf und Investitionsverfahren."
+  }
+]

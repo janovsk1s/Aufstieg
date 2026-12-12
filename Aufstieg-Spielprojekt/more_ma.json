@@ -1,0 +1,342 @@
+[
+  {
+    "review": "Bei einer Feier kostet Saal A 120 € plus 6 € je Gast, Saal B 40 € plus 10 € je Gast. Ab wie vielen Gästen ist A erstmals günstiger?",
+    "answers": [
+      "19",
+      "21",
+      "20"
+    ],
+    "key": 1,
+    "why": "A kostet anfangs 80 € mehr und spart pro Gast 4 €. Bei 20 Gästen kosten beide Säle 240 €. Ab dem nächsten Gast ist A günstiger."
+  },
+  {
+    "review": "Eine Pumpe fördert 2,5 Liter pro Sekunde. Wie viel Wasser fördert sie in einer Minute, angegeben in Kubikmetern?",
+    "answers": [
+      "1,5 m³",
+      "150 m³",
+      "0,15 m³"
+    ],
+    "key": 2,
+    "why": "2,5 · 60 ergibt 150 Liter. Ein Kubikmeter fasst 1 000 Liter. Daher sind es 150 ÷ 1 000 = 0,15 m³."
+  },
+  {
+    "review": "Ein Ort zählt nach einem Zuwachs von 20 % genau 3 600 Einwohner. Wie viele waren es vor dem Zuwachs?",
+    "answers": [
+      "2 880",
+      "4 320",
+      "3 000"
+    ],
+    "key": 2,
+    "why": "3 600 entsprechen 120 % der früheren Zahl. Durch den Wachstumsfaktor 1,2 teilen führt zu 3 000."
+  },
+  {
+    "review": "Ein Lager hat 24 Kartons mit je 4 oder 7 Gläsern. Insgesamt sind es 132 Gläser. Wie viele Kartons enthalten je 7 Gläser?",
+    "answers": [
+      "12",
+      "9",
+      "18"
+    ],
+    "key": 0,
+    "why": "24 kleine Kartons enthielten 96 Gläser. Die Differenz von 36 Gläsern entsteht durch 12 große Kartons mit je drei Gläsern mehr."
+  },
+  {
+    "review": "Ein zylindrischer Speicher soll bei gleichem Volumen nur halb so hoch sein. Wie ändert sich sein Innenradius?",
+    "answers": [
+      "Er vervierfacht sich.",
+      "Er wächst um den Faktor √2.",
+      "Er verdoppelt sich."
+    ],
+    "key": 1,
+    "why": "Die Grundfläche muss sich verdoppeln. Wegen A = πr² muss der Radius mit √2 multipliziert werden."
+  },
+  {
+    "review": "Eine Werbetafel hat 54 m² Fläche und ist 3 m breiter als hoch. Wie hoch ist sie?",
+    "answers": [
+      "9 m",
+      "−9 m",
+      "6 m"
+    ],
+    "key": 2,
+    "why": "h(h + 3) = 54 führt zu (h − 6)(h + 9) = 0. Die negative Lösung entfällt als Höhe. 9 m ist die Breite."
+  },
+  {
+    "review": "Ein Seil verläuft von einem Punkt am Boden zu einer 6 m hohen Plattform. Der waagrechte Abstand beträgt 8 m. Wie groß ist der Winkel zum Boden?",
+    "answers": [
+      "Etwa 48,6°",
+      "Etwa 36,9°",
+      "Etwa 53,1°"
+    ],
+    "key": 1,
+    "why": "Höhe und waagrechte Strecke sind die Katheten. Der Winkel ist arctan(6/8) ≈ 36,9°. Für den Sinus bräuchtest du die Seillänge."
+  },
+  {
+    "review": "Ein Lagerbestand fällt jede Woche um 20 % des jeweils aktuellen Bestands. Was bleibt im Modell von 500 kg nach zwei Wochen?",
+    "answers": [
+      "320 kg",
+      "300 kg",
+      "400 kg"
+    ],
+    "key": 0,
+    "why": "In jeder Woche bleiben 80 % des aktuellen Wertes. 500 · 0,8² ergibt 320. Beim zweiten Schritt sinkt der Bestand um 80 kg."
+  },
+  {
+    "review": "Ein Festival verkauft anfangs 40 Karten pro Tag. Im Modell verdoppelt sich der Tagesabsatz jede Woche. Nach wie vielen vollen Wochen überschreitet er erstmals 160 Karten pro Tag?",
+    "answers": [
+      "2 Wochen",
+      "4 Wochen",
+      "3 Wochen"
+    ],
+    "key": 2,
+    "why": "Nach zwei Wochen liegt der Tagesabsatz genau bei 160. Die Bedingung mehr als 160 ist erst nach drei Wochen erfüllt."
+  },
+  {
+    "review": "Die Auslenkung eines Pendels ist s(t) = 8 · sin(πt/2) in cm, t in Sekunden. Welchen Wert zeigt der Sensor bei t = 3?",
+    "answers": [
+      "8 cm",
+      "0 cm",
+      "−8 cm"
+    ],
+    "key": 2,
+    "why": "Das Argument ist 3π/2 im Bogenmaß. Dort hat der Sinus den Wert −1. Das Minus legt die Richtung fest."
+  },
+  {
+    "review": "Die Kosten für x Maschinenstunden betragen K(x) = 2x² + 10 Euro. Wie hoch ist die momentane Änderungsrate bei x = 4?",
+    "answers": [
+      "16 €/h",
+      "42 €/h",
+      "8 €/h"
+    ],
+    "key": 0,
+    "why": "K′(x) = 4x liefert an der Stelle 4 eine Rate von 16 €/h. Die Gesamtkosten an dieser Stelle betragen 42 €."
+  },
+  {
+    "review": "Der Tagesgewinn einer Bäckerei lautet G(x) = −x² + 18x − 20. Zulässig sind nur ganze Stückzahlen von 0 bis 7. Mit welcher Stückzahl wird der größte Gewinn erreicht?",
+    "answers": [
+      "0",
+      "7",
+      "9"
+    ],
+    "key": 1,
+    "why": "G′(x) = 18 − 2x bleibt im erlaubten Bereich positiv. Bei 9 läge der Scheitel außerhalb. Daher ist der rechte Rand optimal."
+  },
+  {
+    "review": "Ein Vorrat beträgt anfangs 60 kg. Die Entnahmerate steigt in 4 Stunden gleichmäßig von 2 auf 6 kg/h. Wie viel bleibt ohne Nachschub übrig?",
+    "answers": [
+      "36 kg",
+      "44 kg",
+      "16 kg"
+    ],
+    "key": 1,
+    "why": "Die mittlere Rate beträgt bei linearem Verlauf 4 kg/h. Insgesamt gehen 16 kg ab. Vom Startbestand bleiben 44 kg."
+  },
+  {
+    "review": "Die fünf Tagesumsätze in Euro sind 90, 85, 100, 95 und 950. Welcher Median beschreibt die Mitte der geordneten Reihe?",
+    "answers": [
+      "264 €",
+      "100 €",
+      "95 €"
+    ],
+    "key": 2,
+    "why": "Geordnet lauten die Werte 85, 90, 95, 100, 950. Der dritte Wert ist 95. Das arithmetische Mittel von 264 reagiert stark auf den hohen Umsatz."
+  },
+  {
+    "review": "Im Korb liegen 4 rote und 2 grüne Äpfel. Du ziehst zufällig zwei ohne Zurücklegen. Wie wahrscheinlich sind zwei rote Äpfel?",
+    "answers": [
+      "40 %",
+      "Etwa 44,44 %",
+      "Etwa 66,67 %"
+    ],
+    "key": 0,
+    "why": "Zuerst sind 4 von 6 Äpfeln rot. Danach bleiben 3 von 5. Der gemeinsame Pfad hat Wahrscheinlichkeit 4/6 · 3/5 = 0,4."
+  },
+  {
+    "review": "Drei voneinander unabhängige Anrufe erreichen je mit 20 % Wahrscheinlichkeit die Mailbox. Wie wahrscheinlich erreicht genau einer die Mailbox?",
+    "answers": [
+      "48,8 %",
+      "38,4 %",
+      "12,8 %"
+    ],
+    "key": 1,
+    "why": "Drei Positionen kommen für den einen Treffer infrage. 3 · 0,2 · 0,8² = 0,384. Der Gegenwert zu keinem Treffer würde auch mehrere Treffer zulassen."
+  },
+  {
+    "review": "Die Laufzeit einer Lampe ist normalverteilt mit Mittelwert 800 h und Standardabweichung 40 h. Etwa 95,45 % liegen innerhalb von zwei Standardabweichungen um die Mitte. Wie viele halten länger als 880 h?",
+    "answers": [
+      "Etwa 4,55 %",
+      "Etwa 47,725 %",
+      "Etwa 2,275 %"
+    ],
+    "key": 2,
+    "why": "880 h liegen zwei Standardabweichungen über dem Mittel. Die übrigen 4,55 % verteilen sich symmetrisch auf beide äußeren Bereiche."
+  },
+  {
+    "review": "In einem Sportverein spielen 28 Personen Tennis und 16 Volleyball. 9 spielen beides. Wie viele spielen genau eine dieser Sportarten?",
+    "answers": [
+      "26",
+      "35",
+      "44"
+    ],
+    "key": 0,
+    "why": "Nur Tennis spielen 28 − 9 = 19, nur Volleyball 16 − 9 = 7. Die beiden disjunkten Gruppen ergeben zusammen 26 Personen."
+  },
+  {
+    "review": "Ein Kurier legt zuerst die Verschiebung (8, 1) km und danach (−2, 7) km zurück. Wie weit ist er in Luftlinie vom Start entfernt?",
+    "answers": [
+      "10 km",
+      "14 km",
+      "Etwa 12,81 km"
+    ],
+    "key": 0,
+    "why": "Die Vektorsumme ist (6, 8). Ihr Betrag ist √(6² + 8²) = 10 km. Die Luftlinie verbindet Start und Endpunkt direkt."
+  },
+  {
+    "review": "Zwei gleich lange Streben von je 6 m schließen einen Winkel von 120° ein. Wie lang ist die Verbindung ihrer freien Enden?",
+    "answers": [
+      "Etwa 8,49 m",
+      "Etwa 10,39 m",
+      "6 m"
+    ],
+    "key": 1,
+    "why": "Der Kosinussatz liefert c² = 36 + 36 − 72 · cos(120°) = 108. Die positive Wurzel ergibt rund 10,39 m."
+  },
+  {
+    "review": "Ein würfelförmiger Behälter hat innen die Kantenlänge (t + 2) dm. Wie groß ist sein Innenvolumen bei t = 3?",
+    "answers": [
+      "27 Liter",
+      "25 Liter",
+      "125 Liter"
+    ],
+    "key": 2,
+    "why": "Der Innenraum ist ein Würfel mit 5 dm Kantenlänge. Das Modell V(t) = (t + 2)³ liefert 125 dm³ und somit 125 Liter."
+  },
+  {
+    "review": "Eine Maschine bearbeitet im ersten Durchlauf 6 Teile, danach jeweils dreimal so viele wie im vorherigen Durchlauf. Wie viele Teile bearbeitet sie nur im vierten Durchlauf?",
+    "answers": [
+      "486",
+      "240",
+      "162"
+    ],
+    "key": 2,
+    "why": "Zwischen dem ersten und vierten Durchlauf liegen drei Übergänge. 6 · 3³ ergibt 162. Die Summe aller vier Durchläufe wäre 240."
+  },
+  {
+    "review": "Eine Anzeige verwendet den Wert y = log₁₀(x) für positive Messwerte x. Der angezeigte Wert sinkt von 4 auf 2. Wie verändert sich der ursprüngliche Messwert?",
+    "answers": [
+      "Er wird durch 10 geteilt.",
+      "Er wird durch 100 geteilt.",
+      "Er halbiert sich."
+    ],
+    "key": 1,
+    "why": "Die Umkehrung ergibt zuerst 10⁴ und dann 10². Der Quotient ist 10^(2 − 4) = 0,01."
+  },
+  {
+    "review": "Ein Profil f(x) = ax² + bx + c hat bei x = 0 den Wert 1 und die Steigung 3. Bei x = 2 gilt f(2) = 15. Welcher Wert folgt für a?",
+    "answers": [
+      "2",
+      "3",
+      "4"
+    ],
+    "key": 0,
+    "why": "Aus f(0) = 1 und f′(0) = 3 folgen c = 1 und b = 3. Die dritte Angabe liefert 4a + 6 + 1 = 15. Daher ist a = 2."
+  },
+  {
+    "review": "Für 20 bis 80 Gäste liefert eine lineare Regression den erwarteten Saftverbrauch ŷ = 0,4x + 3 Liter. Wie beurteilst du 43 Liter für 100 Gäste?",
+    "answers": [
+      "Rechnerisch falsch, richtig wären 40 Liter.",
+      "Rechnerisch stimmig, aber außerhalb des beobachteten Bereichs.",
+      "Garantiert exakt, denn die Rechnung stimmt."
+    ],
+    "key": 1,
+    "why": "0,4 · 100 + 3 ergibt 43. Die 100 Gäste liegen außerhalb der Messreihe. Eine solche Extrapolation ist unsicher."
+  },
+  {
+    "review": "Für eine Lieferung fallen mit Wahrscheinlichkeit 0,2 Zusatzkosten von 15 € und sonst keine Zusatzkosten an. Mit welchen Zusatzkosten rechnest du langfristig im Mittel je Lieferung?",
+    "answers": [
+      "3 €",
+      "7,50 €",
+      "12 €"
+    ],
+    "key": 0,
+    "why": "Der gewichtete Mittelwert ist 15 · 0,2 + 0 · 0,8 = 3 €. Die tatsächlichen Einzelbeträge sind 0 € oder 15 €."
+  },
+  {
+    "review": "Ein Messwert liegt bei −√5. Zwischen welchen benachbarten ganzen Zahlen liegt er?",
+    "answers": [
+      "Zwischen −2 und −1",
+      "Zwischen 2 und 3",
+      "Zwischen −3 und −2"
+    ],
+    "key": 2,
+    "why": "4 < 5 < 9 bedeutet 2 < √5 < 3. Beim Negieren kehrt sich die Ordnung um. Der Messwert liegt zwischen −3 und −2."
+  },
+  {
+    "review": "Ein Güterlift kostet 0,085 € je Minute. Nur der Gesamtbetrag für 15 Minuten wird kaufmännisch auf Cent gerundet. Wie viel ist zu zahlen?",
+    "answers": [
+      "1,28 €",
+      "1,35 €",
+      "1,27 €"
+    ],
+    "key": 0,
+    "why": "0,085 · 15 = 1,275. Die erste wegfallende Ziffer ist 5. Der Centbetrag wird daher auf 1,28 € gerundet."
+  },
+  {
+    "review": "Auf einer Wanderkarte liegt Punkt A bei −1,5 m und Punkt B bei +0,8 m gegenüber dem Pegelnullpunkt. Wie groß ist der absolute Höhenunterschied?",
+    "answers": [
+      "0,7 m",
+      "−2,3 m",
+      "2,3 m"
+    ],
+    "key": 2,
+    "why": "Die beiden Positionen liegen auf verschiedenen Seiten von null. Der Betrag der Differenz 0,8 − (−1,5) ist 2,3 m."
+  },
+  {
+    "review": "Ein Filter verwendet den Rechenfaktor 16^(−3/4). Welcher Wert gehört dazu?",
+    "answers": [
+      "1/12",
+      "1/8",
+      "−8"
+    ],
+    "key": 1,
+    "why": "Die vierte Wurzel von 16 ist 2. Der verbleibende Exponent −3 ergibt den Kehrwert von 2³, also 1/8."
+  },
+  {
+    "review": "Drei disjunkte Teams A, B und C haben zusammen 33 Mitglieder. Team A ist doppelt so groß wie B, Team C hat eine Person mehr als B. Wie groß ist Team A?",
+    "answers": [
+      "9",
+      "16",
+      "8"
+    ],
+    "key": 1,
+    "why": "A = 2B, C = B + 1 und A + B + C = 33 ergeben 4B + 1 = 33. Somit hat B acht, A sechzehn und C neun Mitglieder."
+  },
+  {
+    "review": "Für die Höhenkurve eines Radwegs suchst du im Intervall [0, 5] die Lösungen von t³ − 4t = 0. Der Rechner zeigt zunächst nur 2 an. Welche vollständige Lösungsliste stimmt?",
+    "answers": [
+      "0 und 2",
+      "Nur 2",
+      "−2, 0 und 2"
+    ],
+    "key": 0,
+    "why": "t³ − 4t = t(t − 2)(t + 2). Die Nullstelle −2 liegt außerhalb des Intervalls. Der Randpunkt 0 gehört dazu."
+  },
+  {
+    "review": "Eine Leuchte folgt im Modell I(r) = 36/r² für positive Abstände r. Was passiert mit der Intensität, wenn du den Abstand verdreifachst?",
+    "answers": [
+      "Sie steigt auf das Neunfache.",
+      "Sie sinkt auf ein Neuntel.",
+      "Sie sinkt auf ein Drittel."
+    ],
+    "key": 1,
+    "why": "Der Nenner enthält das Quadrat der Entfernung. Mit (3r)² = 9r² beträgt der neue Wert ein Neuntel des alten."
+  },
+  {
+    "review": "Für x < 4 gilt f(x) = 2x + 1 und für x > 4 gilt f(x) = 13 − x. Welcher Wert bei x = 4 macht die Funktion stetig?",
+    "answers": [
+      "8",
+      "Keiner, die Grenzwerte unterscheiden sich.",
+      "9"
+    ],
+    "key": 2,
+    "why": "Von links nähert sich 2x + 1 dem Wert 9. Von rechts nähert sich 13 − x ebenfalls 9. Mit f(4) = 9 ist der Übergang stetig."
+  }
+]

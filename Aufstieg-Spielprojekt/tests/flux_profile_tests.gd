@@ -1,0 +1,88 @@
+extends SceneTree
+
+const Book=preload("res://flux/rekorde.gd")
+const Echo=preload("res://flux/echo.gd")
+const Courses=preload("res://flux/strecken.gd")
+var failures=0
+var checks=0
+
+func check(ok,note):
+	checks+=1
+	if not ok:
+		failures+=1
+		print("FEHLER   ",note)
+
+func _initialize():
+	if not OS.get_cmdline_user_args().has("--testlauf"):
+		quit(1)
+		return
+	var root_path=ProjectSettings.globalize_path("res://../../work/")
+	DirAccess.make_dir_recursive_absolute(root_path)
+	var prefix=root_path+"probe-wertung-"
+	var book=Book.new()
+	book.setup(prefix,false)
+	check(book.user=="GAST" and book.total()==0 and book.boards.size()==6,"Frisch")
+	check(Book.clean_name("   /   ")=="GAST","Kein leeres Kürzel")
+	check(Book.clean_name("  faLke  ")=="FALKE","Gleicher Name")
+	check(Book.clean_name("ABCDEFGHIJKLMNOPQRSTUVWXYZ")=="ABCDEFGHIJ" and Book.clean_name("Der lange Name")=="DER LANGE","Zehn Zeichen")
+	book.set_user("Nova")
+	var first=book.complete(0,46900,2800,true,"first")
+	check(first.unlocked and first.record and first.medals==3,"Erste Wertung")
+	var second=book.complete(0,38401,1630,false,"second")
+	check(not second.unlocked and second.before==46900 and book.total()==3,"Medaillen aus zwei Läufen")
+	check(book.boards[0].size()==1 and book.boards[0][0].trace=="second","Pro Name eine Zeit")
+	book.complete(0,38500,9000,true,"slower")
+	check(book.boards[0][0].trace=="second","Die Zeit geht vor Punkten")
+	book.set_user("FALKE")
+	book.complete(0,38401,2500,true,"winner")
+	check(book.boards[0][0].name=="FALKE" and book.boards[0][0].trace=="winner","Gleichstand nach Punkten")
+	check(not book.boards[0][1].has("trace"),"Nur der Rekord hält die Zeitspur")
+	for i in 64:
+		book.user="LÄUFER"+str(i)
+		book.complete(0,38500+i*2,4000,true,"x")
+	check(book.boards[0].size()==Book.MAX_NAMES,"Begrenzte Rangliste")
+	check(book.boards[0][0].trace=="winner" and book.boards[0][0].score==2500,"Bestzeit bleibt")
+	for i in range(1,6):book.complete(i,15000,1580,true)
+	check(book.total()==18 and book.unlocked==5,"Alle Freischaltungen")
+	book.show_echo=false
+	book.set_user("Gina")
+	var copy=Book.new()
+	copy.setup(prefix,true)
+	check(copy.user=="GINA" and copy.total()==18 and not copy.show_echo,"Werte nach Neustart")
+	check(copy.boards[0][0].trace=="winner","Rekord nach Neustart")
+	copy.set_user("AKTUELL")
+	var f=FileAccess.open(prefix+"flux2.json",FileAccess.WRITE)
+	f.store_string("{defekt")
+	f.close()
+	var fixed=Book.new()
+	fixed.setup(prefix,true)
+	check(fixed.restored and fixed.user=="GINA" and fixed.total()==18,"Sicherung gelesen")
+	fixed.set_user("FUCHS")
+	check(fixed.ok and not fixed.restored,"Nach Reparatur speicherbar")
+	var restored_copy=Book.new()
+	restored_copy.setup(prefix,true)
+	check(restored_copy.user=="FUCHS" and restored_copy.unlocked==5,"Sicherung nicht durch defekte Datei überschrieben")
+	var runner=Echo.new()
+	runner.init_course(Courses.LEVELS[0])
+	check(not runner.read_best(fixed.boards[0][0]),"Fehlerhafte Zeitspur ausblenden")
+	var fake=PackedByteArray()
+	fake.resize(runner.count*Echo.STRIDE)
+	check(not runner.read_best({"trace":Marshalls.raw_to_base64(fake),"ms":0,"name":"X"}),"Keine stehende Uhr")
+	restored_copy.choose(true)
+	check(restored_copy.unlocked==5 and restored_copy.total()==0 and restored_copy.boards[0].is_empty(),"Freischaltungen geteilt, Zeiten getrennt")
+	var fast=restored_copy.complete(0,35901,1000,true,"fast",0)
+	check(fast.record and fast.medals==1 and restored_copy.total()==1,"Fehlerfrei ersetzt keinen Konter")
+	var quick=restored_copy.complete(0,35900,1000,true,"fastest",1)
+	check(quick.record and quick.medals==7 and restored_copy.total()==3,"Zielzeit und Konter erreicht")
+	var last=restored_copy.complete(5,74900,2000,true,"finale",4)
+	check(last.medals==1,"Finale braucht fünf Konter")
+	var reload=Book.new()
+	reload.setup(prefix,true)
+	check(reload.turbo and reload.total()==4 and reload.boards[0][0].trace=="fastest","Vollgas nach Neustart")
+	reload.choose(false)
+	check(not reload.turbo and reload.total()==18 and reload.boards[0][0].trace=="winner","Normale Geister und Medaillen bleiben erhalten")
+	reload.choose(true)
+	check(reload.personal(5).ms==74900 and reload.personal(0).ms==35900,"Vollgas-Zeiten unverändert")
+	check(not FileAccess.file_exists(prefix+"stand.json"),"Keine Lerndatei")
+	print("FLUX PROFILE  ",checks," Prüfungen   ",failures," Fehler")
+	quit(1 if failures>0 else 0)

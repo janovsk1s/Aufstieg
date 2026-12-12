@@ -1,0 +1,1406 @@
+{
+  "ma0.0": [
+    "A freight lift costs €2 per trip plus €3 per crate. You deliver four crates in one trip. What do you pay?",
+    "€14",
+    "€20",
+    "€12",
+    "Pay the fixed fee once. 2 + 4 × 3 gives €14.",
+    "€20 would include four trip fees. The lift only runs once.",
+    "€12 covers the crates alone. Add the trip fee."
+  ],
+  "ma0.1": [
+    "Bike A costs €4 plus €1 per km. Bike B costs €2 per km. At how many kilometers do the prices match?",
+    "4 km",
+    "2 km",
+    "6 km",
+    "B costs €1 more per kilometer. After 4 km that covers the initial €4 difference.",
+    "At 2 km the prices are €6 and €4. They still differ.",
+    "At 6 km A costs €10 and B costs €12. A is already cheaper."
+  ],
+  "ma0.2": [
+    "Express costs €9 plus €2 per parcel. Standard costs €3 plus €3 per parcel. What is the smallest whole number of parcels that makes Express cheaper?",
+    "7 parcels",
+    "6 parcels",
+    "5 parcels",
+    "Both cost €21 for 6 parcels. The seventh parcel makes Express €1 cheaper.",
+    "At six parcels both cost €21. You need the first saving.",
+    "At five parcels Express costs €19 and Standard costs €18. Check the next parcel too."
+  ],
+  "ma0.3": [
+    "A cargo bike costs €7 up front and €2.50 per hour. The receipt shows €22. How many hours were billed?",
+    "6 h",
+    "8.8 h",
+    "15 h",
+    "Subtract the fixed fee first. 22 − 7 = €15, then 15 ÷ 2.50 = 6 hours.",
+    "You included the fixed fee in the hourly charges.",
+    "€15 is the variable cost in euros."
+  ],
+  "ma0.4": [
+    "A locker costs €3 for up to two hours, then €2 for each additional hour or part of an hour. What do you pay for 2 h 1 min?",
+    "€5",
+    "€3",
+    "€7",
+    "The first minute after two hours starts the first extra block. €3 + €2 = €5.",
+    "€3 covers the first two hours only.",
+    "Only one additional hour has started."
+  ],
+  "ma0.5": [
+    "A tank has 49 liters left after 2 minutes and 37 liters after 6 minutes. Find the signed constant rate of change.",
+    "−3 L/min",
+    "3 L/min",
+    "−12 L/min",
+    "The volume falls by 12 liters in four minutes. The rate is (37 − 49) ÷ (6 − 2) = −3 L/min.",
+    "A positive rate would mean the volume is increasing.",
+    "That is the total change over four minutes."
+  ],
+  "ma0.6": [
+    "A design shows the curves y = x² and y = 2x + 3. What is the x-coordinate of their rightmost intersection?",
+    "3",
+    "−1",
+    "1",
+    "Equating gives x² − 2x − 3 = (x − 3)(x + 1) = 0. Of −1 and 3, the value farther right is 3.",
+    "That is the left intersection.",
+    "At x = 1 the curves give 1 and 5. Check the signs of both roots."
+  ],
+  "ma0.7": [
+    "A shop sells x items for €8 each. Its costs in euros are K(x) = 60 + 2x + 0.0005x³. What profit remains at 20 items?",
+    "€56",
+    "€60",
+    "€104",
+    "Revenue is €160. Costs are 60 + 40 + 0.0005 × 8 000 = €104. Revenue minus costs leaves €56.",
+    "Include the last term. At x = 20 it adds 0.0005 × 20³ = €4.",
+    "€104 is the cost. Subtract it from revenue."
+  ],
+  "ma0.7@1": [
+    "A shop sells x items for €8 each. Its costs in euros are K(x) = 60 + 2x + 0.01x². What profit remains at 20 items?",
+    "€56",
+    "€60",
+    "€104",
+    "Revenue is €160. Costs are 60 + 40 + 4 = €104. Revenue minus costs leaves €56.",
+    "The quadratic cost term adds €4.",
+    "€104 is the cost. Subtract it from revenue."
+  ],
+  "ma1.0": [
+    "You need 2.5 m³ of water for a roof garden. How many liters is that?",
+    "2 500 L",
+    "250 L",
+    "25 000 L",
+    "One cubic meter holds 1 000 liters. Multiply 2.5 by 1 000.",
+    "A cubic meter is 1 000 liters. Check how far to move the decimal point.",
+    "2.5 m³ is between 2 000 and 3 000 liters."
+  ],
+  "ma1.1": [
+    "Your route is 4.2 km long. After 800 m you change the battery. How many meters remain?",
+    "3 400 m",
+    "3 200 m",
+    "2 600 m",
+    "4.2 km is 4 200 m. Subtract the 800 m already covered.",
+    "You subtracted 1 000 m. You have only covered 800 m.",
+    "You subtracted the first 800 m twice. Only one part of the trip is behind you."
+  ],
+  "ma1.2": [
+    "A scanner sends a signal every 0.003 seconds. What is that interval in scientific notation?",
+    "3 × 10⁻³ s",
+    "3 × 10³ s",
+    "3 × 10⁻² s",
+    "Move the decimal point three places left from 3. That makes the exponent −3.",
+    "A positive exponent gives 3 000 seconds. The interval is less than a second.",
+    "10⁻² gives hundredths. The 3 here is in the thousandths place."
+  ],
+  "ma1.3": [
+    "A part differs from its target by −0.00072 m. What exponent n belongs in −7.2 × 10ⁿ?",
+    "−4",
+    "−3",
+    "4",
+    "Going from 7.2 to 0.00072 moves the decimal four places left. The minus before 7.2 shows the direction of the deviation.",
+    "10⁻³ would give −0.0072 m.",
+    "A positive exponent would increase the magnitude."
+  ],
+  "ma1.4": [
+    "A plastic film is 250 micrometers thick. How many layers with no air gaps make 1 cm?",
+    "40",
+    "4",
+    "400",
+    "1 cm is 10 mm or 10 000 micrometers. 10 000 ÷ 250 gives 40 layers.",
+    "Four layers make one millimeter.",
+    "400 layers would already make ten centimeters."
+  ],
+  "ma2.0": [
+    "A new helmet costs €80. You get 25% off. How much do you pay?",
+    "€60",
+    "€55",
+    "€20",
+    "25% of €80 is €20. Subtract the discount from the original price.",
+    "25% means a quarter of the price. A fixed €25 discount would be different.",
+    "€20 is the discount. You want the price left to pay."
+  ],
+  "ma2.1": [
+    "After a 20% discount you pay €48 for a battery. What was its original price?",
+    "€60",
+    "€57.60",
+    "€38.40",
+    "€48 is 80% of the original price. Divide by 0.8 to find the base.",
+    "Taking 20% of the reduced price uses a different base.",
+    "That takes another 20% off the reduced price. The €48 already represents 80% of the original price."
+  ],
+  "ma2.2": [
+    "A price of €100 falls by 10% twice in succession. What is on the bill?",
+    "€81",
+    "€80",
+    "€90",
+    "The second discount uses a smaller base. 100 × 0.9 × 0.9 gives €81.",
+    "Two 10% discounts use different bases, so adding them gives the wrong total.",
+    "€90 is the price after the first discount."
+  ],
+  "ma2.3": [
+    "Of 3 000 labels, 15 fail inspection. How many parts per thousand is that?",
+    "5 ‰",
+    "0.5 ‰",
+    "0.005 ‰",
+    "15 ÷ 3 000 = 0.005. That is 5 per thousand or 0.5 per hundred.",
+    "0.5 is the percentage.",
+    "0.005 is the decimal fraction. For a per-mille value, express it per thousand."
+  ],
+  "ma3.0": [
+    "Ten tickets cost €36 altogether. Adults pay €5 and children pay €3. How many adults are traveling?",
+    "3",
+    "6",
+    "7",
+    "Ten child tickets would cost €30. The €6 difference is three upgrades of €2 each.",
+    "€6 is the extra cost over ten child tickets. Each adult adds €2.",
+    "Seven is the number of children. Count the adults."
+  ],
+  "ma3.1": [
+    "Eight parcels weigh 26 kg altogether. Small ones weigh 2 kg and large ones 4 kg. How many are large?",
+    "5",
+    "3",
+    "4",
+    "Eight small parcels weigh 16 kg. The missing 10 kg is five times the 2 kg difference.",
+    "Three of the eight parcels are small. You need the large ones.",
+    "Four large and four small parcels weigh only 24 kg."
+  ],
+  "ma3.2": [
+    "Two shuttles have 42 seats in total. The larger one has 8 more seats. How many seats does the smaller one have?",
+    "17",
+    "21",
+    "25",
+    "Remove the 8 extra seats. Split the remaining 34 equally between the shuttles.",
+    "21 is the average of the two seat counts.",
+    "The larger shuttle has 25 seats."
+  ],
+  "ma3.3": [
+    "Two price plans cost 6 + 2x and 10 + 2x euros. How many points do their lines share?",
+    "0",
+    "1",
+    "2",
+    "Both prices rise by €2 per unit. The second line stays €4 higher. Equating them would leave 6 = 10.",
+    "Equal slopes and different intercepts give parallel lines.",
+    "Two distinct straight lines can meet at most once."
+  ],
+  "ma4.0": [
+    "The circumference of a circular tunnel is 10π meters. What is its radius?",
+    "5 m",
+    "10 m",
+    "20 m",
+    "Circumference is 2πr. Divide 10π by 2π to get 5 m.",
+    "10 m is the diameter. The radius reaches only to the center.",
+    "Circumference equals 2π times the radius. Divide by the whole factor."
+  ],
+  "ma4.1": [
+    "A cylindrical tank has volume 36π m³ and radius 3 m. How tall is it?",
+    "4 m",
+    "12 m",
+    "6 m",
+    "The base area is π × 3² = 9π m². Divide volume by base area to find the height.",
+    "Square the radius to find the area of the circle.",
+    "At 6 m high, the tank would hold 54π m³."
+  ],
+  "ma4.2": [
+    "A circular landing pad has area 49π m². What is its diameter?",
+    "14 m",
+    "7 m",
+    "3.5 m",
+    "The radius is the positive square root of 49, which is 7 m. The diameter is twice that.",
+    "7 m is the radius. Double it for the diameter.",
+    "7 m is the radius. Double it to get the diameter."
+  ],
+  "ma4.3": [
+    "A cone has radius 3 cm and height 8 cm. Its volume is a multiple of π cm³. What number goes in front of π?",
+    "24",
+    "72",
+    "216",
+    "Multiply the base area of 9π cm² by the height and divide by three. That gives 24π cm³.",
+    "72π would be the volume of a cylinder with the same dimensions.",
+    "The cone occupies one third of the corresponding cylinder. Divide by three."
+  ],
+  "ma4.4": [
+    "A cylindrical container doubles in width but holds the same volume of liquid. By what factor should you divide the old fill height?",
+    "4",
+    "2",
+    "0.25",
+    "V = πr²h gives h = V ÷ (πr²). Doubling the radius quadruples the base area. A quarter of the height is enough.",
+    "The base area uses the square of the radius.",
+    "You multiply the height by 0.25. Which number would you divide it by instead?"
+  ],
+  "ma5.0": [
+    "A rectangular roof has area 48 m². It is 2 m longer than it is wide. What is its width?",
+    "6 m",
+    "8 m",
+    "4 m",
+    "The width x satisfies x(x + 2) = 48. Only x = 6 is positive and gives the correct area with a length of 8 m.",
+    "8 m is the longer side. You need the width.",
+    "4 m by 6 m gives only 24 m². Check both conditions."
+  ],
+  "ma5.1": [
+    "A square solar array expands from side length x to x + 1 meters. Its new area is 81 m². What was x?",
+    "8 m",
+    "9 m",
+    "10 m",
+    "The positive side length whose square is 81 is 9 m. Before the expansion it was 1 m shorter.",
+    "9 m is the length after expansion.",
+    "The old side must be shorter than the new one."
+  ],
+  "ma5.2": [
+    "A ball’s height is h(t) = −t² + 6t meters. After how many seconds does it return to its starting height?",
+    "6 s",
+    "3 s",
+    "0 s",
+    "Solving t(6 − t) = 0 gives 0 and 6. You need the return after launch.",
+    "At 3 s the ball reaches its highest point.",
+    "At 0 s the flight begins. A return must happen later."
+  ],
+  "ma5.3": [
+    "A calculation contains (x² − 9) ÷ (x − 3). Which value is still excluded after simplifying?",
+    "3",
+    "−3",
+    "0",
+    "The denominator cannot be zero. (x − 3)(x + 3) ÷ (x − 3) simplifies to x + 3 only for x ≠ 3.",
+    "At −3 the numerator is zero, but the denominator is −6.",
+    "At zero the denominator is −3."
+  ],
+  "ma5.4": [
+    "A rectangular plate is 2 m longer than it is wide and has area 24 m². Find its width.",
+    "4 m",
+    "−6 m",
+    "6 m",
+    "x(x + 2) = 24 gives (x − 4)(x + 6) = 0. Only x = 4 is a possible length. Check that 4 × 6 = 24.",
+    "That solves the equation, but it cannot be a width.",
+    "6 m is the longer side."
+  ],
+  "ma5.5": [
+    "A jet of water has height h(t) = −t² + 3t + 4 meters above the ground. After how many seconds does it hit the ground?",
+    "4 s",
+    "−1 s",
+    "3 s",
+    "Set h(t) = 0. From −(t − 4)(t + 1) = 0 we get 4 and −1. Only 4 is after the start.",
+    "Negative time is before the start.",
+    "At three seconds the water is still in the air."
+  ],
+  "ma5.5@1": [
+    "A jet of water has height h(t) = −t² + 3t + 4 meters above the ground. After how many seconds does it hit the ground?",
+    "4 s",
+    "−1 s",
+    "3 s",
+    "Set h(t) = 0. From −(t − 4)(t + 1) = 0 we get 4 and −1. Only 4 is after the start.",
+    "Negative time is before the start.",
+    "At three seconds the water is still four meters high."
+  ],
+  "ma6.0": [
+    "A ramp rises 10 m over a horizontal distance of 10 m. What angle does it make with the ground?",
+    "45°",
+    "90°",
+    "30°",
+    "Rise divided by run is 1. The angle whose tangent is 1 is 45°.",
+    "90° would be vertical with no horizontal distance.",
+    "At 30° the rise would be smaller than the horizontal run."
+  ],
+  "ma6.1": [
+    "A 12 m track slopes up at 30° to the ground. How high is the end above the start?",
+    "6 m",
+    "10.4 m",
+    "12 m",
+    "The track is the hypotenuse. The rise is 12 × sin(30°) = 6 m.",
+    "10.4 m is roughly the horizontal projection found with cosine.",
+    "The sloping length exceeds the rise."
+  ],
+  "ma6.2": [
+    "A ramp rises 4 m over a horizontal run of 7 m. How do you find the angle of inclination α?",
+    "α = arctan(4/7)",
+    "α = arcsin(4/7)",
+    "α = arctan(7/4)",
+    "The 4 m side is opposite and the 7 m side adjacent. Their ratio is the tangent of the angle.",
+    "Sine would use the sloping length in the denominator.",
+    "That ratio gives the angle to the vertical."
+  ],
+  "ma6.3": [
+    "A ramp rises 1.2 m over a horizontal run of 12 m. What is its angle of inclination? Round to one decimal place.",
+    "5.7°",
+    "10°",
+    "84.3°",
+    "tan(α) = rise ÷ run = 0.1. In degree mode arctan(0.1) is about 5.7°.",
+    "10 is the grade in percent. Degrees use a different scale.",
+    "That is the angle to the vertical."
+  ],
+  "ma7.0": [
+    "Orders on three successive days total 50, 60 and 72. By what percentage do they rise each day?",
+    "20%",
+    "10%",
+    "12%",
+    "60 ÷ 50 and 72 ÷ 60 both give 1.2. The factor stays the same while the increases change.",
+    "Ten extra orders are 20% of 50.",
+    "Twelve extra orders are 20% of 60."
+  ],
+  "ma7.1": [
+    "A cabin starts at 5 m and rises 3 m every second. How high is it after t seconds?",
+    "5 + 3t",
+    "5 × 3ᵗ",
+    "3 + 5t",
+    "The constant term is the starting height. Each second adds exactly 3 m.",
+    "A factor of 3 would triple the height each second.",
+    "Try t = 0. The cabin starts at 5 m."
+  ],
+  "ma7.2": [
+    "Your battery loses 10% of its remaining energy each hour. Starting with 100 Wh, how much is left after two hours?",
+    "81 Wh",
+    "80 Wh",
+    "19 Wh",
+    "Multiply by 0.9 twice. The second loss is only 9 Wh.",
+    "The second loss is based on the 90 Wh left.",
+    "19 Wh is the energy lost over the two hours. Find the energy remaining."
+  ],
+  "ma7.3": [
+    "An oven cools according to T(t) = 20 + 80 × 0.5ᵗ, with t in hours. How hot is it after 2 hours?",
+    "40 °C",
+    "25 °C",
+    "20 °C",
+    "At t = 2 a quarter of the initial difference from 20 °C remains. 20 + 80 ÷ 4 = 40 °C.",
+    "You halved the entire initial temperature.",
+    "20 °C is the limiting temperature of the model."
+  ],
+  "ma7.4": [
+    "A meter shows 100, 120, 144 and 173 at equal time intervals. Which simple model best fits the rounded data?",
+    "Around 20% growth each time",
+    "24 more units each time",
+    "Around 24% growth each time",
+    "The ratios are 1.2, 1.2 and about 1.201. Differences vary from 20 to 24 to 29. The prediction 144 × 1.2 = 172.8 rounds to 173.",
+    "Only the second increase is 24.",
+    "24 is the absolute increase from 120 to 144."
+  ],
+  "ma8.0": [
+    "A file starts at 5 MB and doubles every minute. When does it reach 40 MB?",
+    "3 min",
+    "4 min",
+    "8 min",
+    "From 5 to 10 to 20 to 40 MB takes three doublings. 40 ÷ 5 = 2³.",
+    "The initial 5 MB is at time zero. Count the doublings.",
+    "8 is the growth factor from 5 to 40. How many doublings does that take?"
+  ],
+  "ma8.1": [
+    "A signal halves in strength in each tunnel section. After how many sections is 12.5% left?",
+    "3",
+    "4",
+    "8",
+    "100%, 50%, 25%, 12.5%. Each step leaves half the previous amount.",
+    "Four halvings leave only 6.25%. Count the transitions.",
+    "One eighth is the remaining fraction. It takes three halvings to get there."
+  ],
+  "ma8.2": [
+    "File growth follows 20 × 1.5ᵗ = 100. Which expression calculates the time t?",
+    "ln(5) / ln(1.5)",
+    "ln(1.5) / ln(5)",
+    "ln(80) / ln(1.5)",
+    "First divide by 20. From 1.5ᵗ = 5 we get t × ln(1.5) = ln(5).",
+    "The logarithm of the growth base belongs in the denominator.",
+    "80 is the increase. Start with the factor 100 ÷ 20."
+  ],
+  "ma8.3": [
+    "A dye loses 20% of its concentration each hour. From 100 mg/L, how many hours until exactly 51.2 mg/L remains?",
+    "3 h",
+    "2 h",
+    "4 h",
+    "The remaining factor is 0.8. Solve 0.8ᵗ = 0.512 using ln(0.512) ÷ ln(0.8). Check that 100 × 0.8³ = 51.2.",
+    "After two hours the concentration is 64 mg/L.",
+    "After four hours it is 40.96 mg/L."
+  ],
+  "ma9.0": [
+    "A gondola moves through a quarter turn. What is that angle in radians?",
+    "π/2",
+    "π/4",
+    "π",
+    "A full turn is 2π radians. One quarter of that is π/2.",
+    "π/4 is 45°, one eighth of a full turn.",
+    "π is half a turn."
+  ],
+  "ma9.1": [
+    "A gondola’s height is h(t) = 20 + 15 sin(t) meters. What is its maximum height?",
+    "35 m",
+    "20 m",
+    "30 m",
+    "Sine reaches at most 1. Add the amplitude of 15 to the mean height of 20.",
+    "20 m is the center height. The gondola rises above it.",
+    "30 m is the distance from the lowest to the highest point."
+  ],
+  "ma9.2": [
+    "A signal follows sin(πt/6), with t in seconds. How many seconds make up a full period?",
+    "12 s",
+    "6 s",
+    "3 s",
+    "The argument must increase by 2π. From πT/6 = 2π we get T = 12.",
+    "After 6 s the sine is zero again but moving the other way.",
+    "After 3 s the signal has only reached its first peak."
+  ],
+  "ma9.3": [
+    "A wheel rotates counterclockwise from the positive x-axis through 3π/2. What is the y-coordinate of the point on the unit circle?",
+    "−1",
+    "0",
+    "1",
+    "3π/2 radians is 270°. The radius points down to (0, −1). The y-coordinate is the sine.",
+    "Zero is the x-coordinate here.",
+    "Positive one is at the top at π/2."
+  ],
+  "ma10.0": [
+    "A distance reading rises from 10 m at 2 seconds to 28 m at 5 seconds. What is the average speed?",
+    "6 m/s",
+    "5.6 m/s",
+    "3.6 m/s",
+    "Divide the distance change of 18 m by the elapsed time of 3 seconds.",
+    "28 ÷ 5 uses the origin as the start. The interval actually begins at 2 s and 10 m.",
+    "Measurement starts at 2 seconds. The interval is shorter than five seconds."
+  ],
+  "ma10.1": [
+    "Distance after t seconds is s(t) = t² meters. How fast are you going at exactly t = 4?",
+    "8 m/s",
+    "4 m/s",
+    "16 m/s",
+    "Instantaneous speed is the derivative s′(t) = 2t. At t = 4 this gives 8 m/s.",
+    "4 s is the time. Find the slope from the derivative.",
+    "16 m is the distance traveled. You need the speed."
+  ],
+  "ma10.2": [
+    "A water level falls from 7 m to 5 m in 4 hours. What is the signed average rate of change?",
+    "−0.5 m/h",
+    "+0.5 m/h",
+    "−2 m/h",
+    "Final minus initial gives −2 m. Divide the change by 4 hours.",
+    "The magnitude is right. A falling level has a negative rate of change.",
+    "−2 m is the total change. You need the change per hour."
+  ],
+  "ma10.3": [
+    "A warehouse lift goes down 3 m in 3 seconds. What is the signed average change in height per second?",
+    "−1 m/s",
+    "1 m/s",
+    "−3 m/s",
+    "Down means Δy = −3 m. Time moves forward, so Δt = 3 s. Divide −3 by 3. On average, the lift drops one meter each second.",
+    "That gives the speed. The sign needs to show the direction too.",
+    "That is the total height change over three seconds."
+  ],
+  "ma11.0": [
+    "Power is P(x) = −x² + 8x. At what value of x is power highest?",
+    "4",
+    "8",
+    "2",
+    "P′(x) = −2x + 8 is zero at x = 4. The parabola opens downward.",
+    "At x = 8 the power returns to zero. This is the second root.",
+    "P′(2) = 4 is positive. Power is still rising here."
+  ],
+  "ma11.1": [
+    "Costs are K(x) = (x − 3)² + 7. What is the minimum cost?",
+    "7",
+    "3",
+    "0",
+    "A square cannot be negative. At x = 3 the square is zero, leaving 7 cost units.",
+    "3 is the input at the minimum. Substitute it into K to find the cost.",
+    "The squared term can reach zero. The fixed amount remains."
+  ],
+  "ma11.2": [
+    "A smooth function has f′(5) = 0 and f″(5) < 0. What follows at x = 5?",
+    "Local maximum",
+    "Local minimum",
+    "Definite inflection point",
+    "The tangent is horizontal and the graph is concave down. This gives a local maximum.",
+    "Positive curvature at a minimum would give f″(5) > 0.",
+    "An inflection point requires a change in concavity."
+  ],
+  "ma11.3": [
+    "A cross section follows f(x) = (x − 2)² − 9. Give the x-coordinate of its axis of symmetry.",
+    "2",
+    "−2",
+    "−9",
+    "At x = 2 the square is zero. Points equally far from 2 have equal heights. The axis is x = 2.",
+    "The term x − 2 is zero at positive two.",
+    "−9 is the height of the vertex."
+  ],
+  "ma11.4": [
+    "A sensor signal is f(t) = (t + 3) × e^(−2t). Find its instantaneous rate of change f′(0).",
+    "−5",
+    "1",
+    "−6",
+    "The product and chain rules give f′(t) = e^(−2t) − 2(t + 3)e^(−2t). At zero this leaves 1 − 6 = −5.",
+    "The exponential factor changes too.",
+    "Include the term from differentiating t + 3."
+  ],
+  "ma11.5": [
+    "A path follows h(x) = x³ − 6x² + 10x. At what x does the curve change concavity?",
+    "2",
+    "4",
+    "0",
+    "h′(x) = 3x² − 12x + 10 and h″(x) = 6x − 12. At 2, h″ changes from negative to positive. This is the inflection point.",
+    "At 4, h″ is already positive.",
+    "At zero the height is zero. Curvature is still negative."
+  ],
+  "ma12.0": [
+    "A tank holds 30 L. Water flows in steadily at 4 L per minute for three minutes. How much is in the tank now?",
+    "42 L",
+    "12 L",
+    "34 L",
+    "The increase is rate times duration, or 12 L. Add that to the starting volume.",
+    "12 L is just the inflow. There was already water in the tank.",
+    "34 L is the level after one minute. Two more minutes of inflow remain."
+  ],
+  "ma12.1": [
+    "Charging power increases linearly from 2 to 6 kW in 4 h. How much energy is added?",
+    "16 kWh",
+    "4 kWh",
+    "8 kWh",
+    "For a linear change the mean power is (2 + 6) ÷ 2 = 4 kW. Four hours give 16 kWh.",
+    "4 kW is the average power. Multiply by the duration in hours.",
+    "8 kWh assumes the initial power stays constant. Include the increase."
+  ],
+  "ma12.2": [
+    "Stock changes at r(t) = 2t items per hour. How many items are added between t = 0 and t = 3?",
+    "9 items",
+    "6 items",
+    "18 items",
+    "An antiderivative is t². Its change from 0 to 3 is 9. The final rate alone doesn’t give the stock.",
+    "6 items per hour is the final rate. You need the area under the rate curve.",
+    "18 is the rectangle’s area. A linear increase from zero fills only a triangle."
+  ],
+  "ma12.3": [
+    "Two tanks have the same inflow f(t) = 2t + 1 and no outflow. A starts with 12 L and B with 5 L. How much more does A hold after 3 minutes?",
+    "7 L",
+    "12 L",
+    "19 L",
+    "Both volumes have the same derivative. The gap stays at the original 12 − 5 = 7 liters.",
+    "12 liters is the amount each tank gains in three minutes.",
+    "19 adds one tank’s gain to the starting gap."
+  ],
+  "ma12.4": [
+    "Production satisfies F′(t) = 3t² + 2 and F(0) = 5. What is F(2)?",
+    "17",
+    "12",
+    "13",
+    "An antiderivative is F(t) = t³ + 2t + C. The initial value fixes C = 5, so F(2) = 8 + 4 + 5 = 17.",
+    "That is just the increase since the start.",
+    "5 + 2³ includes only the starting value and the integral of 3t². Include the constant rate of 2 as well."
+  ],
+  "ma12.5": [
+    "Inflow is f(t) = 2t liters per minute. Estimate the amount from minute 0 to 2 with two equal-width rectangles using their left endpoints.",
+    "2 L",
+    "4 L",
+    "6 L",
+    "Each rectangle is one minute wide. The left heights are f(0) = 0 and f(1) = 2. The sum is 0 × 1 + 2 × 1 = 2 liters.",
+    "4 liters is the exact integral.",
+    "6 liters comes from the right endpoints."
+  ],
+  "ma12.6": [
+    "Water enters a tank at 4 L per minute for three minutes, then leaves at 5 L per minute for two minutes. What is the signed net change?",
+    "2 L",
+    "22 L",
+    "−2 L",
+    "Inflow is positive and outflow negative. The signed integral of the rate gives 3 × 4 − 2 × 5 = 2 liters.",
+    "22 liters counts both directions positively.",
+    "The inflow has the larger total."
+  ],
+  "ma12.6@1": [
+    "A tank gains 4 L each minute for 3 minutes and then loses 5 L each minute for 2 minutes. What is the signed net change?",
+    "2 L",
+    "22 L",
+    "−2 L",
+    "Inflow is positive and outflow negative. The signed integral of the rate gives 3 × 4 − 2 × 5 = 2 liters.",
+    "22 liters counts both directions positively.",
+    "The inflow has the larger total."
+  ],
+  "ma13.0": [
+    "Five deliveries take 4, 17, 7, 6 and 5 minutes. What is the median?",
+    "6 min",
+    "7 min",
+    "7.8 min",
+    "Sort the times as 4, 5, 6, 7, 17. The middle value is 6. The long trip has little effect on this median.",
+    "7 is in the middle before sorting. Sort first.",
+    "7.8 is the arithmetic mean. Find the middle rank."
+  ],
+  "ma13.1": [
+    "Four trips take 6, 8, 8 and 14 minutes. What is the arithmetic mean trip time?",
+    "9 min",
+    "8 min",
+    "10 min",
+    "The trips take 36 minutes altogether. Divide by the four observed trips.",
+    "8 is the median here. The mean uses all four times.",
+    "The total is 36 minutes. Divide it by the four trips."
+  ],
+  "ma13.2": [
+    "Of 120 shipments, 18 arrive late. What is the relative frequency of late shipments?",
+    "15%",
+    "0.15%",
+    "12%",
+    "Divide the number affected by the total. 18 ÷ 120 = 0.15.",
+    "0.15 is the fraction in decimal form. Express it per hundred.",
+    "Check that 0.12 × 120 = 14.4. There were 18 late shipments."
+  ],
+  "ma13.3": [
+    "In a survey, 45 of 180 people cycle. What angle should their slice of a pie chart have?",
+    "90°",
+    "25°",
+    "45°",
+    "The share is 45 ÷ 180 = 0.25. Multiply by the full circle of 360° to get 90°.",
+    "25 is the share in percent.",
+    "45 is the number of people."
+  ],
+  "ma13.4": [
+    "Delivery times in minutes are 2, 4, 6, 8, 10, 12, 14, 20. Use the medians of both halves as quartiles. How wide is the box in a box plot?",
+    "8 min",
+    "9 min",
+    "18 min",
+    "The lower median is (4 + 6) ÷ 2 = 5 and the upper is (12 + 14) ÷ 2 = 13. Box width is Q3 − Q1 = 8 minutes.",
+    "9 minutes is the median of the full list.",
+    "18 minutes is the range from smallest to largest."
+  ],
+  "ma14.0": [
+    "A bag contains three blue and two red tokens. You draw twice without replacement. What is the percentage chance of two blues?",
+    "30%",
+    "36%",
+    "60%",
+    "After the first blue token, two of the four remaining tokens are blue. Multiply 3/5 by 2/4.",
+    "36% would apply with replacement. Only four tokens remain on the second draw.",
+    "60% is the chance of blue on the first draw."
+  ],
+  "ma14.1": [
+    "Two independent scanners each work with probability 90%. What is the percentage chance that both work?",
+    "81%",
+    "1%",
+    "80%",
+    "For independent events, multiply the probabilities. 0.9 × 0.9 gives 0.81.",
+    "0.1 × 0.1 is the chance that both fail. The question asks for both to work.",
+    "Both failures can occur together."
+  ],
+  "ma14.2": [
+    "A tray holds 5 green and 3 yellow cards. One yellow card is removed. What is the probability of green on the next random draw?",
+    "5/7",
+    "5/8",
+    "4/7",
+    "All five green cards remain. Removing one card reduces the total to seven.",
+    "One card is already gone. Adjust the total.",
+    "The card taken was yellow. All five greens are still there."
+  ],
+  "ma14.3": [
+    "A fair die shows six 14 times in 60 rolls. How many sixes does the model predict on average in 60 rolls?",
+    "10",
+    "14",
+    "50",
+    "Each roll has probability 1/6. The expected count is 60 × 1/6 = 10. An actual set of rolls can differ.",
+    "14 is the observed count.",
+    "50 is the expected number of rolls without a six. Use the complementary event."
+  ],
+  "ma14.4": [
+    "A bag contains 3 blue and 2 red tickets. You draw twice without replacement. What is the chance of exactly one red?",
+    "60%",
+    "30%",
+    "48%",
+    "Red then blue gives 2/5 × 3/4 = 0.3. Blue then red gives 3/5 × 2/4 = 0.3. Add the two paths.",
+    "That covers only one of the two orders.",
+    "That probability would apply with replacement."
+  ],
+  "ma15.0": [
+    "Two independent deliveries each have an 80% chance of success. What is the percentage chance that at least one succeeds?",
+    "96%",
+    "64%",
+    "40%",
+    "Only two failures prevent success. 1 − 0.2² = 0.96.",
+    "64% is the chance of two successes. One success also counts.",
+    "First find how rarely both deliveries fail."
+  ],
+  "ma15.1": [
+    "You flip a fair coin three times independently. How likely is exactly one head?",
+    "3/8",
+    "1/8",
+    "1/2",
+    "There are eight equally likely sequences. The one head can occupy any of three positions.",
+    "1/8 covers one specific order. Heads can occur in three positions.",
+    "1/2 is the chance of heads on one flip."
+  ],
+  "ma15.2": [
+    "Each of 50 parcels has an independent 4% chance of damage. How many damaged parcels do you expect on average?",
+    "2",
+    "4",
+    "12.5",
+    "The expected value of a binomial distribution is n × p. Here 50 × 0.04 = 2.",
+    "4 would be the expected count out of 100 parcels. Here you have half as many.",
+    "Use the probability as a factor of 0.04."
+  ],
+  "ma15.3": [
+    "Four independent tests each have a 50% chance of success. What is the probability of at least three successes?",
+    "31.25%",
+    "25%",
+    "6.25%",
+    "Of 16 equally likely sequences, four give exactly three successes and one gives four. So 5 ÷ 16 = 31.25%.",
+    "25% covers exactly three successes.",
+    "6.25% covers only four successes."
+  ],
+  "ma16.0": [
+    "Fill volumes are normally distributed with mean 500 mL. What percentage are below 500 mL?",
+    "50%",
+    "68%",
+    "95%",
+    "The normal distribution is symmetric. The mean splits the area under the density curve into two equal halves.",
+    "About 68% lie within one standard deviation of the mean.",
+    "About 95% lie within roughly two standard deviations on either side."
+  ],
+  "ma16.1": [
+    "Delivery times are normally distributed. The 90th percentile is 24 minutes. What percentage of trips take longer?",
+    "10%",
+    "90%",
+    "24%",
+    "90% finish within 24 minutes. The remaining share is 10%.",
+    "90% take at most 24 minutes. Find the rest.",
+    "24 is a time in minutes. The percentile gives the share."
+  ],
+  "ma16.2": [
+    "The mean is 50 g and the standard deviation is 2 g. How many standard deviations above the mean is 56 g?",
+    "3",
+    "6",
+    "28",
+    "The gap is 6 g. Divide by 2 g per standard deviation.",
+    "6 is the difference in grams. Count the 2 g steps.",
+    "56 ÷ 2 measures from zero. Subtract the mean first."
+  ],
+  "ma16.3": [
+    "For normally distributed delivery times, 90% fall inside an interval symmetric about the mean. What percentage lie above this interval?",
+    "5%",
+    "10%",
+    "95%",
+    "The share outside is 100 − 90 = 10%. The two tails are equal, leaving 5% above.",
+    "That is the sum of both tails.",
+    "95% fall below the upper limit."
+  ],
+  "ma17.0": [
+    "18 people book a bike, 12 book a train trip and 5 book both. How many different people book at least one?",
+    "25",
+    "30",
+    "35",
+    "18 + 12 counts the five double bookings twice. Subtract them once.",
+    "The five people who booked both are counted twice here.",
+    "The shared group is already in both numbers. Subtract it once."
+  ],
+  "ma17.1": [
+    "Of 40 guests, 23 drink tea, 20 drink coffee and 9 drink both. How many drink neither?",
+    "6",
+    "3",
+    "9",
+    "23 + 20 − 9 gives 34 guests with at least one drink. Six remain.",
+    "The sum of 43 counts nine people twice. Correct for overlap first.",
+    "9 is the number who drink both. Find those outside both sets."
+  ],
+  "ma17.2": [
+    "On a team, 15 people wear a helmet, 11 a vest and 8 both. How many wear only a helmet?",
+    "7",
+    "3",
+    "4",
+    "From the 15 wearing helmets subtract the eight who also wear vests.",
+    "11 − 8 counts people with only a vest. Start with the people wearing a helmet.",
+    "The difference between group sizes doesn’t tell you how many wear only a helmet."
+  ],
+  "ma17.3": [
+    "Of 80 guests, 42 have a rail pass, 30 a bike pass and 12 both. How many have just a rail pass?",
+    "30",
+    "42",
+    "60",
+    "Of the 42 rail pass holders, 12 also have a bike pass. Rail only gives 42 − 12 = 30 people.",
+    "The 42 include those with both passes.",
+    "60 people have at least one pass."
+  ],
+  "ma18.0": [
+    "A drone flies 3 km east and 4 km north. What is its straight-line distance from the start?",
+    "5 km",
+    "7 km",
+    "1 km",
+    "The two legs are perpendicular. The distance is the square root of 3² + 4² = 25.",
+    "7 km is the distance flown. The direct route cuts the corner.",
+    "Subtracting lengths would work for exactly opposite directions."
+  ],
+  "ma18.1": [
+    "The two legs of a trip have vectors (3, −2) and (−1, 5). Which vector goes directly from start to finish?",
+    "(2, 3)",
+    "(4, −7)",
+    "(2, 7)",
+    "Add components separately. 3 − 1 gives 2 and −2 + 5 gives 3.",
+    "That is the first vector minus the second. The two legs follow one another.",
+    "Keep the minus on the first y-component. Calculate −2 + 5."
+  ],
+  "ma18.2": [
+    "How are the directions (2, 1) and (1, −2) related?",
+    "Perpendicular",
+    "Parallel",
+    "Opposite",
+    "The dot product is 2 × 1 + 1 × (−2) = 0. Both vectors are nonzero, so they are perpendicular.",
+    "No single factor scales both components to match.",
+    "With opposite directions the second vector would be a negative multiple of the first."
+  ],
+  "ma18.3": [
+    "A path runs in direction (3, 4). What is the x-component of its unit vector?",
+    "0.6",
+    "0.75",
+    "3",
+    "The length is √(3² + 4²) = 5. Divide both components by 5. The x-component is 3/5 = 0.6.",
+    "3/4 compares the two components to each other.",
+    "The original vector still has length 5."
+  ],
+  "ma19.0": [
+    "Which rule directly relates two known sides and their included angle to the third side?",
+    "Cosine rule",
+    "Sine rule alone",
+    "Intercept theorem",
+    "The cosine rule uses exactly the angle between the two known sides.",
+    "The sine rule needs a known pair of a side and its opposite angle.",
+    "The intercept theorem requires suitable parallel lines."
+  ],
+  "ma19.1": [
+    "Two braces 8 m long form a 60° angle. How far apart are their free ends?",
+    "8 m",
+    "16 m",
+    "4 m",
+    "The cosine rule gives the squared distance as 64 + 64 − 128 × cos(60°) = 64.",
+    "16 m would require the braces to form a straight angle of 180°.",
+    "The other two angles are also 60°. All three sides are equal."
+  ],
+  "ma19.2": [
+    "The side opposite a 30° angle is 5 m long. How long is the side opposite 90° in the same triangle?",
+    "10 m",
+    "2.5 m",
+    "7.5 m",
+    "The sine rule gives 5 × sin(90°) ÷ sin(30°) = 10 m.",
+    "The side opposite 90° is longest. It must exceed 5 m.",
+    "The ratio of the sides is sin(90°) ÷ sin(30°) = 2."
+  ],
+  "ma19.3": [
+    "A triangular sail has sides of 6 m and 8 m with a 30° angle between them. What is its area?",
+    "12 m²",
+    "24 m²",
+    "48 m²",
+    "Area = ½ × 6 × 8 × sin(30°) = 12 m². The height above the 8 m side is 6 × 0.5 = 3 m.",
+    "24 m² would require a right angle.",
+    "48 m² is the area of a rectangle with those sides."
+  ],
+  "ma20.0": [
+    "You cut a square of side x from every corner of a 12 cm × 8 cm sheet. What is the volume after folding up the sides?",
+    "x(12 − 2x)(8 − 2x)",
+    "x(12 − x)(8 − x)",
+    "2x(12 − 2x)(8 − 2x)",
+    "Each edge loses x at both ends. The new height is x.",
+    "Each edge loses a strip of width x at both corners.",
+    "Both edges fold to the same height x. Their heights do not add."
+  ],
+  "ma20.1": [
+    "A package has volume V(x) = x(10 − 2x)². What is its volume at x = 2 cm?",
+    "72 cm³",
+    "36 cm³",
+    "128 cm³",
+    "The base is 6 cm on each side. Multiply its 36 cm² area by the 2 cm height.",
+    "36 cm² is the base area. Include height for the volume.",
+    "The 10 cm side loses 2 cm on the left and right, leaving 6 cm."
+  ],
+  "ma20.2": [
+    "A shape follows f(x) = 2x²(3 − x)². What is the degree of the expanded polynomial?",
+    "4",
+    "2",
+    "6",
+    "The highest term is 2x² × x² = 2x⁴. Its exponent is 4.",
+    "When multiplying the two squared terms, add their exponents.",
+    "The 2 in front of the first square is a factor. It leaves the degree unchanged."
+  ],
+  "ma20.3": [
+    "An arch has height h(x) = 4 − x⁴/4 meters for −2 ≤ x ≤ 2. How high is it one meter from the center?",
+    "3.75 m",
+    "3 m",
+    "0.25 m",
+    "Substitute x = 1. Its fourth power is 1. Subtract 1/4 from 4. On the other side x = −1 gives the same height.",
+    "Divide the fourth power by four too.",
+    "0.25 m is the drop from the center. Subtract it from the height at the top."
+  ],
+  "ma21.0": [
+    "The first row has 12 seats. Each new row has 3 more. How many seats are in row 6?",
+    "27",
+    "30",
+    "72",
+    "Reaching row six takes five increases. Calculate 12 + 5 × 3.",
+    "The first increase takes you from row 1 to row 2. Six increases take you to row 7.",
+    "Only the added amount grows with the row number. Include the starting value once."
+  ],
+  "ma21.1": [
+    "A sequence begins at 3 and doubles each step. What is the fifth term?",
+    "48",
+    "24",
+    "15",
+    "The starting value is followed by four doublings. 3 × 2⁴ = 48.",
+    "3, 6, 12, 24 are only four terms. Count the starting number as the first term.",
+    "Double each term to get the next one. Write out 3, 6, 12, …"
+  ],
+  "ma21.2": [
+    "A stand has 5 rows with 10, 12, 14, 16 and 18 seats. How many seats are there altogether?",
+    "70",
+    "14",
+    "60",
+    "The first and last rows average 14. With a fixed difference the sum is 5 × 14.",
+    "14 is the average number of seats per row. There are five rows.",
+    "Pair the outer rows. 10 + 18 and 12 + 16 each give 28. Add the middle row."
+  ],
+  "ma21.3": [
+    "Stock starts at a₀ = 80. Each month aₙ₊₁ = 0.75 × aₙ. What is a₂?",
+    "45",
+    "40",
+    "60",
+    "80 falls to 60, then to three quarters of that, or 45. You can also use 80 × 0.75².",
+    "You subtracted 20 twice. The percentage applies to each new stock level.",
+    "60 is the amount after one month."
+  ],
+  "ma22.0": [
+    "A level is modeled by f(x) = 8 + 4 × log₂(x). What is f(8)?",
+    "20",
+    "12",
+    "11",
+    "Since 2³ = 8, log₂(8) = 3. This gives 8 + 4 × 3 = 20.",
+    "12 is the logarithmic term after multiplying by 4. Add the baseline f(1) = 8.",
+    "8 + 3 leaves out the factor of 4 before the logarithm."
+  ],
+  "ma22.1": [
+    "A sensor uses y = log₁₀(x) and displays 3. What is the input x?",
+    "1 000",
+    "30",
+    "100",
+    "The inverse of a base-10 logarithm is a power of 10. Find 10³.",
+    "The displayed 3 becomes the exponent on 10.",
+    "log₁₀(100) gives 2. A reading of 3 needs one more factor of 10."
+  ],
+  "ma22.2": [
+    "A display uses y = log₂(x). By how much does y increase when the positive input x quadruples?",
+    "2",
+    "4",
+    "1",
+    "log₂(4x) = log₂(4) + log₂(x). The extra term equals 2.",
+    "The input quadruples. The display rises by the logarithm of that factor.",
+    "One step on the display corresponds to doubling. Quadrupling takes two."
+  ],
+  "ma22.3": [
+    "A scale displays log₁₀(a ÷ b). For two positive readings, log₁₀(a) = 5 and log₁₀(b) = 2. What does it show?",
+    "3",
+    "2.5",
+    "7",
+    "For positive inputs log₁₀(a ÷ b) = log₁₀(a) − log₁₀(b). Here that is 5 − 2 = 3.",
+    "The division is inside the logarithm.",
+    "You add logarithms for a product."
+  ],
+  "ma22.4": [
+    "A meter shows L = 10 × log₁₀(I/I₀). The intensity I increases by a factor of 100. By how much does L increase?",
+    "20",
+    "100",
+    "10",
+    "log₁₀(100) = 2. The extra factor of 100 inside the logarithm adds 2 to the logarithm and 20 to the reading.",
+    "The intensity is multiplied. The display uses a logarithmic scale.",
+    "An increase of 10 units corresponds to a factor of ten."
+  ],
+  "ma23.0": [
+    "A bridge follows f(x) = ax² + bx + c. It starts at (0, 4). Which coefficient is fixed?",
+    "c = 4",
+    "a = 4",
+    "b = 4",
+    "At x = 0 both terms involving x vanish. Only the constant c remains.",
+    "The factor a multiplies x², so that term contributes nothing at x = 0.",
+    "The product b × 0 is zero for every b. It cannot determine b."
+  ],
+  "ma23.1": [
+    "A ramp has a horizontal tangent at x = 3. Which equation describes this?",
+    "f′(3) = 0",
+    "f(3) = 0",
+    "f″(3) = 0",
+    "The first derivative gives the slope. A horizontal tangent has zero slope.",
+    "f(3) = 0 would put a point on the x-axis. You need the slope.",
+    "The second derivative gives the change in slope. You need the slope itself."
+  ],
+  "ma23.2": [
+    "A height profile follows f(x) = ax² + 2 and passes through (2, 14). What is a?",
+    "3",
+    "6",
+    "4",
+    "Substitute to get 14 = 4a + 2. Subtract 2 and divide 12 by 4.",
+    "When x = 2 the coefficient of a is 2². Divide the remainder by 4.",
+    "4 is the value of x². To find a, divide 14 − 2 by 4."
+  ],
+  "ma23.3": [
+    "A symmetric curve f(x) = ax⁴ + bx² + 2 has second derivative 6 at x = 0. What is b?",
+    "3",
+    "6",
+    "1.5",
+    "f′(x) = 4ax³ + 2bx and f″(x) = 12ax² + 2b. At x = 0 we get 2b = 6, so b = 3.",
+    "After two derivatives, b still has a factor of 2.",
+    "The x² term gains a factor of 2 only once."
+  ],
+  "ma24.0": [
+    "The forecast is y = 6 + 2x orders. What does it predict at x = 8?",
+    "22",
+    "16",
+    "14",
+    "The regression line includes the initial 6. At x = 8 add 16.",
+    "16 is the contribution of 2x. Include the intercept too.",
+    "6 + 8 misses the factor of 2. Each unit increase in x adds two orders."
+  ],
+  "ma24.1": [
+    "The correlation between rain and orders is r = 0.85. What does that tell you?",
+    "A positive linear association",
+    "More rain causes more orders",
+    "85% of customers order when it rains",
+    "The sign shows the direction of the linear association. It cannot establish a cause.",
+    "Another factor may affect both variables. Correlation alone cannot establish cause.",
+    "r measures linear association. You cannot read the order rate from it."
+  ],
+  "ma24.2": [
+    "You observed x values from 1 to 8. Now you use the regression line at x = 30. What are you doing?",
+    "Extrapolating",
+    "Interpolating",
+    "Finding the median",
+    "The prediction is far outside the data range. Check whether the relationship is still plausible there.",
+    "Interpolation would predict within the range from 1 to 8.",
+    "The median is the center of ordered data. Here you predict a new value."
+  ],
+  "ma24.3": [
+    "At x = 0, 1, 2, 3 the measurements are 3, 6, 12, 24. Which model of the form f(x) = a × bˣ fits?",
+    "3 × 2ˣ",
+    "2 × 3ˣ",
+    "3 + 3x",
+    "The value at zero is 3. Consecutive values have ratio 2. The curve 3 × 2ˣ fits all four points.",
+    "You swapped the starting value and growth factor.",
+    "The differences increase. A straight line has a single slope."
+  ],
+  "ma25.0": [
+    "A delivery earns an €8 bonus with probability 25% and €0 otherwise. What is the expected bonus?",
+    "€2",
+    "€4",
+    "€6",
+    "Weight each payout by its probability. 8 × 0.25 + 0 × 0.75 gives €2.",
+    "€4 would be expected at 50%. The chance here is half that.",
+    "75% is the probability of a €0 payout."
+  ],
+  "ma25.1": [
+    "The cumulative distribution function of delivery time T in minutes has F(12) = 0.7. What does that mean?",
+    "70% take at most 12 min",
+    "70% take exactly 12 min",
+    "30% take at most 12 min",
+    "F(12) means P(T ≤ 12). All times up to and including 12 minutes count.",
+    "F includes all times up to the cutoff. It does not give the share at exactly 12 minutes.",
+    "30% is the complement. That share takes longer than 12 minutes."
+  ],
+  "ma25.2": [
+    "X can only be 0, 1 or 2. P(X = 0) = 0.2 and P(X = 1) = 0.3. What is P(X = 2) as a decimal?",
+    "0.5",
+    "0.06",
+    "0.1",
+    "The three probabilities must total 1. Subtract 0.2 and 0.3.",
+    "Multiplying the two given probabilities does not give the remainder. The three probabilities must sum to 1.",
+    "The difference between the known values is 0.1. To find the remainder use their sum."
+  ],
+  "ma25.3": [
+    "Game A always awards 5 points. Game B awards 0 or 10 points with equal probability. What is the variance of the score in B?",
+    "25",
+    "5",
+    "0",
+    "The mean for B is 5. Both squared deviations are 25. The weighted sum is 0.5 × 25 + 0.5 × 25 = 25.",
+    "5 points is the standard deviation.",
+    "The deviations −5 and 5 cancel when averaged. Square them first for variance."
+  ],
+  "ma26.0": [
+    "Consider the natural numbers, integers and rational numbers. Which is the smallest of these sets containing −4?",
+    "Integers",
+    "Natural numbers",
+    "Rational numbers",
+    "−4 is a negative integer. It is also rational, but the integers are the smaller set that fits.",
+    "Natural numbers exclude negative values.",
+    "It is rational too. The integers form the smaller qualifying set."
+  ],
+  "ma26.1": [
+    "Which of √2, −7 and 0.125 is irrational?",
+    "√2",
+    "0.125",
+    "−7",
+    "√2 is irrational. 0.125 equals 1/8 and −7 can be written as −7/1.",
+    "A terminating decimal can be written as a fraction with a power of ten in the denominator.",
+    "Negative integers can also be written as fractions with denominator 1."
+  ],
+  "ma26.2": [
+    "Which of −0.8, 0.1 and −1.2 lies farthest left on the number line?",
+    "−1.2",
+    "−0.8",
+    "0.1",
+    "Farther left means smaller. Of the two negative numbers, −1.2 is farther from zero.",
+    "From −0.8 you can move another 0.4 units left to −1.2.",
+    "Positive numbers lie to the right of zero."
+  ],
+  "ma26.3": [
+    "A sensor reads −√12. Which integer is immediately to its left on the number line?",
+    "−4",
+    "−3",
+    "4",
+    "9 < 12 < 16, so 3 < √12 < 4. Negating puts the value between −4 and −3. The smaller number is on the left.",
+    "−3 is closer to zero and to the right of −√12.",
+    "The minus puts the reading to the left of zero."
+  ],
+  "ma27.0": [
+    "49 batteries cost €21 each. Estimate the total by rounding both factors to tens.",
+    "€1 000",
+    "€700",
+    "€1 500",
+    "49 rounds to 50 and 21 to 20. The rounded product is €1 000.",
+    "Round both factors separately. Check that 50 × 20 gives 1 000.",
+    "21 is closer to 20 than to 30."
+  ],
+  "ma27.1": [
+    "The calculated parcel price is €14.675. Round to cents, rounding a half cent up.",
+    "€14.68",
+    "€14.67",
+    "€14.70",
+    "The third decimal digit is 5, so the second digit rises from 7 to 8.",
+    "The next digit is 5. Round up at a half cent.",
+    "Keep two decimal places to show cents."
+  ],
+  "ma27.2": [
+    "The route is 27.946 km long. Round to one decimal place.",
+    "27.9 km",
+    "28.0 km",
+    "27.95 km",
+    "Look directly at the hundredths digit. The 4 leaves the tenths digit unchanged. Round just once.",
+    "The 6 is the third decimal digit. A 4 immediately follows the 9.",
+    "27.95 has two decimal places. For one place, check the 4 in the original value."
+  ],
+  "ma27.3": [
+    "A workshop charges €1.275 per item and rounds only the total to cents. What do eight items cost?",
+    "€10.20",
+    "€10.24",
+    "€10.16",
+    "1.275 × 8 = 10.20. The estimate 1.25 × 8 = €10 is close.",
+    "You rounded the unit price to €1.28 first.",
+    "You dropped the thousandths digit from the unit price."
+  ],
+  "ma28.0": [
+    "A lift goes from level −3 to level 5. How many levels does it rise?",
+    "8",
+    "2",
+    "−8",
+    "The distance is 5 − (−3) = 8. A distance cannot be negative.",
+    "The trip crosses zero. Add the distances on either side.",
+    "A distance is always greater than or equal to zero."
+  ],
+  "ma28.1": [
+    "The target weight is 50 g. The parcel weighs 47.5 g. What is the absolute deviation?",
+    "2.5 g",
+    "−2.5 g",
+    "5 g",
+    "The difference is −2.5 g. Its absolute value drops the sign.",
+    "−2.5 g includes the direction. The magnitude here is positive.",
+    "Compare the actual and target weights in grams."
+  ],
+  "ma28.2": [
+    "The distance from x to 3 is exactly 5. What two values can x have?",
+    "−2 and 8",
+    "2 and 8",
+    "−5 and 5",
+    "Move five units from 3 in each direction. You reach −2 and 8.",
+    "2 is only one unit from 3. Move 5 left, crossing zero.",
+    "Both are 5 units from zero. The reference point is 3 here."
+  ],
+  "ma28.3": [
+    "A cold room should be at −7 °C but measures −10 °C. What is the magnitude of the deviation?",
+    "3 °C",
+    "−3 °C",
+    "17 °C",
+    "Measured minus target gives −10 − (−7) = −3. The distance on the number line is |−3| = 3.",
+    "The sign shows direction. You need the magnitude.",
+    "Both points are on the same side of zero."
+  ],
+  "ma29.0": [
+    "A device displays 16^(1/2). What value is that?",
+    "4",
+    "8",
+    "256",
+    "An exponent of 1/2 means square root. 4 × 4 gives 16.",
+    "8 is half of 16. The exponent 1/2 calls for the positive square root.",
+    "256 is 16 squared. You need the inverse operation."
+  ],
+  "ma29.1": [
+    "The code is 2⁻³. Which fraction opens the gate?",
+    "1/8",
+    "−1/8",
+    "−6",
+    "A negative exponent gives the reciprocal of the positive power. 2³ = 8 becomes 1/8.",
+    "The reciprocal of a positive number stays positive.",
+    "Here the exponent gives three factors of 1/2."
+  ],
+  "ma29.2": [
+    "What is 27^(2/3)?",
+    "9",
+    "6",
+    "3",
+    "Take the cube root and then square it. The cube root of 27 is 3.",
+    "After taking the cube root, apply the exponent 2. Square the result instead of doubling it.",
+    "3 is the cube root. The numerator 2 tells you to square it."
+  ],
+  "ma29.3": [
+    "A machine’s run time changes by a factor of 27^(−2/3). What fraction is that?",
+    "1/9",
+    "1/6",
+    "−9",
+    "The denominator 3 means cube root. The cube root of 27 is 3. Squaring gives 9 and the minus gives the reciprocal.",
+    "The numerator 2 is an exponent. Square the root instead of doubling it.",
+    "With a positive base, a negative exponent gives a positive reciprocal."
+  ],
+  "ma30.0": [
+    "Three shipments satisfy x + y = 9, y + z = 7 and x + z = 8. What is x + y + z?",
+    "12",
+    "24",
+    "16",
+    "Add the equations. Every quantity appears twice, so halve 9 + 7 + 8.",
+    "The total of 24 counts x, y and z twice.",
+    "The first two equations count y twice. Use all three pairs."
+  ],
+  "ma30.1": [
+    "Three bike rentals cost €90 altogether. A and B cost €55, B and C cost €65. What does B cost?",
+    "€30",
+    "€35",
+    "€25",
+    "The two pair sums count B twice. Subtract the €90 total from €120.",
+    "€35 remains after deducting A and B. That is the price of C.",
+    "€25 remains after deducting B and C. That is the price of A."
+  ],
+  "ma30.2": [
+    "Given x + y + z = 14, y + z = 9 and y − z = 3, what is x?",
+    "5",
+    "6",
+    "3",
+    "Subtract the second equation from the first. The y and z terms cancel, leaving x = 14 − 9.",
+    "6 is the value of y. For x just subtract the first two sums.",
+    "3 is the value of z. You can find x without using the third equation."
+  ],
+  "ma30.3": [
+    "Three crates are weighed in pairs. A + B = 9 kg, A + C = 11 kg and B + C = 12 kg. How much does A weigh?",
+    "4 kg",
+    "8 kg",
+    "16 kg",
+    "Add the first two equations and subtract the third. That leaves 2A = 9 + 11 − 12 = 8. So A = 4 kg.",
+    "Adding the first two readings counts A twice.",
+    "16 kg is the total mass of all three crates."
+  ],
+  "ma31.0": [
+    "A calculator gives −2 and 5 as solutions for a travel time t. Which makes sense for seconds after the start?",
+    "5 s",
+    "−2 s",
+    "Both",
+    "Time after the start cannot be negative here. Check solutions against the situation.",
+    "The negative solution is before the start.",
+    "Both values may solve the equation. The context rules one out."
+  ],
+  "ma31.1": [
+    "You want the intersection of f and g. Which equation should your calculator solve?",
+    "f(x) − g(x) = 0",
+    "f(x) + g(x) = 0",
+    "f′(x) = 0",
+    "At an intersection both functions have the same value. Their difference is zero there.",
+    "A sum of zero means the values are opposites.",
+    "A zero of f′ gives a horizontal tangent to f. What does g do there?"
+  ],
+  "ma31.2": [
+    "Your calculator shows just x = 3 for x² = 9. There is no restriction to positive numbers. What is missing?",
+    "x = −3",
+    "x = 0",
+    "No other solution",
+    "Substitute −3. Its square is also 9. One numerical starting point may lead to only one solution.",
+    "Substituting 0 gives 0 on the left and 9 on the right.",
+    "A negative number can have a positive square."
+  ],
+  "ma31.3": [
+    "A machine runs for 0 ≤ t ≤ 2π. It makes a mark whenever sin(t) = 0.5. How many times must a solver find?",
+    "2",
+    "1",
+    "3",
+    "In radians, π/6 and 5π/6 both lie in the interval and give 0.5. Sine is zero at the endpoints.",
+    "The inverse sine alone gives only the principal value.",
+    "Neither endpoint satisfies the condition."
+  ],
+  "ma32.0": [
+    "Equally fast teams divide the same work perfectly. Four teams need 6 h. How long do eight teams need?",
+    "3 h",
+    "12 h",
+    "4 h",
+    "The work takes 24 team-hours. Eight teams share it in three hours.",
+    "Twice as many teams split the same work. The time goes down.",
+    "Eight teams in four hours would give 32 team-hours. Only 24 are needed."
+  ],
+  "ma32.1": [
+    "In a model, stopping distance is proportional to v². What happens when speed doubles?",
+    "It quadruples.",
+    "It doubles.",
+    "It halves.",
+    "Substitute 2v. Squaring gives a factor of 2² = 4.",
+    "The factor 2 is squared along with the speed.",
+    "The model increases with speed. Time saved over a fixed distance is a separate question."
+  ],
+  "ma32.2": [
+    "Time is proportional to √s. The distance increases by a factor of nine. By what factor does time change?",
+    "3",
+    "9",
+    "81",
+    "Taking the square root turns the factor 9 into √9 = 3.",
+    "A ninefold increase in time would fit direct proportionality to distance.",
+    "81 is the square of 9. This model uses the square root."
+  ],
+  "ma32.3": [
+    "Three identical pumps empty a pool in 8 hours. How long do four take if each keeps the same pumping rate?",
+    "6 h",
+    "7 h",
+    "10.67 h",
+    "The job takes 3 × 8 = 24 pump-hours. For n pumps, t = 24/n. Four pumps take 6 h.",
+    "The time saved by adding a pump depends on how many you start with.",
+    "More pumps reduce the time in this model."
+  ],
+  "ma33.0": [
+    "At 5 km a fare jumps from €4 to €6. How does the price function behave there?",
+    "It is discontinuous.",
+    "It is continuous.",
+    "It is differentiable.",
+    "The left and right limits differ. The jump prevents continuity.",
+    "Just below and above 5 km the prices differ. The limits do not agree.",
+    "Differentiability requires continuity. The jump breaks continuity."
+  ],
+  "ma33.1": [
+    "As x approaches 2 from both sides, f approaches 7. Which function value makes f continuous there?",
+    "f(2) = 7",
+    "f(2) = 2",
+    "f(2) = 0",
+    "Continuity requires the function value to equal the common limit.",
+    "2 is the location on the x-axis. You need the value on the y-axis.",
+    "With f(2) = 0 there would still be a gap to the two-sided limit of 7."
+  ],
+  "ma33.2": [
+    "A sensor gives f(t) = (t − 4) ÷ (√t − 2) for t ≥ 0 with t ≠ 4. What value does f(t) approach as t approaches 4?",
+    "4",
+    "0",
+    "2",
+    "Factor t − 4 = (√t − 2)(√t + 2). For t ≠ 4, cancel the common factor to get √t + 2. The limit is 2 + 2 = 4.",
+    "Direct substitution gives 0 ÷ 0, which does not determine the limit.",
+    "√4 = 2. After canceling, the expression still has an extra term of 2."
+  ],
+  "ma33.3": [
+    "A sensor calculates (t² − 4) ÷ (t − 2). What value does the output approach as t tends to 2?",
+    "4",
+    "0",
+    "2",
+    "For t ≠ 2 cancel (t − 2) from (t − 2)(t + 2). The remaining t + 2 approaches 4 from both sides.",
+    "0 ÷ 0 is undefined. It cannot give you the limit.",
+    "2 is what the input approaches."
+  ]
+}

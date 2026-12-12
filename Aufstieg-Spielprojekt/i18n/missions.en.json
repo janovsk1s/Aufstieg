@@ -1,0 +1,1838 @@
+{
+  "ma0": {
+    "case_text": {
+      "title": "The booklet order",
+      "skill": "A 3.2, 3.8 · Linear costs and intersections",
+      "intro": "You need 12 booklets for graduation. CopyFix charges €1 per order plus €1.20 per booklet. PrintPlus charges €5 per order plus €0.70 per booklet. Estimate first. Which costs less?",
+      "choices": [
+        "CopyFix",
+        "PrintPlus",
+        "They cost the same"
+      ],
+      "feedback": [
+        "You pay €15.40. Even with the lower setup fee, that’s €2 more than PrintPlus.",
+        "You pay €13.40 and save €2 compared with CopyFix.",
+        "The totals are €15.40 and €13.40, a difference of €2."
+      ],
+      "lesson": "You pay the setup fee once. Each extra booklet closes the gap by €0.50 in favor of PrintPlus. Where the lines cross, the totals match. Try different order sizes. A bulk discount could change the slope.",
+      "guide": "At how many booklets do the totals match? Think about how many times the saving per booklet must cover the extra setup cost.",
+      "opts": [
+        "4 booklets",
+        "10 booklets",
+        "8 booklets"
+      ],
+      "hints": [
+        "€4 is the starting gap. Does each booklet really save a whole euro?",
+        "CopyFix also charges a setup fee. How much more does PrintPlus charge up front?",
+        "Check both totals for this order size."
+      ],
+      "solution": "The initial gap is €5 − €1 = €4. Dividing €4 by €0.50 per booklet gives 8 booklets. Both orders cost €10.60. PrintPlus first becomes cheaper at 9 booklets.",
+      "transfer": "Two tanks start with 57 and 30 liters. You open both drains at once. The fuller tank loses 5 liters per minute and the other loses 2, both steadily. After how many minutes will they hold the same amount? Explain.",
+      "model": "After 9 minutes. The gap shrinks by 5 − 2 = 3 liters per minute. It takes 27 ÷ 3 minutes to close the initial gap of 27 liters. Both tanks then hold 12 liters.",
+      "checks": [
+        "I use both starting amounts.",
+        "I explain how the gap changes.",
+        "I give the time and check that both amounts match."
+      ],
+      "review": "One workshop charges €18 plus €4 per part. Another charges €6 plus €6 per part. What is the smallest whole number of parts for which the first is cheaper?",
+      "answers": [
+        "7 parts",
+        "6 parts",
+        "12 parts"
+      ],
+      "why": "Both charge €42 for 6 parts. The first workshop only becomes cheaper with the next part.",
+      "unit": "min"
+    },
+    "recall": {
+      "review": "Hall A costs €120 plus €6 per guest. Hall B costs €40 plus €10 per guest. At what number of guests does A first become cheaper?",
+      "answers": [
+        "19",
+        "21",
+        "20"
+      ],
+      "why": "A costs €80 more up front and saves €4 per guest. At 20 guests both cost €240. A is cheaper from the next guest onward."
+    }
+  },
+  "ma1": {
+    "case_text": {
+      "title": "Water for the park",
+      "skill": "A 1.2, 1.3 · Units and powers of ten",
+      "intro": "A water truck holds 3 m³. Each of 80 young trees needs 35 liters. Can you water them all in one trip without refilling?",
+      "choices": [
+        "Yes, with 200 liters left.",
+        "No, you’re short by 2 500 liters.",
+        "Yes, with 2 720 liters left."
+      ],
+      "feedback": [
+        "The trees use 2 800 liters. You return with 200 liters.",
+        "You allowed only 300 liters for the truck. A cubic meter holds 1 000 liters.",
+        "That would give all the trees just 280 liters. Even 10 trees need 350 liters."
+      ],
+      "lesson": "A length in decimeters has 10 times the numerical value it has in meters. For volume, that factor applies in three directions. A cube with 1 m sides holds 10³ dm³, or 1 000 liters. Area has only two dimensions.",
+      "guide": "The inside of a pool is 2 m long, 1.5 m wide and 40 cm deep. How much water fills it to the rim?",
+      "opts": [
+        "1 200 liters",
+        "120 liters",
+        "120 000 liters"
+      ],
+      "hints": [
+        "Check the volume in m³ first.",
+        "How many centimeters are in a meter? Convert 40 cm to meters.",
+        "Did you multiply 40 directly by the two lengths in meters?"
+      ],
+      "solution": "40 cm = 0.4 m. The pool holds 2 · 1.5 · 0.4 = 1.2 m³. Each cubic meter holds 1 000 liters.",
+      "transfer": "A press prints a long roll of paper. Its counter shows that 2.4 · 10⁶ mm have passed through. What length in meters do you bill for? Explain the conversion.",
+      "model": "2 400 m. The counter measures millimeters. Since 1 m is 10³ mm, I divide by 10³. That turns 2.4 · 10⁶ into 2.4 · 10³.",
+      "checks": [
+        "I interpret the power of ten.",
+        "I use the right conversion factor for length.",
+        "My value in meters is smaller than the value in millimeters."
+      ],
+      "review": "How many square tiles with 10 cm sides cover 1 m² if there are no gaps or offcuts?",
+      "answers": [
+        "1 000",
+        "100",
+        "10"
+      ],
+      "why": "There are 10 tiles across and 10 rows down. Area needs both factors.",
+      "unit": "m"
+    },
+    "recall": {
+      "review": "A pump moves 2.5 liters per second. How many cubic meters does it move in one minute?",
+      "answers": [
+        "1.5 m³",
+        "150 m³",
+        "0.15 m³"
+      ],
+      "why": "2.5 · 60 gives 150 liters. There are 1 000 liters in a cubic meter, so 150 ÷ 1 000 = 0.15 m³."
+    }
+  },
+  "ma2": {
+    "case_text": {
+      "title": "The second discount",
+      "skill": "A 1.5 · Percentages and the base amount",
+      "intro": "A jacket costs €100. You get 20% off, then another 10% off the reduced price. How much do you pay?",
+      "choices": [
+        "€72",
+        "€70",
+        "€80"
+      ],
+      "feedback": [
+        "The first discount leaves €80. The second saves you another €8.",
+        "You applied both discounts to €100. The second applies to the lower price.",
+        "That is the intermediate price. The second discount brings it down further."
+      ],
+      "lesson": "A change of p% gives a factor of 1 ± p/100. Multiply successive factors because the base amount changes. You can only add the percentages directly when they refer to the same base.",
+      "guide": "A subscription goes from €50 to €60. By what percentage must the new price fall to get back to €50? Round to one decimal place.",
+      "opts": [
+        "20.0%",
+        "10.0%",
+        "16.7%"
+      ],
+      "hints": [
+        "Which price does the discount apply to? Try taking 20% off €60.",
+        "You found the difference in euros. What fraction of the current price is it?",
+        "Check what that discount would be in euros."
+      ],
+      "solution": "The discount is €10 as a share of the new price. 10 ÷ 60 · 100 ≈ 16.7%. The earlier increase used €50 as its base.",
+      "transfer": "An invoice for a spotlight shows €180 including 20% VAT. What net amount do you enter? Explain how you work back from the final price.",
+      "model": "€150. The gross amount is 120% of the net amount, so I divide €180 by 1.20. As a check, €150 plus €30 tax gives €180 again.",
+      "checks": [
+        "I identify the base amount.",
+        "I reverse the markup.",
+        "My check gives the invoice total."
+      ],
+      "review": "Occupancy rises from 40% to 50%. What is the relative increase compared with the old occupancy rate?",
+      "answers": [
+        "20%",
+        "25%",
+        "10%"
+      ],
+      "why": "The increase is 10 percentage points. Relative to the initial 40%, that is 10 ÷ 40 = 25%.",
+      "unit": "€"
+    },
+    "recall": {
+      "review": "A town has 3 600 residents after a 20% increase. How many people lived there before the increase?",
+      "answers": [
+        "2 880",
+        "4 320",
+        "3 000"
+      ],
+      "why": "3 600 is 120% of the old population. Divide by the growth factor of 1.2 to get 3 000."
+    }
+  },
+  "ma3": {
+    "case_text": {
+      "title": "Full house",
+      "skill": "A 2.7 · Two linear equations",
+      "intro": "A concert sells 50 tickets at €12 or €7. The total is €500. A coworker reports 30 full-price tickets. Does that add up?",
+      "choices": [
+        "Yes, the till balances.",
+        "No, €140 is missing.",
+        "No, that’s €100 too much."
+      ],
+      "feedback": [
+        "30 · €12 plus 20 · €7 gives €500.",
+        "You counted only the 30 full-price tickets. The other 20 bring in exactly €140.",
+        "You would take €600 if all 50 tickets sold at full price."
+      ],
+      "lesson": "Two unknown counts need two independent facts. The total number tells you how many are left once you pick the first count. The revenue distinguishes the groups only if their prices differ.",
+      "guide": "Tomorrow you sell 40 tickets at those same prices for €380 total. How many tickets sold at full price? Start with 40 reduced tickets.",
+      "opts": [
+        "32",
+        "20",
+        "8"
+      ],
+      "hints": [
+        "Could the total cover even 32 full-price tickets alone?",
+        "Check the total after adding the remaining reduced tickets.",
+        "Each upgrade replaces one reduced ticket. How much does it really add?"
+      ],
+      "solution": "40 reduced tickets bring in €280. That leaves €100. Each upgrade adds €5, so there were 20 full-price tickets.",
+      "transfer": "A tour group of 60 fills exactly 26 rooms. Every bed is occupied and there are only twin and triple rooms. How many twin rooms did they book? Explain.",
+      "model": "18 twin rooms. With 26 triple rooms there would be 78 beds. Each change to a twin room removes one bed. It takes 78 − 60 = 18 changes.",
+      "checks": [
+        "I account for rooms and people.",
+        "I explain how each room type contributes.",
+        "I give the count for the room type requested."
+      ],
+      "review": "There are 14 chickens and rabbits in a barn altogether. You count 40 legs. How many rabbits are there?",
+      "answers": [
+        "12",
+        "6",
+        "8"
+      ],
+      "why": "14 chickens would have 28 legs. Each rabbit adds two extra legs, so 12 extra legs mean 6 rabbits.",
+      "unit": "twin rooms"
+    },
+    "recall": {
+      "review": "A warehouse has 24 boxes with either 4 or 7 glasses each. There are 132 glasses in all. How many boxes hold 7 glasses?",
+      "answers": [
+        "12",
+        "9",
+        "18"
+      ],
+      "why": "24 small boxes would hold 96 glasses. Each large box adds 3, so 12 large boxes account for the difference of 36."
+    }
+  },
+  "ma4": {
+    "case_text": {
+      "title": "A round can",
+      "skill": "A 2.5, 2.6 · Rearranging geometry formulas",
+      "intro": "A cylindrical can doubles in inside diameter while its height stays the same. What happens to its capacity?",
+      "choices": [
+        "It doubles.",
+        "It increases eightfold.",
+        "It quadruples."
+      ],
+      "feedback": [
+        "The diameter doubles. The circular base grows in two directions.",
+        "You would get that volume if the height doubled too.",
+        "The base area quadruples. Every layer of the can now holds four times as much."
+      ],
+      "lesson": "For a right cylinder, V = π · r² · h. The cross section stays the same all the way up. The radius is squared and the height enters once. For a cone, the cross section changes with height.",
+      "guide": "A cylindrical container has an inside diameter of 20 cm and holds 2 000π cm³. What is its inside height? Find the base area first.",
+      "opts": [
+        "5 cm",
+        "200 cm",
+        "20 cm"
+      ],
+      "hints": [
+        "The formula uses the radius. What is the distance from the center to the rim?",
+        "How many times does the radius appear as a factor in the area formula?",
+        "Check by multiplying your height by the base area."
+      ],
+      "solution": "The radius is 10 cm, so the base area is 100π cm². Divide volume by area to get 2 000π ÷ (100π) = 20 cm.",
+      "transfer": "You cover a circular plaza with an even layer of gravel 0.2 m thick. Without compaction this takes 5π m³ of gravel. What is the radius of the plaza? Explain.",
+      "model": "5 m. The even layer forms a shallow cylinder. The base area is 5π ÷ 0.2 = 25π m². That gives r² = 25 m². Only the positive square root makes sense as a radius.",
+      "checks": [
+        "I explain my choice of shape.",
+        "I distinguish area from length.",
+        "I choose the positive radius."
+      ],
+      "review": "A rectangular floor has an area of 36 m² and a width of 4 m. How long is the room?",
+      "answers": [
+        "9 m",
+        "144 m",
+        "6 m"
+      ],
+      "why": "Length times width gives area. Divide by the known width to get 36 m² ÷ 4 m = 9 m.",
+      "unit": "m"
+    },
+    "recall": {
+      "review": "A cylindrical tank must hold the same volume at half the height. How must its inside radius change?",
+      "answers": [
+        "It quadruples.",
+        "It increases by a factor of √2.",
+        "It doubles."
+      ],
+      "why": "The base area must double. Since A = πr², the radius must be multiplied by √2."
+    }
+  },
+  "ma5": {
+    "case_text": {
+      "title": "The raised bed",
+      "skill": "A 2.9 · Quadratic equations in context",
+      "intro": "You have 20 m of edging for a rectangular garden bed of 24 m². Which inside dimensions work if you ignore the thickness of the edging?",
+      "choices": [
+        "5 m by 5 m",
+        "4 m by 6 m",
+        "3 m by 8 m"
+      ],
+      "feedback": [
+        "The edging fits, but the area is 1 m² too large.",
+        "Both the 24 m² area and the 20 m perimeter fit.",
+        "The area is right, but you need 2 m more edging."
+      ],
+      "lesson": "With sides x and 10 − x, the area is x · (10 − x). This product contains x². A quadratic equation can have two, one or no real solutions. Check each solution against the situation.",
+      "guide": "A rectangular tarp is 3 m longer than it is wide and has an area of 40 m². Its width x satisfies x(x + 3) = 40. What width do you give the workshop?",
+      "opts": [
+        "8 m",
+        "−8 m",
+        "5 m"
+      ],
+      "hints": [
+        "Are you looking for the shorter side or the longer one?",
+        "The equation can work. Can the workshop cut a length like that?",
+        "Check that the length would be exactly 3 m greater."
+      ],
+      "solution": "x² + 3x − 40 = (x − 5)(x + 8) = 0. The solutions are 5 and −8. Only 5 m makes sense as a width.",
+      "transfer": "A ball is thrown at t = 0. Until it hits the ground, its height in meters is h(t) = −t² + 3t + 4, with t in seconds. When does it hit the ground? Justify your choice.",
+      "model": "After 4 s. At ground level h(t) = 0. Solving −(t − 4)(t + 1) = 0 gives 4 and −1. The negative time is before release and outside this model.",
+      "checks": [
+        "I express the impact as a condition.",
+        "I find both solutions.",
+        "I explain which time belongs to the flight."
+      ],
+      "review": "A square plate has an area of 81 cm². How many physically possible side lengths are there?",
+      "answers": [
+        "One",
+        "Two",
+        "None"
+      ],
+      "why": "The equation x² = 81 gives 9 and −9. Only 9 cm is a possible length.",
+      "unit": "s"
+    },
+    "recall": {
+      "review": "A billboard has an area of 54 m² and is 3 m wider than it is tall. How tall is it?",
+      "answers": [
+        "9 m",
+        "−9 m",
+        "6 m"
+      ],
+      "why": "h(h + 3) = 54 gives (h − 6)(h + 9) = 0. A height cannot be negative. The width is 9 m."
+    }
+  },
+  "ma6": {
+    "case_text": {
+      "title": "The lakeside hill",
+      "skill": "A 2.12 · Angles in a right triangle",
+      "intro": "A path rises 10 m over a horizontal distance of 100 m. A friend says a 10% grade means 10°. What is the approximate angle to the horizontal?",
+      "choices": [
+        "84.3°",
+        "5.7°",
+        "10°"
+      ],
+      "feedback": [
+        "That is the angle to the vertical. The path is almost level.",
+        "The path is gentler than it sounds. tan(5.7°) is about 0.10.",
+        "At 10° the rise would already be about 17.6 m."
+      ],
+      "lesson": "Grade is the rise divided by the horizontal run. In a right triangle that ratio is the tangent of the angle to the horizontal. If you know the sloping length instead, identify the sides again. Check your calculator’s angle mode.",
+      "guide": "A straight ramp 10 m long makes a 30° angle with the ground. What height does it reach? Draw a triangle and mark its longest side.",
+      "opts": [
+        "5 m",
+        "5.77 m",
+        "8.66 m"
+      ],
+      "hints": [
+        "Check which side is opposite the angle.",
+        "Tangent uses the horizontal run. Is the 10 m measured horizontally?",
+        "Cosine gives the distance along the ground here. Which side do you need?"
+      ],
+      "solution": "The ramp is the hypotenuse. The height is opposite the 30° angle. From sin(30°) = h/10 we get h = 5 m.",
+      "transfer": "On level ground a vertical pole casts a shadow 6 m long. Sunlight makes a 45° angle with the ground. How high is the pole? Explain using geometry.",
+      "model": "6 m. The shadow and pole are the two legs of the right triangle. tan(45°) = height ÷ shadow length = 1. The triangle has two equal sides.",
+      "checks": [
+        "I identify the side that represents the shadow.",
+        "I explain the ratio of the sides.",
+        "I give the height in units of length."
+      ],
+      "review": "A taut 8 m rope makes a 60° angle with level ground. How long is its horizontal projection?",
+      "answers": [
+        "13.86 m",
+        "4 m",
+        "6.93 m"
+      ],
+      "why": "The projection is adjacent to the angle. Its length is 8 · cos(60°) = 4 m.",
+      "unit": "m"
+    },
+    "recall": {
+      "review": "A rope runs from the ground to a platform 6 m high. The horizontal distance is 8 m. What angle does the rope make with the ground?",
+      "answers": [
+        "About 48.6°",
+        "About 36.9°",
+        "About 53.1°"
+      ],
+      "why": "The two legs are the rise and run. The angle is arctan(6/8) ≈ 36.9°. To use sine directly you would need the rope length."
+    }
+  },
+  "ma7": {
+    "case_text": {
+      "title": "A growing channel",
+      "skill": "A 3.5, 3.6 · Linear or exponential?",
+      "intro": "A channel starts with 200 subscribers. Each month it adds 10% of its current total. How many subscribers does the model predict after two months?",
+      "choices": [
+        "242",
+        "240",
+        "220"
+      ],
+      "feedback": [
+        "The second increase is 22 because there are now 220 subscribers.",
+        "That would follow from adding a fixed 20 subscribers each month.",
+        "That is the total after one month. There is one more increase."
+      ],
+      "lesson": "Equal absolute increases give a straight line. With equal percentage increases, multiply by a fixed factor. That model works only as long as the factor stays stable. A limited audience slows growth.",
+      "guide": "Another page reports 100, 120 and 144 subscribers on three successive monthly dates. Which prediction fits a constant factor?",
+      "opts": [
+        "164 predicted",
+        "172.8 predicted",
+        "168 predicted"
+      ],
+      "hints": [
+        "You repeated the first increase. How much is 20% of 144?",
+        "Compare the ratios of consecutive values.",
+        "You added the last increase. Was the first increase the same size?"
+      ],
+      "solution": "120 ÷ 100 = 144 ÷ 120 = 1.2. The next model value is 144 · 1.2 = 172.8. Real subscriber counts are whole numbers.",
+      "transfer": "A used cargo bike is worth €1 000 today. It is expected to lose 10% of its current value each year. What value do you expect after three years? Explain your model.",
+      "model": "€729. Each year’s loss depends on the value that year. The remaining factor is 0.9. Over three years this gives 1 000 · 0.9³ = 729.",
+      "checks": [
+        "I identify the changing base.",
+        "I explain the factor for a decrease.",
+        "I account for exactly three years."
+      ],
+      "review": "A machine runs exactly 32 hours every week. Its meter starts at 210 hours. Which model gives the reading after w weeks?",
+      "answers": [
+        "32 + 210w",
+        "210 + 32w",
+        "210 · 1.32ʷ"
+      ],
+      "why": "The initial value is 210. Each week adds the same number of hours. No fixed percentage change is given.",
+      "unit": "€"
+    },
+    "recall": {
+      "review": "A stockpile falls by 20% of its current mass each week. Starting at 500 kg, how much remains after two weeks in this model?",
+      "answers": [
+        "320 kg",
+        "300 kg",
+        "400 kg"
+      ],
+      "why": "Each week leaves 80% of the current stock. 500 · 0.8² gives 320. In the second week the loss is 80 kg."
+    }
+  },
+  "ma8": {
+    "case_text": {
+      "title": "Storage almost full",
+      "skill": "A 2.10, 3.5 · Solving exponential equations",
+      "intro": "An archive starts at 10 GB and grows by 50% per month. You upgrade at the first month-end with more than 30 GB in use. When is that?",
+      "choices": [
+        "After 3 months",
+        "After 2 months",
+        "After 5 months"
+      ],
+      "feedback": [
+        "The monthly totals are 15, 22.5 and 33.75 GB. The third crosses the limit.",
+        "After two months you use 22.5 GB. That is too early.",
+        "That would fit an increase of 5 GB a month. Here the increase itself grows."
+      ],
+      "lesson": "When time is in the exponent, use a logarithm. From a · bᵗ = z we get t = ln(z/a) ÷ ln(b) for positive a, z and b with b ≠ 1. For fixed check dates, find the first date when the condition actually holds.",
+      "guide": "With 20 GB to start and a monthly factor of 1.3, the equation for 50 GB gives about 3.49 months. At which month-end is usage first at least 50 GB?",
+      "opts": [
+        "The fifth",
+        "The fourth",
+        "The third"
+      ],
+      "hints": [
+        "Check 20 · 1.3⁴. Do you really need another month?",
+        "Compare the totals immediately before and after the threshold.",
+        "Have you reached the threshold after three full months?"
+      ],
+      "solution": "After three months usage is 43.94 GB. After four it is about 57.12 GB. The fourth check is the first that qualifies. Rounding to the nearest month would put you too early.",
+      "transfer": "A collectible is worth €400 today. An appraiser models its value after t years by 400 · 1.25ᵗ, including fractions of a year. How many years until it doubles? Explain and round to two decimal places.",
+      "model": "3.11 years. 400 · 1.25ᵗ = 800 gives 1.25ᵗ = 2. Thus t = ln(2) ÷ ln(1.25) ≈ 3.1063. The model allows fractional years, so I round to hundredths only at the end.",
+      "checks": [
+        "I choose the right target value.",
+        "I solve for the exponent.",
+        "I explain why this rounding suits the time model."
+      ],
+      "review": "A filter lets half the particles through on each pass. After how many passes is exactly 12.5% of the initial amount left?",
+      "answers": [
+        "4",
+        "2",
+        "3"
+      ],
+      "why": "After each pass the shares are 50%, 25% and 12.5%. The starting value is at time zero.",
+      "unit": "years"
+    },
+    "recall": {
+      "review": "A festival starts by selling 40 tickets a day. Daily sales double every week in this model. After how many full weeks do daily sales first exceed 160?",
+      "answers": [
+        "2 weeks",
+        "4 weeks",
+        "3 weeks"
+      ],
+      "why": "After two weeks daily sales equal exactly 160. Only after three weeks are they above 160."
+    }
+  },
+  "ma9": {
+    "case_text": {
+      "title": "On the Ferris wheel",
+      "skill": "A 3.10 · Sine in radians",
+      "intro": "A Ferris wheel has a 10 m radius and its axle is 12 m above the ground. Your seat starts level with the axle and moves up. Where are you after a quarter turn?",
+      "choices": [
+        "10 m above the ground",
+        "2 m above the ground",
+        "22 m above the ground"
+      ],
+      "feedback": [
+        "You measured only the distance from the axle. It is already 12 m up.",
+        "That is the lowest point. Your seat starts by moving up.",
+        "At the top the seat is one radius above the axle."
+      ],
+      "lesson": "For this start, h = 12 + 10 · sin(α) gives the height. A full turn is 2π radians. Sine gives the signed vertical component. For a different starting point, adjust the phase.",
+      "guide": "The wheel keeps turning at a steady speed. How high are you after a total rotation of 3π/2 radians? Trace the quarter turns.",
+      "opts": [
+        "22 m",
+        "12 m",
+        "2 m"
+      ],
+      "hints": [
+        "Which half of the circle is the seat in after three quarter turns?",
+        "You pass axle height every half turn. How many half turns are in 3π/2?",
+        "Compare your height with the lowest point."
+      ],
+      "solution": "sin(3π/2) = −1. The height is 12 + 10 · (−1) = 2 m. Set your calculator to radians for this.",
+      "transfer": "A sensor measures the water level in a wave pool. Its model is h(t) = 15 + 4 · sin(πt/6) in cm, with t in seconds. What level does it report after 5 seconds? Explain.",
+      "model": "17 cm. The angle is 5π/6 radians. The sine is 0.5 there, so the water is 4 · 0.5 = 2 cm above the mean level of 15 cm.",
+      "checks": [
+        "I substitute the time correctly.",
+        "I evaluate sine in radians.",
+        "I include the mean level."
+      ],
+      "review": "A pointer starts horizontally to the right and turns counterclockwise. Where is its tip after π radians?",
+      "answers": [
+        "To the left at axle height",
+        "Straight up",
+        "Back on the right"
+      ],
+      "why": "π is half a turn. The vertical component sin(π) is zero and the horizontal component cos(π) is −1.",
+      "unit": "cm"
+    },
+    "recall": {
+      "review": "A pendulum’s displacement is s(t) = 8 · sin(πt/2) in cm, with t in seconds. What does the sensor read at t = 3?",
+      "answers": [
+        "8 cm",
+        "0 cm",
+        "−8 cm"
+      ],
+      "why": "The angle is 3π/2 radians. Sine equals −1 there. The minus sign tells you the direction."
+    }
+  },
+  "ma10": {
+    "case_text": {
+      "title": "On the bike path",
+      "skill": "A 4.2 · Average and instantaneous rates of change",
+      "intro": "Your odometer reads 12 km at 8:00 and 21 km at 8:30. What can you say for sure without any other readings?",
+      "choices": [
+        "Your speed at 8:30 is 18 km/h.",
+        "Your average speed is 42 km/h.",
+        "Your average speed is 18 km/h."
+      ],
+      "feedback": [
+        "You might already be stopped at the end. Two readings can’t give your speed at one instant.",
+        "Your calculation includes the 12 km already on the meter at the start.",
+        "You covered 9 km in half an hour. At that rate you cover 18 km per hour."
+      ],
+      "lesson": "The average rate is the change in the measured quantity divided by the elapsed time. On a graph it is the slope of the line joining the two points. The derivative at a single time gives the local rate.",
+      "guide": "On a ride, s(t) = t² km with t in hours. What is the average speed from t = 1 to t = 3? Compare the distance readings.",
+      "opts": [
+        "6 km/h",
+        "8 km/h",
+        "4 km/h"
+      ],
+      "hints": [
+        "You may have used the derivative at the end. What does the question ask about the whole interval?",
+        "That is the distance traveled. How many hours did it take?",
+        "Check the exact duration of the interval."
+      ],
+      "solution": "The reading goes from 1 to 9 km. Traveling 8 km in 2 hours gives 4 km/h. The instantaneous speed at the end is higher, with s′(3) = 6 km/h.",
+      "transfer": "After t minutes a tank holds V(t) = 100 + 3t + t² liters. How fast is the volume increasing at the instant t = 2? Explain your method and unit.",
+      "model": "7 L/min. I need the instantaneous flow rate. V′(t) = 3 + 2t gives 7 at t = 2. The unit is change in volume per unit of time.",
+      "checks": [
+        "I distinguish an instant from an interval.",
+        "I differentiate volume with respect to time.",
+        "I explain the unit of the rate."
+      ],
+      "review": "A reading falls from 80 to 60 kilowatt-hours in 4 hours. What is the signed average change per hour?",
+      "answers": [
+        "5 kWh/h",
+        "−20 kWh/h",
+        "−5 kWh/h"
+      ],
+      "why": "Final minus initial gives −20 kWh. Divide by 4 h to get −5 kWh/h. The minus sign shows a decrease.",
+      "unit": "L/min"
+    },
+    "recall": {
+      "review": "The cost of x machine hours is K(x) = 2x² + 10 euros. What is the instantaneous rate of change at x = 4?",
+      "answers": [
+        "16 €/h",
+        "42 €/h",
+        "8 €/h"
+      ],
+      "why": "K′(x) = 4x gives a rate of 16 €/h at 4. Total cost at that point is €42."
+    }
+  },
+  "ma11": {
+    "case_text": {
+      "title": "The best fit",
+      "skill": "A 4.3, 4.4 · Derivatives and checking extrema",
+      "intro": "A rectangular poster has area A(x) = 12x − x² in dm² for 0 ≤ x ≤ 12. Which width gives the largest area?",
+      "choices": [
+        "3 dm",
+        "6 dm",
+        "12 dm"
+      ],
+      "feedback": [
+        "You get 27 dm², but the area is still growing as you increase the width.",
+        "At a width of 6 dm you get 36 dm². The area falls on either side.",
+        "The other side would be zero. There would be no area."
+      ],
+      "lesson": "At an interior extremum of a differentiable function, the slope is zero. Check whether the derivative changes sign and compare the endpoint values. A horizontal tangent alone does not guarantee a maximum.",
+      "guide": "A second design has A(x) = 20x − x². Only 2 ≤ x ≤ 8 is allowed. Which width gives the largest area? Use A′(x) = 20 − 2x.",
+      "opts": [
+        "2 dm",
+        "8 dm",
+        "10 dm"
+      ],
+      "hints": [
+        "Is the area increasing or decreasing here? Check the derivative.",
+        "Look at the sign of the derivative all the way to the upper limit.",
+        "You found a horizontal tangent. Is that point in the allowed range?"
+      ],
+      "solution": "The derivative stays positive up to and including 8. The area increases throughout the allowed range. The maximum is at the right endpoint, 8 dm.",
+      "transfer": "An oven test models the temperature deviation in degrees by D(t) = t² − 12t + 40 for 0 ≤ t ≤ 10 minutes. When is the deviation smallest? Explain why it really is the minimum.",
+      "model": "At 6 min. D′(t) = 2t − 12 is zero at 6. The derivative is negative before and positive after. The deviation falls and then rises within the allowed interval. D(t) = (t − 6)² + 4 also shows the minimum.",
+      "checks": [
+        "I find a time inside the allowed interval.",
+        "I justify the minimum over the whole interval.",
+        "I give the time the minimum occurs."
+      ],
+      "review": "The graph of f(x) = x³ has a horizontal tangent at x = 0. What happens there?",
+      "answers": [
+        "No extremum",
+        "A local maximum",
+        "A local minimum"
+      ],
+      "why": "The derivative 3x² is positive on both sides. The function increases before and after the point.",
+      "unit": "min"
+    },
+    "recall": {
+      "review": "A bakery’s daily profit is G(x) = −x² + 18x − 20. Only whole quantities from 0 to 7 are possible. Which quantity gives the highest profit?",
+      "answers": [
+        "0",
+        "7",
+        "9"
+      ],
+      "why": "G′(x) = 18 − 2x stays positive in the allowed range. The vertex at 9 is outside it. The right endpoint is best."
+    }
+  },
+  "ma12": {
+    "case_text": {
+      "title": "Reading the meter",
+      "skill": "A 4.6–4.8 · From rates to totals",
+      "intro": "A battery starts at 5 kWh. For one hour it charges at a net 3 kW. For the next hour it discharges at a net 2 kW. What does the meter show at the end?",
+      "choices": [
+        "1 kWh",
+        "6 kWh",
+        "10 kWh"
+      ],
+      "feedback": [
+        "That is the change. The starting charge is missing.",
+        "After charging, the battery holds 8 kWh. Discharging brings it down to 6 kWh.",
+        "You counted the discharge as another charge."
+      ],
+      "lesson": "At a constant rate, rate times time gives the change. For a varying rate, the definite integral adds up the signed contributions. Add the starting amount to find the final total. For total throughput, count both directions positively.",
+      "guide": "Water flows into a tank at 2t liters per minute from t = 0, with t in minutes. How much enters in the first 3 minutes? The area under the line is a triangle.",
+      "opts": [
+        "6 liters",
+        "9 liters",
+        "18 liters"
+      ],
+      "hints": [
+        "2 · 3 gives the final rate. What is the area under the line?",
+        "Use the base and height to check the area.",
+        "Was the rate as high throughout as it was at the end?"
+      ],
+      "solution": "The line rises from 0 to 6 L/min. The triangle has area 3 · 6 ÷ 2 = 9 liters. The antiderivative t² also gives 3² − 0² = 9.",
+      "transfer": "A test treadmill’s distance meter starts at 10 km. Its speed is v(t) = 12 + 6t in km/h for 0 ≤ t ≤ 2 hours. What does the meter show at the end? Explain.",
+      "model": "46 km. Evaluating the antiderivative 12t + 3t² from 0 to 2 gives 24 + 12 = 36 km. Add the initial 10 km. Using the average speed of 18 km/h gives the same distance.",
+      "checks": [
+        "I account for the changing speed.",
+        "I calculate the increase over the interval.",
+        "I include the starting reading."
+      ],
+      "review": "An account starts at €30. For four days the net outflow is €3 per day. What is the signed change?",
+      "answers": [
+        "€12",
+        "−€12",
+        "€18"
+      ],
+      "why": "The four withdrawals total −€12. The new balance is €18.",
+      "unit": "km"
+    },
+    "recall": {
+      "review": "You start with 60 kg in stock. Over 4 hours the withdrawal rate increases linearly from 2 to 6 kg/h. How much remains without replenishment?",
+      "answers": [
+        "36 kg",
+        "44 kg",
+        "16 kg"
+      ],
+      "why": "With a linear increase, the average rate is 4 kg/h. You remove 16 kg in total, leaving 44 kg."
+    }
+  },
+  "ma13": {
+    "case_text": {
+      "title": "The long line",
+      "skill": "A 5.1, 5.2 · Frequencies, mean and median",
+      "intro": "Five guests wait 2, 3, 4, 6 and 45 minutes. Which statistic gives the middle position in the ordered list and stays the same if only the 45 rises to 90?",
+      "choices": [
+        "The mean of 12 minutes",
+        "The range of 43 minutes",
+        "The median of 4 minutes"
+      ],
+      "feedback": [
+        "That is the original average. With 90 minutes at the end it rises to 21.",
+        "The range measures the gap between the extremes. It rises to 88 minutes.",
+        "The third value stays at 4 minutes. The very long wait leaves it unchanged here."
+      ],
+      "lesson": "The median depends on rank. For an even number of observations, average the two middle values. The arithmetic mean uses every value and is useful when the total matters.",
+      "guide": "Six new waits are 2, 3, 4, 8, 10 and 21 minutes. What median goes in the report? Mark the two middle positions.",
+      "opts": [
+        "6 minutes",
+        "4 minutes",
+        "8 minutes"
+      ],
+      "hints": [
+        "Check the number of observations on either side.",
+        "There is an even number of observations. Is there another middle position besides the third?",
+        "Is 8 the only central value? Compare the third and fourth positions."
+      ],
+      "solution": "The third and fourth waits are 4 and 8 minutes. Their mean is (4 + 8) ÷ 2 = 6 minutes. A median need not be an observed value.",
+      "transfer": "On one route, six buses arrive 5 minutes late each, three arrive 10 minutes late each and one arrives 20 minutes late. What arithmetic mean delay per bus do you report? Explain.",
+      "model": "8 minutes. The total delay is 6 · 5 + 3 · 10 + 1 · 20 = 80 minutes. I divide by all 10 trips because the three categories occur with different frequencies.",
+      "checks": [
+        "I weight each delay by its frequency.",
+        "I use the number of buses in the denominator.",
+        "I explain the mean per trip."
+      ],
+      "review": "Of 20 deliveries, 7 packages are late. What relative frequency should the bar for late deliveries show?",
+      "answers": [
+        "7%",
+        "65%",
+        "35%"
+      ],
+      "why": "7 of the 20 shipments were late. 7 ÷ 20 = 0.35. The remaining 65% were on time.",
+      "unit": "min"
+    },
+    "recall": {
+      "review": "Daily sales in euros were 90, 85, 100, 95 and 950. Which median gives the center of the sorted list?",
+      "answers": [
+        "€264",
+        "€100",
+        "€95"
+      ],
+      "why": "In order the values are 85, 90, 95, 100, 950. The third is 95. The large sale has a strong effect on the arithmetic mean of 264."
+    }
+  },
+  "ma14": {
+    "case_text": {
+      "title": "The raffle box",
+      "skill": "A 5.3, 5.4 · Probabilities and tree diagrams",
+      "intro": "A box holds 3 gold and 2 silver tickets. You draw two at random without replacement. The first is gold. What is the probability that the next one is gold?",
+      "choices": [
+        "50%",
+        "60%",
+        "40%"
+      ],
+      "feedback": [
+        "Two of the four tickets left are gold.",
+        "That was the chance before the first draw. One gold ticket is now gone.",
+        "You reduced the number of gold tickets. The total fell too."
+      ],
+      "lesson": "Along a path, multiply conditional probabilities. When different paths lead to the same event, add their probabilities if the paths are mutually exclusive. Drawing without replacement changes the available counts.",
+      "guide": "Start again with all five tickets. What is the chance of drawing exactly one gold and one silver without replacement? Consider both orders.",
+      "opts": [
+        "48%",
+        "60%",
+        "30%"
+      ],
+      "hints": [
+        "What is the denominator on the second draw if the first ticket stays out?",
+        "Check that you counted both possible orders.",
+        "What if silver comes first and then gold?"
+      ],
+      "solution": "Gold then silver gives 3/5 · 2/4 = 0.3. Silver then gold gives 2/5 · 3/4 = 0.3. The paths are mutually exclusive, so the total is 60%.",
+      "transfer": "A team has three people from Graz and two from Linz. Two different people are chosen at random, with each pair equally likely. What is the probability in percent that both are from Graz? Explain.",
+      "model": "30%. First choose one of the three people from Graz, then one of the two left among four. That gives 3/5 · 2/4 = 0.30. Equivalently, three of the ten possible pairs are both from Graz.",
+      "checks": [
+        "I account for the random selection.",
+        "I choose two different people.",
+        "I explain how to count pairs with both people from Graz."
+      ],
+      "review": "A spinner has three blue sections and one green section, all equal. Two spins are independent. What is the probability of green twice?",
+      "answers": [
+        "12.5%",
+        "25%",
+        "6.25%"
+      ],
+      "why": "The probability stays 1/4 on each spin. The green–green path has probability 1/4 · 1/4 = 1/16.",
+      "unit": "%"
+    },
+    "recall": {
+      "review": "A basket contains 4 red and 2 green apples. You pick two at random without replacement. What is the probability of two red apples?",
+      "answers": [
+        "40%",
+        "About 44.44%",
+        "About 66.67%"
+      ],
+      "why": "First 4 of 6 apples are red. Then 3 of 5 remain red. The joint probability is 4/6 · 3/5 = 0.4."
+    }
+  },
+  "ma15": {
+    "case_text": {
+      "title": "Spare parts",
+      "skill": "A 5.5 · Binomial probabilities and complements",
+      "intro": "Four independently produced parts each have a 10% chance of being faulty. What is the probability that at least one is faulty?",
+      "choices": [
+        "0.01%",
+        "34.39%",
+        "40%"
+      ],
+      "feedback": [
+        "That tiny probability is for all four being faulty at once.",
+        "All four are good with probability 0.9⁴. The remaining cases have at least one fault.",
+        "Adding the probabilities counts cases with several faults more than once."
+      ],
+      "lesson": "The binomial distribution counts successes in a fixed number of independent trials with the same probability of success. For at least one, consider the complement of none. A shared machine failure could break independence.",
+      "guide": "Under the same conditions, what is the probability of exactly one faulty part? For one particular position the probability is 0.1 · 0.9³.",
+      "opts": [
+        "34.39%",
+        "29.16%",
+        "7.29%"
+      ],
+      "hints": [
+        "Would two faulty parts still count for this question?",
+        "Check how many positions the faulty part could occupy.",
+        "You counted one fixed position. Could the fault be elsewhere?"
+      ],
+      "solution": "Any one of the four positions can hold the only faulty part. This gives 4 · 0.1 · 0.9³ = 0.2916. The four cases are mutually exclusive.",
+      "transfer": "A player makes each free throw independently with probability 60%. What is the probability in percent that she makes exactly three of four throws? Explain.",
+      "model": "34.56%. The four trials are independent with the same success probability. The miss can occur in four different positions. That gives 4 · 0.6³ · 0.4 = 0.3456.",
+      "checks": [
+        "I check whether the model fits.",
+        "I count every possible order exactly once.",
+        "I account for both hits and misses."
+      ],
+      "review": "Twenty independent orders each have an 85% chance of arriving on time. How many on-time deliveries do you expect on average?",
+      "answers": [
+        "17",
+        "3",
+        "20"
+      ],
+      "why": "The expected number of successes is n · p = 20 · 0.85 = 17. A single batch can differ.",
+      "unit": "%"
+    },
+    "recall": {
+      "review": "Three independent calls each have a 20% chance of going to voicemail. What is the probability that exactly one goes to voicemail?",
+      "answers": [
+        "48.8%",
+        "38.4%",
+        "12.8%"
+      ],
+      "why": "The one call can occupy any of three positions. 3 · 0.2 · 0.8² = 0.384. The complement of none would include multiple calls too."
+    }
+  },
+  "ma16": {
+    "case_text": {
+      "title": "The bottling line",
+      "skill": "A 5.6 · Normal distributions and quantiles",
+      "intro": "Bottle volumes are normally distributed with mean 500 mL. About 68% are between 495 and 505 mL. Roughly what percentage are below 495 mL?",
+      "choices": [
+        "34%",
+        "16%",
+        "32%"
+      ],
+      "feedback": [
+        "That is the area from 495 mL to the mean. You need the area to its left.",
+        "By symmetry the remaining 32% split evenly between the two tails.",
+        "That includes both tails. Overfilled bottles don’t count here."
+      ],
+      "lesson": "For a normal distribution, probability is area under the density curve. The mean sets the center and the standard deviation sets the spread. The tails are equal for an interval symmetric about the mean.",
+      "guide": "A new line has a mean of 500 mL and standard deviation of 4 mL. For the standard normal distribution, P(Z ≤ 1) ≈ 0.8413. What share exceeds 504 mL?",
+      "opts": [
+        "15.87%",
+        "84.13%",
+        "34.13%"
+      ],
+      "hints": [
+        "The areas on either side of the cutoff sum to one.",
+        "Which side of the cutoff does the given probability describe?",
+        "You measured from the mean to the cutoff. Where does the requested region begin?"
+      ],
+      "solution": "504 mL is exactly one standard deviation above the mean. We want the right tail, so 1 − 0.8413 = 0.1587.",
+      "transfer": "Travel times are normally distributed with mean 35 minutes and standard deviation 5 minutes. About 97.725% of the standard normal distribution lies to the left of 2. How many minutes should you allow to cover that share of trips? Explain.",
+      "model": "45 minutes. The cutoff is two standard deviations above the mean. 35 + 2 · 5 = 45. Under this model about 97.725% of trips take at most that long.",
+      "checks": [
+        "I interpret the target share as area on the left.",
+        "I convert the standard score to minutes.",
+        "I explain what the time limit means."
+      ],
+      "review": "A normally distributed weight has mean 200 g. The standard deviation drops while the mean stays fixed. What happens to the share between 195 and 205 g?",
+      "answers": [
+        "It increases.",
+        "It stays the same.",
+        "It decreases."
+      ],
+      "why": "The fixed interval now covers more standard deviations around the mean. The area between the limits increases.",
+      "unit": "min"
+    },
+    "recall": {
+      "review": "Lamp life is normally distributed with mean 800 h and standard deviation 40 h. About 95.45% lie within two standard deviations of the mean. What share last longer than 880 h?",
+      "answers": [
+        "About 4.55%",
+        "About 47.725%",
+        "About 2.275%"
+      ],
+      "why": "880 h is two standard deviations above the mean. The remaining 4.55% split evenly between the two tails."
+    }
+  },
+  "ma17": {
+    "case_text": {
+      "title": "Two workshops",
+      "skill": "B_P_1.1 · Unions and intersections",
+      "intro": "Of 40 guests, 23 take the photography class and 16 take the editing class. 7 take both. Everyone in at least one class needs one name tag. How many do you need?",
+      "choices": [
+        "39",
+        "25",
+        "32"
+      ],
+      "feedback": [
+        "Seven people would get two tags.",
+        "You removed everyone with two bookings from the list entirely.",
+        "The seven people in both classes each get just one tag."
+      ],
+      "lesson": "Adding the sizes of two sets counts the overlap twice. For the union, subtract it once. To count members of exactly one set, remove the overlap entirely. A Venn diagram separates these regions.",
+      "guide": "How many of the 40 guests take exactly one class? Find the two outer regions of the circles first.",
+      "opts": [
+        "25",
+        "32",
+        "8"
+      ],
+      "hints": [
+        "Check that adding the double bookings gives all participants.",
+        "The union still includes people who take both classes.",
+        "That is the area outside both circles. Which regions lie inside exactly one?"
+      ],
+      "solution": "Photography only gives 23 − 7 = 16. Editing only gives 16 − 7 = 9. Exactly one class accounts for 16 + 9 = 25 people.",
+      "transfer": "Of 60 employees, 32 have an annual transit pass, 24 have a company bike and 9 have both. How many have neither? Explain how you avoid counting anyone twice.",
+      "model": "13 people. At least one benefit goes to 32 + 24 − 9 = 47 people. The 9 with both benefits count just once. That leaves 60 − 47 = 13.",
+      "checks": [
+        "I distinguish the two benefits and their overlap.",
+        "I count each person once.",
+        "I find the number of people outside both sets."
+      ],
+      "review": "Of 28 readers, 19 use the app and 14 use the website. Everyone uses at least one. How many use both?",
+      "answers": [
+        "9",
+        "0",
+        "5"
+      ],
+      "why": "19 + 14 = 33 uses among 28 people. The five extra mentions come from people who use both.",
+      "unit": "people"
+    },
+    "recall": {
+      "review": "In a sports club, 28 people play tennis and 16 play volleyball. 9 play both. How many play exactly one of these sports?",
+      "answers": [
+        "26",
+        "35",
+        "44"
+      ],
+      "why": "Tennis only gives 28 − 9 = 19. Volleyball only gives 16 − 9 = 7. These separate groups total 26 people."
+    }
+  },
+  "ma18": {
+    "case_text": {
+      "title": "Around the harbor",
+      "skill": "B_P_2.1 · Vector addition, magnitude and dot product",
+      "intro": "A boat travels 3 km east and then 4 km north. You measure the straight-line distance from the start on a map. What do you expect?",
+      "choices": [
+        "1 km",
+        "5 km",
+        "7 km"
+      ],
+      "feedback": [
+        "Subtracting lengths works when the directions are exactly opposite.",
+        "The displacement vector has components 3 and 4. Its length is 5 km.",
+        "That is the distance traveled along both legs of the trip."
+      ],
+      "lesson": "Add displacements one coordinate at a time. With perpendicular axes, the Pythagorean theorem gives the length of the resulting vector. For the total distance traveled, add the lengths of the individual legs.",
+      "guide": "A second boat moves by (6, 2) km and then (−3, 2) km. How far is it from its start? Add the displacements first.",
+      "opts": [
+        "About 9.85 km",
+        "5 km",
+        "7 km"
+      ],
+      "hints": [
+        "How does the −3 component affect the initial eastward displacement?",
+        "Check both components of the sum vector.",
+        "You added the new coordinates. Do they lie along the same axis?"
+      ],
+      "solution": "The displacement is (6 − 3, 2 + 2) = (3, 4). Its length is √(3² + 4²) = 5 km.",
+      "transfer": "A floor plan shows a robot starting at (−4, 7) and its charging station at (8, 2). The perpendicular axes measure meters. How long is the direct route? Explain.",
+      "model": "13 m. The vector from start to finish is (8 − (−4), 2 − 7) = (12, −5). Its magnitude is √(12² + (−5)²) = 13. Reversing the second component would leave the length unchanged.",
+      "checks": [
+        "I subtract the position vectors.",
+        "I track the signs.",
+        "I justify the direct distance geometrically."
+      ],
+      "review": "Two paths run in directions (2, 1) and (−1, 2). What angle do those directions form?",
+      "answers": [
+        "0°",
+        "180°",
+        "90°"
+      ],
+      "why": "Their dot product 2 · (−1) + 1 · 2 is zero. Both vectors are nonzero, so they are perpendicular.",
+      "unit": "m"
+    },
+    "recall": {
+      "review": "A courier travels first by (8, 1) km and then by (−2, 7) km. What is the straight-line distance from the start?",
+      "answers": [
+        "10 km",
+        "14 km",
+        "About 12.81 km"
+      ],
+      "why": "The vector sum is (6, 8). Its magnitude is √(6² + 8²) = 10 km. This joins the start and end directly."
+    }
+  },
+  "ma19": {
+    "case_text": {
+      "title": "Bridge over the pond",
+      "skill": "B_P_2.2 · Cosine and sine rules",
+      "intro": "Two straight paths along a pond start at the same point. Each is 10 m long and the angle between them is 60°. How long would a bridge connecting their ends be?",
+      "choices": [
+        "10 m",
+        "About 14.14 m",
+        "20 m"
+      ],
+      "feedback": [
+        "The two paths and the bridge form an equilateral triangle.",
+        "That would be the length if the two paths met at a right angle.",
+        "That is the detour through the common starting point."
+      ],
+      "lesson": "Given two sides and their included angle, the opposite side satisfies c² = a² + b² − 2ab · cos(γ). The angle determines how far apart the ends are. Only at 90° does the last term disappear.",
+      "guide": "Two paths 5 m and 8 m long now enclose 60°. How far apart are their ends? Use cos(60°) = 0.5.",
+      "opts": [
+        "7 m",
+        "About 9.43 m",
+        "49 m"
+      ],
+      "hints": [
+        "Check the square of the required length first.",
+        "You added just the two squares. For which angle would that work?",
+        "What does the cosine rule give you before you take the square root?"
+      ],
+      "solution": "c² = 25 + 64 − 2 · 5 · 8 · 0.5 = 49 m². The distance is √49 = 7 m.",
+      "transfer": "Two edges of a triangular shade sail are each 10/√3 meters long and enclose a 120° angle. How long is the opposite edge in meters? Explain and round only at the end.",
+      "model": "10 m. With a = 10/√3 and cos(120°) = −0.5 we get c² = 2a² − 2a² · (−0.5) = 3a² = 100. The positive square root gives the edge length.",
+      "checks": [
+        "I identify the opposite edge.",
+        "I use the correct sign for an obtuse angle.",
+        "I find the length without rounding too early."
+      ],
+      "review": "In a triangle, side a = 5 m is opposite a 30° angle. Side b is opposite a 90° angle. How long is b?",
+      "answers": [
+        "2.5 m",
+        "5 m",
+        "10 m"
+      ],
+      "why": "The sine rule gives b = 5 · sin(90°) ÷ sin(30°) = 10 m. The longest side lies opposite the largest angle.",
+      "unit": "m"
+    },
+    "recall": {
+      "review": "Two braces, each 6 m long, form a 120° angle. How far apart are their free ends?",
+      "answers": [
+        "About 8.49 m",
+        "About 10.39 m",
+        "6 m"
+      ],
+      "why": "The cosine rule gives c² = 36 + 36 − 72 · cos(120°) = 108. The positive square root is about 10.39 m."
+    }
+  },
+  "ma20": {
+    "case_text": {
+      "title": "A folding box",
+      "skill": "B_P_3.1 · Polynomial models up to degree four",
+      "intro": "From each corner of a 20 cm by 12 cm sheet of cardboard, cut out a square of side x. Fold the edges up. Ignoring thickness, what is the volume when x = 2 cm?",
+      "choices": [
+        "360 cm³",
+        "128 cm³",
+        "256 cm³"
+      ],
+      "feedback": [
+        "You took off one strip per direction. The sheet folds at both ends.",
+        "That is the base area in cm². The box also has a height.",
+        "The base is 16 cm by 8 cm. At 2 cm high the volume is 256 cm³."
+      ],
+      "lesson": "V(x) = x · (20 − 2x) · (12 − 2x) is a cubic polynomial. Increasing the height also shrinks the base. A real box needs positive side lengths, so here 0 < x < 6.",
+      "guide": "A coworker wants a box 7 cm high made from the same sheet. What does the model tell you? Check the shorter side.",
+      "opts": [
+        "You can’t fold this box.",
+        "A volume of 84 cm³ is possible.",
+        "The volume is zero."
+      ],
+      "hints": [
+        "Draw both edge strips on the short side.",
+        "An absolute value could hide a negative side length. How wide would the base be?",
+        "At what exact value of x would the two strips just touch?"
+      ],
+      "solution": "For x = 7, we get 12 − 2x = −2. The corner cutouts would overlap. At this value the polynomial no longer describes a real box.",
+      "transfer": "An adjustable picture frame has outside dimensions (x² + 10) cm by (x² + 20) cm. Its border is 1 cm wide all around. At x = 2, how many cm² of material lie between the outer edge and the opening? Explain.",
+      "model": "72 cm². The outside measures 14 cm by 24 cm and the opening measures 12 cm by 22 cm. The difference in area is 14 · 24 − 12 · 22 = 336 − 264 = 72 cm².",
+      "checks": [
+        "I calculate the outer dimensions.",
+        "I allow for the border at both ends of each dimension.",
+        "I explain why I subtract the areas."
+      ],
+      "review": "A square logo has side length (t² + 1) cm. What is the degree of the polynomial for its area?",
+      "answers": [
+        "Degree 8",
+        "Degree 4",
+        "Degree 2"
+      ],
+      "why": "The area is (t² + 1)² = t⁴ + 2t² + 1. The highest exponent is four.",
+      "unit": "cm²"
+    },
+    "recall": {
+      "review": "A cube-shaped container has inside edges (t + 2) dm long. What is its inside volume at t = 3?",
+      "answers": [
+        "27 liters",
+        "25 liters",
+        "125 liters"
+      ],
+      "why": "The inside is a cube with 5 dm edges. V(t) = (t + 2)³ gives 125 dm³, or 125 liters."
+    }
+  },
+  "ma21": {
+    "case_text": {
+      "title": "The last row",
+      "skill": "B_P_3.2 · Arithmetic and geometric sequences",
+      "intro": "An outdoor cinema puts 14 chairs in its first row. Each new row has 3 more chairs than the previous one. How many seats are in the tenth row?",
+      "choices": [
+        "41",
+        "44",
+        "30"
+      ],
+      "feedback": [
+        "There are nine increases from the first row to the tenth.",
+        "You included the increase to row eleven.",
+        "You left out the initial 14 chairs and counted one increase too many."
+      ],
+      "lesson": "Starting at n = 1, reaching term n takes n − 1 steps. For a fixed difference d, aₙ = a₁ + (n − 1)d. For a fixed factor q, aₙ = a₁ · q^(n − 1). To find a total, sum the terms.",
+      "guide": "The cinema sets out just the first four rows. How many seats are there altogether? Write down the size of each row.",
+      "opts": [
+        "23",
+        "80",
+        "74"
+      ],
+      "hints": [
+        "That is only the last row. What about the first three?",
+        "How many times do you add three seats before reaching row four?",
+        "Try pairing the first and last rows and then the two middle rows."
+      ],
+      "solution": "The rows have 14, 17, 20 and 23 seats. They total 74. With equal increases, 4 · (14 + 23) ÷ 2 gives the same result.",
+      "transfer": "A workshop makes 5 samples in the first shift. In every later shift the number doubles compared with the previous shift. How many are made in shift six alone? Explain your model.",
+      "model": "160 items. The factor stays at 2. There are five doublings between shifts one and six. That gives 5 · 2⁵ = 160. We only count production in the sixth shift.",
+      "checks": [
+        "I distinguish a factor from a difference.",
+        "I count the steps from the first shift.",
+        "I state the output of one shift."
+      ],
+      "review": "The first installment is €80, the second is €76 and the third is €72. Which fourth installment fits an arithmetic sequence?",
+      "answers": [
+        "€68",
+        "€68.40",
+        "€64"
+      ],
+      "why": "Both differences are −€4. One more step takes €72 to €68.",
+      "unit": "items"
+    },
+    "recall": {
+      "review": "A machine processes 6 parts in the first run. Each run processes three times as many as the previous run. How many parts are processed in the fourth run alone?",
+      "answers": [
+        "486",
+        "240",
+        "162"
+      ],
+      "why": "There are three steps between runs one and four. 6 · 3³ gives 162. All four runs together would give 240."
+    }
+  },
+  "ma22": {
+    "case_text": {
+      "title": "The sound scale",
+      "skill": "B_P_3.3 · Logarithms and inverse functions",
+      "intro": "A meter calculates sound level as L = 10 · log₁₀(I/I₀). Intensity I rises to 100 times its original value while I₀ stays fixed. How much does the level rise?",
+      "choices": [
+        "10 dB",
+        "20 dB",
+        "100 dB"
+      ],
+      "feedback": [
+        "That increase would mean a tenfold change.",
+        "The factor 100 is two powers of ten. The meter reads 20 dB higher.",
+        "On this scale a factor becomes a difference. A 100 dB increase is a much bigger jump."
+      ],
+      "lesson": "A logarithm tells you which exponent to use for a given base. log₁₀(100) = 2 because 10² = 100. Products become sums. The inverse uses the same base. For a real logarithm the argument must be positive.",
+      "guide": "A second meter reads 30 dB higher after a change. By what factor did the intensity change? Solve 10 · log₁₀(f) = 30.",
+      "opts": [
+        "3",
+        "30",
+        "1 000"
+      ],
+      "hints": [
+        "That is the exponent. What do you get when you raise 10 to that power?",
+        "Check whether the base-10 logarithm of 30 is really 3.",
+        "Substitute your factor back into the equation for the change in level."
+      ],
+      "solution": "Dividing by 10 gives log₁₀(f) = 3. So f = 10³ = 1 000. The difference in level is three times 10 dB.",
+      "transfer": "A chart plots a positive reading x on the scale y = ln(x). A point is at y = ln(2) + ln(15). What was the original reading? Explain how you reverse the calculation.",
+      "model": "30. The sum ln(2) + ln(15) equals ln(2 · 15). Applying the inverse gives x = eʸ = 30. Both factors are positive, so the logarithm rule applies.",
+      "checks": [
+        "I identify the base of the natural logarithm.",
+        "I combine the two logarithms correctly.",
+        "I explain how to recover the original value."
+      ],
+      "review": "A model uses y = ln(x). Which x gives y = 0?",
+      "answers": [
+        "1",
+        "0",
+        "−1"
+      ],
+      "why": "e⁰ = 1, so ln(1) = 0. The real logarithm is undefined at zero and at negative values.",
+      "unit": "reading"
+    },
+    "recall": {
+      "review": "A display uses y = log₁₀(x) for positive readings x. The displayed value drops from 4 to 2. How does the original reading change?",
+      "answers": [
+        "It is divided by 10.",
+        "It is divided by 100.",
+        "It halves."
+      ],
+      "why": "Reversing the scale gives 10⁴ and then 10². The ratio is 10^(2 − 4) = 0.01."
+    }
+  },
+  "ma23": {
+    "case_text": {
+      "title": "Rebuilding the arch",
+      "skill": "B_P_4.1 · Finding a polynomial from constraints",
+      "intro": "An arch is modeled by h(x) = ax² + bx + c. In the middle at x = 0 it is 4 m high with a horizontal tangent. Which values follow directly?",
+      "choices": [
+        "b = 4 and c = 0",
+        "a = 0 and c = 4",
+        "b = 0 and c = 4"
+      ],
+      "feedback": [
+        "Your arch has zero height and a steep tangent in the middle.",
+        "You removed the curvature. The slope condition fixes the linear term.",
+        "These values set the correct height and slope in the middle."
+      ],
+      "lesson": "A point gives an equation for the function value. A tangent slope gives one for the derivative. Three unknown coefficients require three independent conditions. Repeating a condition adds no information.",
+      "guide": "The arch now has h(x) = ax² + 4. At its right foot, x = 2, the height is zero. What value must a have?",
+      "opts": [
+        "−1",
+        "1",
+        "−2"
+      ],
+      "hints": [
+        "Substitute your value and check the height at the foot.",
+        "With this sign, does the arch rise or fall to the right?",
+        "Check what multiplies a when you substitute x = 2."
+      ],
+      "solution": "h(2) = 4a + 4 = 0 gives a = −1. The center is 4 m high and both feet meet the ground at x = ±2.",
+      "transfer": "A test drive follows s(t) = at² + bt + c, with s in meters and t in seconds. The initial reading is 2 m and the initial speed is 2 m/s. After 2 s the meter reads 10 m. What does it read after 3 s? Explain.",
+      "model": "17 m. From s(0) = 2 we get c = 2. Since s′(0) = 2, b = 2. From s(2) = 4a + 4 + 2 = 10 we get a = 1. Thus s(3) = 9 + 6 + 2 = 17.",
+      "checks": [
+        "I distinguish initial position from initial speed.",
+        "I use the reading after two seconds.",
+        "I use the fitted model to justify the prediction."
+      ],
+      "review": "A curve f is exactly 7 m high at x = 3 and has a horizontal tangent there. Which pair of conditions fits?",
+      "answers": [
+        "f(3) = 0 and f′(3) = 7",
+        "f(3) = 7 and f′(3) = 0",
+        "f(7) = 3 and f′(7) = 0"
+      ],
+      "why": "The input is 3 and the height is 7. A horizontal tangent means the first derivative is zero there.",
+      "unit": "m"
+    },
+    "recall": {
+      "review": "A curve f(x) = ax² + bx + c has value 1 and slope 3 at x = 0. At x = 2, f(2) = 15. What is a?",
+      "answers": [
+        "2",
+        "3",
+        "4"
+      ],
+      "why": "From f(0) = 1 and f′(0) = 3 we get c = 1 and b = 3. The third condition gives 4a + 6 + 1 = 15. Hence a = 2."
+    }
+  },
+  "ma24": {
+    "case_text": {
+      "title": "Coffee and customers",
+      "skill": "B_P_5.1 · Regression and correlation",
+      "intro": "A café finds a Pearson correlation of r = 0.92 between outdoor temperature and iced coffee sales. Which claim can you defend at the meeting?",
+      "choices": [
+        "The data show a strong positive linear relationship.",
+        "Each degree adds 0.92 sales.",
+        "Heat causes exactly 92% of sales."
+      ],
+      "feedback": [
+        "You describe the observed trend without assuming its cause.",
+        "r has no units. The slope would give the increase per degree.",
+        "Correlation does not establish that cause. Foot traffic might also matter."
+      ],
+      "lesson": "Linear regression fits a line by minimizing the sum of squared vertical deviations. Pearson’s r describes the strength and direction of the linear relationship. Check the scatter plot and the range of observations.",
+      "guide": "For temperatures from 15 to 30 °C, the fitted line is ŷ = 2.5x − 20 sales per day. What can you reasonably report for 24 °C?",
+      "opts": [
+        "About 60 sales",
+        "An estimate of 40 sales",
+        "Exactly 40 sales guaranteed"
+      ],
+      "hints": [
+        "Is there a constant term in the equation too?",
+        "Check whether the input is inside the observed range.",
+        "How far might individual observations fall from the fitted line?"
+      ],
+      "solution": "2.5 · 24 − 20 = 40. This is a prediction within the observed range. Weather and foot traffic can still shift the result.",
+      "transfer": "A company measures run time x in hours and energy use y in kWh. The pairs are (1, 4), (2, 5), (3, 9), (4, 10). What consumption does a fitted straight line predict for 3.5 hours? Explain your estimate and its limits.",
+      "model": "9.2 kWh. Regressing y on x with all four pairs gives ŷ = 2.2x + 1.5. At 3.5 hours that is 9.2 kWh. This is within the observed range. The points scatter, so the value remains an estimate.",
+      "checks": [
+        "I enter all four pairs on the correct axes.",
+        "I state the regression line.",
+        "I explain the uncertainty in the estimate."
+      ],
+      "review": "A data set follows a perfect U-shaped curve, yet Pearson’s r is zero. What can you conclude?",
+      "answers": [
+        "The variables must be independent.",
+        "All observations must be identical.",
+        "There may be a strong nonlinear relationship."
+      ],
+      "why": "Pearson’s r measures linear relationships. The linear contributions can cancel out in a symmetric U shape.",
+      "unit": "kWh"
+    },
+    "recall": {
+      "review": "For 20 to 80 guests a regression predicts juice consumption ŷ = 0.4x + 3 liters. How would you assess 43 liters for 100 guests?",
+      "answers": [
+        "The calculation is wrong. It should be 40 liters.",
+        "The math works, but the input is outside the data range.",
+        "The calculation guarantees the exact result."
+      ],
+      "why": "0.4 · 100 + 3 gives 43. However, 100 guests falls outside the measured range. Extrapolation is uncertain."
+    }
+  },
+  "ma25": {
+    "case_text": {
+      "title": "The prize stand",
+      "skill": "B_P_5.2 · Expected value and cumulative probability",
+      "intro": "A wheel pays €0 on 70% of spins, €5 on 20% and €10 on 10%. A spin costs €2. What net amount per spin do you expect on average in the long run?",
+      "choices": [
+        "€2 profit",
+        "€3 profit",
+        "€0"
+      ],
+      "feedback": [
+        "You found the payout before the entry fee. You pay that fee every spin.",
+        "The three payouts have different probabilities. A simple average doesn’t work here.",
+        "The mean payout is €2. The fee uses all of it."
+      ],
+      "lesson": "To find the expected value, multiply each possible value by its probability and add the results. Deduct a fixed fee once. This gives a long-run average. Individual outcomes and their spread can still vary.",
+      "guide": "Let X be the payout before the fee. The cumulative distribution function is F(x) = P(X ≤ x). What is F(5)? Include every qualifying payout.",
+      "opts": [
+        "0.20",
+        "0.70",
+        "0.90"
+      ],
+      "hints": [
+        "You counted only payouts of exactly €5. What lies below that?",
+        "Does a less-than-or-equal sign include the boundary?",
+        "Check that you included 5 itself."
+      ],
+      "solution": "Payouts up to and including €5 are €0 and €5. Their probabilities add to 0.70 + 0.20 = 0.90.",
+      "transfer": "At a rail crossing there’s a 40% chance of no wait, a 30% chance of a 2-minute wait and otherwise a wait of exactly 7 minutes. What wait in minutes do you expect per arrival in the long run? Explain.",
+      "model": "2.7 minutes. The chance of 7 minutes is 1 − 0.4 − 0.3 = 0.3. The weighted mean is 0 · 0.4 + 2 · 0.3 + 7 · 0.3 = 2.7. No single wait has to equal the mean.",
+      "checks": [
+        "I find the remaining probability.",
+        "I include arrivals with no wait.",
+        "I explain the long-run meaning of the average."
+      ],
+      "review": "X takes values 1 and 5 with equal probability. Its expected value is 3. What is the variance?",
+      "answers": [
+        "0",
+        "4",
+        "2"
+      ],
+      "why": "Both deviations from the mean have magnitude 2. The weighted mean of their squares is 0.5 · 4 + 0.5 · 4 = 4.",
+      "unit": "min"
+    },
+    "recall": {
+      "review": "A delivery incurs a €15 surcharge with probability 0.2 and otherwise has no surcharge. What average surcharge per delivery do you expect over time?",
+      "answers": [
+        "€3",
+        "€7.50",
+        "€12"
+      ],
+      "why": "The weighted mean is 15 · 0.2 + 0 · 0.8 = €3. Each actual surcharge is either €0 or €15."
+    }
+  },
+  "ma26": {
+    "case_text": {
+      "title": "On the scale",
+      "skill": "A 1.1 · Number sets and the number line",
+      "intro": "A device shows three temperatures in °C. Which of −1.5, −√2 and −1.4 lies farthest left on the number line?",
+      "choices": [
+        "−√2",
+        "−1.4",
+        "−1.5"
+      ],
+      "feedback": [
+        "The square root is about 1.414. Its negative lies to the right of −1.5.",
+        "This number is closest to zero, making it the largest of the three.",
+        "The lowest temperature is farthest left. At roughly −1.414, −√2 lies between the two decimals."
+      ],
+      "lesson": "Values increase to the right on a number line. Negation reverses the order. Integers are rational. Rational numbers can be written as a ratio of integers with a nonzero denominator. That is impossible for √2.",
+      "guide": "Your display accepts only rational numbers. Which value can you enter exactly? Check whether the root simplifies without approximation.",
+      "opts": [
+        "−(√9) / 2",
+        "√5",
+        "−π"
+      ],
+      "hints": [
+        "Take the square root of 9 and write the result as a fraction.",
+        "Does 5 lie between consecutive squares? A rounded display is only approximate.",
+        "The minus sign changes direction. Does it affect whether a fraction can represent the value?"
+      ],
+      "solution": "−√9 / 2 = −3/2 is rational. The square root of a natural number that is not a perfect square is irrational. So is −π.",
+      "transfer": "A tunnel plan shows a pipe at −√8 meters relative to street level. Markers are spaced at whole meters only. Which marker is closest? Explain where the value lies on the number line.",
+      "model": "−3 m. √8 is between 2 and 3 and greater than 2.5 because 2.5² = 6.25 is less than 8. So −√8 lies between −3 and −2.5. The nearest integer is −3.",
+      "checks": [
+        "I bound the square root.",
+        "I handle the minus sign on the number line.",
+        "I compare the distances to the neighboring integers."
+      ],
+      "review": "An account balance is −€7. Which of these three number sets is the smallest one containing the numerical value?",
+      "answers": [
+        "Rational numbers",
+        "Integers",
+        "Natural numbers"
+      ],
+      "why": "Natural numbers exclude negative numbers. −7 is an integer and therefore also rational. The smallest suitable set here is the integers.",
+      "unit": "m"
+    },
+    "recall": {
+      "review": "A sensor reads −√5. Between which consecutive integers does this lie?",
+      "answers": [
+        "Between −2 and −1",
+        "Between 2 and 3",
+        "Between −3 and −2"
+      ],
+      "why": "4 < 5 < 9 means 2 < √5 < 3. Negating reverses the order. The reading lies between −3 and −2."
+    }
+  },
+  "ma27": {
+    "case_text": {
+      "title": "Check the till",
+      "skill": "A 1.4 · Estimation and rounding half up",
+      "intro": "You buy 19 notebooks at €4.90 each. The terminal shows €931. Which estimate fits the order?",
+      "choices": [
+        "About €100",
+        "About €1 000",
+        "About €10"
+      ],
+      "feedback": [
+        "20 notebooks at €5 each is about €100. You caught the misplaced decimal before paying.",
+        "At roughly 20 notebooks, that would mean around €50 each.",
+        "That buys about two notebooks at this price."
+      ],
+      "lesson": "An estimate checks the scale of a result. For an exact bill, keep intermediate values and round as agreed. When rounding positive numbers half up, look at the first digit you drop. Round up for 5 through 9.",
+      "guide": "A print shop charges €0.145 per label for 30 labels. Only the total is rounded to cents. What is on the invoice?",
+      "opts": [
+        "€4.50",
+        "€4.20",
+        "€4.35"
+      ],
+      "hints": [
+        "You used 15 cents each. When does the agreement say to round?",
+        "You dropped half a cent per label. What difference does that make across 30 labels?",
+        "Check that you kept the full unit price until you multiplied."
+      ],
+      "solution": "€0.145 · 30 = €4.35. Just half a cent per label changes the total by 15 cents.",
+      "transfer": "You buy 2.34 m of curtain fabric at €3.75 per meter. The seller rounds the total to cents, rounding a half cent up. How much do you pay? Explain the rounding and check the scale.",
+      "model": "€8.78. The product is €8.775. The third decimal digit is 5, so I raise the cents digit by one. About 2.3 m at roughly €4 per meter gives just over €9. The scale makes sense.",
+      "checks": [
+        "I use the full original values.",
+        "I point to the digit that determines the rounding.",
+        "I check the amount with a separate estimate."
+      ],
+      "review": "You need minibuses with 9 passenger seats each for 62 people. What is the minimum number of buses?",
+      "answers": [
+        "6",
+        "6.89",
+        "7"
+      ],
+      "why": "62 ÷ 9 lies between 6 and 7. You can only book whole buses and six seat just 54 people. Capacity determines the rounding here.",
+      "unit": "€"
+    },
+    "recall": {
+      "review": "A freight elevator costs €0.085 per minute. Only the total for 15 minutes is rounded to cents, with half cents rounded up. How much do you pay?",
+      "answers": [
+        "€1.28",
+        "€1.35",
+        "€1.27"
+      ],
+      "why": "0.085 · 15 = 1.275. The first digit dropped is 5, so the charge rounds up to €1.28."
+    }
+  },
+  "ma28": {
+    "case_text": {
+      "title": "Off the center line",
+      "skill": "A 1.6 · Absolute value and distance",
+      "intro": "Two painted lines lie 4 mm left and 3 mm right of a target mark. Their positions are −4 mm and +3 mm. How far apart are they?",
+      "choices": [
+        "−7 mm",
+        "7 mm",
+        "1 mm"
+      ],
+      "feedback": [
+        "A sign indicates direction. Distance cannot be negative.",
+        "The target lies between them. The two distances add to 7 mm.",
+        "That is the difference between their distances to the mark. The lines are on opposite sides."
+      ],
+      "lesson": "The absolute value of a number is its distance from zero. The distance between a and b is |a − b|. Swapping the start and end leaves it unchanged. Keep the signed difference if you need the direction of motion.",
+      "guide": "A sensor should read −6 °C. Deviations up to and including 2 °C are allowed. Which reading is acceptable? Compare each reading with the target.",
+      "opts": [
+        "−3 °C",
+        "6 °C",
+        "−8 °C"
+      ],
+      "hints": [
+        "Move from −6 to −3 on the scale. How many unit steps is that?",
+        "Two readings can have equal absolute values but still be far apart.",
+        "Check whether a deviation of exactly 2 °C is allowed."
+      ],
+      "solution": "The allowed readings run from −8 °C to −4 °C. At −8 °C we get |−8 − (−6)| = 2. The other readings are 3 and 12 degrees away.",
+      "transfer": "A stage platform starts at −5.25 cm relative to a mark and travels to +2.25 cm without changing direction. How far does it travel? Explain what the signs mean.",
+      "model": "7.5 cm. The start is left of the mark and the finish is right of it. The distance is |2.25 − (−5.25)| = 7.5. With no change of direction, the direct distance equals the length traveled.",
+      "checks": [
+        "I include both signed positions.",
+        "I distinguish direction from length.",
+        "I explain why direct distance is enough here."
+      ],
+      "review": "A thermometer drops from +2 °C to −4 °C. What signed change do you record?",
+      "answers": [
+        "−6 °C",
+        "6 °C",
+        "−2 °C"
+      ],
+      "why": "Final minus initial gives −4 − 2 = −6. The magnitude of the change is 6. The sign records the drop.",
+      "unit": "cm"
+    },
+    "recall": {
+      "review": "On a hiking map, point A is at −1.5 m and point B at +0.8 m relative to a reference level. What is the absolute height difference?",
+      "answers": [
+        "0.7 m",
+        "−2.3 m",
+        "2.3 m"
+      ],
+      "why": "The points are on opposite sides of zero. The absolute value of 0.8 − (−1.5) is 2.3 m."
+    }
+  },
+  "ma29": {
+    "case_text": {
+      "title": "Decoding roots",
+      "skill": "A 2.2 · Rational and negative exponents",
+      "intro": "A digital display shows the side length of a square of area 81 cm² as 81^(1/2) cm. What length does that represent?",
+      "choices": [
+        "6 561 cm",
+        "9 cm",
+        "40.5 cm"
+      ],
+      "feedback": [
+        "You squared 81. You need the inverse operation.",
+        "9 · 9 = 81. The exponent 1/2 means square root.",
+        "That would be half the number. An exponent specifies a different operation."
+      ],
+      "lesson": "For a > 0 and a positive integer n, a^(m/n) means take the nth root and raise it to the mth power. A negative exponent calls for the reciprocal. Zero cannot have a negative exponent.",
+      "guide": "An image is scaled by 27^(−2/3). What is this factor? Take the cube root first, then consider the exponent −2.",
+      "opts": [
+        "1/9",
+        "−9",
+        "1/6"
+      ],
+      "hints": [
+        "Explain the minus sign in the exponent using a reciprocal.",
+        "A negative exponent leaves a positive base positive. Which operation do you need to reverse?",
+        "After taking the root you still need a square. Do you multiply by two or by the same number?"
+      ],
+      "solution": "The cube root of 27 is 3. That leaves 3^(−2) = 1/3² = 1/9. With a positive base, the root and power can be taken in either order.",
+      "transfer": "A cube-shaped parcel has a volume of 64 cm³. What is the area of a single face in cm²? Use a power or root to explain the link between volume and area.",
+      "model": "16 cm². The edge length is the cube root of 64, so it is 4 cm. One face has area 4² = 16 cm². As a single calculation this is 64^(2/3).",
+      "checks": [
+        "I find the edge length from the volume.",
+        "I explain how the length gives the area.",
+        "I calculate the area of one face."
+      ],
+      "review": "A camera stores a scale factor as 2³ · 2^(−5). What is its value?",
+      "answers": [
+        "−4",
+        "1/4",
+        "4"
+      ],
+      "why": "When multiplying powers with the same base, add the exponents. 3 + (−5) = −2, so the factor is 2^(−2) = 1/4.",
+      "unit": "cm²"
+    },
+    "recall": {
+      "review": "A filter uses the factor 16^(−3/4). What is its value?",
+      "answers": [
+        "1/12",
+        "1/8",
+        "−8"
+      ],
+      "why": "The fourth root of 16 is 2. The remaining exponent −3 gives the reciprocal of 2³, which is 1/8."
+    }
+  },
+  "ma30": {
+    "case_text": {
+      "title": "Three deliveries",
+      "skill": "A 2.8 · Linear systems with three unknowns",
+      "intro": "Three crates A, B and C are weighed in pairs. A and B weigh 17 kg, A and C weigh 15 kg, B and C weigh 20 kg. Adding the three readings gives 52 kg. What do the three crates weigh in total?",
+      "choices": [
+        "52 kg",
+        "About 17.33 kg",
+        "26 kg"
+      ],
+      "feedback": [
+        "That would count each crate twice in the shipment.",
+        "You calculated the average of three pair readings. We need the total weight.",
+        "Each crate appears on two weigh slips. Their sum counts the total twice."
+      ],
+      "lesson": "Assign a variable to each unknown mass. Each pair measurement gives one equation. Enter all the equations and variables in the solver. A unique solution here needs three independent conditions. Check every original reading.",
+      "guide": "Enter A + B = 17, A + C = 15 and B + C = 20 in your calculator’s equation solver. Which value belongs to crate B? Check it against the total mass.",
+      "opts": [
+        "9 kg",
+        "11 kg",
+        "6 kg"
+      ],
+      "hints": [
+        "Subtract the pair missing B from the total.",
+        "Which two crates account for the rest of the weight?",
+        "Check the variable order in the output. Which crate does the first number describe?"
+      ],
+      "solution": "The solution in kg is A = 6, B = 11 and C = 9. Checking gives 6 + 11 = 17, 6 + 9 = 15 and 11 + 9 = 20. Subtracting 26 − 15 also gives exactly 11 for B.",
+      "transfer": "A depot ships 34 small, medium and large parcels at €2, €3 and €6 each respectively. Shipping costs €112 in total. There are twice as many small parcels as large ones. How many are medium? Show your work and explain.",
+      "model": "4 medium parcels. Let s, m and l be the counts. The equations are s + m + l = 34, 2s + 3m + 6l = 112 and s = 2l. The solver gives s = 20, m = 4, l = 10. Checking the cost gives 40 + 12 + 60 = €112.",
+      "checks": [
+        "I define three unknowns and use all the information.",
+        "I document the equations, method and result.",
+        "I check my solution and give the number of medium parcels."
+      ],
+      "review": "Three prices x, y, z satisfy x + y = 10 and y + z = 12. You also learn that 2x + 2y = 20. Are the prices uniquely determined?",
+      "answers": [
+        "Yes, three equations always suffice.",
+        "No, the conditions contradict each other.",
+        "No, the third repeats the first."
+      ],
+      "why": "Dividing the third equation by 2 gives the first. There are only two independent conditions. Both (6, 4, 8) and (5, 5, 7) work.",
+      "unit": "medium parcels"
+    },
+    "recall": {
+      "review": "Three teams A, B and C share no members and have 33 people altogether. A is twice the size of B, and C has one more than B. How big is team A?",
+      "answers": [
+        "9",
+        "16",
+        "8"
+      ],
+      "why": "A = 2B, C = B + 1 and A + B + C = 33 give 4B + 1 = 33. B has eight members, A sixteen and C nine."
+    }
+  },
+  "ma31": {
+    "case_text": {
+      "title": "The second signal",
+      "skill": "A 2.11 · Solving equations with technology",
+      "intro": "A signal follows sin(t) in radians from t = 0 to 2π. Your device first reports t ≈ 0.524 for sin(t) = 0.5. How many times in total does the signal reach 0.5 in this interval?",
+      "choices": [
+        "Four times",
+        "Twice",
+        "Once"
+      ],
+      "feedback": [
+        "Sine is below zero in the interior of the second half of the cycle.",
+        "The curve crosses 0.5 on the way up and again on the way down.",
+        "The first solver result covers only the rising section."
+      ],
+      "lesson": "Enter the equation and a meaningful search interval. Depending on the starting point, a numerical solver may find just one solution. Check the graph, interval endpoints and substituted values. Angle mode matters for trigonometric functions.",
+      "guide": "Another sensor gives t³ + t. Use a numerical solver between 0 and 4. At what time does it reach 10? Substitute your result to check.",
+      "opts": [
+        "t = 2",
+        "t ≈ 2.154",
+        "t = 3"
+      ],
+      "hints": [
+        "Check both the cubic and linear parts of the signal.",
+        "Did you enter the linear term in the solver too?",
+        "Substitute t into both terms. Is the resulting signal too large or too small?"
+      ],
+      "solution": "Finding a root of t³ + t − 10 on [0, 4] gives t = 2. Check that 2³ + 2 = 10. The expression increases strictly throughout this interval, so the solution is unique.",
+      "transfer": "A lamp’s brightness follows H(t) = 150 · 0.8^t for 0 to 8 hours. When does it reach exactly 50 brightness units? Give the time in hours to two decimal places. Document your calculation and check it.",
+      "model": "4.92 h. A numerical root search for 150 · 0.8^t − 50 on [0, 8] gives t ≈ 4.92334. Substituting gives about 50. The factor 0.8 makes brightness decrease throughout, so the solution is unique.",
+      "checks": [
+        "I give the equation and search interval.",
+        "I show my calculation before rounding.",
+        "I check the answer and explain why it is unique."
+      ],
+      "review": "The signal cos(t) has a zero at π/2 on [0, 2π]. Where is the next zero in that interval?",
+      "answers": [
+        "π",
+        "2π",
+        "3π/2"
+      ],
+      "why": "In radians, cos(3π/2) is zero. At π the cosine is −1 and at 2π it is 1.",
+      "unit": "h"
+    },
+    "recall": {
+      "review": "For the elevation of a cycle path, solve t³ − 4t = 0 on [0, 5]. Your calculator first shows only 2. Which list is complete?",
+      "answers": [
+        "0 and 2",
+        "Only 2",
+        "−2, 0 and 2"
+      ],
+      "why": "t³ − 4t = t(t − 2)(t + 2). The root −2 is outside the interval. The endpoint 0 is included."
+    }
+  },
+  "ma32": {
+    "case_text": {
+      "title": "Sharing the work",
+      "skill": "A 3.3 · Power and root functions",
+      "intro": "A job involves 24 equal units of work. For x equally fast workers, an ideal model gives a duration of f(x) = 24/x hours. What does it give for x = 0?",
+      "choices": [
+        "No defined value",
+        "0 hours",
+        "24 hours"
+      ],
+      "feedback": [
+        "With no workers, the model gives no finite duration.",
+        "Zero hours would mean immediate completion. Division by zero is undefined.",
+        "That duration is for one worker."
+      ],
+      "lesson": "The graph of 24/x has a vertical asymptote at zero and is symmetric about the origin. For workers, only positive whole numbers make sense. The function √x is defined at zero and gives nonnegative values for x ≥ 0.",
+      "guide": "A graphing tool also draws f(x) = 24/x to the left of the origin. Which point lies on the graph? Check how the sign of x affects the value.",
+      "opts": [
+        "(−3, 8)",
+        "(0, 0)",
+        "(−3, −8)"
+      ],
+      "hints": [
+        "The denominator is negative and the numerator positive. What sign does their quotient have?",
+        "Can the graphing tool divide by zero?",
+        "Check whether the two coordinates multiply to 24."
+      ],
+      "solution": "24 ÷ (−3) = −8. The point (−3, −8) is directly opposite (3, 8) across the origin. It cannot represent a possible workforce.",
+      "transfer": "A square photo has an area of 9 cm². Its area is quadrupled for a show. How long is a side of the new photo? Explain the change in side length and the sign you choose.",
+      "model": "6 cm. The new square has area 36 cm². The side length is √36 = 6 cm. Quadrupling the area doubles the side length. A geometric length cannot be negative.",
+      "checks": [
+        "I distinguish area from side length.",
+        "I justify the type of function I use.",
+        "I choose a valid length."
+      ],
+      "review": "Which real x values are allowed for g(x) = √(−x)?",
+      "answers": [
+        "All real numbers except zero",
+        "x ≤ 0",
+        "x ≥ 0"
+      ],
+      "why": "The expression under the square root must be at least zero. From −x ≥ 0 we get x ≤ 0. Zero is also allowed.",
+      "unit": "cm"
+    },
+    "recall": {
+      "review": "A lamp follows I(r) = 36/r² for positive distances r. What happens to the intensity when you triple the distance?",
+      "answers": [
+        "It increases ninefold.",
+        "It falls to one ninth.",
+        "It falls to one third."
+      ],
+      "why": "The denominator contains the square of the distance. Since (3r)² = 9r², the new value is one ninth of the old one."
+    }
+  },
+  "ma33": {
+    "case_text": {
+      "title": "A gap in the fare",
+      "skill": "A 4.1 · Limits and continuity",
+      "intro": "A ride of less than 5 km costs €2. At 5 km and above it costs €3. What happens when the distance goes from just under 5 km to exactly 5 km?",
+      "choices": [
+        "The price rises continuously.",
+        "The price at 5 km is undefined.",
+        "The price jumps by €1."
+      ],
+      "feedback": [
+        "An intermediate price such as €2.50 never occurs in this fare.",
+        "The phrase “at 5 km and above” sets the price at the boundary.",
+        "Even a tiny increase across the boundary raises the price by a full euro."
+      ],
+      "lesson": "For continuity at an interior point, the left and right limits must agree with each other and the function value. Changing a single point cannot fix a jump. A single missing value can sometimes be filled in.",
+      "guide": "A new fare costs €2 below 5 km. For x > 5 km, p(x) = 2 + 0.5 · (x − 5) in euros. Which price at exactly 5 km makes the fare continuous?",
+      "opts": [
+        "No value works",
+        "€2",
+        "€2.50"
+      ],
+      "hints": [
+        "Compare the prices at 4.999 and 5.001 km. Does a fixed gap remain?",
+        "What happens to the extra cost as the extra distance approaches zero?",
+        "That price is for a whole extra kilometer. How small could the extra distance be?"
+      ],
+      "solution": "From the left, the fare stays at €2. From the right, 0.5 · (x − 5) tends to zero. With p(5) = €2, both limits and the fare at the boundary match.",
+      "transfer": "A temperature reading is missing at exactly t = 3 minutes. At all nearby times T(t) = (t² − 9)/(t − 3) + 1 in °C. Which value fills the gap to make the curve continuous? Explain.",
+      "model": "7 °C. For t ≠ 3 we can simplify (t² − 9)/(t − 3) to t + 3. Then T(t) equals t + 4. Both sides approach 7. The original formula is undefined at 3, so we explicitly add that value.",
+      "checks": [
+        "I identify the gap in the domain.",
+        "I simplify the formula only where it is valid.",
+        "I compare both one-sided limits with the value I add."
+      ],
+      "review": "At x = 2 a curve approaches 4 from the left and 6 from the right. Can one new value at x = 2 make it continuous?",
+      "answers": [
+        "No, the limits differ.",
+        "Yes, use their mean of 5.",
+        "Yes, use the right limit of 6."
+      ],
+      "why": "The left and right limits are different. No single point can match both.",
+      "unit": "°C"
+    },
+    "recall": {
+      "review": "For x < 4, f(x) = 2x + 1. For x > 4, f(x) = 13 − x. What value at x = 4 makes the function continuous?",
+      "answers": [
+        "8",
+        "None, the limits differ.",
+        "9"
+      ],
+      "why": "From the left 2x + 1 approaches 9. From the right 13 − x also approaches 9. Setting f(4) = 9 makes the function continuous."
+    }
+  }
+}
