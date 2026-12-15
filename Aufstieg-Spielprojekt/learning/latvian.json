@@ -1,0 +1,602 @@
+[
+  {
+    "id": "boundary",
+    "name": "Palīgteikuma robeža",
+    "edit": true,
+    "action": "Izlabo tikai komatus. Pārējo tekstu nemaini.",
+    "rule": "Atrodi abus gramatiskos centrus. Ja palīgteikums ir teikuma sākumā, komatu liec tur, kur tas beidzas un sākas virsteikums.",
+    "example": "Kad beidzās maiņa, mēs devāmies mājās.",
+    "cases": [
+      {
+        "task": "Ja termiņu pārcels mēs paspēsim sagatavot pielikumu.",
+        "answer": "Ja termiņu pārcels, mēs paspēsim sagatavot pielikumu.",
+        "why": "Nosacījums beidzas ar «pārcels». Tālāk sākas teikuma daļa «mēs paspēsim»."
+      },
+      {
+        "task": "Lai gan vilciens kavējās, par desmit minūtēm mēs paguvām pārsēsties.",
+        "answer": "Lai gan vilciens kavējās par desmit minūtēm, mēs paguvām pārsēsties.",
+        "why": "«Par desmit minūtēm» precizē kavēšanos. Šie vārdi vēl pieder pie palīgteikuma."
+      },
+      {
+        "task": "Kamēr redaktore pārbaudīja skaitļus es pārlasīju secinājumus.",
+        "answer": "Kamēr redaktore pārbaudīja skaitļus, es pārlasīju secinājumus.",
+        "why": "Viena darbība ir «redaktore pārbaudīja», otra ir «es pārlasīju». Robeža ir aiz «skaitļus»."
+      },
+      {
+        "task": "Tā kā līgums vēl nebija parakstīts, abas puses, atturējās no komentāriem.",
+        "answer": "Tā kā līgums vēl nebija parakstīts, abas puses atturējās no komentāriem.",
+        "why": "Cēlonis beidzas ar «parakstīts». Virsteikumā neliec komatu starp teikuma priekšmetu «abas puses» un izteicēju «atturējās»."
+      }
+    ]
+  },
+  {
+    "id": "inside",
+    "name": "Palīgteikums vidū",
+    "edit": true,
+    "action": "Izlabo tikai komatus. Pārējo tekstu nemaini.",
+    "rule": "Ja palīgteikums sadala virsteikumu, iezīmē abas tā robežas. Izņem palīgteikumu un pārbaudi, vai atlikusī daļa veido teikumu.",
+    "example": "Tilts, kuru slēdza maijā, atkal ir atvērts.",
+    "cases": [
+      {
+        "task": "Vēstule, ko nosūtīju vakar vēl nav saņemta.",
+        "answer": "Vēstule, ko nosūtīju vakar, vēl nav saņemta.",
+        "why": "Bez paskaidrojuma paliek «Vēstule vēl nav saņemta». Otrais komats noslēdz paskaidrojumu."
+      },
+      {
+        "task": "Cilvēki kuri dzīvo ārpus Latvijas, arī var balsot.",
+        "answer": "Cilvēki, kuri dzīvo ārpus Latvijas, arī var balsot.",
+        "why": "Daļa «kuri dzīvo ārpus Latvijas» paskaidro, kuri cilvēki ir domāti. Komats vajadzīgs arī pirms «kuri»."
+      },
+      {
+        "task": "Vieta kur pērn notika koncerts šogad ir tukša.",
+        "answer": "Vieta, kur pērn notika koncerts, šogad ir tukša.",
+        "why": "Paskaidrojums par vietu sākas ar «kur» un beidzas ar «koncerts»."
+      },
+      {
+        "task": "Iemesls, kāpēc autobuss kavējās tā arī netika noskaidrots.",
+        "answer": "Iemesls, kāpēc autobuss kavējās, tā arī netika noskaidrots.",
+        "why": "«Tā arī netika noskaidrots» turpina virsteikumu. Aiz «kavējās» noslēdz palīgteikumu."
+      }
+    ]
+  },
+  {
+    "id": "participle",
+    "name": "Divdabja teiciens",
+    "edit": true,
+    "action": "Izlabo tikai komatus. Pārējo tekstu nemaini.",
+    "rule": "Divdabi ar tam pakārtotiem vārdiem šajos teikumos savrupina. Iezīmē visu vārdu grupu. Domās pārbaudi, kas veic abas darbības.",
+    "example": "Izejot no stacijas, pamanīju savu velosipēdu.",
+    "cases": [
+      {
+        "task": "Pārbaudot datus atradu vienu neatbilstību.",
+        "answer": "Pārbaudot datus, atradu vienu neatbilstību.",
+        "why": "«Pārbaudot» ir divdabis, «datus» ir tam pakārtots vārds. Abas darbības veicu es."
+      },
+      {
+        "task": "Ilze, atgriezusies no Vīnes sāka darbu redakcijā.",
+        "answer": "Ilze, atgriezusies no Vīnes, sāka darbu redakcijā.",
+        "why": "«Atgriezusies no Vīnes» ir divdabja teiciens starp «Ilze» un «sāka». Atdali to no abām pusēm."
+      },
+      {
+        "task": "Mēs pārskatījām plānu ņemot vērā kolēģu ieteikumus.",
+        "answer": "Mēs pārskatījām plānu, ņemot vērā kolēģu ieteikumus.",
+        "why": "Teiciens sākas ar «ņemot» un turpinās līdz teikuma beigām."
+      },
+      {
+        "task": "Izlasījis abus rakstus, Jānis, mainīja domas.",
+        "answer": "Izlasījis abus rakstus, Jānis mainīja domas.",
+        "why": "Teiciens beidzas ar «rakstus». Pēc vārda «Jānis» komata nav, jo turpinās teikuma pamats."
+      }
+    ]
+  },
+  {
+    "id": "stance",
+    "name": "Iespraudumi un attieksme",
+    "edit": true,
+    "action": "Izlabo tikai komatus. Pārējo tekstu nemaini.",
+    "rule": "«Manuprāt» un «tavuprāt» kā iespraudumus atdala ar komatiem. «Diemžēl» un «varbūt» vienus pašus šajā nozīmē ar komatiem neatdala.",
+    "example": "Šis risinājums, protams, ir dārgs. Tas droši vien atmaksāsies.",
+    "cases": [
+      {
+        "task": "Šis pamatojums manuprāt nav pietiekams.",
+        "answer": "Šis pamatojums, manuprāt, nav pietiekams.",
+        "why": "Iespraudums «manuprāt» izsaka vērtētāja attieksmi un atrodas teikuma vidū."
+      },
+      {
+        "task": "Diemžēl, šis reiss ir atcelts.",
+        "answer": "Diemžēl šis reiss ir atcelts.",
+        "why": "«Diemžēl» šeit ir modāls vārds. Ar intonatīvu pauzi vien nepietiek, lai liktu komatu."
+      },
+      {
+        "task": "Vai šī pieeja tavuprāt derēs arī mazākai grupai?",
+        "answer": "Vai šī pieeja, tavuprāt, derēs arī mazākai grupai?",
+        "why": "Jautājumā iespraudums «tavuprāt» jāatdala tāpat kā stāstījuma teikumā."
+      },
+      {
+        "task": "Rīt, varbūt, saņemsim atbildi.",
+        "answer": "Rīt varbūt saņemsim atbildi.",
+        "why": "«Varbūt» norāda uz iespējamību. To šādā teikumā nesavrupina."
+      }
+    ]
+  },
+  {
+    "id": "address",
+    "name": "Uzruna un uzrunas grupa",
+    "edit": true,
+    "action": "Izlabo tikai komatus. Pārējo tekstu nemaini.",
+    "rule": "Ar komatu atdala uzrunu kopā ar tai piederīgajiem vārdiem. Vispirms atrodi, pie kā runātājs vēršas.",
+    "example": "Mīļā māsa, atsūti ziņu! Paldies, Jāni, par palīdzību!",
+    "cases": [
+      {
+        "task": "Kolēģi pārbaudiet jauno grafiku!",
+        "answer": "Kolēģi, pārbaudiet jauno grafiku!",
+        "why": "«Kolēģi» ir uzruna. Atdali to ar komatu no aicinājuma «pārbaudiet jauno grafiku»."
+      },
+      {
+        "task": "Vai tu Liene vari pārņemt maiņu?",
+        "answer": "Vai tu, Liene, vari pārņemt maiņu?",
+        "why": "Vārds «Liene» nosauc uzrunāto personu. Teikums «Vai tu vari pārņemt maiņu?» saglabā savu uzbūvi."
+      },
+      {
+        "task": "Cienījamie, viesi aicinām jūs zālē!",
+        "answer": "Cienījamie viesi, aicinām jūs zālē!",
+        "why": "«Cienījamie viesi» ir viena uzrunas grupa. Komatu liec aiz visas grupas."
+      },
+      {
+        "task": "Paldies par atbildi skolotāj!",
+        "answer": "Paldies par atbildi, skolotāj!",
+        "why": "Uzruna «skolotāj» atrodas teikuma beigās. Atdali to ar komatu."
+      }
+    ]
+  },
+  {
+    "id": "paired",
+    "name": "Pāru saikļi",
+    "edit": true,
+    "action": "Izlabo tikai komatus. Pārējo tekstu nemaini.",
+    "rule": "Pāru saikļos «gan …, gan», «ne tikai …, bet arī», «kā …, tā arī» un «ne …, ne» komatu liek pirms otrās daļas.",
+    "example": "Pārbaudi gan datumus, gan summas.",
+    "cases": [
+      {
+        "task": "Kursā apgūsim gan rakstīšanu gan rediģēšanu.",
+        "answer": "Kursā apgūsim gan rakstīšanu, gan rediģēšanu.",
+        "why": "Otrā vienlīdzīgā teikuma locekļa priekšā atkārtojas «gan»."
+      },
+      {
+        "task": "Man vajadzīgs, ne tikai paraksts bet arī datums.",
+        "answer": "Man vajadzīgs ne tikai paraksts, bet arī datums.",
+        "why": "«Ne tikai» sāk pāri. Komats vajadzīgs tikai pirms «bet arī»."
+      },
+      {
+        "task": "Par izmaiņām informēja kā pasniedzējus tā arī studentus.",
+        "answer": "Par izmaiņām informēja kā pasniedzējus, tā arī studentus.",
+        "why": "Pāra otrā daļa sākas ar «tā», tāpēc komats ir pirms šā vārda."
+      },
+      {
+        "task": "Pielikumā nebija ne tabulu ne attēlu.",
+        "answer": "Pielikumā nebija ne tabulu, ne attēlu.",
+        "why": "Saiklis «ne» atkārtojas. Komatu liec pirms otrā «ne»."
+      }
+    ]
+  },
+  {
+    "id": "debitive",
+    "name": "Vajadzības izteiksme",
+    "edit": false,
+    "action": "Ieraksti iekavās dotā lietvārda pareizo formu. Saglabā skaitli.",
+    "rule": "Šajos piemēros pie darbības vārda vajadzības izteiksmē lietvārds, kas nosauc darbības objektu, ir nominatīvā. Darītāju izsaka ar datīvu.",
+    "example": "Es lasu vēstuli. Man jālasa vēstule.",
+    "cases": [
+      {
+        "task": "Man līdz rītdienai jāiesniedz [pieteikumu].",
+        "answer": "pieteikums",
+        "why": "Es iesniedzu ko? Pieteikumu. Man jāiesniedz kas? Pieteikums."
+      },
+      {
+        "task": "Mums jāpārbauda [informāciju] pirms publicēšanas.",
+        "answer": "informācija",
+        "why": "«Mums» norāda darītāju. Pārbaudāmo objektu izsaka ar nominatīvu «informācija»."
+      },
+      {
+        "task": "Tev jāizlasa abi [ziņojumus].",
+        "answer": "ziņojumi",
+        "why": "Arī daudzskaitlī vajadzīgs nominatīvs. Saskaņo ar «abi» — «abi ziņojumi»."
+      },
+      {
+        "task": "Redaktorei vēl jāizvēlas [virsrakstu].",
+        "answer": "virsraksts",
+        "why": "Darbības veicēja ir «redaktorei». Pie «jāizvēlas» lieto nominatīvu «virsraksts»."
+      }
+    ]
+  },
+  {
+    "id": "prepositions",
+    "name": "Prievārdi un locījumi",
+    "edit": false,
+    "action": "Loki iekavās doto vārdu. Saglabā skaitli.",
+    "rule": "«Līdz» ar lietvārdu prasa datīvu. Vienskaitlī salīdzini «bez kolēģa» un «ar kolēģi». Daudzskaitlī aiz «ar» un «bez» lieto formu ar datīva galotni.",
+    "example": "Līdz rītam. Ar draugu. Ar draugiem. Bez draugiem.",
+    "cases": [
+      {
+        "task": "Gaidīsim līdz [ceturtdiena].",
+        "answer": "ceturtdienai",
+        "why": "Laika robežu šeit ievada «līdz». Vienskaitļa datīvā raksti «ceturtdienai»."
+      },
+      {
+        "task": "Par izmaiņām vienojāmies ar [dalībnieki].",
+        "answer": "dalībniekiem",
+        "why": "Daudzskaitlī aiz «ar» šeit vajadzīga forma «dalībniekiem»."
+      },
+      {
+        "task": "Bez [atļauja] telpu izmantot nedrīkst.",
+        "answer": "atļaujas",
+        "why": "Aiz «bez» vienskaitlī ir ģenitīvs. Atļauja → atļaujas."
+      },
+      {
+        "task": "Šo pētījumu nevar atkārtot bez [dati].",
+        "answer": "datiem",
+        "why": "«Dati» ir daudzskaitļa forma. Aiz «bez» raksti «datiem»."
+      }
+    ]
+  },
+  {
+    "id": "cause",
+    "name": "Prievārds «dēļ»",
+    "edit": false,
+    "action": "Ieraksti visu iekavās doto vārdu savienojumu literārajā valodā. Saglabā vārdu «dēļ».",
+    "rule": "Cēloņa nozīmē «dēļ» liek aiz vārda vai vārdu grupas ģenitīvā. Arī daudzskaitlī saglabā ģenitīvu.",
+    "example": "Reisu atcēla vētras dēļ.",
+    "cases": [
+      {
+        "task": "Sapulci pārcēla [dēļ slimības].",
+        "answer": "slimības dēļ",
+        "why": "Vispirms nosauc cēloni ģenitīvā «slimības», tad pievieno «dēļ»."
+      },
+      {
+        "task": "Ceļš bija slēgts [dēļ remontdarbiem].",
+        "answer": "remontdarbu dēļ",
+        "why": "Daudzskaitļa ģenitīvs ir «remontdarbu». «Dēļ» atrodas aiz tā."
+      },
+      {
+        "task": "Nokavējām vilcienu [dēļ stiprā sniega].",
+        "answer": "stiprā sniega dēļ",
+        "why": "Pārvieto «dēļ» aiz visas grupas «stiprā sniega»."
+      },
+      {
+        "task": "Pieteikumu noraidīja [dēļ divām kļūdām].",
+        "answer": "divu kļūdu dēļ",
+        "why": "Gan skaitļa vārds «divu», gan lietvārds «kļūdu» ir ģenitīvā."
+      }
+    ]
+  },
+  {
+    "id": "definite",
+    "name": "Noteiktā galotne",
+    "edit": false,
+    "action": "Ieraksti īpašības vārdu ar noteikto galotni un saskaņo to ar lietvārdu.",
+    "rule": "Ja norāde vai piederība izceļ konkrētu priekšmetu, šajos savienojumos lieto noteikto galotni. Saskaņo dzimti, skaitli un locījumu.",
+    "example": "Šī īsā ziņa. Par šo īso ziņu. Šajā īsajā ziņā.",
+    "cases": [
+      {
+        "task": "Mana [jauns] adrese ir norādīta pielikumā.",
+        "answer": "jaunā",
+        "why": "«Adrese» ir sieviešu dzimtes vienskaitļa nominatīvā. Pēc «mana» lieto «jaunā»."
+      },
+      {
+        "task": "Izlasīju šo [garš] vēstuli divreiz.",
+        "answer": "garo",
+        "why": "«Šo vēstuli» ir vienskaitļa akuzatīvā. Vajadzīga noteiktā forma «garo»."
+      },
+      {
+        "task": "Mēs tikāmies tajā [mazs] kafejnīcā.",
+        "answer": "mazajā",
+        "why": "«Tajā kafejnīcā» ir lokatīvā. Sieviešu dzimtes noteiktā forma ir «mazajā»."
+      },
+      {
+        "task": "Ziņojumu nosūtīju saviem [jauns] kolēģiem.",
+        "answer": "jaunajiem",
+        "why": "«Saviem kolēģiem» ir vīriešu dzimtes daudzskaitļa datīvā. Saskaņo «jaunajiem»."
+      }
+    ]
+  },
+  {
+    "id": "relative",
+    "name": "Vietniekvārds «kurš»",
+    "edit": false,
+    "action": "Loki vietniekvārdu «kurš» atbilstoši teikumam. Ieraksti tikai vienu vārdu.",
+    "rule": "Dzimti un skaitli nosaka paskaidrotais vārds. Locījumu nosaka vietniekvārda loma palīgteikumā. Izveido īsu teikumu tikai no šīs daļas.",
+    "example": "Pilsēta, kurā es dzīvoju. Es dzīvoju pilsētā.",
+    "cases": [
+      {
+        "task": "Šī ir kolēģe, [kurš] es uzticēju atslēgas.",
+        "answer": "kurai",
+        "why": "Es uzticēju atslēgas kam? Kolēģei. Vajadzīgs sieviešu dzimtes datīvs."
+      },
+      {
+        "task": "Raksti, [kurš] tu atsūtīji, vēl nav publicēti.",
+        "answer": "kurus",
+        "why": "Tu atsūtīji ko? Rakstus. Vīriešu dzimtes daudzskaitļa akuzatīvā raksti «kurus»."
+      },
+      {
+        "task": "Aizgāju uz izstādi, par [kurš] vakar runājām.",
+        "answer": "kuru",
+        "why": "Mēs runājām par izstādi. Aiz «par» vienskaitlī šeit lieto akuzatīvu."
+      },
+      {
+        "task": "Ēka, [kurš] jumtu remontē, ir slēgta.",
+        "answer": "kuras",
+        "why": "Remontē ēkas jumtu. Jumts pieder ēkai, tāpēc lieto ģenitīvu «kuras»."
+      }
+    ]
+  },
+  {
+    "id": "agreement",
+    "name": "Divdabja saskaņojums",
+    "edit": false,
+    "action": "Veido no dotā darbības vārda divdabi ar izskaņu «-dams», «-dama», «-dami» vai «-damas».",
+    "rule": "Darbību ar divdabi un galveno darbību veic viens darītājs. Saskaņo divdabi ar darītāju dzimtē un skaitlī.",
+    "example": "Juris, lasīdams avīzi, dzēra tēju. Anna, lasīdama avīzi, dzēra tēju.",
+    "cases": [
+      {
+        "task": "Marta, [gaidīt] atbildi, pārlasīja vēstuli.",
+        "answer": "gaidīdama",
+        "why": "Abas darbības veic Marta. Sieviešu dzimtes vienskaitlī raksti «gaidīdama»."
+      },
+      {
+        "task": "Brāļi, [iet] uz staciju, apsprieda maršrutu.",
+        "answer": "iedami",
+        "why": "Darbības vārds «iet» dod formu «iedams». Brāļi ir vairāki, tāpēc «iedami»."
+      },
+      {
+        "task": "Abas māsas, [runāt] pa tālruni, vienojās par tikšanos.",
+        "answer": "runādamas",
+        "why": "Divas darītājas prasa sieviešu dzimtes daudzskaitļa formu «runādamas»."
+      },
+      {
+        "task": "Jānis, [lasīt] līgumu, atrada kļūdu.",
+        "answer": "lasīdams",
+        "why": "Vīriešu dzimtes vienskaitlī lieto «lasīdams». Galotne rāda, kurš lasīja."
+      }
+    ]
+  },
+  {
+    "id": "formation",
+    "name": "Darbības nosaukums",
+    "edit": false,
+    "action": "No darbības vārda darini lietvārdu ar izskaņu «-šana». Loki to atbilstoši teikumam.",
+    "rule": "Nosauc pašu darbības procesu. Pēc tam izvēlies locījumu. Pārbaudi vārda celmu, piemēram, «lasīt» kļūst par «lasīšana», bet «vest» par «vešana».",
+    "example": "Noformēt → noformēšana. Pirms noformēšanas.",
+    "cases": [
+      {
+        "task": "Pirms līguma [parakstīt] izlasi visus pielikumus.",
+        "answer": "parakstīšanas",
+        "why": "«Parakstīt» dod «parakstīšana». Aiz «pirms» vajadzīgs vienskaitļa ģenitīvs."
+      },
+      {
+        "task": "Valodas [apgūt] prasa laiku.",
+        "answer": "apgūšana",
+        "why": "Teikuma priekšmetam vajadzīgs nominatīvs. Saglabā garo «ū»."
+      },
+      {
+        "task": "Pieprasījumu [apstrādāt] atvēlētas divas dienas.",
+        "answer": "apstrādāšanai",
+        "why": "Kam atvēlētas divas dienas? Apstrādāšanai. No «apstrādāt» vispirms darini «apstrādāšana»."
+      },
+      {
+        "task": "Viņa uzņēmās sarunas [vadīt].",
+        "answer": "vadīšanu",
+        "why": "Uzņēmās ko? Vadīšanu. No «vadīt» darina «vadīšana», tad izvēlas akuzatīvu."
+      }
+    ]
+  },
+  {
+    "id": "adverb",
+    "name": "No īpašības vārda uz apstākļa vārdu",
+    "edit": false,
+    "action": "No iekavās dotā īpašības vārda darini apstākļa vārdu pamata pakāpē.",
+    "rule": "Ja vārds raksturo darbības norisi, uzdod jautājumu «kā?». Atšķir pazīmi «uzmanīgs lasītājs» no darbības «lasa uzmanīgi».",
+    "example": "Precīzs mērījums. Izmēri precīzi.",
+    "cases": [
+      {
+        "task": "Pamato savu izvēli [pārliecinošs].",
+        "answer": "pārliecinoši",
+        "why": "Kā pamatot? Pārliecinoši. Vārds paskaidro darbību «pamato»."
+      },
+      {
+        "task": "Redaktore lūdza secinājumu formulēt [nepārprotams].",
+        "answer": "nepārprotami",
+        "why": "«Nepārprotami» raksturo formulēšanas veidu. Saglabā garo «ā» priedēklī «pār-»."
+      },
+      {
+        "task": "Abas grupas rezultātus vērtēja [atšķirīgs].",
+        "answer": "atšķirīgi",
+        "why": "Salīdzini «atšķirīgs vērtējums» ar «vērtēja atšķirīgi»."
+      },
+      {
+        "task": "Par izmaiņām mūs informēja [savlaicīgs].",
+        "answer": "savlaicīgi",
+        "why": "«Savlaicīgi» paskaidro darbības vārdu «informēja». Raksti «-īgi» ar garo «ī»."
+      }
+    ]
+  },
+  {
+    "id": "conditional",
+    "name": "Vēlējuma izteiksme",
+    "edit": false,
+    "action": "Pārveido iekavās doto darbības vārdu vienkāršajā vēlējuma izteiksmē.",
+    "rule": "Vēlējuma izteiksmē var paust nosacītu iespēju. Vienkāršajā formā visās personās ir «-tu», atgriezeniskajiem darbības vārdiem «-tos».",
+    "example": "Es rakstītu. Mēs rakstītu. Viņas pieteiktos.",
+    "cases": [
+      {
+        "task": "Ja laika būtu vairāk, mēs [pārbaudīt] arī avotus.",
+        "answer": "pārbaudītu",
+        "why": "Saglabā garo «ī» un pievieno «-tu». Arī pie «mēs» raksti «pārbaudītu»."
+      },
+      {
+        "task": "Labprāt [piedalīties] diskusijā, ja tā notiktu tiešsaistē.",
+        "answer": "piedalītos",
+        "why": "«Piedalīties» ir atgriezenisks darbības vārds. Vēlējuma izteiksmē tam ir forma «piedalītos»."
+      },
+      {
+        "task": "Ko jūs [ieteikt] cilvēkam, kurš tikai sāk mācīties?",
+        "answer": "ieteiktu",
+        "why": "Pie «jūs» vēlējuma izteiksmes forma nemainās. No «ieteikt» veido «ieteiktu»."
+      },
+      {
+        "task": "Ja vilciens pienāktu agrāk, es [atgriezties] mājās pirms tumsas.",
+        "answer": "atgrieztos",
+        "why": "Atgriezeniskajā formā «-ties» aizstāj ar «-tos». Saglabā «z» pirms «t»."
+      }
+    ]
+  },
+  {
+    "id": "reported",
+    "name": "Atstāstījuma izteiksme",
+    "edit": false,
+    "action": "Lieto iekavās doto darbības vārdu atstāstījuma izteiksmes vienkāršajā tagadnē.",
+    "rule": "Atstāstījuma izteiksme norāda, ka ziņas saņemtas no cita avota. Vienkāršajā tagadnē lieto formu ar «-ot» vai «-oties».",
+    "example": "Ziņās teica, ka upe pārplūstot. Vadītāja sacīja, ka grupa gatavojoties.",
+    "cases": [
+      {
+        "task": "Kolēģis stāstīja, ka nodaļa [meklēt] jaunu vadītāju.",
+        "answer": "meklējot",
+        "why": "Tagadnes celmu rāda «viņi meklē». Formā «meklējot» starp «ē» un «o» raksta «j»."
+      },
+      {
+        "task": "Vēstulē minēts, ka vilcieni [kavēties] remonta dēļ.",
+        "answer": "kavējoties",
+        "why": "Atgriezeniskā forma ir «kavējoties». Tā ļauj atstāstīt vēstulē rakstīto."
+      },
+      {
+        "task": "Eva raksta, ka viņas brālis [strādāt] Austrijā.",
+        "answer": "strādājot",
+        "why": "«Strādājot» te ir palīgteikuma izteicējs. Informācijas avots ir Eva."
+      },
+      {
+        "task": "Rīkotājs sacīja, ka biļetes [būt] pieejamas arī kasē.",
+        "answer": "esot",
+        "why": "Darbības vārda «būt» tagadnes forma atstāstījuma izteiksmē ir «esot»."
+      }
+    ]
+  },
+  {
+    "id": "spelling",
+    "name": "Kopā vai atsevišķi?",
+    "edit": false,
+    "action": "Izlabo tikai atstarpes iekavās dotajā izteikumā. Ieraksti laboto izteikumu.",
+    "rule": "Daži bieži lietoti izteikumi kļuvuši par vienu vārdu, citos daļas palikušas patstāvīgas. Iegaumē formu kopā ar tās nozīmi teikumā.",
+    "example": "Atbildi diemžēl nesaņēmām, tāpēc rīkojāmies paši.",
+    "cases": [
+      {
+        "task": "Es [jo projām] saņemu vēstules uz veco adresi.",
+        "answer": "joprojām",
+        "why": "Apstākļa vārds «joprojām» nozīmē «arvien vēl». To raksta kopā."
+      },
+      {
+        "task": "Sēde notika, [kautgan] nebija ieradušies visi dalībnieki.",
+        "answer": "kaut gan",
+        "why": "Saliktais saiklis «kaut gan» sastāv no diviem atsevišķi rakstāmiem vārdiem."
+      },
+      {
+        "task": "Šajā aptaujā var piedalīties [ik viens].",
+        "answer": "ikviens",
+        "why": "Nenoteiktais vietniekvārds «ikviens» ir viens vārds."
+      },
+      {
+        "task": "Atbildi gaidām [pēciespējas] drīzāk.",
+        "answer": "pēc iespējas",
+        "why": "Savienojumā «pēc iespējas drīzāk» prievārdu «pēc» raksta atsevišķi."
+      }
+    ]
+  },
+  {
+    "id": "proof",
+    "name": "Patskaņi un līdzskaņi",
+    "edit": false,
+    "action": "Izlabo kļūdaini uzrakstīto vārdu. Saglabā tā nozīmi un locījumu.",
+    "rule": "Vispirms atrodi vārda sastāvdaļas vai radniecīgu vārdu. Pēc tam pārbaudi katru burtu saknē un vārda beigās.",
+    "example": "Izzināt → izziņa. «Iz-» satiekas ar saknes «z».",
+    "cases": [
+      {
+        "task": "Pievieno iesniegumam darba devēja [iziņu].",
+        "answer": "izziņu",
+        "why": "Vārda «izziņa» sākumā raksta divus «z». Akuzatīva forma ir «izziņu»."
+      },
+      {
+        "task": "Par šo jautājumu [diskussija] vēl turpināsies.",
+        "answer": "diskusija",
+        "why": "«Diskusija» ir pareizā forma ar vienu «s»."
+      },
+      {
+        "task": "Paldies par ātro [atbīldi].",
+        "answer": "atbildi",
+        "why": "Salīdzini ar «atbildēt». Saknē ir īss «i», un akuzatīvā ir «atbildi»."
+      },
+      {
+        "task": "Mūsu nodaļa uzņemsies [atbildibu] par pārbaudi.",
+        "answer": "atbildību",
+        "why": "Lietvārdā «atbildība» ir izskaņa «-ība» ar garo «ī». Akuzatīvā raksti «atbildību»."
+      }
+    ]
+  },
+  {
+    "id": "pronoun",
+    "name": "Personu vietniekvārdi",
+    "edit": false,
+    "action": "Loki iekavās doto vietniekvārdu atbilstoši teikumam.",
+    "rule": "Pārbaudi, kādu locījumu prasa darbības vārds vai prievārds. Salīdzini «man uzticas», «mani uzklausa» un «par mani runā».",
+    "example": "Mēs atbildam. Mums uzticas. Mūs sagaida.",
+    "cases": [
+      {
+        "task": "Abas kandidātes ir pieredzējušas. Direktore uzticas [viņas].",
+        "answer": "viņām",
+        "why": "Uzticas kam? Abām kandidātēm. Vajadzīgs sieviešu dzimtes daudzskaitļa datīvs."
+      },
+      {
+        "task": "Brīvprātīgie sagaidīja [mēs] stacijā.",
+        "answer": "mūs",
+        "why": "Sagaidīja ko? Mūs. Daudzskaitļa akuzatīvā raksti garo «ū»."
+      },
+      {
+        "task": "Vai šī vēstule patiešām adresēta [tu]?",
+        "answer": "tev",
+        "why": "Adresēta kam? Tev. Tā ir vietniekvārda «tu» datīva forma."
+      },
+      {
+        "task": "Mēs par [jūs] jau runājām vakar.",
+        "answer": "jums",
+        "why": "Daudzskaitlī aiz «par» lieto «jums». Salīdzini vienskaitļa formu «par tevi»."
+      }
+    ]
+  },
+  {
+    "id": "superlative",
+    "name": "Vispārākā pakāpe",
+    "edit": false,
+    "action": "No iekavās dotā īpašības vārda darini vispārāko pakāpi ar «vis-» un saskaņo ar lietvārdu.",
+    "rule": "Vispārāko pakāpi šeit veido ar «vis-», pārākās pakāpes celmu un noteikto galotni. Nosaki arī lietvārda locījumu.",
+    "example": "Skaidrs → skaidrāks → visskaidrākais. Izvēlos visskaidrāko skaidrojumu.",
+    "cases": [
+      {
+        "task": "Šis ir [svarīgs] jautājums visā aptaujā.",
+        "answer": "vissvarīgākais",
+        "why": "«Vis-» un «svarīgs» satiekas ar diviem «s». Vīriešu dzimtes nominatīvā raksti «vissvarīgākais»."
+      },
+      {
+        "task": "Žūrija atbalstīja [pārliecinošs] priekšlikumu.",
+        "answer": "vispārliecinošāko",
+        "why": "Atbalstīja ko? Priekšlikumu. Akuzatīvā lieto formu «vispārliecinošāko»."
+      },
+      {
+        "task": "Mēs tikāmies [kluss] telpā visā ēkā.",
+        "answer": "visklusākajā",
+        "why": "«Telpā» ir sieviešu dzimtes vienskaitļa lokatīvā. Saskaņo «visklusākajā»."
+      },
+      {
+        "task": "Balvas piešķīra [radošs] dalībniekiem.",
+        "answer": "visradošākajiem",
+        "why": "«Dalībniekiem» ir daudzskaitļa datīvs. Arī īpašības vārds beidzas ar «-ajiem»."
+      }
+    ]
+  }
+]

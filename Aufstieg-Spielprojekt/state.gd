@@ -1,5 +1,14 @@
 extends "res://ui.gd"
 
+const Journal=preload("res://learning/answer_journal.gd")
+var answer_log=Journal.new()
+
+func warn_journal():
+	if answer_log.unhealthy and is_instance_valid(stage):
+		txt("Answer log not saved. Check disk space." if english else "Antwortprotokoll nicht gespeichert. Speicherplatz prüfen.",376,0,841,38,19,RED,"strong",null,1)
+
+var academy=preload("res://academy/controller.gd").new()
+var mentor=preload("res://learning/feedback.gd").new()
 var updater=preload("res://updates.gd").new()
 var display_options=preload("res://anzeige.gd").new()
 var rec=""
@@ -31,7 +40,11 @@ func boot():
 		DirAccess.make_dir_recursive_absolute(dir)
 		var args=OS.get_cmdline_user_args()
 		if args.has("--english"):dir+="en-"
-		if args.has("--studio"):dir+="probe-studio-"
+		if args.has("--academy-test"):dir+="probe-academy-"
+		elif args.has("--aurora-test"):dir+="probe-hunt-" if args.has("--hunt") else "probe-aurora-"
+		elif args.has("--checks"):dir+="probe-checks-"
+		elif args.has("--lab"):dir+="probe-lab-"
+		elif args.has("--studio"):dir+="probe-studio-"
 		elif args.has("--real-keys"):dir+="probe-real-"
 		elif args.has("--learning"):dir+="probe-learning-"
 		elif args.has("--language"):dir+="probe-language-"
@@ -47,6 +60,7 @@ func boot():
 		elif args.has("--fachspiele"):dir+="probe-fach-"
 		elif args.has("--sprint-test"):dir+="probe-sprint-"
 		else:dir+="probe-"
+	answer_log.setup(dir)
 	day=Time.get_date_string_from_system()
 	stamp=dnum(day)
 	for f in CODES:
@@ -96,6 +110,7 @@ func nice(d):
 	return str(d).substr(8,2)+"."+str(d).substr(5,2)+"."+str(d).substr(0,4)
 
 func save_game():
+	if answer_log.unhealthy:answer_log.flush()
 	if auto and OS.get_cmdline_user_args().has("--alle"):return
 	s["sound"]=sound
 	s["motion"]=moving

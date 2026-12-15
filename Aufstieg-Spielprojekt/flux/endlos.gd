@@ -17,9 +17,10 @@ var decisions=RandomNumberGenerator.new()
 func create_infinite(g,scene,signals:bool,fast:bool,seed_value:=0):
 	endless=true
 	simulated_time="--testlauf" in OS.get_cmdline_user_args()
-	waves.setup(fast,seed_value)
+	waves.setup(fast,seed_value,[] if seed_value else g.flux.records.openings)
 	decisions.seed=waves.rng.seed^586238
 	var first=waves.build()
+	if not seed_value:g.flux.records.remember_opening(waves.opening)
 	wave_finish=waves.finish
 	scene.populate([first],true)
 	scene.looping=true
@@ -103,7 +104,7 @@ func encounter(piece):
 		game.play("full",-5.,1.04+intensity()*.25)
 		shout(loc("WELLE  %02d")%wave,ENERGY,.60)
 		if wave%3==1:
-			game.flux.world.light(city,((wave-1)/3)%6)
+			game.flux.world.light(city,waves.next_sky())
 			city.env.fog_density=.0029
 			city.env.adjustment_saturation=1.12
 

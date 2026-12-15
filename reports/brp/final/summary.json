@@ -1,0 +1,89 @@
+{
+  "coverage": {
+    "ma": 100.0,
+    "de": 100.0,
+    "en": 100.0,
+    "bw": 100.0
+  },
+  "canonical_items": 4169,
+  "canonical_live": 4132,
+  "presentation_ids": 4272,
+  "roles": {
+    "lesson": 147,
+    "example": 147,
+    "open": 770,
+    "guided": 147,
+    "solo": 147,
+    "7d": 147,
+    "30d": 147,
+    "90d": 147,
+    "item": 2302,
+    "template": 171
+  },
+  "curriculum": {
+    "M": {
+      "mapped practice": 29
+    },
+    "D": {
+      "gap": 43,
+      "mapped practice": 21
+    },
+    "E": {
+      "gap": 24,
+      "mapped practice": 17,
+      "precursor only": 1
+    },
+    "B": {
+      "gap": 2,
+      "mapped practice": 11
+    }
+  },
+  "exam_components": {
+    "ma.A": [
+      48,
+      48
+    ],
+    "ma.P": [
+      36,
+      36
+    ],
+    "de.written": [
+      12,
+      12
+    ],
+    "de.oral": [
+      2,
+      2
+    ],
+    "en.monologue": [
+      10,
+      10
+    ],
+    "en.interaction": [
+      10,
+      10
+    ],
+    "bw.written": [
+      1,
+      1
+    ],
+    "bw.presentation": [
+      1,
+      1
+    ],
+    "bw.oral": [
+      9,
+      9
+    ]
+  },
+  "math_holdout_out_of_42": {
+    "before": 5,
+    "frozen": 12
+  },
+  "math_operation_review": {
+    "original_270": 1,
+    "before": 11,
+    "after": 84,
+    "total": 84
+  }
+}

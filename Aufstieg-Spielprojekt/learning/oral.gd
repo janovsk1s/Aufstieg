@@ -1,5 +1,7 @@
 extends RefCounted
 
+const Trace=preload("res://learning/answer_journal.gd")
+
 ## Practice clock and cue cards. A timer can observe elapsed time only.
 ## Neither the words spoken nor the presence of a partner can be inferred.
 const CHAPTERS=["Buchungssätze","Jahresabschluss","Kostenrechnung","Personalverrechnung","Kaufvertrag","Management & Personal","Einkauf und Lager","Marketing","Bilanz, Finanzierung, Investition"]
@@ -16,15 +18,20 @@ var row={}
 var stage=""
 var paused=false
 var phase_time=0.
+var follow_start=0.
 var total=0.
 var prep=0.
 var speech=0.
 var repeat_index=0
+var compare_points=false
 var follow=0
 var questions=[]
 var clock
 var phase_label
 var partner=false
+var challenges={}
+var observer=-1
+var reply_seconds=0.
 var focus=-1
 
 func open(studio,subject):
@@ -32,6 +39,8 @@ func open(studio,subject):
 	g=studio.g
 	english=subject=="en"
 	bank=hub.speeches if english else hub.cases
+	if english and challenges.is_empty():
+		for card in hub.read_bank("english_changes"):challenges[card.id]=card
 	menu()
 
 func menu():
@@ -93,7 +102,8 @@ func chapter_menu(index):
 		g.txt("%02d"%(i+1),23,0,63,82,23,g.ACC.bw,"title",b)
 		g.txt(r.title,89,0,588,82,25,g.PAPER,"strong",b)
 		g.txt(hub.label(r.id),693,0,188,82,20,g.MUTED,"strong",b,2)
-	g.txt(g.loc("Fiktive Übungen auf Deutsch. Nutze aktuelle Fachunterlagen für Rechtsfragen, Abgaben und echte Belege. Die Zeit ist ein Übungsvorschlag."),29,558,902,117,22,g.MUTED,"body",right)
+	g.txt("Fiktive Fälle. Nutze für Rechtsfragen, Abgaben und Belege aktuelle Fachunterlagen.",29,558,515,117,21,g.MUTED,"body",right)
+	g.btn("Projektauftrag   ›",574,573,367,80,preload("res://learning/project_review.gd").brief.bind(g,chapter_menu.bind(index)),"teal",22,right,"project_brief")
 	if g.keys.keyboard:g.keys.select(g.hooks["chapter"+str(index)])
 
 func mixed():
@@ -105,11 +115,16 @@ func start(item):
 	row=item
 	if not english:chapter=int(row.chapter)
 	questions=row.questions.duplicate() if english else [row.change]
-	if english:questions.shuffle()
+	if english:
+		questions.shuffle()
+		questions[2]=challenges[row.id].prompt
+	observer=-1
+	reply_seconds=0.
 	follow=0
 	total=0.
 	prep=0.
 	speech=0.
+	compare_points=false
 	repeat_index=0
 	partner=false
 	focus=-1
@@ -150,6 +165,7 @@ func article():
 		g.txt(str(int(row.values[i]))+("%" if "%" in row.chart else ""),544,y,115,50,25,g.PAPER,"strong",right,2)
 	g.line(25,329,640,right)
 	var dialog=stage=="discuss"
+	if dialog and follow==2 and repeat_index==0:Trace.begin(g,"challenge/"+row.id)
 	g.tag("FOLLOW-UP   /   %d OF 3"%(follow+1) if dialog else "YOUR BRIEF",26,350,636,right,g.SUN)
 	g.txt(questions[follow] if dialog else row.task,26,394,643,157,27,g.PAPER,"strong",right)
 
@@ -223,9 +239,18 @@ func advance():
 			prep=phase_time
 			change("speak")
 		"speak":
+			var id="talk/"+row.id if english else "case/"+row.id+"/0"
+			Trace.mark(g,id,null,phase_time,null,{"kind":"open","step":repeat_index,"language":"en" if english else "de"})
 			speech=phase_time
+			follow_start=0.
 			change("discuss")
 		"discuss":
+			var follow_id="follow/"+row.id+"/"+str(row.questions.find(questions[follow])) if english else "case/"+row.id+"/1"
+			if english and follow==2 and repeat_index==0:
+				follow_id="challenge/"+row.id
+				reply_seconds=phase_time-follow_start
+			Trace.mark(g,follow_id,null,phase_time-follow_start,null,{"kind":"open","step":repeat_index,"language":"en" if english else "de"})
+			follow_start=phase_time
 			if follow+1<questions.size():
 				follow+=1
 				render()
@@ -252,16 +277,37 @@ func input(e):
 		return true
 	return false
 
+func toggle_points():
+	compare_points=not compare_points
+	review()
+	if g.keys.keyboard:g.keys.select(g.hooks.oral_compare)
+
 func review():
 	hub.header(g.loc("RÜCKBLICK"),row.title,menu)
 	var p=g.box(49,151,817,578,Color("20242c"),g.CLEAR,3)
 	if english:
-		g.tag("DISCUSS WITH A PARTNER",31,23,750,p,g.ACC.en)
+		g.btn("‹   Partner criteria" if compare_points else "Compare key points   ›",439,15,344,52,toggle_points,"teal",20,p,"oral_compare")
+		g.tag("KEY POINTS" if compare_points else "DISCUSS WITH A PARTNER",31,23,404,p,g.ACC.en)
 		var criteria=["Content   /   Did I link the report to two chart values, name a limitation and defend a clear recommendation?","Fluency   /   Could a listener follow my argument from opening to conclusion? Where did I get stuck?","Interaction   /   Did I respond to a new detail, check what the speaker meant and give a specific example?"]
+		if repeat_index==0:
+			criteria[2]="Listener   /   "+challenges[row.id].check
+		if compare_points:
+			var guide=preload("res://learning/open_guides.gd")
+			criteria[0]=guide.get_note("talk/"+row.id)
+			for index in 2:
+				var pos=row.questions.find(questions[index])
+				criteria[index+1]=guide.get_note("follow/"+row.id+"/"+str(pos))
 		for i in 3:
-			g.txt("%02d"%(i+1),31,73+i*137,58,118,26,g.ACC.en,"title",p)
-			g.txt(criteria[i],101,73+i*137,681,118,24,g.PAPER,"body",p)
-		g.txt("Ask for one exact sentence to improve. Say it again in your own words.",32,496,754,68,21,g.GREEN,"strong",p)
+			g.txt("%02d"%(i+1),31,71+i*126,58,115,26,g.ACC.en,"title",p)
+			g.txt(criteria[i],101,71+i*126,681,115,22,g.PAPER,"body",p)
+		if compare_points:
+			var last=challenges[row.id].check if repeat_index==0 else preload("res://learning/open_guides.gd").get_note("follow/"+row.id+"/"+str(row.questions.find(questions[2])))
+			g.txt("Last reply   /   "+last,31,452,750,113,22,g.GREEN,"body",p)
+		elif partner and repeat_index==0:
+			g.txt("Ask for the exact sentence. Optional listener response.",31,437,755,54,20,g.GREEN,"strong",p)
+			for i in 2:
+				g.btn(["03   /   Try again","03   /   Criterion met"][i],32+i*380,493,369,62,rate_reply.bind(i),"teal" if observer==i else "ghost",21,p,"listener"+str(i))
+		else:g.txt("Ask for one exact sentence to improve. Say it again in your own words.",32,482,754,68,21,g.GREEN,"strong",p)
 	else:
 		g.tag("A    /    VERGLEICH",31,25,748,p,g.ACC.bw)
 		g.txt(row.solution,31,66,748,195,25,g.PAPER,"body",p)
@@ -277,7 +323,9 @@ func review():
 	if not english:goals=[g.loc("Fachbegriff und Rechenweg"),g.loc("Entscheidung begründen"),g.loc("Neue Annahme berücksichtigen")]
 	for i in 3:
 		g.btn(goals[i],25,281+76*i,610,66,select_focus.bind(i),"teal" if focus==i else "ghost",22,right,"oral_focus"+str(i))
-	g.txt(g.loc("Nur Zeit, Auswahl und Übung werden gespeichert."),27,505,607,61,19,g.MUTED,"body",right)
+	var note=g.loc("Nur Zeit, Auswahl und Übung werden gespeichert.")
+	if english and repeat_index==0:note="The listener’s optional choice stays on this device. No recording or B2 grade."
+	g.txt(note,27,505,607,61,19,g.MUTED,"body",right)
 	g.btn(g.loc("Ohne Eintrag zurück"),49,766,394,78,menu,"ghost",22,null,"oral_leave")
 	if not english and row.has("link"):
 		g.btn(row.authority+"   ↗",462,766,545,78,g.link_to.bind(row.link),"ghost",21,null,"case_source")
@@ -286,8 +334,16 @@ func review():
 	g.btn(g.loc("Eintrag speichern   ›"),1029,766,520,78,finish.bind(false),"gold" if focus>=0 else "off",24,null,"oral_save")
 	if g.keys.keyboard:g.keys.select(g.hooks.oral_partner)
 
+func rate_reply(index):
+	if stage!="review" or not partner or not english or repeat_index!=0:return
+	observer=-1 if observer==index else index
+	g.no_anim=true
+	review()
+	if g.keys.keyboard:g.keys.select(g.hooks["listener"+str(index)])
+
 func toggle_partner():
 	partner=not partner
+	observer=-1
 	g.no_anim=true
 	review()
 
@@ -300,10 +356,17 @@ func select_focus(index):
 func finish(again):
 	if stage!="review" or focus<0:return
 	var target=DURATIONS[repeat_index] if english else 120
-	hub.record(row.id,"talk","en" if english else "de",total,{"prep_s":int(prep),"talk_s":int(speech),"target_s":target,"partner":partner,"focus":focus})
+	var extra={"prep_s":int(prep),"talk_s":int(speech),"target_s":target,"partner":partner,"focus":focus}
+	if english and repeat_index==0 and partner and observer in [0,1]:
+		extra.listener_check=observer
+		extra.reply_s=int(reply_seconds)
+	hub.record(row.id,"talk","en" if english else "de",total,extra)
 	if again and english and repeat_index<2:
+		compare_points=false
 		repeat_index+=1
 		follow=0
+		observer=-1
+		questions=row.questions.duplicate()
 		questions.shuffle()
 		focus=-1
 		prep=0.

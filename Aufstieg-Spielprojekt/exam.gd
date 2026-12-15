@@ -1,6 +1,13 @@
 extends "res://play.gd"
 
 # Nachweise bleiben von Spielfortschritt und Hilfen der Kampagne getrennt.
+const MockEvidence=preload("res://learning/mock_evidence.gd")
+const Baseline=preload("res://learning/baseline.gd")
+const ScoreCheck=preload("res://learning/score_check.gd")
+var score_check=ScoreCheck.new()
+const MathMarks=preload("res://learning/math_marks.gd")
+const GermanOral=preload("res://learning/german_oral.gd")
+const ProjectCheck=preload("res://learning/project_review.gd")
 const GermanMarking=preload("res://learning/german_rubric.gd")
 const H_NAME={"M":"Angewandte Mathematik","D":"Deutsch · Klausur","DM":"Deutsch · mündlich","E":"Englisch · mündlich","B":"BWRW · Projektarbeit","BP":"BWRW · Präsentation","BM":"BWRW · Fachgespräch"}
 const H_INFO={
@@ -30,6 +37,7 @@ const H_CHECK={
 	"BP":["Freier Vortrag mit gut lesbaren Folien und Blickkontakt in 5 bis 6 Minuten.","Daten, Methode und Projektnutzen verständlich belegt.","Grenzen benannt und neue Einwände konkret beantwortet."],
 	"BM":["Ausgangsfall und Fachfragen in BW und RW richtig beantwortet.","Rechenweg und betriebliche Folgen nachvollziehbar erläutert.","Neue Annahmen aufgegriffen und eigene Entscheidung verteidigt oder revidiert."]
 }
+const OpenGuides=preload("res://learning/open_guides.gd")
 const H_ASK={
 	"E":[
 		["I think you promised a guaranteed result. Is that what you meant?","So you're saying there's no risk at all. Could you clarify?","I thought your source covered everyone. Have I got that right?","Sorry, I took that as a firm deadline. Did I misunderstand?"],
@@ -47,7 +55,7 @@ const H_ASK={
 		["Was würdest du bei halbem Budget ändern?","Welcher Einwand würde deine Empfehlung kippen?","Wie würdest du den Erfolg nach einem Monat überprüfen?","Welche deiner Schlussfolgerungen ist am wenigsten belastbar?"]
 	],
 	"BM":[
-		["Du kaufst auf Ziel und zahlst später. Buche beide Schritte ohne Steuer und erkläre die Bilanzwirkung.","Eine Maschine kostet 6.000 € und hält drei volle Jahre. Erkläre lineare Abschreibung auf null und Zahlungswirkung.","Ein Stück bringt 12 € bei 7 € variablen Kosten. Erkläre die Gewinnschwelle bei 400 € Fixkosten.","Erkläre mit Übungszahlen, warum Brutto, Netto und Personalaufwand verschieden sind."],
+		["Du kaufst eine Maschine um 600 € auf Ziel. Später zahlst du per Bank vom Guthaben. Buche beide Schritte ohne Steuer und erkläre die Bilanzwirkung.","Eine Maschine kostet 6.000 € und hält drei volle Jahre. Erkläre lineare Abschreibung auf null und Zahlungswirkung.","Ein Stück bringt 12 € bei 7 € variablen Kosten. Erkläre die Gewinnschwelle bei 400 € Fixkosten.","Erkläre mit Übungszahlen, warum Brutto, Netto und Personalaufwand verschieden sind."],
 		["Die falsche Ware kommt zum vereinbarten Termin. Welche Belege brauchst du und wie reagierst du?","Ein Schlüsselmitarbeiter fällt aus. Wie planst du Aufgaben und Übergaben neu?","Wann ist ein größerer Lagerbestand trotz Mengenrabatt ein Nachteil?","Wie vergleichst du zwei Werbekanäle bei ungleichen Kosten und Kaufzahlen?"],
 		["Was ändert sich bei 20 % weniger Nachfrage? Verbinde deine Antwort mit einem Finanzierungsrisiko.","Die Bank verlangt früher Geld zurück. Unterscheide Ergebnis und Liquidität an einem Beispiel.","Ein Konkurrent senkt den Preis. Welche Kosteninformationen fehlen dir für eine Reaktion?","Die Investitionskosten steigen. Was prüfst du vor einer neuen Freigabe?"]
 	]
@@ -69,9 +77,27 @@ func current_format(r):
 
 func hall_results(k):
 	var out=[]
+	var seen={}
 	for r in s.proof:
-		if r.get("key","")==k and r.get("valid",false) and current_format(r):out.push_front(r)
+		if not r is Dictionary or r.get("key","")!=k:continue
+		var token=MockEvidence.identity(r)
+		if seen.has(token):continue
+		seen[token]=true
+		if MockEvidence.eligible(r,day):out.push_front(r)
 	return out
+
+func counted_mock(record):
+	for r in hall_results(record.key):
+		if is_same(r,record):return true
+	return false
+
+func reserve_label(k):
+	var check=ScoreCheck.status(hall_results(k),day)
+	if check!="agree":return ScoreCheck.label(check,english)
+	var status=verdict(k)
+	if status=="bereit":return "Buffer met" if english else "Reserve erreicht"
+	if status=="noch nicht bereit":return "Below buffer" if english else "Unter der Reserve"
+	return loc(status)
 
 func hall_count(k):
 	return 1 if k=="B" else 3
@@ -79,7 +105,7 @@ func hall_count(k):
 func verdict(key) -> String:
 	var data=hall_results(key)
 	for i in min(hall_count(key),data.size()):
-		if not data[i].safe:return "noch nicht bereit"
+		if not data[i].get("safe",false) or not data[i].passed:return "noch nicht bereit"
 	return "bereit" if data.size()>=hall_count(key) else "zu wenig Evidenz"
 
 # Keep stored results and phase IDs in the original language for old saves,
@@ -101,6 +127,7 @@ func hall_result_text(record):
 	return " · ".join(parts)
 
 func hall_color(k):
+	if ScoreCheck.status(hall_results(k),day)!="agree":return GOLD
 	return {"bereit":GREEN,"noch nicht bereit":RED,"zu wenig Evidenz":GOLD}[verdict(k)]
 
 func hall_select(k):
@@ -118,6 +145,7 @@ func exam_view():
 	top(loc("Prüfsaal   /   Selbstauskunft"))
 	if not exam_id in H_NAME:exam_id="M"
 	var k=exam_id
+	btn("First mocks" if english else "Erste Proben",677,31,207,57,Baseline.show.bind(self,k),"teal",20,null,"baseline")
 	btn(loc("Technik üben"),896,31,207,57,hall_drill.bind(0),"dark",21,null,"drill")
 	btn(loc("Protokolle"),1115,31,207,57,hall_history,"dark",21,null,"history")
 	btn(loc("Vorgaben & Quellen"),1334,31,224,57,go.bind("sources"),"dark",20)
@@ -127,7 +155,7 @@ func exam_view():
 	for c in H_NAME:
 		var b=btn("",24,69+ix*93,403,83,hall_select.bind(c),"teal" if k==c else "ghost",21,l,"exam"+c)
 		txt(loc(H_NAME[c]),18,5,367,38,23,PAPER,"strong",b)
-		txt(loc(verdict(c))+(loc("   ·   aktiv") if c in s.exam else ""),18,41,367,32,19,hall_color(c),"body",b)
+		txt(reserve_label(c)+(loc("   ·   aktiv") if c in s.exam else ""),18,41,367,32,19,hall_color(c),"body",b)
 		ix+=1
 	var p=panel(513,112,1045,750)
 	var dates=loc("Termin offen")
@@ -136,19 +164,19 @@ func exam_view():
 		dates=nice(s.deadlines[k])+(loc("   ·   14-Tage-Check") if left>=0 and left<=14 else "")
 	tag(dates,38,22,614,p)
 	txt(loc(H_NAME[k]),38,60,604,55,35,PAPER,"title",p)
-	txt(loc(verdict(k)),643,60,366,55,27,hall_color(k),"strong",p,2)
+	txt(reserve_label(k),643,60,366,55,27,hall_color(k),"strong",p,2)
 	var items=hall_results(k)
 	var results=[]
 	var bad=null
 	for i in min(items.size(),hall_count(k)):
 		results.append(hall_result_text(items[i]))
-		if bad==null and not items[i].safe:bad=items[i]
+		if bad==null and not items[i].get("safe",false):bad=items[i]
 	var brief="   /   ".join(results) if results else loc("Noch keine vollständige Auswertung")
 	txt(loc("Gewertet  ")+str(min(items.size(),hall_count(k)))+" / "+str(hall_count(k))+"    ·    "+brief,38,126,963,50,21,hall_color(k),"strong",p)
 	var reason_text=loc("Schwäche noch offen. Starte die erste vollständige Probe und halte fest, wo du unsicher bist.")
 	if items:
 		var focus=bad if bad!=null else items[0]
-		reason_text=(loc("Letzte Probe negativ. Damit würdest du derzeit durchfallen. ") if not items[0].passed else "")+loc("Prüfpunkt · ")+focus.weak+loc("   /   Nächster Schritt · ")+focus.action
+		reason_text=(("Last rehearsal below pass level. " if english else "Letzte Probe negativ. ") if not items[0].passed else "")+loc("Prüfpunkt · ")+str(focus.get("weak","–"))+loc("   /   Nächster Schritt · ")+str(focus.get("action","–"))
 	txt(reason_text,38,183,966,96,21,RED if bad!=null else PAPER,"body",p)
 	line(38,292,963,p)
 	tag(loc("Dein Ablauf"),38,306,938,p)
@@ -157,7 +185,12 @@ func exam_view():
 	txt((loc("Die letzten drei gültigen Proben müssen jeweils die Reserve erreichen. ") if k!="B" else "")+loc(H_RULE[k]),38,496,963,121,21,MUTED,"body",p)
 	var current=hall_running()
 	var next_text=loc("Weiter · ")+loc(H_NAME[current]) if current!="" else (loc("Projekt prüfen") if k=="B" else loc("Probe vorbereiten   ›"))
-	txt(loc("Nur protokollierte Prüfleistungen zählen. Die App prüft deine Angaben. Sie benotet weder Texte noch Sprache."),38,637,529,80,18,MUTED,"body",p)
+	if items:
+		var first=ScoreCheck.comparison_target(items,day)
+		var title=("Check baseline" if english else "Erste Probe abgleichen") if is_same(first,items.back()) else ("Review marks" if english else "Abgleich prüfen")
+		btn(title+"   /   "+ScoreCheck.label(ScoreCheck.result(first,day),english),38,644,527,66,score_check.open.bind(self,first),"teal",20,p,"compare")
+	else:
+		txt("No independent comparison yet. Texts and speech need human assessment." if english else "Noch kein unabhängiger Abgleich. Texte und mündliche Antworten beurteilt eine Person.",38,637,529,80,18,MUTED,"body",p)
 	btn(next_text,585,644,419,66,hall_resume,"gold",22,p,"prepare")
 
 func hall_running():
@@ -186,7 +219,9 @@ func hall_prepare():
 	var k=exam_id
 	hall_top(loc(H_NAME[k]))
 	var p=panel(177,115,1246,744)
-	txt(loc("Vor dem Start"),44,23,1132,58,40,PAPER,"title",p)
+	txt(loc("Vor dem Start"),44,23,700,58,40,PAPER,"title",p)
+	if k=="DM":btn("Vier Übungstexte   ›",760,20,437,60,GermanOral.choose.bind(self),"teal",23,p,"oral_sources")
+	if k=="B":btn("Projektauftrag   ›",760,20,437,60,ProjectCheck.brief.bind(self,hall_prepare),"teal",23,p,"project_brief")
 	txt(loc(H_INFO[k]),46,90,1154,85,21,MUTED,"body",p)
 	txt(loc(H_RULE[k]),46,182,1155,96,21,PAPER,"body",p)
 	line(45,291,1150,p)
@@ -202,7 +237,7 @@ func hall_prepare():
 	if not s.exam.draft.has(k):s.exam.draft[k]={}
 	var draft=s.exam.draft[k]
 	hall_input(draft,"title",loc("Offizieller Termin JJJJ-MM") if written else loc("Thema und Termin oder Versionsname"),46,453,656,p,53)
-	txt(loc("Die Uhr läuft nach dem Schließen weiter. Stoppe bei null, danach bleibt Zeit für die Bewertung.") if k!="B" else loc("Bewerte den tatsächlichen Stand der Arbeit."),730,430,464,86,19,MUTED,"body",p)
+	txt(loc("Die Uhr läuft nach dem Schließen weiter. Stoppe bei null, danach bleibt Zeit für die Bewertung.") if k!="B" else "Ohne zweite Prüfung nur Übung. Anonyme Kennung verwenden.",730,430,464,86,19,MUTED,"body",p)
 	txt(loc("Mit dem Start bestätigst du, dass du diese Bedingungen und die festgelegte Reserve kennst. Auch abgebrochene Klausursätze bleiben als gesehen markiert."),46,531,1151,66,20,PAPER,"body",p)
 	msg=txt("",46,609,705,84,20,RED,"strong",p)
 	btn(loc("Kontrolle beginnen") if k=="B" else loc("Zeit starten   ›"),775,620,421,73,hall_begin.bind(draft),"gold",24,p,"begin")
@@ -222,9 +257,10 @@ func hall_begin(draft):
 		setmsg(loc("Der 42-Punkte-Schlüssel gilt ab Mai 2024. Ältere Hefte eignen sich für Einzelaufgaben."))
 		return
 	for r in s.proof:
-		if r.key==k and r.title.to_lower()==id.to_lower():
+		if r.key==k and MockEvidence.identity(r)==MockEvidence.identity({"title":id}):
 			setmsg(loc("Diese Kennung ist schon verbraucht. Wähle neues Material."))
 			return
+	var material=GermanOral.lookup(draft.stimulus) if k=="DM" and draft.has("stimulus") else {}
 	var chunks=[]
 	match k:
 		"M","D":
@@ -240,7 +276,10 @@ func hall_begin(draft):
 		"BM":
 			chunks.append(["Vorbereitung",900,"Öffne den neuen Fall der Prüfungsperson. Bereite deine Lösung mit nachvollziehbarer Begründung vor."])
 			chunks.append(["Einstieg",180,"Erläutere deine Lösung und deren betriebliche Folgen."])
-	if k in H_ASK:
+	if material:
+		for i in 3:
+			chunks.append(["Rückfrage "+str(i+1),120,material.questions[i]])
+	elif k in H_ASK:
 		for i in 3:
 			var pool=H_ASK[k][i].duplicate()
 			for old in s.proof:
@@ -251,7 +290,8 @@ func hall_begin(draft):
 			chunks.append([("Follow-up " if k=="E" else "Rückfrage ")+str(i+1),{"BP":60,"E":120,"DM":120,"BM":180}[k],question])
 	var now=Time.get_unix_time_from_system()
 	s.exam[k]={"title":id,"key":k,"day":day,"done":k=="B","index":0,"started":now,"chunks":chunks,"limit":now+chunks[0][1] if chunks else now,"reserve":H_RULE[k],"flags":[false,false,false],"grade":-1,"fair":false,"time_ok":true,"durations":[]}
-	s.exam.draft.erase(k)
+	if material:s.exam[k].stimulus=material.id
+	else:s.exam.draft.erase(k)
 	save_game()
 	hall_resume()
 
@@ -264,6 +304,11 @@ func hall_live():
 	var index=int(record.index)
 	var ch=record.chunks[index]
 	hall_top(loc(H_NAME[k]))
+	if index==0 and k=="DM" and record.has("stimulus"):
+		var material=GermanOral.lookup(record.stimulus)
+		if material:
+			hall_timer(GermanOral.prepare(self,record,material),record)
+			return
 	var p=panel(181,115,1238,745)
 	tag(record.title+"    /    "+str(index+1)+loc(" von ")+str(record.chunks.size()),44,30,1140,p)
 	txt(hall_phase_name(ch[0]),42,78,1154,76,45,PAPER,"title",p,1)
@@ -276,6 +321,9 @@ func hall_live():
 		txt(loc("Die Klausur endet spätestens bei null. Die Korrektur erfolgt danach ohne Zeitlimit."),74,484,1090,75,21,MUTED,"body",p,1)
 	btn(loc("Probe abbrechen"),50,619,320,66,hall_cancel,"ghost",21,p,"abort")
 	btn(loc("Arbeit abschließen") if index+1>=record.chunks.size() else loc("Nächste Phase   ›"),741,619,438,66,hall_advance.bind(false),"gold",24,p,"advance")
+	hall_timer(p,record)
+
+func hall_timer(p,record):
 	var tick=Timer.new()
 	p.add_child(tick)
 	tick.wait_time=.25
@@ -290,9 +338,13 @@ func hall_advance(expired):
 	var item=r.chunks[int(r.index)]
 	var now=Time.get_unix_time_from_system()
 	if now>=float(r.limit):expired=true
-	if exam_id in H_ASK and now>float(r.limit)+2:r.time_ok=false
+	if now>float(r.limit)+2:r.time_ok=false
 	if now<float(r.started):r.time_ok=false
 	var used=clampf(float(item[1])+now-float(r.limit),0.0,float(item[1]))
+	if exam_id=="DM" and r.has("stimulus"):GermanOral.log_step(self,r,used)
+	elif exam_id in H_ASK:
+		var step_id=OpenGuides.hall_id(H_ASK,exam_id,item[2])
+		if step_id:Journal.mark(self,step_id,null,used,null,{"kind":"open","language":"en" if exam_id=="E" else "de"})
 	r.durations.append(roundi(used))
 	if item[0]=="Präsentation" and used<(300 if exam_id=="BP" else 240):r.time_ok=false
 	if item[0]=="Monologue" and used<180:r.time_ok=false
@@ -320,15 +372,28 @@ func hall_grade():
 	var p=panel(42,111,752,752)
 	var q=panel(810,111,748,752)
 	tag(loc("Auswertung   /   ")+r.title,33,23,685,p)
-	txt(loc("Korrektur & Reserve"),33,65,373 if k=="D" else 677,54,34,PAPER,"title",p)
+	Baseline.after(self,k,r)
+	var detailed=k=="M" and not MathMarks.protocol(r.title).is_empty()
+	txt(loc("Korrektur & Reserve"),33,65,373 if k=="D" or detailed or k in H_ASK else 677,54,34,PAPER,"title",p)
+	if k in H_ASK:
+		btn("Key points   ›" if english else "Prüfpunkte   ›",420,64,291,56,hall_points,"teal",22,p,"oral_points")
+	if detailed:
+		var action=("Edit marks" if english else "Punkte ändern") if r.has("math_marks") else ("42 entries" if english else "42 Einträge")
+		btn(action+"   ›",420,64,291,56,MathMarks.show.bind(self),"teal" if r.has("math_marks") else "ghost",22,p,"marks")
 	if k=="D":
 		var marked=GermanMarking.rated_count(GermanMarking.levels(r))
 		btn(loc("Raster   /   %d von 8")%marked,420,64,291,56,GermanMarking.show.bind(self),"teal" if marked==8 else "gold",22,p,"rubric")
 	txt(loc(H_RULE[k]),34,125,681,132,21,MUTED,"body",p)
 	if k=="M":
 		tag(loc("Erreichte Punkte   /   42"),36,280,653,p)
-		hall_input(r,"score",loc("0 bis 42, halbe Punkte möglich"),35,322,678,p,6)
-		txt(loc("Prüfe jede Handlungsanweisung mit dem Lösungsschlüssel des Termins. A und B zusammenzählen. Nur dort halbe Punkte geben, wo der Schlüssel sie vorsieht."),36,398,680,132,21,PAPER,"body",p)
+		var score_input=hall_input(r,"score",loc("0 bis 42, halbe Punkte möglich"),35,322,678,p,6)
+		var instructions=loc("Prüfe jede Handlungsanweisung mit dem Lösungsschlüssel des Termins. A und B zusammenzählen. Nur dort halbe Punkte geben, wo der Schlüssel sie vorsieht.")
+		if detailed and r.has("math_marks"):
+			var result= MathMarks.inspect(r.title,r.math_marks)
+			if result.has("points"):
+				score_input.editable=false
+				instructions=MathMarks.summary(self,result)
+		txt(instructions,36,398,680,132,21,PAPER,"body",p)
 	else:
 		tag(loc("Ergebnis des Rasters oder der Probe"),36,270,675,p)
 		for j in 2:
@@ -340,27 +405,62 @@ func hall_grade():
 	var condition=loc("Eigenständig, vollständig, ohne unerlaubte Hilfe und unter den vereinbarten Bedingungen geprüft.")
 	if k in ["M","D"]:condition=loc("Ungesehener offizieller Satz, vollständig im richtigen Format, in der Zeit, mit erlaubten Mitteln und nach offiziellem Schlüssel bzw. Raster beurteilt.")
 	if k in H_ASK:condition=loc("Gesamte Simulation laut und im Zeitrahmen mit einer zweiten Person durchgeführt. Rückfragen unbekannt. Feedback eingeholt.")
-	if k=="B":condition=loc("Eigenständige vollständige Arbeit mit Originalbelegen anhand der aktuellen Vorgaben und der VBS-Checkliste geprüft.")
+	if k=="DM" and not r.has("stimulus"):
+		condition="With a partner, fresh material and discussion of my own written paper under timed conditions." if english else "Mit Gegenüber, neuem Material und Diskussion meiner eigenen Klausur vollständig unter Zeitbedingungen durchgeführt."
+	if k in ["BP","BM"]:
+		condition="With a partner and an approved company project. Completed under timed conditions with fresh questions and feedback." if english else "Mit Gegenüber und bestätigtem Firmenprojekt im Zeitrahmen durchgeführt. Neue Fragen und Feedback erhalten."
+	if k=="B":condition="Approved company project, complete original work and documents reviewed against the current VBS checklist." if english else "Bestätigtes Firmenprojekt, vollständige eigenständige Arbeit und Originalbelege anhand der VBS-Checkliste geprüft."
 	tag(loc("Gültigkeit   /   eigene Bestätigung"),33,25,682,q)
 	btn(("✓   " if r.fair else "○   ")+condition,32,72,683,120,hall_toggle.bind("fair",0),"teal" if r.fair else "ghost",20,q,"fair")
 	var help=loc("Ohne Bestätigung bleibt die Probe als Übung im Protokoll.")
-	if not r.time_ok:help=loc("Zeitfenster verpasst oder Mindestdauer unterschritten. Nur Übungsprotokoll.")
-	txt(help,33,201,677,53,19,RED if not r.time_ok else MUTED,"body",q)
+	if k=="DM" and r.has("stimulus"):
+		txt("Eigener FLUX-Text. Nur Übungsprotokoll, auch mit Partner.",33,201,677,53,19,GOLD,"body",q)
+	elif not MockEvidence.timed(r):
+		help=loc("Zeitfenster verpasst oder Mindestdauer unterschritten. Nur Übungsprotokoll.")
+		if r.time_ok and k in ["M","D"]:
+			help="Practice only. Local check flagged less than a quarter of the paper time." if english else "Nur Übung. Lokaler Plausibilitätscheck unter einem Viertel der Klausurzeit."
+		txt(help,33,201,677,53,19,RED,"body",q)
+	elif k=="B":
+		var reviewed=ProjectCheck.complete(r.get("project_review"))
+		var caption="Gegenlesen   /   drei Befunde ändern" if reviewed else "Gegenlesen   /   sonst nur Übung"
+		btn(caption,33,201,677,53,ProjectCheck.open.bind(self),"teal" if reviewed else "ghost",19,q,"reader")
+	elif k in ["M","D"] and r.fair:
+		var checked=r.get("reader_checked",false)
+		var reader="A second person checked this work" if english else "Zweite Person hat die Arbeit geprüft"
+		btn(("✓   " if checked else "○   ")+reader,33,201,677,53,hall_toggle.bind("reader",0),"teal" if checked else "ghost",19,q,"reader")
+	else:txt(help,33,201,677,53,19,MUTED,"body",q)
 	tag(loc("Stärkste Unsicherheit oder Prüfschwerpunkt"),35,265,685,q)
-	hall_input(r,"weak",loc("z. B. Meine Begründung blieb ungenau."),33,304,681,q,74)
+	hall_input(r,"weak","Fehlender Textbeleg laut Rückmeldung" if k=="DM" else ("Kritik der zweiten Person ohne Firmendaten" if k=="B" else loc("z. B. Meine Begründung blieb ungenau.")),33,304,681,q,74)
 	tag(loc("Dein nächster konkreter Schritt"),35,369,678,q)
 	hall_input(r,"action",loc("z. B. Zwei Einwände mit Zahlen beantworten."),33,407,681,q,80)
 	tag(loc("Beleg zur späteren Überprüfung"),35,472,670,q)
-	hall_input(r,"evidence",loc("Ablageort, Rasterbefund oder Feedback"),33,511,681,q,98)
+	hall_input(r,"evidence","Version und Seite der geprüften Entscheidung" if k=="B" else loc("Ablageort, Rasterbefund oder Feedback"),33,511,681,q,98)
 	msg=txt("",33,572,676,58,18,RED,"strong",q)
 	btn(loc("Abbrechen"),33,642,207,67,hall_cancel,"ghost",21,q)
 	btn(loc("Protokoll sichern   ›"),254,642,458,67,hall_commit.bind(false),"gold",22,q,"commit")
+
+func hall_points():
+	var r=s.exam[exam_id]
+	if not r.done or not r.key in H_ASK:return
+	hall_top(loc(H_NAME[r.key]))
+	var p=panel(146,118,1308,735)
+	txt("Evidence for each answer" if english else "Belege zu jeder Antwort",36,19,1235,78,30,PAPER,"title",p)
+	var details=[loc(H_RULE[r.key])]
+	for j in r.chunks.size():
+		var cue=OpenGuides.hall_note(H_ASK,r,j)
+		if cue:details.append(r.chunks[j][2]+"\n→ "+cue)
+	for check in H_CHECK[r.key]:details.append(loc(check))
+	var box_text=field(37,114,1233,493,"","\n\n".join(details),p,true)
+	box_text.editable=false
+	btn("‹   Marking" if english else "‹   Auswertung",37,632,341,63,hall_grade,"ghost",22,p,"close_points")
 
 func hall_toggle(kind,num):
 	var r=s.exam[exam_id]
 	match kind:
 		"grade":r.grade=num
 		"fair":r.fair=not r.fair
+		"reader":
+			if exam_id!="B":r.reader_checked=not r.get("reader_checked",false)
 		"flags":r.flags[num]=not r.flags[num]
 	save_game()
 	no_anim=true
@@ -377,12 +477,15 @@ func hall_commit(aborted):
 			if str(r.get(item,"")).strip_edges().length()<3:
 				setmsg(loc("Ergänze Prüfpunkt, nächsten Schritt und Beleg."))
 				return
-		r.valid=r.fair and r.time_ok and current_format(r)
+		r.valid=r.fair and MockEvidence.timed(r) and current_format(r)
 		if k=="M":
 			var raw=str(r.get("score","")).replace(",",".").strip_edges()
-			var n=raw.to_float()
-			if not raw.is_valid_float() or not is_finite(n) or n<0 or n>42 or n*2!=floor(n*2):
+			var n=MockEvidence.score(raw)
+			if n<0:
 				setmsg(loc("Punkte in halben Schritten von 0 bis 42 eintragen."))
+				return
+			if not MathMarks.reconciles(r,n):
+				setmsg("Check entries and total." if english else "Einträge und Summe prüfen.")
 				return
 			r.valid=r.valid and r.flags[0]
 			r.passed=n>=20
@@ -395,10 +498,20 @@ func hall_commit(aborted):
 			if k=="D" and (r.fair or r.has("rubric")) and not GermanMarking.consistent(r):
 				setmsg(loc("Überprüfe alle acht Rasterwerte, das Ergebnis und einen möglichen Sprachausgleich."))
 				return
+			if k=="B" and r.fair and r.grade==1 and ProjectCheck.complete(r.get("project_review")) and not ProjectCheck.supports(r):
+				setmsg("Klärt offene Befunde und Merkmale. Für einen Übungseintrag Bestätigung entfernen.")
+				return
 			r.passed=r.grade==1
 			r.safe=r.passed and not r.flags.has(false) and (k!="D" or GermanMarking.reserve(r))
 			r.result=("positiv" if k=="B" else "mit Reserve") if r.safe else ("ohne Reserve" if r.passed else "negativ")
+		r.valid=MockEvidence.eligible(r,day)
 		if not r.valid:r.result+=" · nur Training"
+	var seconds=0.
+	for value in r.get("durations",[]):seconds+=float(value)
+	if not aborted and k=="M":MathMarks.log_items(self,r)
+	Journal.mark(self,ProjectCheck.ID if k=="B" else "mock/"+k,null,seconds if k!="B" else null,null,{"kind":"abort" if aborted else "open",
+		"assessed":not aborted and r.valid,"language":"en" if k=="E" else "de",
+		"partner":ProjectCheck.complete(r.get("project_review")) if k=="B" else k in H_ASK and r.fair})
 	r.recorded=Time.get_datetime_string_from_system(false,true)
 	s.proof.append(r.duplicate(true))
 	s.exam.erase(k)
@@ -413,23 +526,49 @@ func hall_history():
 	if not s.proof:txt(loc("Nach deiner ersten Probe findest du hier Ergebnisse, Schwächen und nächste Schritte."),20,20,1310,94,23,MUTED,"body",h)
 	for i in s.proof.size():
 		var r=s.proof[s.proof.size()-1-i]
+		var counts=counted_mock(r)
 		var y=i*198
 		var b=btn("",2,y+2,1387,183,hall_detail.bind(r),"ghost",20,h,"proof"+str(i))
 		tag(nice(r.day)+"    /    "+loc(H_NAME[r.key])+"    /    "+r.title,23,14,1322,b)
-		txt(hall_result_text(r)+"    ·    "+(loc("gewertet") if r.valid and current_format(r) else loc("ohne Nachweis"))+"    ›",23,52,1322,48,25,GREEN if r.valid and current_format(r) and r.get("safe",false) else GOLD,"strong",b)
+		txt(hall_result_text(r)+"    ·    "+(loc("gewertet") if counts else loc("ohne Nachweis"))+"    ›",23,52,1322,48,25,GREEN if counts and r.get("safe",false) else GOLD,"strong",b)
 		txt(r.get("weak","")+"    "+r.get("action",""),23,103,1320,64,20,PAPER,"body",b)
 
 func hall_detail(r):
 	hall_top(loc("Protokoll   /   ")+loc(H_NAME[r.key]))
 	var p=panel(146,118,1308,735)
 	txt(r.title+"   ·   "+hall_result_text(r),36,19,1235,78,30,PAPER,"title",p)
-	var details=[r.recorded+"   ·   "+(loc("Gewertet") if r.valid and current_format(r) else loc("Kein gültiger Nachweis")),loc("Festgelegte Reserve\n")+loc(r.reserve),loc("Prüfpunkt\n")+r.get("weak","–"),loc("Nächster Schritt\n")+r.get("action","–"),loc("Beleg\n")+r.get("evidence","–")]
+	var details=[r.recorded+"   ·   "+(loc("Gewertet") if counted_mock(r) else loc("Kein gültiger Nachweis")),loc("Festgelegte Reserve\n")+loc(r.reserve),loc("Prüfpunkt\n")+r.get("weak","–"),loc("Nächster Schritt\n")+r.get("action","–"),loc("Beleg\n")+r.get("evidence","–")]
+	if r.get("reader_checked",false):details.append("Second reader confirmed" if english else "Zweite Korrektur bestätigt")
+	if r.key=="M" and r.has("math_marks"):
+		var grid=MathMarks.inspect(r.title,r.math_marks)
+		if grid.has("points"):
+			details.append(MathMarks.summary(self,grid))
+			for i in 9:details.append(str(i+1)+"   /   "+r.math_marks[i])
+	if r.key=="B" and ProjectCheck.complete(r.get("project_review")):
+		var prompts=ProjectCheck.task().checks
+		for i in 3:
+			var cell=r.project_review[i]
+			details.append("%s   ·   S. %d   ·   %s"%[prompts[i][0],int(cell[0]),"belegt" if cell[1]==1 else "überarbeiten"])
 	if r.key=="D" and r.has("rubric"):details.append(GermanMarking.report(self,r))
 	for j in H_CHECK[r.key].size():
 		details.append((loc("Bestätigt · ") if r.flags[j] else loc("Offen · "))+loc(H_CHECK[r.key][j]))
 	for j in r.durations.size():
 		var ch=r.chunks[j]
 		details.append(hall_phase_name(ch[0])+loc("   ·   %d von %d Sekunden\n")%[r.durations[j],ch[1]]+loc(ch[2]))
+		var cue=OpenGuides.hall_note(H_ASK,r,j)
+		if cue:details.append("→ "+cue)
+	if counted_mock(r):
+		var history=r.get("score_checks",[])
+		if history is Array:
+			for mark in history:
+				if not ScoreCheck.valid_day(r,mark,day):continue
+				var comparison=ScoreCheck.compare(r,mark)
+				if comparison.is_empty():continue
+				var who=("Reader" if english else "Zweitprüfung") if mark.independent else ("Self" if english else "Selbst")
+				var what=("agrees" if english else "Übereinstimmung") if comparison.agree else ("mismatch" if english else "Abweichung")
+				var score_text=("    Δ "+str(comparison.delta)) if r.key=="M" else ("    "+("+" if comparison.decision else "−"))
+				details.append(mark.day+"    ·    "+who+"    ·    "+what+"    "+str(mark.values)+score_text)
+		btn("Compare marking   ›" if english else "Bewertung abgleichen   ›",410,632,510,63,score_check.open.bind(self,r),"teal",21,p,"archive_compare")
 	var v=field(37,114,1233,493,"","\n\n".join(details),p,true)
 	v.editable=false
 	btn(loc("‹   Alle Protokolle"),37,632,341,63,hall_history,"ghost",22,p)

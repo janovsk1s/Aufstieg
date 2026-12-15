@@ -81,17 +81,38 @@ func post_shortcut(code):
 				return true
 	return false
 
+var post_lines=[]
+var post_status
+
 func post_pick(row,col):
 	var po=s["post"]
 	var draft=po.drafts[post_id()]
 	if draft.sent:return
+	var was=int(draft.picked[row])
+	if was==col:return
 	draft.picked[row]=col
-	post_render()
+	var idx=post_index()
+	if was>=0:button_state(hooks["post_"+str(row)+str(was)],"ghost")
+	button_state(hooks["post_"+str(row)+str(col)],"gold")
+	var shown=post_lines[row]
+	shown.text=post_letters[idx].parts[row][post_offset(idx,row,col)]
+	shown.add_theme_color_override("font_color",INK)
+	var count=3-draft.picked.count(-1)
+	var en=po.lang=="en"
+	post_status.text=("Ready to send" if en else "Bereit zum Abschicken") if count==3 else (str(count)+(" of 3 phrases" if en else " von 3 Bausteinen"))
+	if count==3 and hooks.post_send.disabled:button_state(hooks.post_send,"gold")
+	delay_save()
 
 func post_send():
 	var po=s["post"]
 	var draft=po.drafts[post_id()]
 	if draft.sent or draft.picked.has(-1):return
+	var duration=answer_log.seconds("post-set/"+str(post_index()))
+	for row in 3:
+		var pos=post_index()
+		Journal.mark(self,"post/%d/%d"%[pos,row],int(draft.picked[row])==post_keys[pos][row],duration,
+			draft.get("retried",false),{"first":not draft.get("retried",false),"part":row})
+	answer_log.clear()
 	draft.sent=true
 	draft.turns=int(draft.turns)+1
 	var good=post_error(post_index(),draft.picked)<0
@@ -152,6 +173,7 @@ func post_view():
 	var draft=po.drafts[post_id()]
 	var ds=draft.picked
 	var done=draft.sent
+	if not done:Journal.begin(self,"post-set/"+str(post_index()))
 	var err=post_error(idx,ds)
 	var accent=ACC[po.lang]
 	page(po.lang,.16)
@@ -161,7 +183,7 @@ func post_view():
 	var left=panel(35,108,503,462)
 	tag("Sprachpost   /   Freies Training",27,19,449,left,accent)
 	txt("Outgoing mail" if en else "Postausgang",26,56,430,54,35,PAPER,"title",left)
-	txt("Q, W or E picks one phrase per row. Change your choices before you send." if en else "Wähle mit Q, W oder E pro Zeile einen Baustein. Enter sendet die Antwort.",27,115,443,77,22,MUTED,"body",left)
+	txt(bindings.labels(1)+"   /   "+("Pick one phrase per row. Enter sends your answer." if en else "Pro Zeile einen Baustein wählen. Enter sendet die Antwort."),27,115,443,77,22,MUTED,"body",left)
 	for i in 3:
 		var id=po.lang+str(i)
 		var sel=i==int(po.slot[po.lang])
@@ -185,6 +207,7 @@ func post_view():
 	var p=panel(564,29,1000,836)
 	tag(("Message " if en else "Nachricht ")+str(int(draft.part)+1)+" / 2     ·     "+m.person,35,18,918,p,accent)
 	txt(m.task,36,55,924,130,24,PAPER,"body",p)
+	post_lines=[]
 	var paper=box(32,196,934,203,PAPER,Color("bd9755"),13,p,5,2)
 	for r in 3:
 		var has=int(ds[r])>=0
@@ -192,7 +215,7 @@ func post_view():
 		var bad=done and err==r
 		if bad:box(8,9+r*62,918,58,Color("ffd3b4"),CLEAR,7,paper)
 		txt(str(r+1),17,8+62*r,39,58,22,Color("916239"),"strong",paper,1)
-		txt(piece,66,8+62*r,850,58,23,INK if has else Color("667973"),"body",paper)
+		post_lines.append(txt(piece,66,8+62*r,850,58,23,INK if has else Color("667973"),"body",paper))
 		if r<2:line(62,68+62*r,849,paper)
 	if not done:
 		for r in 3:
@@ -204,7 +227,7 @@ func post_view():
 		var count=0
 		for v in ds:
 			if int(v)>=0:count+=1
-		txt(("Ready to send" if en else "Bereit zum Abschicken") if count==3 else (str(count)+(" of 3 phrases" if en else " von 3 Bausteinen")),37,728,466,74,22,MUTED,"strong",p)
+		post_status=txt(("Ready to send" if en else "Bereit zum Abschicken") if count==3 else (str(count)+(" of 3 phrases" if en else " von 3 Bausteinen")),37,728,466,74,22,MUTED,"strong",p)
 		btn("Send reply   ›" if en else "Abschicken   ›",527,730,434,71,post_send,"gold" if count==3 else "off",24,p,"post_send")
 		return
 	var good=err<0

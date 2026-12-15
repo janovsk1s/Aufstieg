@@ -3,6 +3,7 @@ extends RefCounted
 ## Independent local profile. No references to the lessons, their save file,
 ## the spaced repetition schedule or the courier's current checkpoint.
 const Routes=preload("res://flux/strecken.gd")
+const Waves=preload("res://flux/wellen.gd")
 const MAX_NAMES=50
 var path=""
 var user="GAST"
@@ -15,6 +16,7 @@ var show_echo=true
 var turbo=false
 var tables=[]
 var survival=[[],[]]
+var openings=[]
 var old_boards=[]
 var old_stars=[]
 const SHORT_METRES=[436,478,548,613,412,1164]
@@ -35,6 +37,7 @@ func setup(folder:String,read:bool):
 	path=folder+"flux2"
 	tables=[empty_table(),empty_table()]
 	survival=[[],[]]
+	openings=[]
 	choose(false)
 	old_boards=[]
 	old_stars=[]
@@ -56,6 +59,7 @@ func setup(folder:String,read:bool):
 		tables[0]={"boards":latest.boards,"stars":latest.stars}
 		tables[1]=latest.fast
 		survival=latest.survival
+		openings=latest.openings
 		choose(latest.turbo)
 		user=latest.user
 		show_echo=latest.echo
@@ -94,6 +98,12 @@ func load_slot(base,version):
 			slot.turbo=obj.get("turbo",false)==true
 			slot.fast=read_table(obj.get("fast"),version)
 			slot.survival=read_survival(obj.get("survival"))
+			slot.openings=[]
+			if obj.get("openings") is Array:
+				for start in obj.openings.slice(0,Waves.HISTORY):
+					if not start is Dictionary or not start.get("moves") is String or start.moves.length()!=5:continue
+					if start.get("foe") not in ["j","b","x"] or not start.get("sky") is float:continue
+					slot.openings.append({"moves":start.moves,"foe":start.foe,"sky":clampi(int(start.sky),0,Routes.SKY.size()-1)})
 		while slot.open<boards.size()-1 and (slot.stars[slot.open]|slot.fast.stars[slot.open])&1:slot.open+=1
 		return slot
 	return {}
@@ -122,8 +132,14 @@ func set_user(raw):
 	user=clean_name(raw)
 	save()
 
+func remember_opening(start):
+	openings.push_front(start)
+	if openings.size()>Waves.HISTORY:openings.pop_back()
+	save()
+
 func save():
 	var data={"version":2,"open":unlocked,"user":user,"boards":tables[0].boards,"stars":tables[0].stars,"fast":tables[1],"turbo":turbo,"echo":show_echo,"survival":survival}
+	data.openings=openings
 	var out=FileAccess.open(path+".tmp",FileAccess.WRITE)
 	ok=out!=null
 	if not ok:return

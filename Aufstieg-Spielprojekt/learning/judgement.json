@@ -1,0 +1,854 @@
+[
+  {
+    "id": "judge_terms",
+    "title": [
+      "Angebote vergleichen",
+      "Compare offers"
+    ],
+    "practice": [
+      "Übe im Alltagseinsatz, Fristen, Nebenkosten und Ausnahmen zu markieren, bevor du dich festlegst.",
+      "In Fieldwork, mark deadlines, extra charges and exceptions before you commit."
+    ],
+    "variants": [
+      {
+        "id": "judge_terms_01",
+        "kind": "number",
+        "prompt": [
+          "Ein Studio nimmt 18 € pro Besuch. Die Monatskarte kostet 99 € plus einmalig 30 € für den Ausweis. Ab wie vielen Besuchen ist die Karte im ersten Monat strikt günstiger?",
+          "A studio charges €18 per visit. A monthly pass is €99 plus a one-off €30 access card. How many visits make the pass strictly cheaper for the first time in month one?"
+        ],
+        "answers": [
+          "8"
+        ],
+        "ask": [
+          "Du hast in diesem Monat nur sechs Termine sicher. Was folgt?",
+          "Only six visits are certain this month. What follows?"
+        ],
+        "options": [
+          [
+            "Bei sechs Besuchen sparst du mit Einzeltickets 21 €. Weitere Besuche könnten die Wahl ändern.",
+            "At six visits, singles save €21. Extra visits could change the choice."
+          ],
+          [
+            "Teile die Monatsgebühr durch sechs. Die Karte spart 9 € gegenüber den Einzeltickets.",
+            "Divide the monthly fee by six. The pass saves €9 over buying singles."
+          ],
+          [
+            "Auch bei Verlängerung ohne neue Ausweisgebühr kosten sechs Einzeltickets weniger.",
+            "Even on renewal with no new card fee, buying six singles still costs less."
+          ]
+        ],
+        "why": [
+          "Ein Monat mit Ausweis kostet 129 €. Sieben Tickets kosten 126 €, acht 144 €. Sechs kosten 108 €. Bei Verlängerung ohne neue Gebühr kostet die Karte nur noch 99 €.",
+          "The first month with the access card costs €129. Seven singles cost €126 and eight cost €144. Six cost €108. On renewal without a new fee the pass costs just €99."
+        ]
+      },
+      {
+        "id": "judge_terms_02",
+        "kind": "number",
+        "prompt": [
+          "Eine Werkstatt verleiht Geräte für 14 € pro angefangenem Tag und einmalig 12 € für die Reinigung. Eine Kaution von 80 € wird bei intakter Rückgabe ganz erstattet. Was kosten vier Tage in Euro nach intakter Rückgabe?",
+          "A tool costs €14 per started day plus a one-off €12 cleaning fee. An €80 deposit is fully returned if the tool is undamaged. What do four days cost in euros after a safe return?"
+        ],
+        "answers": [
+          "68"
+        ],
+        "ask": [
+          "Was muss vor der Buchung zusätzlich geklärt sein?",
+          "What else needs checking before booking?"
+        ],
+        "options": [
+          [
+            "Ob du neben den Kosten auch die 80 € bis zur Erstattung aufbringen kannst.",
+            "Whether you can also cover the €80 until it is refunded."
+          ],
+          [
+            "Ob von den 68 € bei der Rückgabe noch 80 € abgezogen werden.",
+            "Whether a further €80 will be deducted from the €68 on return."
+          ],
+          [
+            "Ob bei intakter Rückgabe auch die Reinigungsgebühr erstattet werden muss.",
+            "Whether an undamaged return also requires a refund of the cleaning fee."
+          ]
+        ],
+        "why": [
+          "Viermal 14 € plus 12 € ergibt 68 €. Die Kaution ist vorübergehend gebunden. Wer nur 68 € verfügbar hat, kann die Buchung möglicherweise trotzdem nicht bezahlen.",
+          "Four days at €14 plus €12 is €68. The deposit ties up cash. Having €68 left may still be too little to make the booking."
+        ]
+      },
+      {
+        "id": "judge_terms_03",
+        "kind": "number",
+        "prompt": [
+          "Ein Ausdruck-Abo kostet im Quartal 90 € für 300 Seiten, danach 0,15 € pro Seite. Das Guthaben verfällt am Quartalsende. Was kostet ein Quartal mit 600 Seiten in Euro?",
+          "A print plan costs €90 a quarter for 300 pages, then €0.15 per extra page. The allowance expires at quarter end. How much in euros will a 600-page quarter cost?"
+        ],
+        "answers": [
+          "135"
+        ],
+        "ask": [
+          "Im nächsten Quartal brauchst du nur 50 Seiten. Welche Folgerung stimmt?",
+          "Next quarter you need just 50 pages. Which conclusion holds?"
+        ],
+        "options": [
+          [
+            "300 freie Seiten im zweiten Quartal senken den Aufpreis des ersten nicht.",
+            "The 300 pages in the next allowance do not reduce this quarter's excess charge."
+          ],
+          [
+            "Bei 650 Seiten in zwei Quartalen sind insgesamt nur 50 Seiten zusätzlich zu bezahlen.",
+            "Across 650 pages over two quarters you pay extra for just 50 pages."
+          ],
+          [
+            "Der Aufpreis entfällt, wenn du den Vertrag im nächsten Quartal beibehältst.",
+            "The excess charge is waived if you keep the plan next quarter."
+          ]
+        ],
+        "why": [
+          "300 zusätzliche Seiten kosten 45 €. Das ergibt 135 €. Freie Seiten lassen sich nicht zwischen den beiden Quartalen verschieben.",
+          "300 extra pages cost €45, giving €135. You cannot move the page allowance between quarters."
+        ]
+      },
+      {
+        "id": "judge_terms_04",
+        "kind": "number",
+        "prompt": [
+          "Ein Versanddienst verlangt pro Sendung 6 € bis einschließlich 2 kg und danach 2 € je angefangenem weiterem kg. Dazu kommt eine Abholung für alle Pakete zusammen um 9 €. Was kosten drei Pakete von 2,0 kg, 2,2 kg und 4,3 kg zusammen in Euro?",
+          "Shipping costs €6 per parcel up to and including 2 kg, then €2 for each additional kg or part of one. Collection for the whole batch is €9. Find the total in euros for parcels of 2.0 kg, 2.2 kg and 4.3 kg."
+        ],
+        "answers": [
+          "35"
+        ],
+        "ask": [
+          "Was passiert, wenn das schwerste Paket genau 4,0 kg wiegt?",
+          "What happens if the heaviest parcel weighs exactly 4.0 kg?"
+        ],
+        "options": [
+          [
+            "Der Preis sinkt um 2 €, weil die letzte angefangene Einheit entfällt.",
+            "The price falls by €2 because the last started unit disappears."
+          ],
+          [
+            "Der Preis sinkt nur um 0,60 €, entsprechend den eingesparten 300 g.",
+            "The price falls by just €0.60, proportional to the 300 g reduction."
+          ],
+          [
+            "Der Preis bleibt gleich, weil beide Gewichte mehr als 2 kg betragen.",
+            "The price is unchanged because both weights exceed 2 kg."
+          ]
+        ],
+        "why": [
+          "Die Pakete kosten 6 €, 8 € und 12 €. Zusammen mit 9 € sind das 35 €. Bei genau 4 kg sind es nur zwei zusätzliche Einheiten.",
+          "The parcels cost €6, €8 and €12. Add €9 for a total of €35. At exactly 4 kg the parcel has only two extra units."
+        ]
+      },
+      {
+        "id": "judge_terms_05",
+        "kind": "number",
+        "prompt": [
+          "Bei einem Kurs um 180 € wird bei Absage bis 72 Stunden vorher alles erstattet. Danach erhältst du nur 60 %. Du sagst 60 Stunden vorher ab. Wie viele Stunden zu spät war das für die volle Erstattung?",
+          "A €180 course offers a full refund at least 72 hours before it starts, then only 60%. You cancel 60 hours before it starts. By how many hours did you miss the full refund?"
+        ],
+        "answers": [
+          "12"
+        ],
+        "ask": [
+          "Derselbe Anbieter bietet dir statt der Erstattung einen 130-€-Gutschein an. Was ist relevant?",
+          "The provider offers a €130 voucher instead of the refund. What matters?"
+        ],
+        "options": [
+          [
+            "Die Auszahlung beträgt 108 €. Der Gutschein ist nur besser, wenn du ihn ausreichend nutzen kannst.",
+            "Cash is €108. The voucher only beats it if you can use enough of its value."
+          ],
+          [
+            "Der Verlust beträgt 108 €. Vergleiche den Gutschein daher mit einer Auszahlung von 72 €.",
+            "The loss is €108, so compare the voucher with a cash payment of €72."
+          ],
+          [
+            "Der Gutschein spart 50 € gegenüber dem Kurspreis, sobald du ihn annimmst.",
+            "Accepting the voucher saves €50 relative to the course price."
+          ]
+        ],
+        "why": [
+          "Es fehlen 72 − 60 = 12 Stunden. 60 % von 180 € sind 108 €. Ein Gutschein ist zweckgebunden. Prüfe, wie viel du tatsächlich einlösen würdest.",
+          "You missed the cutoff by 72 − 60 = 12 hours. 60% of €180 is €108. The voucher restricts where you can spend it, so check how much you would use."
+        ]
+      },
+      {
+        "id": "judge_terms_06",
+        "kind": "number",
+        "prompt": [
+          "Ein Team braucht acht Lizenzen. Pro Lizenz und Jahr verlangt A 23 € und B 21 €. Bei B kommt eine einmalige Einrichtung dazu. Bei welcher Gebühr in Euro sind die Kosten im ersten Jahr gleich?",
+          "A team needs eight licences. Per licence per year A charges €23 and B €21. B adds a one-off setup fee. What fee in euros would make the first year cost the same?"
+        ],
+        "answers": [
+          "16"
+        ],
+        "ask": [
+          "Die Gebühr beträgt 20 €. Im zweiten Jahr werden alle Lizenzen zum gleichen Preis verlängert. Wer ist insgesamt günstiger?",
+          "Setup costs €20. All licences renew at unchanged rates in year two. Which offer costs less over both years?"
+        ],
+        "options": [
+          [
+            "B kostet über beide Jahre 12 € weniger.",
+            "B is €12 cheaper across the two years."
+          ],
+          [
+            "A kostet über beide Jahre 8 € weniger.",
+            "A is €8 cheaper across the two years."
+          ],
+          [
+            "B kostet über beide Jahre 32 € weniger.",
+            "B is €32 cheaper across the two years."
+          ]
+        ],
+        "why": [
+          "A kostet 184 €, B vor der Einrichtung 168 €. Die Differenz ist 16 €. Über zwei Jahre spart B zweimal 16 € abzüglich einmal 20 €, also 12 €.",
+          "A is €184 and B is €168 before setup, a difference of €16. Across two years B saves €16 twice, minus a single €20 fee, leaving €12."
+        ]
+      }
+    ],
+    "domain": "judgement",
+    "target": "fieldwork"
+  },
+  {
+    "id": "judge_evidence",
+    "title": [
+      "Belege einordnen",
+      "Weigh evidence"
+    ],
+    "practice": [
+      "Verfolge im Alltagseinsatz jede Behauptung bis zur Quelle. Prüfe Bezugsgröße, Vergleichsgruppe und mögliche Verzerrungen.",
+      "In Fieldwork, trace each claim to its source. Check the denominator, comparison group and possible bias."
+    ],
+    "variants": [
+      {
+        "id": "judge_evidence_01",
+        "kind": "number",
+        "prompt": [
+          "Eine Lernplattform meldet, dass sich 24 von 40 freiwillig Befragten verbessert hätten. Insgesamt gab es 800 Teilnehmende. Bei welchem Prozentsatz aller Teilnehmenden liegt eine positive Rückmeldung vor?",
+          "A learning site says 24 of 40 volunteers who answered a survey improved. There were 800 participants in total. For what percentage of all participants do we have a positive report?"
+        ],
+        "answers": [
+          "3"
+        ],
+        "ask": [
+          "Was darf in eine ehrliche Überschrift?",
+          "Which headline is justified?"
+        ],
+        "options": [
+          [
+            "60 % der Antwortenden berichten eine Verbesserung. Die übrigen Teilnehmenden sind kaum erfasst.",
+            "60% of respondents report improving. Most participants were not heard from."
+          ],
+          [
+            "3 % der Teilnehmenden verbesserten sich. Der Rest konnte keinen Fortschritt erzielen.",
+            "3% of all participants improved. The rest were unable to make progress."
+          ],
+          [
+            "60 % der Teilnehmenden verbesserten sich nachweislich durch das Programm.",
+            "60% of participants demonstrably improved as a result of the programme."
+          ]
+        ],
+        "why": [
+          "24 von 800 sind 3 %. Unter den 40 Antwortenden sind es 60 %. Wer nicht antwortet, kann sich trotzdem verbessert haben. Ein Bericht allein belegt keine Ursache.",
+          "24 out of 800 is 3%. Among the 40 who replied it is 60%. Non-respondents might also have improved. A report by itself cannot establish a cause."
+        ]
+      },
+      {
+        "id": "judge_evidence_02",
+        "kind": "number",
+        "prompt": [
+          "Vor der neuen Verpackung kamen 6 von 200 Lieferungen beschädigt an, danach 5 von 500. Um wie viele Prozentpunkte sank der Anteil? Gib den Rückgang als positive Zahl an.",
+          "Before a packaging change, 6 of 200 deliveries arrived damaged. Afterwards 5 of 500 did. By how many percentage points did the damage rate fall? Give a positive number."
+        ],
+        "answers": [
+          "2"
+        ],
+        "ask": [
+          "Was fehlt für eine belastbare Aussage zur Wirkung der Verpackung?",
+          "What is missing for a convincing claim about the packaging's effect?"
+        ],
+        "options": [
+          [
+            "Ein Vergleich unter ähnlichen Bedingungen, etwa mit denselben Waren und Lieferwegen.",
+            "A comparison under similar conditions, such as the same goods and routes."
+          ],
+          [
+            "Eine Gegenüberstellung der absoluten Schadenszahlen anstelle der beiden Anteile.",
+            "A comparison of raw damage counts in place of the two rates."
+          ],
+          [
+            "Die Umrechnung des Rückgangs in Prozent anstelle von Prozentpunkten.",
+            "The fall expressed in relative percent instead of percentage points."
+          ]
+        ],
+        "why": [
+          "Die Quoten sind 3 % und 1 %. Das sind 2 Prozentpunkte Unterschied. Andere Waren oder Lieferwege könnten ebenfalls erklären, warum weniger Schäden gemeldet wurden.",
+          "The rates are 3% and 1%, a gap of 2 percentage points. Different goods or different routes might also explain the lower damage rate."
+        ]
+      },
+      {
+        "id": "judge_evidence_03",
+        "kind": "number",
+        "prompt": [
+          "Ein Verein testet zwei Einladungen. Von 200 Personen mit Version A kommen 30. Von 40 mit Version B kommen 12. Um wie viele Prozentpunkte liegt B vor A?",
+          "A club tests two invitations. Of 200 people receiving A, 30 attend. Of 40 receiving B, 12 attend. How many percentage points is B ahead?"
+        ],
+        "answers": [
+          "15"
+        ],
+        "ask": [
+          "B ging an die aktivsten Mitglieder. Was wäre ein besserer Test?",
+          "Only the most active members got B. Which test would improve the evidence?"
+        ],
+        "options": [
+          [
+            "Beim nächsten Termin die Personen zufällig auf A und B aufteilen.",
+            "Randomly assign members to A and B for the next event."
+          ],
+          [
+            "Noch einmal dieselben Mitglieder einladen, diesmal mit größeren Gruppen.",
+            "Invite the same types of members again, using larger groups."
+          ],
+          [
+            "Für beide Einladungen nur die Zahl der Gäste vergleichen.",
+            "Compare the number of guests from each invitation without using rates."
+          ]
+        ],
+        "why": [
+          "A brachte 15 %, B 30 %. Die Differenz von 15 Prozentpunkten kann an der Auswahl der Mitglieder liegen. Eine Zufallszuteilung mindert diese Verzerrung.",
+          "A drew 15% and B 30%. The 15-point difference might come from how members were chosen. Random assignment reduces that bias."
+        ]
+      },
+      {
+        "id": "judge_evidence_04",
+        "kind": "number",
+        "prompt": [
+          "Vier Personen warten 8, 10, 14 und 88 Minuten auf eine Antwort. Wie lang ist die mittlere Wartezeit nach dem Median in Minuten?",
+          "Four people wait 8, 10, 14 and 88 minutes for a reply. What is the median wait in minutes?"
+        ],
+        "answers": [
+          "12"
+        ],
+        "ask": [
+          "Welche Angabe eignet sich für einen Bericht über typische und sehr lange Wartezeiten?",
+          "What would capture both typical and very long waits in a report?"
+        ],
+        "options": [
+          [
+            "Median und Maximum zusammen zeigen die Mitte und die längste Wartezeit in dieser Stichprobe.",
+            "The median and maximum show the middle and the longest wait in this sample."
+          ],
+          [
+            "Der Mittelwert von 30 Minuten ist die beste Beschreibung für jede der vier Erfahrungen.",
+            "The mean of 30 minutes is the best account of each person's experience."
+          ],
+          [
+            "Ohne die 88 Minuten sind 14 Minuten eine sinnvolle Obergrenze für alle Anfragen.",
+            "Removing the 88 makes 14 minutes a reasonable upper bound for all requests."
+          ]
+        ],
+        "why": [
+          "Bei vier Werten ist der Median der Schnitt aus 10 und 14, also 12. Der Median verbirgt die 88 Minuten. Das Maximum ergänzt ihn, ohne zukünftige Wartezeiten zu garantieren.",
+          "For four observations the median is the average of 10 and 14, or 12. Adding the maximum reveals the 88-minute wait without promising a future limit."
+        ]
+      },
+      {
+        "id": "judge_evidence_05",
+        "kind": "number",
+        "prompt": [
+          "Zehn Nachrichtenportale berichten über eine Studie. Sieben schreiben dieselbe Pressemitteilung ab. Drei weitere nutzen jeweils einen anderen, unabhängigen Datensatz. Wie viele verschiedene Datengrundlagen gibt es einschließlich der Studie?",
+          "Ten news sites report a study. Seven repeat the same press release. Three others each use a different independent dataset. How many distinct bodies of data are there, including the original study?"
+        ],
+        "answers": [
+          "4"
+        ],
+        "ask": [
+          "Wie prüfst du eine strittige Zahl aus den sieben Berichten?",
+          "How should you check a disputed figure in the seven reports?"
+        ],
+        "options": [
+          [
+            "Originalstudie und Berechnung ansehen und die Messweise der anderen Datensätze vergleichen.",
+            "Read the original study and calculation, then compare how the other datasets measured it."
+          ],
+          [
+            "Die Zahl in den sieben Texten mitteln, um den Fehler der ursprünglichen Quelle zu verkleinern.",
+            "Average the figure in the seven texts to shrink the original source's error."
+          ],
+          [
+            "Die sieben Berichte gegen die drei anderen auszählen und die Mehrheit übernehmen.",
+            "Count the seven reports against the other three and follow the majority."
+          ]
+        ],
+        "why": [
+          "Die erste Studie zählt einmal, dazu kommen drei unabhängige Datensätze. Kopien sind keine unabhängigen Bestätigungen. Prüfe auch, ob überall das Gleiche gemessen wurde.",
+          "The study counts once. Add three independent datasets for four. Copies are not independent confirmations. Check whether each dataset measured the same thing."
+        ]
+      },
+      {
+        "id": "judge_evidence_06",
+        "kind": "number",
+        "prompt": [
+          "Ein Werkzeug spart laut Werbung 40 % Zeit. Im Test fällt die Dauer von 50 auf 30 Minuten. Im Alltag kommen für beide Varianten je 50 Minuten Vorbereitung dazu. Wie viel Prozent der gesamten Zeit spart das Werkzeug?",
+          "A tool advertises a 40% time saving. A task drops from 50 to 30 minutes. In routine use both versions also need 50 minutes of setup. What percentage of the total original time is saved?"
+        ],
+        "answers": [
+          "20"
+        ],
+        "ask": [
+          "Welche Zahl würdest du dem Team nennen?",
+          "Which figures would you give your team?"
+        ],
+        "options": [
+          [
+            "40 % für den Arbeitsschritt und 20 % einschließlich der gleichen Vorbereitung.",
+            "40% for the task and 20% including the unchanged setup."
+          ],
+          [
+            "40 % auch für den gesamten Ablauf, weil die Vorbereitung in beiden Fällen gleich ist.",
+            "40% for the whole process because setup is the same in both cases."
+          ],
+          [
+            "25 % für den Ablauf, da die 20 Minuten im Verhältnis zur neuen Zeit von 80 Minuten stehen.",
+            "25% for the process because the 20 minutes are compared with the new time of 80 minutes."
+          ]
+        ],
+        "why": [
+          "Der alte Ablauf dauert 100 Minuten, der neue 80. Die 20 Minuten Ersparnis werden durch die ursprünglichen 100 geteilt. Die Werbung bezieht sich nur auf den einzelnen Schritt.",
+          "The original process takes 100 minutes and the new one 80. Divide the 20 saved by the original 100. The advertisement refers only to the individual task."
+        ]
+      }
+    ],
+    "domain": "judgement",
+    "target": "fieldwork"
+  },
+  {
+    "id": "judge_plan",
+    "title": [
+      "Abhängigkeiten planen",
+      "Plan dependencies"
+    ],
+    "practice": [
+      "Skizziere im Alltagseinsatz, was gleichzeitig laufen kann. Prüfe, wo ein später Start die ganze Abgabe verschiebt.",
+      "In Fieldwork, sketch what can run at the same time. Find which delay moves the final deadline."
+    ],
+    "variants": [
+      {
+        "id": "judge_plan_01",
+        "kind": "number",
+        "prompt": [
+          "Nach 10 Minuten Einweisung beginnen zwei Teams gleichzeitig. Eines baut 35 Minuten auf. Das andere braucht 20 Minuten zum Testen. Danach brauchen beide zusammen 10 Minuten zur Freigabe. Wie viele Minuten dauert alles mindestens?",
+          "After a 10-minute briefing, two teams start at once. One needs 35 minutes for setup and the other 20 for testing. Both then spend 10 minutes signing off together. What is the minimum total in minutes?"
+        ],
+        "answers": [
+          "55"
+        ],
+        "ask": [
+          "Welchen Effekt haben 12 zusätzliche Testminuten?",
+          "What if testing takes an extra 12 minutes?"
+        ],
+        "options": [
+          [
+            "Der Endtermin bleibt gleich, weil der Aufbau noch länger dauert.",
+            "The finish stays the same since setup still takes longer."
+          ],
+          [
+            "Die Freigabe verschiebt sich um 12 Minuten, denn beide Teams müssen fertig sein.",
+            "Sign-off moves by 12 minutes because both teams must be ready."
+          ],
+          [
+            "Die Freigabe beginnt 3 Minuten früher, sobald der Test beendet ist.",
+            "Sign-off begins 3 minutes earlier as soon as the test ends."
+          ]
+        ],
+        "why": [
+          "10 + max(35, 20) + 10 = 55. Mit 32 Testminuten bleibt der Aufbau der längere Zweig. Drei Minuten Puffer bleiben im Test.",
+          "10 + max(35, 20) + 10 = 55. Testing now takes 32 minutes, so setup is still the longer branch. Testing has three minutes of slack left."
+        ]
+      },
+      {
+        "id": "judge_plan_02",
+        "kind": "number",
+        "prompt": [
+          "In 90 Minuten müssen vier Berichte nacheinander fertig sein. Jeder dauert 17 Minuten. Zwischen zwei Berichten brauchst du je 4 Minuten zum Wechseln. Für den Versand brauchst du am Schluss 5 Minuten. Wie viele Minuten bleiben als Reserve?",
+          "Four reports must be finished in sequence in 90 minutes. Each takes 17 minutes, with a 4-minute changeover between reports. Sending them at the end takes 5 minutes. How many minutes of slack remain?"
+        ],
+        "answers": [
+          "5"
+        ],
+        "ask": [
+          "Ein zusätzlicher Anruf dauert 8 Minuten. Was folgt?",
+          "A new phone call takes 8 minutes. What follows?"
+        ],
+        "options": [
+          [
+            "Ohne eine Änderung fehlen drei Minuten bis zur rechtzeitigen Abgabe.",
+            "Without another change you miss the deadline by three minutes."
+          ],
+          [
+            "Der Anruf passt, wenn du den Wechsel nach dem letzten Bericht streichst.",
+            "The call fits if you remove the changeover after the last report."
+          ],
+          [
+            "Der Anruf passt genau, wenn die Versandzeit zur Reserve gezählt wird.",
+            "The call fits exactly if sending time is counted as slack."
+          ]
+        ],
+        "why": [
+          "Vier Berichte brauchen 68 Minuten. Es gibt drei Wechsel, also 12 Minuten, plus 5 für den Versand. 90 − 85 = 5. Der Anruf ist drei Minuten zu lang.",
+          "Four reports take 68 minutes. Three changeovers add 12 and sending adds 5. That leaves 90 − 85 = 5 minutes. The call runs three minutes over."
+        ]
+      },
+      {
+        "id": "judge_plan_03",
+        "kind": "number",
+        "prompt": [
+          "Ein Drucker schafft 18 Karten pro Minute. Eine Person verpackt 12 pro Minute. Beides läuft gleichzeitig und der Drucker hat genügend Material. Um wie viele Karten pro Minute wächst der Stapel unverpackter Karten bei voller Auslastung?",
+          "A printer produces 18 cards per minute. A worker packs 12 per minute. Both run at full speed together with enough material. By how many cards per minute does the unpacked pile grow?"
+        ],
+        "answers": [
+          "6"
+        ],
+        "ask": [
+          "Ihr wollt auf Dauer mehr verpackte Karten pro Minute. Welche Änderung hilft zuerst?",
+          "You need more packed cards per minute over a long run. What should change first?"
+        ],
+        "options": [
+          [
+            "Verpacken auf 16 Karten pro Minute erhöhen.",
+            "Raise the packing rate to 16 cards per minute."
+          ],
+          [
+            "Den Drucker auf 24 Karten pro Minute beschleunigen.",
+            "Speed up the printer to 24 cards per minute."
+          ],
+          [
+            "Zusätzlich Platz für 100 unverpackte Karten schaffen.",
+            "Add space to store 100 unpacked cards."
+          ]
+        ],
+        "why": [
+          "18 − 12 = 6 Karten bleiben pro Minute liegen. Die langsamere Station begrenzt die Ausgabe auf 12. Mehr Platz verschiebt nur den Zeitpunkt, an dem die Ablage voll ist.",
+          "18 − 12 = 6 cards pile up each minute. The slower station limits output to 12. More storage only changes when the pile runs out of room."
+        ]
+      },
+      {
+        "id": "judge_plan_04",
+        "kind": "number",
+        "prompt": [
+          "Ein Zug fährt alle 30 Minuten ab 8.00 Uhr. Du erreichst den Bahnhof um 8.24 Uhr. Du benötigst acht Minuten bis zum Bahnsteig. Die Fahrt dauert 22 Minuten. Wie viele Minuten wartest du nach Erreichen des Bahnsteigs, wenn alles pünktlich ist?",
+          "Trains run every 30 minutes from 08:00. You reach the station at 08:24 and need eight minutes to get to the platform. The trip takes 22 minutes. How many minutes will you wait on the platform if all trains are on time?"
+        ],
+        "answers": [
+          "28"
+        ],
+        "ask": [
+          "Welchen Termin kannst du am Zielbahnhof frühestens zusagen, ohne Zeit für den Ausstieg einzurechnen?",
+          "What is your earliest arrival at the destination station, ignoring time to get off?"
+        ],
+        "options": [
+          [
+            "9.22 Uhr, weil du den Zug um 8.30 Uhr verpasst.",
+            "09:22, because you miss the 08:30 train."
+          ],
+          [
+            "8.52 Uhr, falls die Wartezeit am Bahnhof kurz bleibt.",
+            "08:52, provided the wait at the station is short."
+          ],
+          [
+            "9.00 Uhr, weil dann der nächste Zug abfährt.",
+            "09:00, because that is when the next train departs."
+          ]
+        ],
+        "why": [
+          "Um 8.32 Uhr bist du am Bahnsteig. Bis 9 Uhr wartest du 28 Minuten, dann fährst du 22 Minuten. Ankunft ist um 9.22 Uhr.",
+          "You reach the platform at 08:32. There are 28 minutes until 09:00, then 22 minutes of travel. You arrive at 09:22."
+        ]
+      },
+      {
+        "id": "judge_plan_05",
+        "kind": "number",
+        "prompt": [
+          "Für eine Präsentation bleiben sechs Arbeitsstunden. Du planst zwei für Recherche, drei für Folien und eine für die Probe. Du arbeitest allein nacheinander. Nun fällt die erste Stunde aus. Wie viele Stunden bleiben nach zwei Stunden Recherche für Folien und Probe zusammen?",
+          "You have six working hours for a talk. You plan two hours of research, three on slides and one for rehearsal, in sequence. Now you lose the first hour. After two hours of research, how many hours are left for slides and rehearsal combined?"
+        ],
+        "answers": [
+          "3"
+        ],
+        "ask": [
+          "Die einstündige Probe ist Pflicht. Du darfst die Folien kürzen. Was passt in den Plan?",
+          "Rehearsal must still take an hour. You may trim the slide deck. What fits?"
+        ],
+        "options": [
+          [
+            "Die Folien auf zwei Stunden begrenzen und eine Stunde proben.",
+            "Cap slides at two hours and rehearse for one."
+          ],
+          [
+            "Drei Stunden Folien erstellen und die Probe direkt anschließen.",
+            "Spend three hours making slides and rehearse immediately after."
+          ],
+          [
+            "Zwei Stunden für die Folien und zwei für die Probe vorsehen.",
+            "Set aside two hours each for slides and rehearsal."
+          ]
+        ],
+        "why": [
+          "Nach dem Ausfall bleiben fünf Stunden. Zwei braucht die Recherche, drei bleiben. Die verbindliche Probe lässt zwei Stunden für die Folien.",
+          "Five hours remain after the interruption. Two go to research, leaving three. The required rehearsal leaves two hours for slides."
+        ]
+      },
+      {
+        "id": "judge_plan_06",
+        "kind": "number",
+        "prompt": [
+          "Eine Bestellung braucht zwei volle Werktage zur Freigabe und danach drei zur Fertigung. Montag ist der erste Arbeitstag. Am Mittwoch ist geschlossen. Samstag und Sonntag sind frei. Wie viele Werktage der Bestellung sind bis einschließlich Freitag abgeschlossen?",
+          "An order needs two full working days for approval and then three for production. Monday is day one. The shop is closed Wednesday and on weekends. By the end of Friday, how many working days of the order have been completed?"
+        ],
+        "answers": [
+          "4"
+        ],
+        "ask": [
+          "Was ist bei der Lieferzusage zu beachten?",
+          "What matters when promising delivery?"
+        ],
+        "options": [
+          [
+            "Die Fertigung endet erst am folgenden Montag. Die Zustellung kommt noch dazu.",
+            "Production ends the following Monday. Allow additional time for delivery."
+          ],
+          [
+            "Die Fertigung endet Freitag, weil die Freigabe am Dienstag erteilt wird.",
+            "Production ends Friday because approval is granted on Tuesday."
+          ],
+          [
+            "Am folgenden Montag liegt die Bestellung bereits sicher beim Empfänger.",
+            "The customer is certain to have the order by the following Monday."
+          ]
+        ],
+        "why": [
+          "Montag und Dienstag sind für die Freigabe reserviert. Donnerstag und Freitag sind Fertigungstage eins und zwei. Erst Montag ist die Ware fertig. Eine Lieferdauer ist nicht angegeben.",
+          "Monday and Tuesday are for approval. Thursday and Friday are production days one and two. The goods are ready on Monday. Delivery time is unspecified."
+        ]
+      }
+    ],
+    "domain": "judgement",
+    "target": "fieldwork"
+  },
+  {
+    "id": "judge_risk",
+    "title": [
+      "Entscheiden unter Unsicherheit",
+      "Decide under uncertainty"
+    ],
+    "practice": [
+      "Notiere vor der Entscheidung dein Ziel, den schlimmsten tragbaren Ausgang und eine prüfbare Vorhersage. Vergleiche sie später mit dem Ergebnis.",
+      "Before deciding, write down your goal, the worst outcome you can accept and a prediction. Compare it with the result later."
+    ],
+    "variants": [
+      {
+        "id": "judge_risk_01",
+        "kind": "number",
+        "prompt": [
+          "Der schnelle Weg dauert in drei von vier vergleichbaren Fällen 12 Minuten, sonst 36. Der andere Weg dauert sicher 22 Minuten. Wie viele Minuten dauert der schnelle Weg im Mittel nach diesem Modell?",
+          "A shortcut takes 12 minutes on three out of four comparable trips and 36 otherwise. The other route always takes 22 minutes. Under this model, how many minutes does the shortcut take on average?"
+        ],
+        "answers": [
+          "18"
+        ],
+        "ask": [
+          "Du musst innerhalb von 25 Minuten da sein. Verspätung ist ausgeschlossen. Was wählst du?",
+          "You have a hard 25-minute deadline. Being late is unacceptable. Which route fits?"
+        ],
+        "options": [
+          [
+            "Den sicheren Weg, der in diesem Modell unter der Grenze bleibt.",
+            "Take the reliable route. Under this model it meets the limit."
+          ],
+          [
+            "Den schnellen Weg, weil sein Mittelwert unter der Grenze liegt.",
+            "Take the shortcut because its average is below the limit."
+          ],
+          [
+            "Den schnellen Weg, da er bei drei von vier Fahrten 13 Minuten Reserve lässt.",
+            "Take the shortcut because three in four trips leave 13 minutes to spare."
+          ]
+        ],
+        "why": [
+          "(3 × 12 + 36) ÷ 4 = 18. Der Mittelwert ist günstig, doch 36 Minuten überschreiten die Grenze. Eine feste Frist verlangt hier die sichere Variante.",
+          "(3 × 12 + 36) ÷ 4 = 18. The average is attractive, but 36 minutes exceeds the limit. The strict deadline calls for the reliable route."
+        ]
+      },
+      {
+        "id": "judge_risk_02",
+        "kind": "number",
+        "prompt": [
+          "Von zwanzig gleich wahrscheinlichen Szenarien fällt in zweien das einzige Testgerät aus. Wie hoch ist das modellierte Ausfallrisiko in Prozent?",
+          "Twenty equally likely plans model a trial. In two, the only test device fails. What is the modelled percentage risk of failure?"
+        ],
+        "answers": [
+          "10"
+        ],
+        "ask": [
+          "Ein Ersatzgerät ist gratis, aber am selben Anschluss. Was musst du vor einer neuen Schätzung wissen?",
+          "A second device is free but uses the same connection. What should you find out first?"
+        ],
+        "options": [
+          [
+            "Ob ein gemeinsamer Auslöser beide Geräte gleichzeitig treffen kann.",
+            "Whether a shared cause could take both devices out at once."
+          ],
+          [
+            "Ob der alte Ausfallanteil auf die Hälfte sinkt, weil sich die Gerätezahl verdoppelt.",
+            "Whether the old failure fraction halves because the device count doubles."
+          ],
+          [
+            "Ob sich aus 10 % pro Gerät durch Multiplikation unmittelbar 1 % Gesamtrisiko ergibt.",
+            "Whether 10% per device immediately implies a 1% risk of losing both."
+          ]
+        ],
+        "why": [
+          "Zwei von zwanzig bedeuten 10 %. Die Multiplikation zweier Einzelrisiken setzt hier Unabhängigkeit voraus. Bei einem gemeinsamen Auslöser ist das fraglich.",
+          "Two out of twenty is 10%. Multiplying the individual risks to get the joint risk requires independence here. A shared cause could violate it."
+        ]
+      },
+      {
+        "id": "judge_risk_03",
+        "kind": "number",
+        "prompt": [
+          "Ein wetterabhängiger Stand bringt bei Sonne 60 € Überschuss und bei Regen 30 € Verlust. Du rechnest mit 60 % Sonne, sonst Regen. Wie hoch ist der erwartete Überschuss in Euro?",
+          "An outdoor stall produces a €60 surplus in sun and a €30 loss in rain. You estimate 60% sun, otherwise rain. What is the expected surplus in euros?"
+        ],
+        "answers": [
+          "24"
+        ],
+        "ask": [
+          "Ein Innenstand bringt sicher 20 €. Ziel ist ein möglichst hoher Durchschnitt über viele vergleichbare Tage. Die Verluste sind tragbar. Was passt?",
+          "An indoor stall guarantees €20. You can absorb losses and want the largest mean over many similar days. Which fits?"
+        ],
+        "options": [
+          [
+            "Im Modell bringt der Außenstand pro Tag durchschnittlich 4 € mehr ein.",
+            "The outdoor stall leads by €4 per day on average in this model."
+          ],
+          [
+            "Der Innenstand liegt vorn, weil ein regnerischer Tag den Überschuss senkt.",
+            "The indoor stall leads since a rainy day cuts the surplus."
+          ],
+          [
+            "Beide liegen gleichauf, wenn man nur die zwei möglichen Wetterlagen zählt.",
+            "The stalls tie if you count just the two possible weather states."
+          ]
+        ],
+        "why": [
+          "0,6 × 60 − 0,4 × 30 = 24 €. Das sind im Mittel 4 € mehr als drinnen. Für einen einzelnen Tag bleibt der Verlust möglich.",
+          "0.6 × 60 − 0.4 × 30 = €24. This averages €4 more than indoors. An individual day can still end in a loss."
+        ]
+      },
+      {
+        "id": "judge_risk_04",
+        "kind": "number",
+        "prompt": [
+          "Unter 100 Meldungen waren zehn echte Störungen. Das System erkannte sechs davon und gab zusätzlich 18 Fehlalarme aus. Wie viele echte Störungen erkannte es nicht?",
+          "Of 100 messages, ten reported genuine faults. A system flagged six of these and produced 18 more false alarms. How many genuine faults did it miss?"
+        ],
+        "answers": [
+          "4"
+        ],
+        "ask": [
+          "Du erhältst einen zufällig ausgewählten Alarm aus dem Test. Welcher Anteil der Alarme war echt?",
+          "Pick an alert at random from this test. What fraction of alerts were genuine?"
+        ],
+        "options": [
+          [
+            "Ein Viertel, denn es gab 24 Alarme.",
+            "One quarter, since there were 24 alerts."
+          ],
+          [
+            "Drei Fünftel, denn es gab zehn echte Störungen.",
+            "Three fifths, since there were ten genuine faults."
+          ],
+          [
+            "Sechs Prozent, denn es gab 100 Meldungen.",
+            "Six percent, since there were 100 messages."
+          ]
+        ],
+        "why": [
+          "Von zehn echten Störungen blieben vier unerkannt. Die sechs Treffer und 18 Fehlalarme ergeben 24 Alarme. 6 ÷ 24 = 25 %. Die 60 % beschreiben dagegen den erkannten Anteil aller echten Störungen.",
+          "Four of the ten faults went undetected. Six hits and 18 false alarms give 24 alerts. 6 ÷ 24 = 25%. The 60% figure describes the share of genuine faults detected."
+        ]
+      },
+      {
+        "id": "judge_risk_05",
+        "kind": "number",
+        "prompt": [
+          "Du kannst heute 45 Plätze für je 3 € reservieren. Später kosten sie 4 € pro Person, dann buchst du nur die tatsächlich benötigten Plätze. Es kommen 36 bis 45 Personen. Wie viele Plätze bleiben bei nur 36 Gästen aus der heutigen Reservierung ungenutzt?",
+          "Today you can reserve 45 seats at €3 each. Later they cost €4 each but you only book what you need. Between 36 and 45 people will attend. How many of today's reserved seats go unused if just 36 come?"
+        ],
+        "answers": [
+          "9"
+        ],
+        "ask": [
+          "Alle Gäste brauchen einen Platz. Beide Varianten haben dieselbe Kapazität von 45. Welche ist günstiger?",
+          "Each guest needs a seat. Both options have the same 45-seat capacity. Which costs less?"
+        ],
+        "options": [
+          [
+            "Heute reservieren, weil schon die kleinste spätere Buchung 144 € kostet.",
+            "Book today, because even a later booking for 36 guests would cost €144."
+          ],
+          [
+            "Die spätere Buchung, weil du bei 36 Gästen neun leere Plätze vermeidest.",
+            "Booking later, because with 36 guests you avoid nine empty seats."
+          ],
+          [
+            "Ab 36 Gästen sind beide gleich teuer, da freie Plätze keinen Wert haben.",
+            "They cost the same from 36 guests on because empty seats have no value."
+          ]
+        ],
+        "why": [
+          "45 − 36 = 9. Heute kosten 45 Plätze 135 €. Selbst die kleinste spätere Buchung kostet 36 × 4 = 144 €. Leere Plätze allein bestimmen die Kosten nicht.",
+          "45 − 36 = 9. Today's 45 seats cost €135. Even the smallest later booking costs 36 × 4 = €144. Empty seats alone do not decide the cost."
+        ]
+      },
+      {
+        "id": "judge_risk_06",
+        "kind": "number",
+        "prompt": [
+          "Bei einem Workshop wurden bereits 80 € für die Gestaltung ausgegeben. Der Betrag ist nicht erstattbar. Weiterzumachen kostet zusätzlich 45 €. Die erwarteten Einnahmen ab heute betragen 60 €. Wie hoch ist der erwartete Vorteil des Weitermachens in Euro gegenüber Abbruch ohne weitere Kosten?",
+          "A workshop already cost €80 in non-refundable design work. Continuing costs another €45, with expected receipts of €60 from now on. What is the expected advantage in euros of continuing over cancelling at no further cost?"
+        ],
+        "answers": [
+          "15"
+        ],
+        "ask": [
+          "Heute ergibt sich eine andere Nutzung derselben Zeit mit einem sicheren Nettoertrag von 22 €. Du maximierst den erwarteten Ertrag. Was nun?",
+          "A different use of the same time now offers a certain €22 net. You want the highest expected return. What now?"
+        ],
+        "options": [
+          [
+            "Mit der anderen Nutzung derselben Zeit bleiben dir 7 € mehr.",
+            "The alternative leaves you €7 better off from today onwards."
+          ],
+          [
+            "Den Workshop fortsetzen, um die 80 € wenigstens teilweise hereinzuholen.",
+            "Continue the workshop to recover at least some of the €80."
+          ],
+          [
+            "Den Workshop fortsetzen, weil 60 € mehr sind als 22 €.",
+            "Continue the workshop because €60 is more than €22."
+          ]
+        ],
+        "why": [
+          "Ab heute bleiben 60 − 45 = 15 €. Die 80 € fehlen bei beiden Entscheidungen. Für die Alternative bleiben 22 €, also 7 € mehr.",
+          "From today the workshop nets €60 − €45 = €15. The €80 is gone either way. The alternative nets €22, which is €7 more."
+        ]
+      }
+    ],
+    "domain": "judgement",
+    "target": "fieldwork"
+  }
+]

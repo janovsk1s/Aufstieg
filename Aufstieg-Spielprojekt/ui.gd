@@ -33,6 +33,7 @@ var lang=preload("res://i18n/language.gd").new()
 var english:bool:
 	get:return lang.english
 
+var bindings=preload("res://action_keys.gd").new()
 var keys=preload("res://tastatur.gd").new()
 var timing=preload("res://zeit.gd").new()
 var face={}
@@ -93,19 +94,19 @@ func setup_ui():
 		"title":preload("res://art/fonts/BarlowCondensed-Bold.ttf"),
 		"race":preload("res://art/fonts/BarlowCondensed-BlackItalic.ttf")
 	}
-	var team=preload("res://art/pulse/team.png")
+	var sheet=preload("res://art/horizon/equipment.png")
 	for i in 4:
 		var frame=AtlasTexture.new()
-		frame.atlas=team
-		var sz=team.get_size()*.5
+		frame.atlas=sheet
+		var sz=sheet.get_size()*.5
 		frame.region=Rect2(Vector2(sz.x*(i%2)+3,sz.y*int(i/2)+3),sz-Vector2(6,6))
 		frame.filter_clip=true
 		art[CODES[i]]=frame
-	art.fox=preload("res://art/pulse/fuchs.png")
-	art.fest=preload("res://art/pulse/fest.png")
+	art.fox=art.ma
+	art.fest=preload("res://art/horizon/lights.png")
 	art.map=art.fest
-	art.home=preload("res://art/pulse/start.png")
-	art.emblem=preload("res://art/emblem.svg")
+	art.home=preload("res://art/horizon/departure.png")
+	art.emblem=preload("res://art/flux.svg")
 	back=TextureRect.new()
 	back.expand_mode=TextureRect.EXPAND_IGNORE_SIZE
 	back.size=Vector2(1600,900)
@@ -116,10 +117,24 @@ func setup_ui():
 	fx.mouse_filter=Control.MOUSE_FILTER_IGNORE
 	add_child(fx)
 	fx.draw.connect(world)
+	bindings.setup(self)
 	keys.setup(self)
 	setup_audio()
 	if not auto: DisplayServer.window_set_min_size(Vector2i(960,540))
 	Engine.max_fps=120
+
+static func play_cap(refresh):
+	if not is_finite(refresh) or refresh<=0:return 120
+	return clampi(floori(refresh),120,240)
+
+var last_render_screen=""
+func match_display():
+	if last_render_screen==screen or DisplayServer.get_name()=="headless":return
+	last_render_screen=screen
+	if screen in bindings.GAMES:
+		var hz=DisplayServer.screen_get_refresh_rate(DisplayServer.window_get_current_screen())
+		Engine.max_fps=play_cap(hz)
+	else:Engine.max_fps=120
 
 func setup_audio():
 	var idx=AudioServer.get_bus_index(mix_bus)
@@ -135,7 +150,7 @@ func setup_audio():
 	sprint_music=loop_sound("sprint",-11.)
 	sprint_music.bus=mix_bus
 	wind=loop_sound("wind",-60.)
-	for key in ["cell","full","dash","move","touch","think","good","gate","jump","slide","hit","land","launch","slow","finish","step0","step1","hoover","press","stamp","radio","till","folio","clock","dodge","repel","out","lock","unseal"]:
+	for key in ["cell","full","dash","move","touch","think","good","gate","jump","slide","hit","land","launch","slow","finish","step0","step1","hoover","press","stamp","radio","till","folio","clock","dodge","repel","out","lock","unseal","frost"]:
 		sounds[key]=load("res://art/audio/"+key+".wav")
 	if show_music and not auto:music.play()
 
@@ -218,6 +233,7 @@ func _process(delta):
 		if rem<=30: clock_lbl.add_theme_color_override("font_color",RED)
 
 func page(bg="map",dim=.0):
+	match_display()
 	timing.detach()
 	if tts_id!="" and screen!="radio":
 		DisplayServer.tts_stop()
@@ -339,6 +355,24 @@ func btn(text,x,y,w,h,fn,kind="dark",px=22,par=null,key=""):
 	var b=Button.new()
 	b.focus_mode=Control.FOCUS_ALL
 	b.mouse_default_cursor_shape=Control.CURSOR_POINTING_HAND
+	var fg=button_state(b,kind)
+	place(b,x,y,w,h,par)
+	if text!="":txt(text,10,2,w-20,h-4,px,fg,"strong",b,1)
+	if kind not in ["off","glass","blank"] and not auto:
+		b.pivot_offset=Vector2(w*.5,h*.5)
+		b.mouse_entered.connect(lift_button.bind(b,1.009))
+		b.mouse_exited.connect(lift_button.bind(b,1.0))
+	b.pressed.connect(func():
+		if b.disabled or not b.is_visible_in_tree():return
+		play()
+		fn.call())
+	if key!="":hooks[key]=b
+	b.tooltip_text=""
+	return b
+
+# Repaint an existing choice without replacing the input tree or focus.
+func button_state(b,kind):
+	b.disabled=kind=="off"
 	var fill=DARK
 	var edge=BORDER
 	var fg=PAPER
@@ -377,19 +411,9 @@ func btn(text,x,y,w,h,fn,kind="dark",px=22,par=null,key=""):
 		if k=="focus" or kind=="blank": f=CLEAR
 		b.add_theme_stylebox_override(k,style(f,GOLD if (hc and kind!="blank") or k=="focus" else edge,3,2 if hc or k=="focus" else 1,0))
 	b.add_theme_stylebox_override("focus",StyleBoxEmpty.new())
-	place(b,x,y,w,h,par)
-	if text!="":txt(text,10,2,w-20,h-4,px,fg,"strong",b,1)
-	if kind not in ["off","glass","blank"] and not auto:
-		b.pivot_offset=Vector2(w*.5,h*.5)
-		b.mouse_entered.connect(lift_button.bind(b,1.009))
-		b.mouse_exited.connect(lift_button.bind(b,1.0))
-	b.pressed.connect(func():
-		if b.disabled or not b.is_visible_in_tree():return
-		play()
-		fn.call())
-	if key!="":hooks[key]=b
-	b.tooltip_text=""
-	return b
+	for child in b.get_children():
+		if child is Label:child.add_theme_color_override("font_color",fg)
+	return fg
 
 func lift_button(b,k):
 	if not moving or b.disabled:return

@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "capacity",
+    "title": [
+      "Freie Zeit",
+      "Time available"
+    ],
+    "principle": [
+      "Zähle zuerst die fest verplanten Minuten und rechne rückwärts vom Ende.",
+      "Count commitments first and work backwards from the deadline."
+    ],
+    "habit": [
+      "Plane vor der nächsten Schicht eine Aufgabe mit einem festen Endpunkt und Zeit für den Weg.",
+      "Before your next shift, give one task a firm stop time and allow for travel."
+    ],
+    "cases": [
+      {
+        "brief": [
+          "Bis zur Abfahrt sind es 95 Minuten. Für den Weg brauchst du 18, für den Druck 12. Plane 10 Minuten Reserve ein. Deine Probe dauert 60 Minuten am Stück.",
+          "You have 95 minutes before departure. Walking takes 18, printing takes 12. Keep a 10-minute buffer. Your mock takes 60 uninterrupted minutes."
+        ],
+        "ask": [
+          "Wie viele Minuten bleiben zum Lernen?",
+          "How many minutes remain for studying?"
+        ],
+        "calc": [
+          95,
+          "-",
+          18,
+          "-",
+          12,
+          "-",
+          10
+        ],
+        "options": [
+          [
+            "Jetzt ein kürzeres Kapitel bearbeiten.",
+            "Work through a shorter chapter now."
+          ],
+          [
+            "Die ganze Probe jetzt starten.",
+            "Start the entire mock now."
+          ],
+          [
+            "Die Probe jetzt mit einer Pause beginnen.",
+            "Start the mock now with a break."
+          ]
+        ],
+        "why": [
+          "Für die vollständige Probe fehlen fünf Minuten. Eine Pause löst das nicht. Nutze das Zeitfenster für ein abschließbares Kapitel.",
+          "The full mock needs five more minutes. A break does not fix that. Choose a chapter you can finish."
+        ]
+      },
+      {
+        "brief": [
+          "Ein stiller Raum ist 130 Minuten frei. Du brauchst 15 Minuten für den Aufbau, 25 für die Korrektur und 10 fürs Aufräumen. Das komplette Schreibtraining dauert 80 Minuten.",
+          "A quiet room is free for 130 minutes. Setup takes 15 minutes, marking 25 and cleanup 10. The full writing exercise takes 80 minutes."
+        ],
+        "ask": [
+          "Wie viel reine Schreibzeit ist maximal möglich?",
+          "How many minutes of actual writing are available?"
+        ],
+        "calc": [
+          130,
+          "-",
+          15,
+          "-",
+          25,
+          "-",
+          10
+        ],
+        "options": [
+          [
+            "Das vollständige Training passt genau.",
+            "The full exercise fits exactly."
+          ],
+          [
+            "Auf 70 Minuten kürzen, sonst fehlt Zeit.",
+            "Cut it to 70 minutes or overrun."
+          ],
+          [
+            "Zwei 45-Minuten-Texte einplanen.",
+            "Schedule two 45-minute texts."
+          ]
+        ],
+        "why": [
+          "Mit genau 80 Minuten passt die Einheit. Für einen zweiten Text oder eine Unterbrechung gibt es keine Reserve.",
+          "The exercise fits in exactly 80 minutes. There is no spare time for a second piece or an interruption."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "switching",
+    "title": [
+      "Wechselkosten",
+      "Switching costs"
+    ],
+    "principle": [
+      "Vergleiche den Vorteil je Vorgang mit dem einmaligen Aufwand und dem Nutzungszeitraum.",
+      "Compare the benefit per task with the one-off cost and the time you will use it."
+    ],
+    "habit": [
+      "Stoppe eine Routine dreimal. Prüfe, wie oft eine Änderung nötig wäre, bis sie sich lohnt.",
+      "Time a routine three times. Work out how often you must repeat it for a change to pay off."
+    ],
+    "cases": [
+      {
+        "brief": [
+          "Ein Makro kostet 45 Minuten Einrichtung und spart pro Liste 3 Minuten. Es bleiben zwölf Listen. Danach ändert sich das Format. Die Qualität wäre gleich.",
+          "Setting up a macro takes 45 minutes and saves 3 minutes per list. Twelve lists remain before the format changes. Quality would be equal."
+        ],
+        "ask": [
+          "Nach wie vielen Listen ist die Einrichtungszeit genau eingespart?",
+          "How many lists would exactly repay the setup time?"
+        ],
+        "calc": [
+          45,
+          "/",
+          3
+        ],
+        "options": [
+          [
+            "Die zwölf Listen weiter von Hand machen.",
+            "Finish the twelve lists manually."
+          ],
+          [
+            "Das Makro für alle zwölf Listen bauen.",
+            "Build the macro for all twelve lists."
+          ],
+          [
+            "Erst sechs Listen bearbeiten, dann umstellen.",
+            "Do six lists by hand before switching."
+          ]
+        ],
+        "why": [
+          "Bei zwölf Listen sparst du nur 36 Minuten. Der Wechsel kostet in diesem Zeitraum neun Minuten zusätzlich.",
+          "Twelve lists save just 36 minutes. Switching would cost nine extra minutes over this period."
+        ]
+      },
+      {
+        "brief": [
+          "Eine neue Vorlage kostet 32 Minuten und spart bei jedem der nächsten 18 Berichte vier Minuten. Sie ist bereits geprüft und die Berichte sind gleich aufgebaut.",
+          "A new template takes 32 minutes to set up and saves four minutes on each of the next 18 reports. It has been tested and the reports use the same structure."
+        ],
+        "ask": [
+          "Wie viele Minuten gewinnst du nach Abzug der Einrichtung?",
+          "How many minutes do you gain after setup?"
+        ],
+        "calc": [
+          18,
+          "×",
+          4,
+          "-",
+          32
+        ],
+        "options": [
+          [
+            "Die Vorlage ab dem ersten Bericht einsetzen.",
+            "Use the template from the first report."
+          ],
+          [
+            "Erst ab Bericht elf auf die Vorlage umsteigen.",
+            "Switch to the template at report eleven."
+          ],
+          [
+            "Beim bisherigen Ablauf für alle 18 bleiben.",
+            "Keep the current process for all 18."
+          ]
+        ],
+        "why": [
+          "Acht Berichte decken den Aufwand. Zehn weitere bringen den Zeitgewinn. Ein späterer Start verschenkt einen Teil davon.",
+          "Eight reports cover setup. Ten more produce the saving. Delaying the switch gives away part of it."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "denominator",
+    "title": [
+      "Wen hast du gefragt?",
+      "Who answered?"
+    ],
+    "principle": [
+      "Beziehe eine Quote auf die richtige Gruppe. Prüfe, wer überhaupt antworten konnte.",
+      "Use the right denominator and check who had a chance to respond."
+    ],
+    "habit": [
+      "Suche bei der nächsten Prozentangabe die Grundgesamtheit und eine Gruppe, die fehlen könnte.",
+      "For the next percentage you see, find the population and one group that may be missing."
+    ],
+    "cases": [
+      {
+        "brief": [
+          "Von 240 Beschäftigten beantworten 60 eine Umfrage. 48 davon wünschen einen späteren Beginn. Nur der Frühdienst hatte Zugriff.",
+          "Of 240 staff, 60 respond to a survey. Of those, 48 want a later start. Only the early shift had access."
+        ],
+        "ask": [
+          "Wie viel Prozent aller Beschäftigten haben ausdrücklich zugestimmt?",
+          "What percentage of all staff explicitly agreed?"
+        ],
+        "calc": [
+          48,
+          "×",
+          100,
+          "/",
+          240
+        ],
+        "options": [
+          [
+            "Die anderen Schichten gezielt befragen.",
+            "Ask the other shifts directly."
+          ],
+          [
+            "80 % Zustimmung in der Firma melden.",
+            "Report 80% support across the company."
+          ],
+          [
+            "Alle fehlenden Stimmen als Nein zählen.",
+            "Count all missing responses as no."
+          ]
+        ],
+        "why": [
+          "48 von 60 sind 80 % der Antworten. Für die ganze Belegschaft sind nur 48 Zusagen belegt. Über die übrigen Wünsche weißt du nichts.",
+          "48 of 60 is 80% of replies. You have 48 confirmed yes votes across the workforce. The remaining preferences are unknown."
+        ]
+      },
+      {
+        "brief": [
+          "Alle 120 Vereinsmitglieder stimmen ab. 72 wählen Freitag, 36 Samstag und 12 enthalten sich. Eine absolute Mehrheit aller Mitglieder entscheidet.",
+          "All 120 members vote. 72 choose Friday, 36 Saturday and 12 abstain. A majority of all members decides."
+        ],
+        "ask": [
+          "Wie viel Prozent aller Mitglieder wählen Freitag?",
+          "What percentage of all members choose Friday?"
+        ],
+        "calc": [
+          72,
+          "×",
+          100,
+          "/",
+          120
+        ],
+        "options": [
+          [
+            "Freitag hat die erforderliche Mehrheit.",
+            "Friday has the required majority."
+          ],
+          [
+            "Die Enthaltungen erfordern eine Stichwahl.",
+            "The abstentions require a second vote."
+          ],
+          [
+            "Samstag gewinnt mit den Enthaltungen.",
+            "Saturday wins with the abstentions."
+          ]
+        ],
+        "why": [
+          "Schon 61 von 120 Stimmen reichen. Freitag hat 72. Die Enthaltungen bleiben im Nenner.",
+          "61 votes out of 120 would suffice. Friday has 72. Abstentions stay in the denominator."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bottleneck",
+    "title": [
+      "Wo stockt es?",
+      "Find the bottleneck"
+    ],
+    "principle": [
+      "Bei aufeinanderfolgenden Arbeitsschritten bestimmt der langsamste Schritt die dauerhafte Leistung.",
+      "The slowest stage limits sustained output in a sequence."
+    ],
+    "habit": [
+      "Beobachte einen wiederkehrenden Ablauf und miss, vor welchem Schritt sich Arbeit staut.",
+      "Watch a repeated process and check where unfinished work queues up."
+    ],
+    "cases": [
+      {
+        "brief": [
+          "Ein laufendes Team erfasst 40 Anträge pro Stunde, prüft 24 und verschickt 35. Alle drei Stationen sind besetzt, genug Arbeit liegt bereit.",
+          "An operating team enters 40 requests per hour, checks 24 and sends 35. Every station is staffed and there is a backlog."
+        ],
+        "ask": [
+          "Wie viele fertige Anträge sind in drei Stunden bei gleichbleibendem Durchsatz möglich?",
+          "How many requests can be completed in three hours at this steady rate?"
+        ],
+        "calc": [
+          24,
+          "×",
+          3
+        ],
+        "options": [
+          [
+            "Die Prüfung um acht pro Stunde beschleunigen.",
+            "Speed up checking by eight per hour."
+          ],
+          [
+            "Den Versand um zehn pro Stunde steigern.",
+            "Increase dispatch by ten per hour."
+          ],
+          [
+            "Die Erfassung um zwölf pro Stunde steigern.",
+            "Increase intake by twelve per hour."
+          ]
+        ],
+        "why": [
+          "Die Prüfung begrenzt den Ablauf auf 24 pro Stunde. Mit acht zusätzlichen Prüfungen steigt der Durchsatz auf 32.",
+          "Checking caps output at 24 per hour. Eight more checks raise throughput to 32."
+        ]
+      },
+      {
+        "brief": [
+          "Nach einer Umstellung schaffen drei Stationen 38, 42 und 30 Stück pro Stunde. Eine einzige Station kann zehn Stück mehr schaffen. Die Arbeit läuft bereits.",
+          "After a change the three stations handle 38, 42 and 30 units per hour. One station can handle ten more. Work is already flowing."
+        ],
+        "ask": [
+          "Welcher neue Durchsatz pro Stunde ist bei optimaler Wahl möglich?",
+          "What is the best possible new throughput per hour?"
+        ],
+        "calc": [
+          38
+        ],
+        "options": [
+          [
+            "Die dritte Station auf 40 erhöhen.",
+            "Raise station three to 40."
+          ],
+          [
+            "Die erste Station auf 48 erhöhen.",
+            "Raise station one to 48."
+          ],
+          [
+            "Die zweite Station auf 52 erhöhen.",
+            "Raise station two to 52."
+          ]
+        ],
+        "why": [
+          "Nach der Erhöhung sind es 38, 42 und 40. Nun begrenzt die erste Station die Leistung auf 38.",
+          "The new rates are 38, 42 and 40. Station one now limits throughput to 38."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "verify",
+    "title": [
+      "KI gegen Original",
+      "AI versus source"
+    ],
+    "principle": [
+      "Überprüfe eine wichtige Zusammenfassung am Original und führe eine unabhängige Rechnung aus.",
+      "Check an important summary against the source and recompute it independently."
+    ],
+    "habit": [
+      "Öffne bei der nächsten KI-Antwort eine Originalquelle und prüfe eine konkrete Aussage selbst.",
+      "For your next AI answer, open an original source and check one specific claim yourself."
+    ],
+    "cases": [
+      {
+        "brief": [
+          "Ein Assistent nennt als Anmeldeschluss 18 Uhr. Auf der aktuellen Seite des Veranstalters steht 16 Uhr. Jetzt ist es 15.20 Uhr. Das Formular braucht 25 Minuten.",
+          "An assistant says registration closes at 18:00. The organiser’s current page says 16:00. It is 15:20. The form takes 25 minutes."
+        ],
+        "ask": [
+          "Wie viele Minuten Puffer hast du, wenn du sofort beginnst?",
+          "How many minutes of buffer do you have if you start now?"
+        ],
+        "calc": [
+          40,
+          "-",
+          25
+        ],
+        "options": [
+          [
+            "Jetzt ausfüllen und die Bestätigung sichern.",
+            "Apply now and save the confirmation."
+          ],
+          [
+            "Bis 16.30 Uhr auf eine zweite KI warten.",
+            "Wait until 16:30 for another AI response."
+          ],
+          [
+            "Den alten Termin aus dem Chat übernehmen.",
+            "Use the earlier chat’s closing time."
+          ]
+        ],
+        "why": [
+          "Die aktuelle Veranstalterseite ist für diese Frist maßgeblich. Du wärst um 15.45 Uhr fertig und hast noch eine Viertelstunde.",
+          "Use the organiser’s current deadline. You would finish at 15:45 with a quarter of an hour left."
+        ]
+      },
+      {
+        "brief": [
+          "Eine KI fasst den aktuellen Kursplan mit zwölf Terminen à 90 Minuten zusammen. Der Plan nennt zehn Termine à 90 und zwei Werkstätten à 60 Minuten.",
+          "An AI summary describes twelve 90-minute sessions. The current syllabus lists ten 90-minute sessions and two 60-minute workshops."
+        ],
+        "ask": [
+          "Um wie viele Minuten überschätzt die KI die Gesamtdauer?",
+          "By how many minutes does the AI overstate total time?"
+        ],
+        "calc": [
+          90,
+          "-",
+          60,
+          "×",
+          2
+        ],
+        "options": [
+          [
+            "Die beiden Werkstätten getrennt rechnen.",
+            "Calculate the two workshops separately."
+          ],
+          [
+            "Den Mittelwert aus beiden Angaben nehmen.",
+            "Average the two reported totals."
+          ],
+          [
+            "Mit zwölf identischen Terminen planen.",
+            "Plan for twelve identical sessions."
+          ]
+        ],
+        "why": [
+          "Die Termine stimmen in der Anzahl überein. Jede Werkstatt ist aber 30 Minuten kürzer. Auch eine plausible Zusammenfassung kann eine Unterscheidung verlieren.",
+          "The number of meetings matches. Each workshop is 30 minutes shorter. A plausible summary can erase a key distinction."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pilot",
+    "title": [
+      "Kleiner Versuch",
+      "Small experiment"
+    ],
+    "principle": [
+      "Bestimme vor einem Versuch, welches Ergebnis deine Entscheidung ändern würde.",
+      "Decide before an experiment what result would change your mind."
+    ],
+    "habit": [
+      "Wähle für eine kleine, umkehrbare Änderung ein messbares Erfolgskriterium und ein Enddatum.",
+      "Choose a measurable success criterion and a stop date for a small reversible change."
+    ],
+    "cases": [
+      {
+        "brief": [
+          "Ein Verein testet zwei Termine mit je 20 Plätzen. Ab 75 % Belegung an beiden Tagen wird verlängert. Es kommen 16 und 14 Personen.",
+          "A club tests two sessions with 20 seats each. It will extend the trial if both sessions fill at least 75% of seats. Attendance is 16 and 14."
+        ],
+        "ask": [
+          "Wie viele Plätze müssen je Termin mindestens belegt sein?",
+          "How many seats must be filled at each session?"
+        ],
+        "calc": [
+          20,
+          "×",
+          75,
+          "/",
+          100
+        ],
+        "options": [
+          [
+            "Noch nicht verlängern. Der zweite Tag liegt darunter.",
+            "Hold off. The second session falls short."
+          ],
+          [
+            "Verlängern. Der Durchschnitt erreicht die Hürde.",
+            "Extend. The average meets the threshold."
+          ],
+          [
+            "Verlängern. Der erste Tag übertrifft das Ziel.",
+            "Extend. The first session exceeds the target."
+          ]
+        ],
+        "why": [
+          "Der Durchschnitt beträgt 15, die Vorgabe gilt aber für jeden einzelnen Tag. Verschiebe das Ziel nicht nach dem Ergebnis.",
+          "The average is 15, but the rule applies to each day. Resist changing the goal after seeing the results."
+        ]
+      },
+      {
+        "brief": [
+          "Diesmal zählen beide Termine zusammen. Mindestens 70 % von insgesamt 50 Plätzen müssen belegt sein. Beim ersten Termin waren 13, beim zweiten 22 Personen da.",
+          "This time the sessions count together. At least 70% of the 50 seats must be filled. Attendance was 13 and 22."
+        ],
+        "ask": [
+          "Wie viele belegte Plätze sind insgesamt mindestens nötig?",
+          "What is the minimum total number of occupied seats?"
+        ],
+        "calc": [
+          50,
+          "×",
+          70,
+          "/",
+          100
+        ],
+        "options": [
+          [
+            "Verlängern. Das gemeinsame Ziel ist erreicht.",
+            "Extend. The joint target has been met."
+          ],
+          [
+            "Ablehnen. Der erste Termin war zu schwach.",
+            "Reject. The first session was too weak."
+          ],
+          [
+            "Ablehnen. Nur mehr als 70 % reichen.",
+            "Reject. Only more than 70% counts."
+          ]
+        ],
+        "why": [
+          "13 plus 22 ergibt genau 35. Bei einer gemeinsamen Mindestquote zählt die Gleichheit mit.",
+          "13 plus 22 gives exactly 35. Meeting a minimum exactly is sufficient."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "retention",
+    "title": [
+      "Was bleibt?",
+      "What sticks?"
+    ],
+    "principle": [
+      "Prüfe mit Abstand an einer neuen Aufgabe, was sich ohne Hilfe abrufen lässt.",
+      "Use a fresh task after a delay to check what you can retrieve on your own."
+    ],
+    "habit": [
+      "Löse morgen einen neuen Fall ohne Unterlagen. Wo stockst du zuerst?",
+      "Tomorrow try a new problem with your notes shut. Where do you first get stuck?"
+    ],
+    "cases": [
+      {
+        "brief": [
+          "Zwei gleich schwere Mathe-Sätze, je 20 Minuten Übung. Beim erneuten Lesen fühlten sich 18 von 20 Beispielen klar an. Eine Woche später löst du im neuen Test nach Lesen 11, nach eigenem Abrufen 15 von 20.",
+          "Two comparable maths sets get 20 minutes each. When rereading, 18 out of 20 examples felt clear. A week later, on fresh tests, you solve 11 of 20 after rereading and 15 of 20 after recall."
+        ],
+        "ask": [
+          "Wie viele Aufgaben mehr gelingen nach dem Abrufen beim späteren Test?",
+          "How many more problems did you solve after recall on the later test?"
+        ],
+        "calc": [
+          15,
+          "-",
+          11
+        ],
+        "options": [
+          [
+            "Abrufen erneut testen, die Sätze tauschen.",
+            "Repeat the trial with the sets swapped."
+          ],
+          [
+            "Lesen wählen, denn 18 sind mehr als 15.",
+            "Use reading because 18 is more than 15."
+          ],
+          [
+            "Immer vier zusätzliche Treffer einplanen.",
+            "Expect four extra answers every time."
+          ]
+        ],
+        "why": [
+          "Vergleiche die beiden späteren Tests. Das Gefühl beim Lesen misst etwas anderes. Der Tausch hilft zu prüfen, ob der Unterschied am Aufgabensatz lag.",
+          "Compare the two delayed tests. Feeling familiar is a different measure. Swapping the sets checks whether material difficulty influenced the result."
+        ]
+      },
+      {
+        "brief": [
+          "Am Freitag willst du fünf Minuten auf Englisch frei sprechen. Du hast vorher drei Übungsblöcke zu je 20 Minuten. In jedem Block sollen zwei vollständige Vorträge Platz haben.",
+          "On Friday you want to speak freely in English for five minutes. You have three 20-minute practice blocks beforehand. Each must include two complete talks."
+        ],
+        "ask": [
+          "Wie viele Minuten bleiben insgesamt für Feedback und Überarbeitung?",
+          "How many minutes in total remain for feedback and revision?"
+        ],
+        "calc": [
+          20,
+          "-",
+          5,
+          "-",
+          5,
+          "×",
+          3
+        ],
+        "options": [
+          [
+            "Jeweils sprechen, Feedback nutzen, nochmals sprechen.",
+            "Speak, use feedback, then speak again in each block."
+          ],
+          [
+            "Drei Blöcke lesen, am Freitag erstmals sprechen.",
+            "Read in all three blocks, speak first on Friday."
+          ],
+          [
+            "Sechs Vorträge halten und alle übrige Zeit streichen.",
+            "Give six talks and drop the remaining time."
+          ]
+        ],
+        "why": [
+          "Pro Block bleiben zehn Minuten. Nutze sie, um eine Schwäche zu finden und im zweiten Durchgang zu korrigieren. Prüfe am Freitag ein unbekanntes Thema.",
+          "Ten minutes remain per block. Identify one weakness and correct it in the second talk. Check a new topic on Friday."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "components",
+    "title": [
+      "Von Grund auf",
+      "From the parts"
+    ],
+    "principle": [
+      "Zerlege eine Schätzung in prüfbare Einzelposten. Rechne nur zusammen, was du wirklich brauchst.",
+      "Break an estimate into testable parts. Include only what the task actually requires."
+    ],
+    "habit": [
+      "Schätze die nächste Aufgabe in Teilen. Vergleiche die Summe nachher mit der gestoppten Zeit.",
+      "Estimate the next task in parts. Compare the sum with the time it actually took."
+    ],
+    "cases": [
+      {
+        "brief": [
+          "„Ein Video braucht zwei Stunden.“ Heute sind es 6 Clips mit je 8 Minuten Schnitt, eine Tonspur mit 12 Minuten und 15 Minuten Export. Keine weiteren Schritte. Dein Zeitfenster hat 80 Minuten.",
+          "“A video takes two hours.” Today there are six clips needing eight minutes of editing each, 12 minutes for sound and 15 minutes to export. Nothing else is needed. You have 80 minutes."
+        ],
+        "ask": [
+          "Wie viele Minuten dauert diese Version nach der neuen Schätzung?",
+          "How many minutes will this version take by the new estimate?"
+        ],
+        "calc": [
+          6,
+          "×",
+          8,
+          "+",
+          12,
+          "+",
+          15
+        ],
+        "options": [
+          [
+            "Jetzt starten und den kleinen Puffer prüfen.",
+            "Start now and monitor the small buffer."
+          ],
+          [
+            "Auf ein Zeitfenster von zwei Stunden warten.",
+            "Wait for a two-hour window."
+          ],
+          [
+            "Zwei weitere Clips in die 80 Minuten nehmen.",
+            "Add two more clips to the 80 minutes."
+          ]
+        ],
+        "why": [
+          "Die fünf Minuten Reserve sind knapp. Miss nach dem ersten Clip nach. Ein weiterer Clip bräuchte schon acht Minuten.",
+          "Five minutes of slack is tight. Measure after the first clip. Even one extra clip would need eight minutes."
+        ]
+      },
+      {
+        "brief": [
+          "Für ein Fest sind 14 Kisten zu transportieren. Pro Fahrt passen vier Kisten in den Wagen. Jede Hin- und Rückfahrt dauert 16 Minuten. Auch nach der letzten Fahrt muss der Wagen zurück. Der Raum ist 55 Minuten offen.",
+          "There are 14 crates for an event. The cart holds four per trip. Each round trip takes 16 minutes. You must return the cart even after the last load. The room is open for 55 minutes."
+        ],
+        "ask": [
+          "Wie viele Minuten dauert der gesamte Transport mindestens?",
+          "How many minutes will the full job take at minimum?"
+        ],
+        "calc": [
+          4,
+          "×",
+          16
+        ],
+        "options": [
+          [
+            "Längere Öffnung für mindestens vier Fahrten klären.",
+            "Arrange a longer window covering at least four trips."
+          ],
+          [
+            "Mit drei Fahrten im vorhandenen Fenster planen.",
+            "Plan for three trips in the current window."
+          ],
+          [
+            "Eine halbe Fahrt für zwei Kisten ansetzen.",
+            "Use half a trip for the last two crates."
+          ]
+        ],
+        "why": [
+          "Drei Fahrten reichen für zwölf Kisten. Die übrigen zwei brauchen eine ganze Fahrt. Vier Fahrten überschreiten das Zeitfenster um neun Minuten.",
+          "Three trips carry twelve crates. The final two still need a full round trip. Four trips exceed the window by nine minutes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evidence",
+    "title": [
+      "Zufall oder Wirkung?",
+      "What changed?"
+    ],
+    "principle": [
+      "Vergleiche faire Bedingungen. Eine Veränderung allein sagt noch nicht, was sie ausgelöst hat.",
+      "Compare like with like. A change alone cannot identify its cause."
+    ],
+    "habit": [
+      "Ändere morgen genau einen Faktor. Schreibe vorher auf, woran du den Unterschied erkennen würdest.",
+      "Change one thing tomorrow. Write down what difference you would expect to see first."
+    ],
+    "cases": [
+      {
+        "brief": [
+          "Montag schaffst du 27 richtige Aufgaben in 9 Minuten ohne Musik. Dienstag sind es 40 in 10 Minuten mit Musik. Am Dienstag sind die Zahlen kleiner.",
+          "On Monday you solve 27 problems correctly in nine minutes without music. On Tuesday you solve 40 in ten minutes with music. Tuesday’s numbers are smaller."
+        ],
+        "ask": [
+          "Um wie viele richtige Aufgaben pro Minute steigt die Rate?",
+          "How many more correct answers per minute did you get?"
+        ],
+        "calc": [
+          40,
+          "/",
+          10,
+          "-",
+          3
+        ],
+        "options": [
+          [
+            "Mit gleich schweren Sätzen abwechselnd testen.",
+            "Alternate music using equally difficult sets."
+          ],
+          [
+            "Musik als Ursache der 13 Treffer festhalten.",
+            "Credit music for all 13 extra answers."
+          ],
+          [
+            "Tempo anhand der Zahl 40 allein beurteilen.",
+            "Judge speed using the total of 40 alone."
+          ]
+        ],
+        "why": [
+          "27 ÷ 9 ergibt drei, 40 ÷ 10 vier pro Minute. Schwierigkeitsgrad und Musik haben sich gleichzeitig geändert. Halte auch die Fehlerquote fest.",
+          "27 ÷ 9 gives three and 40 ÷ 10 four per minute. Music and task difficulty both changed. Track the error rate too."
+        ]
+      },
+      {
+        "brief": [
+          "Für zwei Menüvarianten werden 200 Gäste zufällig und gleich verteilt. In A finden 74 von 100 die Öffnungszeiten, in B sind es 82 von 100. Vorab gilt der größere Wert als Grund für einen zweiten Test.",
+          "Two hundred guests are randomly split evenly between two menus. In A, 74 of 100 find the opening times. In B, 82 of 100 do. The pre-agreed rule is to retest the higher result."
+        ],
+        "ask": [
+          "Wie groß ist der Abstand in Prozentpunkten?",
+          "What is the gap in percentage points?"
+        ],
+        "calc": [
+          82,
+          "-",
+          74
+        ],
+        "options": [
+          [
+            "B mit einer neuen Gruppe erneut testen.",
+            "Retest B with a fresh group."
+          ],
+          [
+            "B spart jedem Gast acht Prozent der Zeit.",
+            "B saves each guest eight percent of the time."
+          ],
+          [
+            "A bevorzugen, weil 74 mehr als die Hälfte ist.",
+            "Prefer A because 74 is over half."
+          ]
+        ],
+        "why": [
+          "Die Regel bezieht sich auf den Anteil der erfolgreichen Gäste. Die Daten sagen nichts über die benötigte Zeit. Ein zweiter Test prüft, wie stabil der Abstand ist.",
+          "The rule concerns the share of successful guests. There is no data on time taken. A second test checks how stable the difference is."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "user",
+    "title": [
+      "Am echten Problem",
+      "The real problem"
+    ],
+    "principle": [
+      "Beobachte einen vollständigen Ablauf. Eine Verbesserung muss dort ankommen, wo sie gebraucht wird.",
+      "Watch a whole task. Test improvements where the person doing the work will actually feel them."
+    ],
+    "habit": [
+      "Bitte jemanden, dir eine schwierige Stelle zu zeigen. Beobachte erst, bevor du einen Vorschlag machst.",
+      "Ask someone to show you a sticking point. Watch them try before suggesting a fix."
+    ],
+    "cases": [
+      {
+        "brief": [
+          "Von 50 Leuten brechen 20 eine Anmeldung ab. Du beobachtest alle 20. Zwölf scheitern am Datumsfeld, fünf am Passwort, drei haben keinen Termin. Du kannst einen Fehler beheben.",
+          "Of 50 people, 20 quit during sign-up. You observe all 20. Twelve get stuck on the date, five on the password and three find no appointment. You can address one issue."
+        ],
+        "ask": [
+          "Wie viel Prozent der Abbrüche betreffen das Datum?",
+          "What percentage of the dropouts involve the date?"
+        ],
+        "calc": [
+          12,
+          "×",
+          100,
+          "/",
+          20
+        ],
+        "options": [
+          [
+            "Datumsbeispiel testen, fertige Anmeldungen zählen.",
+            "Test a date example and count completed sign-ups."
+          ],
+          [
+            "Passwortfeld ändern, weil es fünf Personen betrifft.",
+            "Change the password field because it affects five."
+          ],
+          [
+            "Zwölf zusätzliche Abschlüsse sofort zusagen.",
+            "Promise twelve extra sign-ups immediately."
+          ]
+        ],
+        "why": [
+          "Das Datum betrifft die größte beobachtete Gruppe. Ob ein Beispiel tatsächlich hilft und ob die Anmeldung danach gelingt, zeigt erst der Test.",
+          "The date affects the biggest observed group. A test will tell you if an example helps and whether people can finish afterwards."
+        ]
+      },
+      {
+        "brief": [
+          "Am Empfang gibt es 18 Rückfragen pro Tag. Zehn zur Anreise dauern je eine Minute. Acht zur Umbuchung dauern je sechs Minuten. Dein Ziel ist weniger Gesprächszeit. Beide Änderungen würden die jeweilige Zeit halbieren.",
+          "A desk handles 18 questions a day. Ten about directions take a minute each. Eight about rebooking take six minutes each. You want to cut call time. Each change would halve time for its own topic."
+        ],
+        "ask": [
+          "Wie viele Minuten gewinnt die bessere Änderung täglich?",
+          "How many minutes would the better change save per day?"
+        ],
+        "calc": [
+          8,
+          "×",
+          6,
+          "/",
+          2
+        ],
+        "options": [
+          [
+            "Den Ablauf für Umbuchungen verbessern.",
+            "Improve the rebooking process."
+          ],
+          [
+            "Die häufigere Frage zur Anreise bearbeiten.",
+            "Tackle the more common directions question."
+          ],
+          [
+            "Nach Anzahl der Fragen unentschieden werten.",
+            "Call it a tie based on question counts."
+          ]
+        ],
+        "why": [
+          "Die Anreise kostet zehn Minuten, die Umbuchung 48. Gleiche relative Einsparung bedeutet hier fünf oder 24 Minuten pro Tag.",
+          "Directions cost ten minutes and rebooking costs 48. The same relative reduction saves five or 24 minutes per day."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "value",
+    "title": [
+      "Welches Ziel zählt?",
+      "Which goal matters?"
+    ],
+    "principle": [
+      "Lege die relevante Messgröße fest, bevor du dich mit anderen oder mit gestern vergleichst.",
+      "Choose the measure that matters before comparing with others or with yesterday."
+    ],
+    "habit": [
+      "Schreib eine Zahl auf, die dein Ziel direkt misst. Prüfe morgen, ob du sie statt einer bloßen Aktivität verbessert hast.",
+      "Pick a number that directly reflects your goal. Check tomorrow if it improved along with your activity."
+    ],
+    "cases": [
+      {
+        "brief": [
+          "Ein anderer Kurs schafft 120 Klicks pro Stunde. Du willst morgen möglichst viele Regeln ohne Hilfe anwenden. In gleichen Zeitblöcken bleiben von 24 Karten zwölf Regeln hängen, von 18 selbst formulierten Beispielen 15.",
+          "Another course gets 120 clicks per hour. You want more rules you can apply unaided tomorrow. In equal sessions, you retain 12 rules from 24 cards and 15 from 18 examples you produced yourself."
+        ],
+        "ask": [
+          "Um wie viele Regeln übertrifft der bessere Block den anderen beim späteren Abruf?",
+          "How many more rules did the better session yield at delayed recall?"
+        ],
+        "calc": [
+          15,
+          "-",
+          12
+        ],
+        "options": [
+          [
+            "Neue Beispiele schreiben und später prüfen.",
+            "Write fresh examples and test them later."
+          ],
+          [
+            "Den Kurs mit 120 Klicks nachahmen.",
+            "Copy the course with 120 clicks."
+          ],
+          [
+            "Karten wählen, um sechs mehr abzuhaken.",
+            "Choose cards to tick off six more items."
+          ]
+        ],
+        "why": [
+          "Die 15 selbst angewendeten Regeln liegen näher am Ziel. Der Vergleich gilt für diesen Versuch. Ein neuer Satz schützt vor einem Zufallstreffer.",
+          "The 15 independently applied rules are closer to your goal. That conclusion is specific to this trial. Try a new set to check it."
+        ]
+      },
+      {
+        "brief": [
+          "Ein freiwilliges Team will bis Abend möglichst viele brauchbare Datensätze liefern. Paket A hat 140 Zeilen mit 35 Fehlern. Paket B hat 115 Zeilen mit vier Fehlern. Jeder Fehler betrifft eine andere Zeile. Nur fehlerfreie Zeilen zählen.",
+          "A volunteer team wants the most usable records by tonight. Package A has 140 rows with 35 errors. B has 115 rows with four errors. Each error affects a different row. Only clean rows count."
+        ],
+        "ask": [
+          "Wie viele brauchbare Zeilen hat das bessere Paket?",
+          "How many usable rows are in the better package?"
+        ],
+        "calc": [
+          115,
+          "-",
+          4
+        ],
+        "options": [
+          [
+            "Paket B mit sechs brauchbaren Zeilen mehr.",
+            "Package B with six more usable rows."
+          ],
+          [
+            "Paket A mit 25 erfassten Zeilen mehr.",
+            "Package A with 25 more rows entered."
+          ],
+          [
+            "Paket B mit 31 brauchbaren Zeilen mehr.",
+            "Package B with 31 more usable rows."
+          ]
+        ],
+        "why": [
+          "A liefert 105 und B liefert 111. Die Differenz der Fehlerzahlen allein würde den Unterschied der Paketgrößen übersehen.",
+          "A yields 105 and B yields 111. The difference in error counts overlooks the difference in package sizes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uncertainty",
+    "title": [
+      "Plan mit Reserve",
+      "Plan for uncertainty"
+    ],
+    "principle": [
+      "Unterscheide einen typischen Ablauf von einer festen Grenze. Plane Ausweichschritte im Voraus.",
+      "Distinguish a typical outcome from a hard constraint. Plan fallbacks in advance."
+    ],
+    "habit": [
+      "Lege für morgen eine konkrete Uhrzeit fest, zu der du auf Plan B wechselst, falls etwas fehlt.",
+      "Set a specific time tomorrow to switch to a backup plan if something is missing."
+    ],
+    "cases": [
+      {
+        "brief": [
+          "Vor der Abgabe bleiben 75 Minuten. Der Export dauert 20 bis 48 Minuten, die Kontrolle immer 12. Der Upload dauert bis zu 10 Minuten. Du willst auch im längsten Fall rechtzeitig fertig sein.",
+          "You have 75 minutes before a deadline. Export takes 20 to 48 minutes, checking always takes 12 and uploading takes up to ten. You must finish even in the slowest case."
+        ],
+        "ask": [
+          "Wie viele Minuten kannst du vorher höchstens noch bearbeiten?",
+          "How many minutes at most can you spend editing first?"
+        ],
+        "calc": [
+          75,
+          "-",
+          48,
+          "-",
+          12,
+          "-",
+          10
+        ],
+        "options": [
+          [
+            "Jetzt speichern und spätestens in fünf Minuten starten.",
+            "Save now and start in five minutes at the latest."
+          ],
+          [
+            "Mit 20 Minuten Export rechnen und weiterarbeiten.",
+            "Budget 20 minutes to export and keep editing."
+          ],
+          [
+            "15 Minuten ändern und dann alles durchführen.",
+            "Make changes for 15 minutes then do every step."
+          ]
+        ],
+        "why": [
+          "Mit den angegebenen Obergrenzen brauchen die drei Schritte 70 Minuten. Mehr Bearbeitung gefährdet die Abgabe. Unerwartete Verzögerungen bleiben möglich.",
+          "At their stated upper limits, the three steps need 70 minutes. More editing risks the deadline. Unexpected delays are still possible."
+        ]
+      },
+      {
+        "brief": [
+          "Um 17:00 startet ein Treffen. Es ist 16:15. Deine übliche Strecke dauert 32 bis 51 Minuten. Die alternative Strecke dauert 39 bis 42 Minuten. Beide starten vor deiner Tür.",
+          "A meeting starts at 17:00. It is 16:15. Your usual route takes 32 to 51 minutes. The alternative takes 39 to 42 minutes. Both start at your door."
+        ],
+        "ask": [
+          "Wie viele Minuten Puffer gibt die bessere Strecke im ungünstigsten angegebenen Fall?",
+          "How many minutes of slack does the better route give in its worst listed case?"
+        ],
+        "calc": [
+          45,
+          "-",
+          42
+        ],
+        "options": [
+          [
+            "Jetzt die alternative Strecke nehmen.",
+            "Take the alternative route now."
+          ],
+          [
+            "Die übliche Strecke wegen ihrer Bestzeit nehmen.",
+            "Use the usual route for its best time."
+          ],
+          [
+            "Noch fünf Minuten warten und die Alternative nehmen.",
+            "Wait five minutes before taking the alternative."
+          ]
+        ],
+        "why": [
+          "Die übliche Strecke kann sechs Minuten zu lang sein. Die Alternative passt in das Fenster, solange du höchstens drei Minuten wartest.",
+          "The usual route could run six minutes over. The alternative fits if you wait at most three minutes."
+        ]
+      }
+    ]
+  }
+]

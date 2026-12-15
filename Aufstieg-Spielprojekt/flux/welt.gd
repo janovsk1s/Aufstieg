@@ -4,6 +4,10 @@ const Geo=preload("res://sprint/geo.gd")
 const Track=preload("res://sprint/kurs.gd")
 const L=preload("res://flux/strecken.gd")
 const MACHINES=preload("res://flux/gegner.gd")
+const Fleet=preload("res://flux/flotte.gd")
+var hangar=preload("res://flux/maschinen.gd").new()
+var fleet=Fleet.new()
+var card=-1
 const LIME=Color("daff20")
 const BLACK=Color("0a1021")
 const PALE=Color("fcf9eb")
@@ -49,7 +53,9 @@ func light(scene,index):
 	city.sunlight.light_energy=tone[8]
 	city.sunlight.rotation_degrees=Vector3(-36.,[-42.,33.,-38.,44.,-55.,-40.][index],0.)
 	city.solid.set_shader_parameter("fill",tone[9])
-	city.windows_mat.set_shader_parameter("night",.96)
+	city.surface_light(tone,[.86,.52,.96,.78,.42,.93][index],.96)
+	drones.solid.set_shader_parameter("bounce",Color(tone[6]))
+	drones.solid.set_shader_parameter("night",.96)
 
 func menu(scene,index:int,move:bool):
 	active=[]
@@ -65,9 +71,18 @@ func menu(scene,index:int,move:bool):
 	highlight=-1
 	display.clear()
 	paint.clear()
-	var kind=L.TWINS if info.foe==L.TWINS else (L.HUNTER if info.foe==L.CROWN else info.foe)
+	exhibit(Fleet.card_for(info.foe),move)
+
+func exhibit(number:int,move:bool):
+	for rig in display:
+		rig.node.hide()
+		rig.node.queue_free()
+	display.clear()
+	card=posmod(number,Fleet.CARDS.size())
+	var data=Fleet.CARDS[card]
+	var kind=data[1]
 	for j in (2 if kind==L.TWINS else 1):
-		display.append(drones.spawn(city.route_root,kind,info.foe==L.CROWN))
+		display.append(hangar.spawn(drones,city.route_root,data[0],kind,data[2]))
 		if kind==L.RUNNER:display.back().core.scale.y=.94
 	preview(0.,move)
 
@@ -82,15 +97,21 @@ func preview(dt,move:bool):
 	for i in display.size():
 		var rig=display[i]
 		var depth=5.28
-		if slot in [1,2]:depth=12.4
-		if slot==3:depth=7.45+i*1.04
-		if slot==5:depth=6.55
+		var wide=rig.kind in [L.GLIDER,L.RUNNER]
+		if wide:depth=12.4
+		if rig.kind==L.TWINS:depth=7.45+i*1.04
+		if rig.boss:depth=7.41
+		if card==1:depth=4.74
+		if card==2:depth=5.75
 		var tilt=.084*sin(1.43*t+1.4-i)+(.1 if i==0 else -.12)
 		var rot=Basis.from_euler(Vector3(-.085+.08*sin(.9*t),-.47+.16*sin(.77*t+i),tilt))
-		var pos=Vector3(depth*(.327 if slot in [1,2] else .353),depth*.089+sin(2.07*t+i)*.086,-depth)
-		if slot==3:pos+=Vector3(-1.06 if i==0 else 1.61,.71 if i==0 else -.61,0.)
+		var pos=Vector3(depth*(.327 if wide else .353),depth*.089+sin(2.07*t+i)*.086,-depth)
+		if rig.kind==L.TWINS:pos+=Vector3(-1.06 if i==0 else 1.61,.71 if i==0 else -.61,0.)
+		if card==0:
+			rot=Basis.from_euler(Vector3(.56+.045*sin(t),-.32+.09*sin(t*.71),tilt+.044))
+			pos.y-=.53
 		rig.node.global_transform=city.cam.global_transform*Transform3D(rot.scaled(Vector3.ONE*.45),pos*.45)
-		drones.pose(rig,t,.55,not move)
+		hangar.pose(drones,rig,t,.55,not move)
 	city.tick(dt,move)
 
 func road_marks():
@@ -108,11 +129,12 @@ func road_marks():
 
 func dress(scene,r):
 	display.clear()
+	fleet.reset()
 	paint.clear()
 	highlight=-1
-	light(scene,r.stage_id)
+	light(scene,r.waves.sky if r.endless else r.stage_id)
 	city.env.fog_density=.0029
-	city.env.adjustment_saturation=1.12
+	city.env.adjustment_saturation=1.02
 	# Reuse one formation of each kind. An entire level can have 75 attacks
 	# but only the active one needs articulated meshes in the scene tree.
 	formations.clear()
@@ -131,13 +153,14 @@ func dress(scene,r):
 	if not r.endless:arches(r)
 
 func bind_foes():
+	Fleet.cast_batch(city.pieces)
 	for entry in city.pieces:
 		if not entry.has("enemy") or entry.has("rigs"):continue
-		var id=entry.enemy+(16 if entry.boss else 0)
+		var id=entry.enemy+(32 if entry.boss else 0)+entry.shell*8
 		if not formations.has(id):
 			var rigs=[]
 			for j in (2 if entry.enemy==L.TWINS else 1):
-				var rig=drones.spawn(city.route_root,entry.enemy,entry.boss)
+				var rig=hangar.spawn(drones,city.route_root,entry.shell,entry.enemy,entry.boss)
 				rig.node.hide()
 				rigs.append(rig)
 			formations[id]=rigs
@@ -206,6 +229,7 @@ func mark_road(r,b):
 			mesh.scale=Vector3.ONE*maxf(.001,1.-smoothstep(b.d+1.,b.d+5.,d))
 
 func animate(r,dt):
+	fleet.observe(r)
 	var move=r.game.moving
 	if move:timer+=dt
 	var t=timer if move else .0
@@ -248,4 +272,4 @@ func animate(r,dt):
 		y=lerpf(high,y,drop)
 		var orient=Basis.from_euler(Vector3(-.19*(1.-drop),-.14*x*(1.-attack),flank*(.28+drifting)*(1.-drop)))
 		rig.node.transform=Transform3D(Track.basis(d)*orient,Track.pos(d,x,y))
-		drones.pose(rig,t,smoothstep(.05,.73,u),not move)
+		hangar.pose(drones,rig,t,smoothstep(.05,.73,u),not move)

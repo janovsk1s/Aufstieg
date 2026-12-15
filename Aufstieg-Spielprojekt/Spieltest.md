@@ -1,3 +1,187 @@
+# FLUX · Windows 2.9.0
+
+[Aktueller Prüfbericht](../reports/brp/final/RESULTS.md) · [Leistung und Spiele](../reports/brp/final/GAMES.md) · [Download](https://github.com/janovsk1s/Aufstieg/releases/tag/v2.9.0)
+
+Die folgenden Abschnitte dokumentieren frühere Tests und ihre damaligen lokalen Dateien.
+
+# FLUX · Lokale Windows-Ausgabe 2.7.0
+
+Am 13. Dezember 2026 mit Godot 4.5.1 Standard unter Windows getestet. Alle Probeläufe nutzten getrennte Testprofile. Die Dateien der Version 2.6.0 bleiben erhalten.
+
+| Prüfung | Ergebnis |
+| --- | --- |
+| Test der Academy-Daten | 5 014 Prüfungen ohne Fehler. Enthalten sind 147 Lektionen, 735 Aufgaben, Lernpfade, Fälligkeit, Eingaben und Tutor-Antworten mit Testdaten. |
+| Layout | Je Oberfläche 3 370 Ansichten und 45 744 Steuerelemente geprüft. Alle 541 Diagrammzustände zusätzlich mit OpenGL gezeichnet. |
+| Windows-Export | Deutsch mit 3 840 × 2 160 und Englisch mit 1 600 × 900. Je 525 Elemente in 23 Ansichten und 17 beim Fortsetzen. Übung, Hilfe, Anwendung, Rückkehr und drei simulierte Folgetermine bestanden. |
+| Handy | Ein- und Ausgabe mit Vorschau und Rücknahme. Deutsch und Englisch mit sechs Lektionen, angefangenem Entwurf und drei simulierten Folgeterminen in beide Richtungen getestet. Eine aus Android exportierte Datei zusätzlich in Godot geprüft. [Details](../FLUX-Mobile/Checks.md) |
+| Spielstand | Einen mit der 2.6.0-EXE angelegten Teststand in 2.7.0 mit --learning --weiter fortgesetzt. |
+| Lokale Installation | 58 Prüfungen für ZIP und EXE einschließlich Hash, Zurücksetzen und manipulierter Testkopie bestanden. |
+| Schutz des Laufspiels | sprint/laufwerk.gd, sprint/kurs.gd, flux/jagd.gd, flux/strecken.gd, flux/reaktion.gd und flux/echo.gd stimmen byteweise mit 10a9dec7 überein. |
+
+Die simulierten Tage prüfen die Logik. Es gab keinen 90-Tage-Versuch mit Lernenden. Tutor-Anfragen wurden mit Testantworten geprüft. Kein produktiver API-Aufruf und keine Veröffentlichung.
+
+| Datei | Bytes | SHA-256 |
+| --- | ---: | --- |
+| FLUX-2.7.0.exe | 162 072 272 | `5e391aaed30c4946be04c508c31acab9e75c862d5d0da9702af864efca347a44` |
+| FLUX-Freunde-2.7.0.zip | 92 344 218 | `8f9eb3ac7b528044916ba841009b7e314aaa6049ed86a301739d23c80a58f9d7` |
+
+```text
+godot --headless --path . --script res://tests/academy_tests.gd -- --testlauf
+godot --headless --path . --script res://tests/academy_layout_tests.gd -- --testlauf --english
+godot --path . --script res://tests/academy_layout_tests.gd -- --testlauf --all-graphs
+godot --path . -- --testlauf --academy-test
+godot --path . -- --testlauf --academy-test --weiter
+godot --headless --path . --script res://tests/install_tests.gd -- --testlauf --bundle --current
+```
+
+# FLUX · Test der lokalen Windows-Ausgabe 2.6.0
+
+Am 13. Dezember 2026 unter Windows x86-64 mit Godot 4.5.1 Standard, OpenGL-Kompatibilitätsrenderer und NVIDIA GeForce RTX 5070 geprüft. Dieses Update bleibt lokal. Die Programme verwendeten getrennte Testprofile. Die EXE ist nicht digital signiert.
+
+## Ergebnis
+
+**149 Läufe der ausgelieferten Windows-Fassung bestanden.** Alle 149 Protokolle enthalten `ENDE  0`. Bei der Prüfung der Protokolle traten keine gemeldeten Fehler oder Warnungen auf. Die Tastaturtests zählten 45 393 Bedienelemente in 7 202 Ansichten einschließlich Wiederholungen. Vierzehn Läufe aus dem ZIP bestätigten die Größe des gerenderten Bildes mit 3 840 × 2 160 Pixeln.
+
+| Gruppe | Läufe | Bedienelemente | Ansichten |
+| --- | ---: | ---: | ---: |
+| Deutsch, bisherige Abläufe | 44 | 12 503 | 1 804 |
+| Englisch, bisherige Abläufe | 40 | 13 250 | 1 871 |
+| Missionen, Zeiterfassung und Vollgas-Vorbereitung | 7 | 10 138 | 2 134 |
+| Spielstände aus 2.5.0 in 2.6.0 fortgesetzt | 9 | 137 | 14 |
+| Persönliche Checks, AURORA und Suchflug mit Rückrufen, je zwei Sprachen und zwei Starts | 12 | 1 662 | 274 |
+| Grafikausgabe aus dem entpackten ZIP | 35 | 7 695 | 1 102 |
+| Signaltest und Vollgas-Finale in Echtzeit aus dem ZIP | 2 | 8 | 3 |
+
+Mit der unveränderten 2.5.0 entstanden neun Teststände für Sprint, FLUX Run, Endlos, Fachspiele, Prüfungstraining, Wiederholungen, Anzeige, Sprachwahl und Dauerflug. Die neun vorbereitenden Läufe der alten Version sind in der Summe nicht enthalten. Die sechs Dateien [Laufwerk](sprint/laufwerk.gd), [Kurs](sprint/kurs.gd), [Jagd](flux/jagd.gd), [Strecken](flux/strecken.gd), [Reaktion](flux/reaktion.gd) und [Echo](flux/echo.gd) stimmen Byte für Byte mit dem Git-Stand `10a9dec7` überein.
+
+## Quellprojekt und Lernlogik
+
+Die Hauptserie umfasste zusätzlich **55 Läufe ohne Grafik** im Quellprojekt. Ein gesonderter [Installationstest](tests/install_tests.gd) prüfte die aktuelle EXE und das ZIP mit 58 erfolgreichen Prüfungen in einem Testordner. Es wurde kein privates Release installiert oder veröffentlicht. Die Schreibhilfe lief mit simulierten Antworten. Es gab keine kostenpflichtige Modellanfrage.
+
+- [Persönliche Checks](tests/checks_tests.gd) und [Aufgabenbank](tests/check_bank_tests.gd) prüften unter anderem die getrennten ersten Antworten und Begründungen, neue Aufgaben nach 7, 30 und 90 Tagen, Unterbrechungen, überfällige Termine und den Ausschluss unterstützter Versuche. Die Layoutprüfung der Checks und der deutschen Grammatik durchlief je Sprache 993 Ansichten mit 5 545 Bedienelementen.
+- [Alltagseinsätze](tests/fieldwork_tests.gd) durchliefen je Sprache 214 Ansichten mit 1 208 Bedienelementen. Geprüft wurden die Auswahl zweier Belege, die veränderte Situation und der freiwillige Bericht am Folgetag.
+- [Tempo](tests/pace_tests.gd) prüfte die Schwelle für eine kürzere Frist, den Ausgleich nach einem Fehler und die Trennung von festen und adaptiven Rekorden. [Signaltest](tests/signal_tests.gd) und [Relay](tests/relay_tests.gd) liefen ebenfalls fehlerfrei. Die Tests messen das Verhalten der Software. Ein Lernzuwachs oder ein Sprachniveau lässt sich daraus nicht ableiten.
+- Im Signaltest mit echter Uhr lieferten programmierte Tasteneingaben mit 240 ms Verzögerung nach acht Proberunden 47 richtige Antworten und einen absichtlich falschen Tastendruck. Drei unterbrochene Signale wurden ersetzt. Der Median der richtigen Antworten lag bei 241 ms. Das ist eine Kontrolle der Zeitmessung und kein persönlicher Ausgangswert.
+
+## AURORA, Grafik und Ton
+
+- Beim [Vollgas-Finale](flux/probe.gd) in 4K mit 120 Bildern pro Sekunde als Obergrenze erreichte der programmierte Läufer drei Kronen ohne Treffer. Von 8 651 gemessenen Bildabständen lag der Median bei 8,34 ms, das 95. Perzentil bei 8,39 ms und das 99. bei 8,43 ms.
+- Die [Flugsimulation](tests/aurora_tests.gd) erzeugte 500 Strecken. Ein programmierter Pilot erreichte mit den normalen Links- und Rechtsbefehlen alle 500 Ziele. Ohne Lenken gelangen 26 Ankünfte und kein später Sturmflug. Wie schwer sich das für Menschen anfühlt, muss im Spiel erprobt werden.
+- Die Tests umfassten 23 040 [Rechenaufgaben](tests/aurora_numbers_tests.gd), 5 120 Ziehungen aus 20 [Suchgeschichten](tests/aurora_contacts_tests.gd) und 10 240 [Messaufgaben](tests/aurora_readings_tests.gd). Das sind erzeugte Varianten. Die [Oberflächenprüfung](tests/aurora_layout_tests.gd) erfasste je Sprache 1 461 Ansichten mit 7 287 Bedienelementen.
+- Für die [Rückrufe](tests/returns_tests.gd) gab es 15 221 Prüfungen über 140 Sternkarten, 800 Aufgabenteile und alle 116 Ausgangsfälle. Dazu gehörten das Wiederöffnen des ursprünglichen Lösungswegs, Korrekturen und die Freischaltung von [Comet](../Comet.png). Eigene Tests deckten 23 040 [Rechenvarianten](tests/return_numbers_tests.gd), 7 680 [Messvarianten](tests/return_beacon_tests.gd), 240 Namensfolgen und je 24 Funkaufträge für [Deutsch](tests/return_german_tests.gd) sowie [Englisch und Lettisch](tests/return_radio_tests.gd) ab.
+- Die [Sternkarten und Rückrufe](tests/return_layout_tests.gd) durchliefen je Sprache 1 733 Ansichten mit 8 909 Bedienelementen. Für den [Eingabetest](tests/return_keys_tests.gd) gingen je Sprache 265 programmierte Tastenanschläge direkt an die Bedienoberfläche. Geprüft wurden unter anderem Umlaute, lettische Buchstaben, Dezimalkommas, die Rücktaste und Eingaben, die mit der richtigen Zahl beginnen.
+- [Echtzeitprobe](tests/aurora_profile.gd) bei 3 840 × 2 160, 3D-Skalierung 1, ohne VSync und ohne Bildbegrenzung. In einem Flug mit Lenkhilfe und eingebettetem Fenster ergaben 3 749 Bildabstände nach der ersten halben Sekunde einen Median von 4,219 ms. Das 95. Perzentil lag bei 4,271 ms, das 99. bei 4,345 ms. Die Werte hängen von Rechner und Szene ab und messen keine Eingabeverzögerung am Monitor.
+- Nach dem 4., 16. und 32. Hangarbesuch meldete die Engine am Startbild jeweils 121 Knoten, 225 Ressourcen, null verwaiste Knoten und 561 857 563 Byte Texturspeicher. Nach dem 4., 8. und 16. erneuten Start eines Fluges lagen die drei Zähler gleich und der Texturspeicher stabil bei 572 348 779 Byte. Das ist nur der von Godot erfasste Texturspeicher.
+- Bei der [Pixelprüfung](tests/anzeige_tests.gd) blieben alle 959 Kanten des Testmusters in der Menüebene erhalten. In der 3D-Ebene entsprachen die Kanten der gewählten Auflösung von 720p bis zur nativen Ausgabe. Der [Jahreszeitentest](tests/season_tests.gd) bestätigte den freien Blickbereich in der Mitte.
+- Der Suchflug im Video zeigt eine zusammenhängende Lieferung mit [programmierten Tasteneingaben](tests/aurora_film.gd) im echten Spiel. Die Aufzeichnung entstand getrennt von der Echtzeitprobe bei festen 60 Bildern pro Sekunde. Alle 2 140 Bilder und die Stereotonspur des MP4 wurden nach der Umwandlung vollständig dekodiert.
+
+## Lokale Dateien
+
+| Datei | Byte | SHA-256 |
+| --- | ---: | --- |
+| FLUX-2.6.0.exe | 161 173 704 | `2dd6bbaf25e70651f30090beb10629a2958b03de443b2c0f4dc81d4f9caa4f43` |
+| FLUX-Freunde-2.6.0.zip | 92 044 359 | `7a31a9e46ace45d84785578e2ea82b3f240f1afb1ab565e3f55fa71a8a59d9ff` |
+| FLUX-Aurora.mp4 | 96 059 754 | `9c0fc3a2951b5f88cd041dd5eb1e5990159549d944c882a7f3b1a0a6d75d18ab` |
+
+Das ZIP enthält genau eine `FLUX.exe`, deren Prüfsumme der Einzeldatei entspricht. Die lokalen Verknüpfungen starten die EXE mit `-- --aurora`, `-- --german-grammar` oder `-- --flux-endless`. Die Prüfsummen von EXE und ZIP der Ausgabe 2.5.0 sind unverändert.
+
+## Neue Tests wiederholen
+
+Im Projektordner mit Godot 4.5.1 starten. Für eine Fortsetzung mit `--weiter` zunächst den gleichen Test ohne diesen Schalter ausführen. Für Englisch in beiden Aufrufen nach dem Trenner `--` zusätzlich `--english` angeben. Die letzten drei Beispiele benötigen ein Grafikgerät.
+
+```powershell
+godot --headless --path . --script res://tests/pace_tests.gd -- --testlauf
+godot --headless --path . --script res://tests/checks_tests.gd -- --testlauf
+godot --headless --path . --script res://tests/fieldwork_tests.gd -- --testlauf
+godot --headless --path . --script res://tests/aurora_tests.gd -- --testlauf
+godot --headless --path . --script res://tests/aurora_search_tests.gd -- --testlauf
+godot --headless --path . --script res://tests/returns_tests.gd -- --testlauf
+godot --headless --path . --script res://tests/return_keys_tests.gd -- --testlauf
+godot --headless --path . --script res://tests/return_layout_tests.gd -- --testlauf --english
+godot --headless --path . -- --testlauf --checks
+godot --headless --path . -- --testlauf --checks --weiter
+godot --headless --path . -- --testlauf --aurora-test
+godot --headless --path . -- --testlauf --aurora-test --weiter
+godot --headless --path . -- --testlauf --aurora-test --hunt
+godot --headless --path . -- --testlauf --aurora-test --hunt --weiter
+godot --path . --resolution 3840x2160 --disable-vsync --script res://tests/aurora_profile.gd -- --testlauf --uhd --english
+godot --path . --script res://tests/anzeige_tests.gd -- --testlauf
+godot --path . --script res://tests/season_tests.gd -- --testlauf
+```
+
+---
+
+# FLUX · Test der lokalen Windows-Ausgabe 2.5.0
+
+Am 13. Dezember 2026 unter Windows x86-64 mit Godot 4.5.1 Standard, OpenGL-Kompatibilitätsrenderer und NVIDIA GeForce RTX 5070 geprüft. Die Datei enthält die Spieldaten und ist nicht digital signiert. Alle unten aufgeführten Programmprüfungen liefen mit eigenen Testständen.
+
+## Ergebnis
+
+**129 Programmläufe der endgültigen Windows-Fassung bestanden.** Die Texte endeten jeweils mit `ENDE  0`. In den zugehörigen Diagnoseausgaben gab es keine Skriptfehler oder Warnungen. Die Tastaturprüfung zählte 42 387 Bedienelemente in 6 747 Ansichten, einschließlich Wiederholungen. Neun Läufe bestätigten 3 840 × 2 160 Pixel.
+
+| Gruppe | Läufe | Bedienelemente | Ansichten |
+| --- | ---: | ---: | ---: |
+| Deutsch, ohne Grafik | 44 | 12 427 | 1 804 |
+| Englisch, ohne Grafik | 40 | 13 199 | 1 871 |
+| Aus dem entpackten ZIP mit Grafikausgabe | 27 | 6 456 | 915 |
+| Echtzeit mit simulierten Eingaben | 2 | 38 | 9 |
+| Missionen, Zeiterfassung und Vollgas-Vorbereitung | 7 | 10 138 | 2 134 |
+| Spielstände aus 2.4.0 in 2.5.0 fortgesetzt | 9 | 129 | 14 |
+
+Für den Versionswechsel legte die unveränderte 2.4.0 neun Teststände an. Sprint, normale Strecke, Endlos, Fachspiele, Prüfungstraining, Wiederholungen, Anzeige, Sprachwahl und Dauerflug wurden in 2.5.0 fortgesetzt. Die neun vorbereitenden Läufe der alten Version sind in der Summe nicht enthalten. Beim Entwicklungstest wurde einmal nur der zweite Tag eines bereits abgeschlossenen Szenarios gestartet. Die erwarteten offenen Aufgaben fehlten. Mit einer neuen Testfolge aus Erstlauf und genau einer Fortsetzung ließ sich das Speichern in beiden Sprachen bestätigen.
+
+## Bewegung, Wetter und Bildausgabe
+
+- Die Dateien für Laufbewegung, Sprintkurs, Steuerung des freien Laufs, feste Strecken, Reaktionsauswertung und Geist stimmen mit dem Ausgangsstand `10a9dec` überein. Die [Physikprüfung](tests/physik_tests.gd) erfasste 2 160 Abschnitte mit 8 640 Hindernissen bei 20, 30, 60 und 120 Bildern pro Sekunde.
+- Der [Endlostest](tests/ausdauer_tests.gd) fand 2 000 unterschiedliche Folgen in 2 000 Starts. Das ist eine Stichprobe. Erneute Teilfolgen bleiben bei endlicher Auswahl möglich. Im lokalen Grafiktest blieben nach 200 Neustarts 992 Knoten, 188 Ressourcen und null verwaiste Knoten. Die erfassten Texturen belegten dabei etwa 177 MiB. Das ist keine Messung des gesamten RAM- oder VRAM-Verbrauchs.
+- Aufnahmen in Fjord, Caldera und Wien überprüften Landschaften, Beleuchtung, Hindernisse und Gegner. Der [Wettertest](tests/season_tests.gd) verglich die Partikel bei feststehender Kamera in allen vier Jahreszeiten mit der jeweils ausgeschalteten Ebene. Im zentralen Prüffeld von rund 260 × 210 Pixeln bei 1 600 × 900 gab es keine Abweichung über 0,06 je Farbkanal. Im Randbereich waren Änderungen sichtbar. Diese Stichprobe belegt keine freie Sicht in jeder Spielsituation.
+- Ein Testbild bei 3 840 × 2 160 bestätigte getrennte Auflösungen für Text und 3D bei Nativ, 2160p, 1440p, 1080p, 900p und 720p. Die mitgelieferten Menüillustrationen besitzen eine feste Auflösung.
+- Der Echtzeittest im Sprint lief 65,08 Sekunden bei 1 600 × 900, mit fünf gelösten Toren. Der Median der Bildzeiten lag bei 8,33 ms, das 95. Perzentil bei 8,38 ms. Auf der sechsten Vollgasstrecke bei 3 840 × 2 160 waren es 8,34 und 8,37 ms. Der simulierte Lauf erreichte das Ziel in 72,582 Sekunden mit neun Kontern und 66 ausgewichenen Gegnern. Die Ergebnisse stammen aus eingebetteten Testfenstern mit automatischen Eingaben und abgeschalteter Audioausgabe. Sie messen weder die Zeit von der Tastatur bis zum Monitor noch eine menschliche Reaktionsgeschwindigkeit.
+
+## Lernfunktionen
+
+- [Rechenspiele](tests/rechnen_tests.gd) prüften 776 Runden einschließlich 720 Rush-Aufgaben über 24 Themen- und Stufenkombinationen. [Relay](tests/relay_tests.gd) prüfte 21 600 Aufgaben. Der Exporttest bestätigte die Übergabe der nächsten Formel im selben Eingabeereignis, einschließlich der Rücknahme beim Weitertippen einer passenden Anfangsziffer.
+- Die [Übungstests](tests/lab_tests.gd) führten 57 726 Prüfbedingungen aus. Darunter waren 3 000 unterschiedliche Tagesrätsel mit allen sechs Stationsfolgen vor und nach der Meldung. Die übrigen Prüfungen betreffen Übergaben, geänderte Werte, Entscheidungspaare, lettische Sätze und Schreibaufgaben sowie spätere Abrufe.
+- Der [Layouttest](tests/lab_layout_tests.gd) prüfte pro Sprache 486 Zustände und 3 742 Bedienelemente mit allen 80 lettischen Sätzen, zehn Schreibthemen und 24 Entscheidungsfällen. Es gab keine gemeldeten Überläufe oder fehlenden Tab-Ziele. Diese Quelltests sind in der obigen Summe für die Windows-EXE nicht enthalten.
+- [Übungsdurchlauf](learning/lab_probe.gd) und [Prüfungstraining](learning/studio_probe.gd) prüften angefangene Antworten, Hilfen, eigene Beobachtungen, freiwillig gespeicherte Texte und getrennte Fortschrittsanzeigen. Das ist eine technische und inhaltliche Plausibilitätsprüfung. Ein unabhängiges lettisches Lektorat, ein Test mit Lernenden und ein Nachweis von Lerngewinnen stehen aus.
+
+## Netzfunktionen und Grenzen
+
+- Der [Installationstest](tests/install_tests.gd) bestand 58 Prüfungen mit der tatsächlichen EXE und dem ZIP in einem Testordner. Größen- und Hashfehler, zusätzliche Archiveinträge, andere Quellen, manipulierte Zieldateien und ein Rücksprung zur Ausgangsversion wurden geprüft.
+- Die [öffentliche Netzprobe](tests/updates_tests.gd) las über HTTPS die Metadaten von GitHub CLI und eine kleine Prüfsummenliste. Beide Anfragen endeten mit HTTP 200. Private Abrufe, Weiterleitungen, Fehler und Versionsvergleiche liefen mit Testantworten. Es wurde kein privates Release installiert oder veröffentlicht.
+- Der Test für Schreibhilfe verwendete erfundene Antworten und keine kostenpflichtige Anfrage. Er prüfte den ausgewählten Text, Abbruch, fehlerhafte Zugänge, fremde Zitate und die Rückkehr zum unveränderten Entwurf. Die Qualität echter Modellantworten ist offen.
+
+## Lokale Dateien
+
+| Datei | Byte | SHA-256 |
+| --- | ---: | --- |
+| FLUX-2.5.0.exe | 160 316 104 | `b9692c456ca4679062a416587d3bf61b66b098c7da905734ae7126d1c27fae43` |
+| FLUX-Freunde-2.5.0.zip | 91 612 948 | `a907b5b68cc9b7f81af6a4f5181079bb9b201f5268d044fb88178ee2e2e0e63c` |
+
+Das Archiv enthält genau eine `FLUX.exe`, deren SHA-256 mit der Einzeldatei übereinstimmt. Die Werte beziehen sich auf die konkrete lokale Ausgabe. Bei einem neuen Export können sie abweichen.
+
+## Tests wiederholen
+
+Mit Godot im Projektordner starten. Die Tests schreiben isolierte Stände in den Ordner `work` zwei Ebenen über dem Projekt. Für die EXE liegt der Ordner eine Ebene über dem EXE-Verzeichnis. Vor einem Durchlauf mit `--weiter` immer den zugehörigen Erstlauf im gleichen Testverzeichnis mit gleicher Sprache durchführen. Für Englisch nach dem Trenner `--` bei beiden Läufen zusätzlich `--english` angeben.
+
+```powershell
+godot --headless --path . --script res://tests/lab_tests.gd -- --testlauf
+godot --headless --path . --script res://tests/lab_layout_tests.gd -- --testlauf
+godot --headless --path . --script res://tests/lab_layout_tests.gd -- --testlauf --english
+godot --path . --script res://tests/season_tests.gd -- --testlauf
+godot --headless --path . --script res://tests/relay_tests.gd -- --testlauf
+godot --headless --path . --script res://tests/ausdauer_tests.gd -- --testlauf
+godot --headless --path . -- --testlauf --lab
+godot --headless --path . -- --testlauf --lab --weiter
+godot --headless --path . -- --testlauf --fachspiele --relay
+godot --headless --path . -- --testlauf --fachspiele --relay --weiter
+godot --headless --path . -- --testlauf --flux-test --foes
+godot --headless --path . -- --testlauf --flux-test --foes --weiter
+godot --path . --script res://tests/surfaces.gd -- --testlauf --fjord --winter --uhd --all
+```
+
+---
+
 # Aufstieg · Wien 2091 · Test der Windows-Ausgabe 2.4.0
 
 Am 12. Dezember 2026 unter Windows mit Godot 4.5.1 und dem Kompatibilitätsrenderer geprüft. Die Ausgabe für Windows x86-64 enthält ihre Spieldaten und ist nicht digital signiert. Alle Durchläufe verwendeten separate Testprofile. Die bereits laufende ältere Ausgabe und der persönliche Lernstand blieben unangetastet.

@@ -1,5 +1,7 @@
 extends RefCounted
 
+const Trace=preload("res://learning/answer_journal.gd")
+
 ## Each bank entry is [question, answer, alternative, alternative, explanation,
 ## optional exact number]. Options are permuted independently of the course.
 ## This practice history is deliberately separate from seals, exams and the
@@ -303,6 +305,12 @@ func commit(lap,lane:int,input:String=""):
 		entry.edition=2 if q.get("text","")==current[0] and current[1] in q.options else 1
 	if edition_key in archived_232:entry.edition=1 if from_232(q,edition_key) else 2
 	if not ok and not skipped:entry["hint"]=diagnosis(entry)
+	var key_id="gate/"+edition_key
+	var prior_version=(edition_key in archived_232 or edition_key in PRACTICE_231) and entry.edition==1
+	var clock=null
+	if prior_version and "answer_log" in game:clock=game.answer_log.seconds(key_id)
+	Trace.mark(game,"legacy/"+edition_key if prior_version else key_id,ok,clock,q.has("number") and q.get("revealed",false),
+		{"kind":"skip" if skipped else "answer","review":later,"choice":lane if not typed else null,"instant_mode":q.has("number")})
 	lap.feedback=entry
 	lap.results.append(entry)
 	profile.history.append(entry)

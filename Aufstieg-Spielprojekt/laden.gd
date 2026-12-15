@@ -36,6 +36,12 @@ func shop_begin(market):
 	shop_new(market)
 	shop_view()
 
+func shop_watch(a):
+	Journal.begin(self,stock_id(a))
+
+func stock_id(a):
+	return Journal.instance_id("generator/stock/"+str(int(a.market)),[a.history.size(),int(a.stock)])
+
 func shop_header():
 	var a=s.shop
 	top("Lichterfest   /   Die Heftwerkstatt")
@@ -43,6 +49,7 @@ func shop_header():
 	txt(shop_names[int(a.market)],23,7,261,53,24,GOLD,"title",b)
 	txt(str(a.wins)+" Erfolge    ·    Bestwert "+str(a.best)+" €",258,8,323,51,20,PAPER,"strong",b,2)
 	if screen=="shop" and a.phase=="open":
+		shop_watch(a)
 		timing.mount(a,"day"+str(int(a.index)),"bw",60,Rect2(1310,27,246,63),shop_names[int(a.market)]+"   /   Tag "+str(int(a.index)+1))
 
 func shop_maximum():
@@ -69,7 +76,7 @@ func shop_open():
 	var i=int(a.index)
 	page("bw",.29)
 	shop_header()
-	shop_cells={}
+	shop_cells={"prices":[[],[],[]]}
 	shop_stack=[]
 	var table=panel(40,119,479,740)
 	tag("Tag "+str(i+1)+" von 5    /    "+shop_titles[i],28,21,420,table)
@@ -97,14 +104,15 @@ func shop_open():
 			if j<i and c>=2:
 				for prev in a.history:
 					if prev.get("sign",false) and int(prev.date)<=j:value+=4
-			txt(str(value),colx[c],dy,73,38,21,MUTED if j<i else (GOLD if c==a.price+2 else PAPER),"strong",table,1)
+			var cell=txt(str(value),colx[c],dy,73,38,21,MUTED if j<i else (GOLD if c==a.price+2 else PAPER),"strong",table,1)
+			if j>=i and c>=2:shop_cells.prices[c-2].append(cell)
 	txt("Jeder Kaufwunsch steht für ein Heft. Restware bleibt bis Tag 5. Danach wird sie gespendet.",29,646,417,70,18,MUTED,"body",table)
 	var p=panel(538,119,513,740)
 	tag("Deine Entscheidung",30,21,447,p)
 	txt("Verkaufspreis",29,59,445,49,30,PAPER,"title",p)
 	for j in 3:
-		btn(LETTERS[j]+"    "+str(shop_prices[j])+" €",30+154*j,119,142,58,shop_price.bind(j),"gold" if a.price==j else "ghost",24,p,"shop_price"+str(j))
-	txt("Je Heft bleiben "+str(shop_prices[a.price]-4)+" € vor Standkosten.",30,185,450,43,20,GREEN,"strong",p)
+		btn(bindings.pick(j)+"    "+str(shop_prices[j])+" €",30+154*j,119,142,58,shop_price.bind(j),"gold" if a.price==j else "ghost",24,p,"shop_price"+str(j))
+	shop_cells.margin=txt("Je Heft bleiben "+str(shop_prices[a.price]-4)+" € vor Standkosten.",30,185,450,43,20,GREEN,"strong",p)
 	line(31,233,449,p)
 	tag("Papier & Druck    /    4 € je Heft",30,247,450,p)
 	var cap=shop_maximum()
@@ -154,7 +162,7 @@ func shop_update():
 		var fill=GREEN if threshold<r.sold else (GOLD if threshold<a.stock+a.buy else (RED if threshold<r.want else TEAL))
 		shop_stack[j].add_theme_stylebox_override("panel",style(fill,INK,3))
 	for j in 5:shop_cells[j].text=str([r.after,r.revenue,r.gross,r.cash,r.rest][j])+(" €" if j<4 else " Hefte")
-	var advice="Grün verkauft, Gold im Lager, Rosa unbedient. Prüfe schon jetzt das nächste Drucklimit."
+	var advice="Alle Kaufwünsche erfüllt. Vergleiche für morgen den Lagerbestand mit dem nächsten Drucklimit."
 	if a.index==4:advice="Du spendest heute Abend "+str(r.rest)+" Hefte. Darin stecken "+str(4*r.rest)+" € deiner Druckkosten."
 	elif r.cash<20:advice="Die Miete für morgen fehlt. Der Stand müsste heute vorzeitig schließen."
 	elif r.rest>0:advice="Im Regal sind "+str(4*r.rest)+" € gebunden. Brauchst du morgen diesen Vorrat?"
@@ -173,10 +181,15 @@ func shop_match():
 	shop_bar.value=clampi(shop_quote().want-int(s.shop.stock),0,shop_maximum())
 
 func shop_price(n):
+	if n==s.shop.price or s.shop.phase!="open":return
+	var old=int(s.shop.price)
 	s.shop.price=n
-	no_anim=true
-	shop_open()
-	save_game()
+	for j in [old,n]:
+		button_state(hooks["shop_price"+str(j)],"gold" if j==n else "ghost")
+		for cell in shop_cells.prices[j]:cell.add_theme_color_override("font_color",GOLD if j==n else PAPER)
+	shop_cells.margin.text="Je Heft bleiben "+str(shop_prices[n]-4)+" € vor Standkosten."
+	shop_update()
+	delay_save()
 
 func shop_sign():
 	if s.shop.sign or s.shop.cash<50:return
@@ -193,6 +206,7 @@ func shop_book():
 	if a.phase!="open" or a.buy>shop_maximum():return false
 	var r=shop_quote()
 	if r.after<0:return false
+	Journal.mark(self,stock_id(a),null,null,null,{"kind":"open"})
 	if not timing.item.is_empty():r.pace=timing.finish("trade")
 	a.history.append(r)
 	a.cash=r.cash

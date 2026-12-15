@@ -1,0 +1,223 @@
+[
+  {
+    "id": "track_harbour1",
+    "kind": "text",
+    "title": "Die zweite Fähre",
+    "prompt": "{name} von der Hafenaufsicht meldet vom Kai: „Die Fähre hat den Anleger verlassen.“ Halte im Logbuch fest, wer was gemeldet hat. „Laut Hafenaufsicht ___ die Fähre den Anleger ___.“",
+    "ask": "Schreibe die beiden fehlenden Wörter im Konjunktiv I der Vergangenheit mit einem Leerzeichen.",
+    "answers": [
+      "habe verlassen"
+    ],
+    "why": "„Verlassen“ bildet das Perfekt mit „haben“. Die Fähre hat den Anleger vor der Meldung verlassen. Bei der Fähre im Singular lautet die Form „habe“, am Ende steht „verlassen“."
+  },
+  {
+    "id": "track_harbour2",
+    "kind": "text",
+    "title": "Übergabe am Schalter",
+    "prompt": "{name} möchte die beiden neuen Kolleginnen im Schichtbuch nennen. „Die Schlüssel wurden ___ übergeben, die heute mit dem Frühdienst begonnen haben.“",
+    "ask": "Ergänze das Pronomen „derjenige“ im passenden Kasus und Numerus.",
+    "answers": [
+      "denjenigen"
+    ],
+    "why": "Wem wurden die Schlüssel übergeben? Die Empfängerinnen stehen im Dativ Plural. „Die“ steht im Relativsatz im Nominativ, weil die Kolleginnen den Dienst begonnen haben."
+  },
+  {
+    "id": "track_harbour3",
+    "kind": "text",
+    "title": "Eine heikle Bestätigung",
+    "prompt": "{name} berichtet: „Der Umschlag wurde bereits geöffnet.“ Die Hafenleitung gibt die Aussage im Konjunktiv I wieder. „Der Umschlag ___ bereits ___.“",
+    "ask": "Schreibe die drei fehlenden Wörter in der Reihenfolge der Lücken. Behalte das Vorgangspassiv.",
+    "answers": [
+      "sei geöffnet worden"
+    ],
+    "why": "Der Bericht bezieht sich auf ein vergangenes Ereignis. Im Konjunktiv I des Perfekts steht „sei“ mit dem Partizip und „worden“. „Sei geöffnet“ beschreibt hier nur den Zustand."
+  },
+  {
+    "id": "track_harbour4",
+    "kind": "text",
+    "title": "Die Ersatzlieferung",
+    "prompt": "Nach der Reklamation bekommt {name} neue Briefmarken. „Die Poststelle hilft mit frisch ___ Marken aus.“",
+    "ask": "Setze „drucken“ als gebeugtes Partizip II ein. Schreibe nur das fehlende Wort.",
+    "answers": [
+      "gedruckten"
+    ],
+    "why": "„Mit“ verlangt den Dativ. Das Partizip „gedruckt“ bekommt im Dativ Plural die Endung „-en“. „Frisch“ beschreibt das Drucken und bleibt unverändert."
+  },
+  {
+    "id": "track_cable1",
+    "kind": "text",
+    "title": "A second faded sign",
+    "prompt": "{name} is identifying the contractor responsible for two signs. Join the notes. “Call the company. Its paint has peeled off.”",
+    "ask": "Write one sentence beginning “Call the company whose”. Keep every word after “Its”.",
+    "answers": [
+      "Call the company whose paint has peeled off."
+    ],
+    "why": "“Whose” connects the company to its paint. The clause identifies which company to call, so there is no comma. The verb “has” agrees with “paint”."
+  },
+  {
+    "id": "track_cable2",
+    "kind": "text",
+    "title": "Two bags recovered",
+    "prompt": "The clerk tells {name}, “We have returned both bags.” Leave a status update without naming the clerk or the team. “Both bags ___.”",
+    "ask": "Complete the gap. Keep the present perfect and use the passive of “return”.",
+    "answers": [
+      "have been returned"
+    ],
+    "why": "The plural subject “both bags” takes “have”. Add “been” plus the past participle to keep the result in focus. “Have returned” alone would leave out the action of returning the bags to someone."
+  },
+  {
+    "id": "track_cable3",
+    "kind": "text",
+    "title": "The new departure time",
+    "prompt": "{name} has to check a change to the timetable. The direct question is “When did the last car leave?” The clerk needs a polite question starting with “Do you know”.",
+    "ask": "Write the whole question, including punctuation. Keep the simple past and the original nouns.",
+    "answers": [
+      "Do you know when the last car left?"
+    ],
+    "why": "In the embedded question the subject comes before the verb. With no question auxiliary “did” inside, “leave” becomes “left”. Only the outer question needs a question mark."
+  },
+  {
+    "id": "track_cable4",
+    "kind": "text",
+    "title": "A safer handover",
+    "prompt": "{name} asks politely for a change. The reply starts “Would you mind ___ the parcel outside the café?”",
+    "ask": "Ask the supplier to avoid that action. Fill the gap using “leave” in the negative.",
+    "answers": [
+      "not leaving"
+    ],
+    "why": "The request uses “mind” followed by an -ing clause. “Not” negates that action. The supplier is being asked to keep the parcel out of the street."
+  },
+  {
+    "id": "track_clinic1",
+    "kind": "text",
+    "title": "Die verschlossene Kiste",
+    "prompt": "{name} sucht den Lieferschein. „Die Kiste, an ___ Außenseite der Schein befestigt war, steht im Foyer.“",
+    "ask": "Ergänze das passende Relativpronomen im Genitiv.",
+    "answers": [
+      "deren"
+    ],
+    "why": "Die Außenseite gehört zur Kiste. „Kiste“ ist feminin, daher heißt es „deren Außenseite“. Die Ortsangabe mit „an“ ändert nichts am Genitiv des Relativpronomens."
+  },
+  {
+    "id": "track_clinic2",
+    "kind": "text",
+    "title": "Das nächste Programm",
+    "prompt": "Im Foyer werden die Gäste begrüßt. {name} schreibt ins Programm: „Wir beginnen mit einem eigens für diesen Abend ___ Stück.“",
+    "ask": "Bilde das Partizip II von „einstudieren“ und setze es mit passender Endung ein.",
+    "answers": [
+      "einstudierten"
+    ],
+    "why": "„Mit“ regiert den Dativ. „Einem“ zeigt den Kasus bereits an. Der Partizipialausdruck endet auf „-en“. Verben auf „-ieren“ bilden das Partizip ohne „ge-“."
+  },
+  {
+    "id": "track_clinic3",
+    "kind": "text",
+    "title": "Die Liste ist da",
+    "prompt": "{name} ergänzt den Bericht: „Aufgrund der verspäteten Freigabe begann die Vorstellung später.“ Verwende einen Nebensatz mit „weil“ und die Formulierung „die Freigabe verspätet erfolgte“.",
+    "ask": "Schreibe den ganzen Satz. Beginne mit „Weil“ und belasse den Hauptsatz unverändert.",
+    "answers": [
+      "Weil die Freigabe verspätet erfolgte, begann die Vorstellung später."
+    ],
+    "why": "Der Grund wird zum Nebensatz mit dem finiten Verb am Ende. Auf das Komma folgt sofort „begann“. Der vorangestellte Nebensatz besetzt schon die erste Position."
+  },
+  {
+    "id": "track_clinic4",
+    "kind": "text",
+    "title": "Die verpasste Vorstellung",
+    "prompt": "{name} bedauert, dass der Ersatzdrucker ausfiel. „Schade, dass wir die Karten nicht mehr drucken konnten.“ Der Bericht beschreibt die verpasste Möglichkeit. „Wir wissen, dass wir die Karten sonst ___.“",
+    "ask": "Setze „hätten“ vor die beiden Infinitive „können“ und „drucken“. Schreibe nur die Verbgruppe.",
+    "answers": [
+      "hätten drucken können"
+    ],
+    "why": "Mit einem Modalverb und einem weiteren Infinitiv steht „können“ anstelle von „gekonnt“. Im Nebensatz tritt die finite Form „hätten“ vor die zwei Infinitive."
+  },
+  {
+    "id": "track_lodge1",
+    "kind": "text",
+    "title": "Rückfrage aus der Küche",
+    "prompt": "{name} fragt: „Waren die Gäste schon hier?“ Gib die Entscheidungsfrage im Konjunktiv I der Vergangenheit wieder. „Die Küche möchte wissen, ___ die Gäste schon hier ___.“",
+    "ask": "Schreibe nur das Einleitungswort und die beiden fehlenden Verbformen in ihrer Reihenfolge.",
+    "answers": [
+      "ob gewesen seien"
+    ],
+    "why": "Eine indirekte Ja-Nein-Frage beginnt mit „ob“. Aus „waren“ wird im Konjunktiv I der Vergangenheit „gewesen seien“. Die finite Form steht am Ende."
+  },
+  {
+    "id": "track_lodge2",
+    "kind": "text",
+    "title": "Rückblick im Hüttenbuch",
+    "prompt": "Nach der Lieferung sagt {name}: „Wir hatten uns auf die pünktliche Ankunft verlassen.“ Schreibe den Satz mit „darauf“ und dem Nebensatz „dass die Lieferung pünktlich ankommen würde“ um.",
+    "ask": "Schreibe den ganzen Satz ab „Wir“ und behalte die Zeitform im Hauptsatz bei.",
+    "answers": [
+      "Wir hatten uns darauf verlassen, dass die Lieferung pünktlich ankommen würde."
+    ],
+    "why": "„Sich verlassen auf“ wird mit „darauf“ an einen ganzen Sachverhalt angeschlossen. Der dass-Satz erläutert das Pronominaladverb. Das Komma trennt ihn vom Hauptsatz."
+  },
+  {
+    "id": "track_lodge3",
+    "kind": "text",
+    "title": "Divi rēķini",
+    "prompt": "{name} salīdzina divus konkrētus rēķinus ar ierakstiem žurnālā. «Abu vakar ___ rēķinu numuri sakrīt ar ierakstiem.»",
+    "ask": "Ieraksti darbības vārda «nosūtīt» ciešamās kārtas pagātnes divdabi ar noteikto galotni.",
+    "answers": [
+      "nosūtīto"
+    ],
+    "why": "Savienojumā «abu rēķinu» lietots daudzskaitļa ģenitīvs. Divdabis ar noteikto galotni saskaņojas ar vārdu «rēķinu», tāpēc jāraksta «nosūtīto»."
+  },
+  {
+    "id": "track_lodge4",
+    "kind": "text",
+    "title": "Vēsts pēc piegādes",
+    "prompt": "{name} saņem ziņu: «Kurjers jau ir ieradies.» Atdali citas personas teikto no paša novērojuma. «Dispečere saka, ka kurjers jau ___.»",
+    "ask": "Pārveido «ir ieradies» atstāstījuma izteiksmes saliktajā tagadnē. Raksti tikai trūkstošos vārdus.",
+    "answers": [
+      "esot ieradies"
+    ],
+    "why": "Palīgverbam «būt» atstāstījuma izteiksmē ir forma «esot». Divdabis «ieradies» saskaņojas ar vārdu «kurjers». Ierašanās ir notikusi pirms ziņas saņemšanas."
+  },
+  {
+    "id": "track_observatory1",
+    "kind": "text",
+    "title": "Die letzte Signatur",
+    "prompt": "{name} prüft den Eingang in der Sternwarte. „Der Katalog, ___ Verfasserin auf der letzten Seite unterschrieben hat, ist vollständig.“",
+    "ask": "Setze das Genitiv-Relativpronomen ein.",
+    "answers": [
+      "dessen"
+    ],
+    "why": "Das Bezugswort ist der Katalog, also ein maskulines Nomen im Singular. Dafür steht „dessen“. Das Geschlecht der Verfasserin entscheidet hier nicht über die Form."
+  },
+  {
+    "id": "track_observatory2",
+    "kind": "text",
+    "title": "Die verhinderte Panne",
+    "prompt": "{name} erklärt: „Der Bote hat geklopft. Deshalb haben wir den Umschlag bemerkt.“ Ergänze die irreale Vergangenheit. „Wenn der Bote nicht ___, hätten wir den Umschlag übersehen.“",
+    "ask": "Schreibe die fehlenden Formen von „klopfen“ und „haben“ in der passenden Reihenfolge.",
+    "answers": [
+      "geklopft hätte"
+    ],
+    "why": "Die Bedingung widerspricht dem tatsächlichen Verlauf. Im wenn-Satz steht das Partizip „geklopft“ vor dem Hilfsverb „hätte“. Die Folge steht ebenfalls im Konjunktiv II der Vergangenheit."
+  },
+  {
+    "id": "track_observatory3",
+    "kind": "text",
+    "title": "The missing caption",
+    "prompt": "The link failed at midnight. Someone had corrected the captions by then. {name} needs a written confirmation without naming the editor. “The captions ___ before the link failed.”",
+    "ask": "Complete the gap in the past perfect passive using “correct”.",
+    "answers": [
+      "had been corrected"
+    ],
+    "why": "The correction happened before a second past event, so use the past perfect. The captions received the action. That requires “been” plus the past participle."
+  },
+  {
+    "id": "track_observatory4",
+    "kind": "text",
+    "title": "The withdrawn headline",
+    "prompt": "{name} is disappointed that the editor changed the headline yesterday. Complete the message: “I’d rather you ___ the headline yesterday.”",
+    "ask": "Use the negative past perfect of “change”. Write only the missing words.",
+    "answers": [
+      "had not changed",
+      "hadn’t changed"
+    ],
+    "why": "The unwanted edit is already in the past. After “I’d rather you” use the past perfect to express regret about that completed action. “Didn’t change” would suit a present or future preference."
+  }
+]

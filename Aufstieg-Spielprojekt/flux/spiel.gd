@@ -4,6 +4,9 @@ const L=preload("res://flux/strecken.gd")
 const Runner=preload("res://flux/jagd.gd")
 const Infinite=preload("res://flux/endlos.gd")
 const Survival=preload("res://flux/endlos_ui.gd")
+const Fleet=preload("res://flux/flotte.gd")
+const League=preload("res://flux/liga.gd")
+var league_return="levels"
 const BG=preload("res://flux/blende.gdshader")
 const DARK=Color("0c101bfa")
 const HOT=Color("ff654d")
@@ -150,6 +153,9 @@ func end():
 		g.play("unseal",-2.,1.14)
 		if g.moving:g.sparkle=1.65
 	world.menu(g.city,index,g.moving)
+	var last_attack=r.barrier
+	if last_attack.get("shell",0)>0 and not r.won and (not r.endless or not r.banked):
+		world.exhibit(last_attack.shell-1,g.moving)
 	display()
 
 func tick(dt):
@@ -157,9 +163,51 @@ func tick(dt):
 	world.preview(dt,g.moving)
 
 func panel(which):
-	if which=="name":name_return="infinite" if menu=="infinite" else "levels"
+	if which=="name":name_return=menu if menu in ["infinite","league"] else "levels"
+	if which=="infinite" and menu in ["levels","survived"]:world.exhibit(0,g.moving)
+	if which=="levels" and menu!="levels":world.exhibit(Fleet.card_for(L.LEVELS[index].foe),g.moving)
 	menu=which
 	display()
+
+func open_league():
+	league_return=menu
+	panel("league")
+
+func cycle_enemy():
+	g.play("hoover",-3.,1.+.037*world.card)
+	world.exhibit(world.card+1,g.moving)
+	display()
+	if g.keys.keyboard:
+		if g.hooks.has("flux_start") and not g.hooks.flux_start.disabled:g.keys.select(g.hooks.flux_start)
+		else:g.keys.select(g.hooks.flux_hangar)
+
+func hangar_button(wide:bool):
+	var spec=Fleet.CARDS[world.card]
+	var title=g.loc(Fleet.label(spec[0],spec[1],spec[2]))
+	var width=517 if wide else 348
+	var top=655 if wide else 543
+	var left=1540-width
+	var button=g.btn("",left,top,width,77,cycle_enemy,"dark",20,null,"flux_hangar")
+	g.box(0,0,6,77,BLUE,g.CLEAR,0,button)
+	g.txt("M    /    "+g.loc("GEGNER"),19,4,width-74,29,18,BLUE,"strong",button)
+	g.txt(title,19,27,width-74,46,32,g.PAPER,"title",button)
+	g.glyph("arrow",width-55,23,31,31,g.SUN,button)
+	button.tooltip_text=g.loc(spec[3])
+	if wide:
+		var tip=g.box(left,top+80,width,99,DARK,g.CLEAR,0)
+		g.txt(g.loc(spec[3]),19,4,width-39,90,22,g.PAPER,"body",tip)
+
+func last_attacker(r):
+	if r.barrier.get("shell",0)>0:return g.loc(Fleet.title(r.barrier))
+	return g.loc(r.last_hit)
+
+func last_advice(r):
+	if r.barrier.get("shell",0)>0 and r.barrier.enemy==L.TWINS:
+		return g.loc("Zwei Spuren sind blockiert. Folge dem grünen Haken.")
+	return r.advice
+
+func double_result():
+	return g.loc("SWITCH    /    %d von %d Doppelangriffen abgewehrt")%[world.fleet.doubles,world.fleet.attempts]
 
 func backdrop_view():
 	g.page("run")
@@ -174,6 +222,7 @@ func display():
 	backdrop_view()
 	match menu:
 		"levels":level_select()
+		"league":League.show(self)
 		"name":name_view()
 		"board","archive":ranking()
 		"rules":rules()
@@ -185,7 +234,8 @@ func display():
 
 func logo():
 	g.glyph("logo",55,40,50,50,g.SUN)
-	g.txt(g.loc("WIEN    /    2091"),122,36,279,55,26,g.PAPER,"strong")
+	if menu in ["levels","infinite"]:g.region_button(120,37,266,58)
+	else:g.txt(g.region_name().to_upper()+"    /    2091",122,36,318,55,26,g.PAPER,"strong")
 
 func badge(text,x,y,w,c):
 	var b=g.box(x,y,w,42,c,g.CLEAR,0)
@@ -215,13 +265,14 @@ func level_select():
 	little(g.loc("T    /    Bestzeiten"),943,215,panel.bind("board"),"flux_times")
 	little(g.loc("F1    /    Regeln"),1169,171,panel.bind("rules"),"flux_help")
 	little(g.loc("Esc    /    Zurück"),1351,196,g.go.bind("home"),"flux_exit")
-	var title=g.txt("FLUX",49,86,553,197,172,g.PAPER,"race")
+	var title=g.txt("FLUX RUN",49,98,675,171,127,g.PAPER,"race")
 	title.autowrap_mode=TextServer.AUTOWRAP_OFF
-	g.glyph("rush",411,140,123,99,g.SUN,null,4.)
-	var label=(g.loc("VOLLGAS    /    ") if records.turbo else "")+"LEVEL %02d    /    "%(index+1)+g.loc(info.place).to_upper()
+	g.glyph("rush",552,143,97,76,g.SUN,null,4.)
+	var place=info.place if g.region_index()==0 else g.Terrain.ROUTES[g.region_index()][index]
+	var label=(g.loc("VOLLGAS    /    ") if records.turbo else "")+"LEVEL %02d    /    "%(index+1)+g.loc(place).to_upper()
 	g.tag(label,62,282,659,null,g.SUN)
 	g.txt(g.loc(info.name).to_upper(),56,306,687,89,72,g.PAPER,"race")
-	g.txt(g.loc(info.hint),64,406,522,97,24,g.PAPER,"body")
+	g.txt(g.bindings.advice(g.loc(info.hint)),64,406,522,97,24,g.PAPER,"body")
 	var can=index<=records.unlocked
 	var tag_text=g.loc("STARTEN") if can else g.loc("LEVEL %02d NÖTIG")%index
 	var start_button=g.btn("",62,524,471,78,start.bind(index),"gold" if can else "off",20,null,"flux_start")
@@ -239,11 +290,8 @@ func level_select():
 	var note=g.loc("Zielzeit  ")+L.short_time(info.par,g.english) if rank.is_empty() else g.loc("Deine Bestzeit    ")+L.clock(rank.ms,g.english)
 	if records.turbo:note+=g.loc("     /     %d Konter")%L.COUNTERS[index]
 	g.txt(g.loc("%d m     /     %d Leben     /     ")%[info.end-info.start,info.armor]+note,62,610,795,43,21,g.MUTED,"strong")
-	var enemy=g.loc(L.NAMES[info.foe])
-	var emblem=g.box(1243,566,298,66,Color("080b17ed"),g.CLEAR,0)
-	g.box(0,0,7,66,HOT,g.CLEAR,0,emblem)
-	g.txt(g.loc("GEGNER"),23,2,103,59,18,HOT,"strong",emblem)
-	g.txt(enemy,116,0,162,61,31,g.PAPER,"title",emblem,2)
+	hangar_button(false)
+	League.launch(self,1192,627,348)
 	for i in L.LEVELS.size():
 		var a=L.LEVELS[i]
 		var unlocked=i<=records.unlocked
@@ -340,13 +388,14 @@ func ranking():
 
 func rules():
 	logo()
+	hangar_button(true)
 	g.txt(g.loc("SO LÄUFST DU"),51,105,884,123,89,g.PAPER,"race")
 	var b=g.box(56,249,826,490,DARK,g.BORDER,1)
 	var items=[["A   D",g.loc("Spur wechseln. Der Jäger markiert seine Zielspur rot.")],[g.loc("LEER"),g.loc("Spring über Hürden und den orangefarbenen Käfer.")],["SHIFT",g.loc("Rutsch unter blauen Balken und dem Segler durch.")],[g.loc("STRG"),g.loc("Sechs Zellen laden den Boost. Zünde ihn kurz vor dem Treffer, um zu kontern.")],["R    /    ESC",g.loc("Sofort neu starten oder den Lauf pausieren.")]]
 	for i in items.size():
 		var y=20+i*91
 		var keycap=g.box(23,y+7,155,64,g.INK,g.BORDER,3,b)
-		g.txt(items[i][0],0,-1,155,64,27,g.SUN,"strong",keycap,1)
+		g.txt(g.bindings.cue(items[i][0]),0,-1,155,64,27,g.SUN,"strong",keycap,1)
 		g.txt(items[i][1],201,y,598,79,23,g.PAPER,"body",b)
 	var hint=g.loc("Kombiniere Spurwechsel und Sprung oder Slide. Hole Medaillen fürs Ziel, einen fehlerfreien Lauf und die Zielzeit.")
 	if records.turbo:hint=g.loc("Vollgas gibt dir ein Leben und 15 % mehr Grundtempo. Hol dir Medaillen fürs Ziel, die geforderten Konter und die Zielzeit.")
@@ -358,7 +407,7 @@ func scorecard():
 	var info=r.info
 	var won=r.won
 	var last=index==L.LEVELS.size()-1
-	var title=(g.loc("GESCHAFFT") if not last else g.loc("STADT EROBERT")) if won else g.loc("ERWISCHT")
+	var title=(g.loc("GESCHAFFT") if not last else g.loc("FINALE GESCHAFFT")) if won else g.loc("ERWISCHT")
 	var text=g.SUN if won else HOT
 	logo()
 	g.tag((g.loc("VOLLGAS   /   ") if r.turbo else "")+"Level %02d    /    "%(index+1)+g.loc(info.name).to_upper()+"    /    "+runner_name(records.user),62,136,820,null,text)
@@ -368,7 +417,7 @@ func scorecard():
 		if result.unlocked:caption=g.loc("Level %02d freigeschaltet    /    ")%(index+2)+g.loc(L.LEVELS[index+1].name)
 		elif last:caption=g.loc("Finale gemeistert    /    Alle sechs Level geschafft")
 		else:caption=g.loc("Im Ziel    /    ")+(g.loc("Neue persönliche Bestzeit") if result.record else g.loc("Bestzeit  ")+L.clock(records.personal(index).ms,g.english))
-	else:caption=g.loc("Treffer durch ")+g.loc(r.last_hit).capitalize()+"    /    "+str(ceili(info.end-r.distance))+g.loc(" m vor dem Ziel")
+	else:caption=g.loc("Treffer durch ")+last_attacker(r).capitalize()+"    /    "+str(ceili(info.end-r.distance))+g.loc(" m vor dem Ziel")
 	g.txt(caption,62,288,749,62,26,text,"strong")
 	var b=g.box(61,367,670,239,DARK,g.BORDER,2)
 	g.tag(g.loc("Laufzeit") if not won else (g.loc("Persönlicher Rekord") if result.record else g.loc("Laufzeit")),26,18,332,b,g.MUTED)
@@ -382,7 +431,8 @@ func scorecard():
 			var earned=result.medals&(1<<j)
 			gem(g.stage,68+221*j,654,earned)
 			g.txt([g.loc("Im Ziel"),g.loc("%d Konter")%L.COUNTERS[index] if r.turbo else g.loc("Fehlerfrei"),L.short_time(info.par,g.english)][j],101+221*j,633,177,55,22,g.SUN if earned else g.MUTED,"strong")
-	else:g.txt(r.advice,64,618,666,90,25,g.PAPER,"strong")
+	else:g.txt(g.bindings.advice(last_advice(r)),64,618,666,90,25,g.PAPER,"strong")
+	if world.fleet.attempts:g.txt(double_result(),64,700,745,46,21,BLUE,"strong")
 	var next=g.loc("Nächstes Level") if not last else g.loc("Levelwahl")
 	g.btn((next if won else g.loc("Nochmal"))+"     /     Enter    ›",61,754,405,85,next_level if won else start.bind(index),"gold",26,null,"flux_next")
 	g.btn(g.loc("Neustart    /    R") if won else g.loc("Levelwahl    /    Esc"),481,754,305,85,start.bind(index) if won else show_menu.bind(index),"dark",22,null,"flux_again")
@@ -494,7 +544,8 @@ func update():
 	if not r.threat():return
 	var kind=b.enemy
 	var hint=r.instruction()
-	var name=g.loc(L.NAMES[L.CROWN if b.boss else kind])
+	var name=g.loc(Fleet.title(b))
+	if b.get("beat",0):name+="   %d/2"%b.beat
 	if b.boss:name+=("   /   %d" % mini(3,r.crown+1)) if r.endless else g.loc("   /   FINALE")
 	var symbol="↑" if kind==L.RUNNER else "↓"
 	if kind in [L.HUNTER,L.TWINS]:symbol="✓"
@@ -510,7 +561,7 @@ func update():
 func show_input(key,title,now,window):
 	var hud=g.dash_ui
 	hud.instruction.show()
-	hud.hint_key.text=key
+	hud.hint_key.text=g.bindings.cue(key)
 	hud.hot.self_modulate=Color.WHITE if now else Color(.19,.21,.65)
 	hud.hint_key.add_theme_color_override("font_color",g.INK if now else g.PAPER)
 	hud.hint.text=title
@@ -554,7 +605,7 @@ func pause_view():
 	var p=g.panel(370,93,860,712)
 	g.tag(g.loc("FLUX     /     ENDLOS     /     WELLE %02d")%g.runner.wave if g.runner.endless else "FLUX     /     LEVEL %02d     /     "%(index+1)+g.loc(L.LEVELS[index].name),43,29,770,p)
 	g.txt(g.loc("PAUSE"),38,65,760,103,80,g.PAPER,"race",p)
-	g.txt(g.loc("A / D    Spur      ·      Leertaste    Sprung      ·      Shift    Slide      ·      Strg    Boost"),44,176,766,56,22,g.MUTED,"strong",p)
+	g.txt(g.bindings.directions(g.english),44,176,766,56,22,g.MUTED,"strong",p)
 	g.line(43,251,770,p)
 	g.btn(g.loc("Weiterlaufen      /      Esc"),43,278,771,74,g.resume_sprint,"gold",26,p,"flux_resume")
 	g.btn(g.loc("Neu starten      /      R"),43,366,771,68,retry,"ghost",23,p,"flux_retry")
@@ -587,6 +638,18 @@ func key(e):
 		panel(name_return)
 		return true
 	if g.keys.owner() is LineEdit:return false
+	if menu in ["levels","infinite"] and k==KEY_B:
+		g.cycle_region()
+		return true
+	if menu in ["levels","infinite","rules"] and k==KEY_M:
+		cycle_enemy()
+		return true
+	if menu in ["levels","infinite"] and k==KEY_K:
+		open_league()
+		return true
+	if menu=="league" and k in [KEY_ESCAPE,KEY_K,KEY_N]:
+		panel("name" if k==KEY_N else league_return)
+		return true
 	if k==KEY_ESCAPE:
 		if menu=="levels":g.go("home")
 		elif menu=="result":show_menu(index)

@@ -539,7 +539,7 @@
     ],
     "solution": "Ein Anstieg der absoluten Nachfrage rechtfertigt eine Kapazitätsprüfung, auch wenn der Anteil gleich geblieben ist. Die Ursache des Anstiegs bleibt offen.",
     "transfer": "Prepare a four-minute talk for a local business network. A repair café fixed 60 of 100 items last year and 90 of 180 this year. Explain what changed, discuss one possible reason and recommend how to spend a small grant. Defend your recommendation.",
-    "model": "More items were repaired, yet the success rate fell from 60 to 50 per cent. The team may have received harder cases. I’d record the main reasons repairs fail before funding a workshop on the most common problem. A larger workload alone doesn’t tell us which skill is missing.",
+    "model": "Outline for a four-minute talk. Compare 60 of 100 with 90 of 180. More repairs, yet the rate fell from 60% to 50%. Were cases harder? Give an example. Check failure reasons before funding training. Weigh spending on parts and propose how to measure results.",
     "checks": [
       "Ich spreche ungefähr vier Minuten frei und strukturiere meine Stellungnahme.",
       "Ich erkläre Anzahl und Quote korrekt und kennzeichne Vermutungen.",

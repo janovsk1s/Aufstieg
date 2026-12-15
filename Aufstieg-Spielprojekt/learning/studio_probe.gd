@@ -49,6 +49,12 @@ func begin(test,resume):
 	await everyday()
 	await metrics()
 	await partial()
+	press(KEY_V)
+	t.verify(g.screen=="progress","long practice report")
+	g.keys.refresh()
+	await t.shot("progress-brp")
+	t.ck("pr_de")
+	t.verify(g.studio.active==g.studio.writing,"open a longer writing task")
 	t.verify(g.s.proof.is_empty() and g.s.marks.is_empty() and g.s.coverage.is_empty(),"no readiness or seals")
 	t.finish_test()
 
@@ -357,6 +363,10 @@ func writing():
 			if i==0:t.ck("finish_pair")
 		t.ck("writing_partner")
 		if n==0:
+			t.ck("writing_ai")
+			t.verify(g.screen=="feedback" and g.mentor.lang=="de" and g.mentor.draft==w.texts[w.index],"only selected German text")
+			t.ck("back")
+			t.verify(g.screen=="drills" and w.stage=="review","return to German rubric")
 			t.ck("edit_pair")
 			t.put(1,"Neue Version")
 			t.verify(not w.all_marked() and w.scores[0][0]==2 and not w.partner,"revised text requires fresh review")

@@ -109,6 +109,8 @@ func weekly_slice(f,start,end,todo):
 	if end>=cutoff:target=n
 	return todo.slice(skip,target)
 
+const WeekFocus=preload("res://learning/week_focus.gd")
+
 func plan_view():
 	var p=plan_nav()
 	var today_index=(stamp+3)%7
@@ -140,9 +142,9 @@ func plan_view():
 				minleft=l
 				slot=a
 		if minleft<=21:
-			prompt=loc("Prüfungsmodus · ")+loc(H_NAME[slot])+"   /   "+loc(verdict(slot))
+			prompt=loc("Prüfungsmodus · ")+loc(H_NAME[slot])+"   /   "+reserve_label(slot)
 			if f=="bw" and pdeadline("BM")==pdeadline("BP") and slot=="BP":
-				prompt=loc("Präsentation · ")+loc(verdict("BP"))+loc("   /   Gespräch · ")+loc(verdict("BM"))
+				prompt=loc("Präsentation · ")+reserve_label("BP")+loc("   /   Gespräch · ")+reserve_label("BM")
 		elif start>finish_by(f):
 			prompt=loc("Nachholen und simulieren   ·   ")+str(n)+loc(" Felder offen") if n else loc("Prüfungstechnik und Proben")
 			quota=jobs.size()
@@ -163,7 +165,8 @@ func plan_view():
 	if load_mins+reserve>mins:
 		note=loc("Mit deiner Aufteilung fehlen diese Woche etwa %d Min. Prüfe Zeitbudget und Schichten.")%[load_mins+reserve-mins]
 	if total<.5:note=loc("Trage zuerst Lernzeiten unter Schichten ein.")
-	txt(note,39,592,809,120,21,RED if load_mins+reserve>mins else MUTED,"body",p)
+	txt(note,39,592,540,120,21,RED if load_mins+reserve>mins else MUTED,"body",p)
+	btn("Weekly focus" if english else "Wochenfokus",603,618,248,69,WeekFocus.show.bind(self),"teal",22,p,"weekly_focus")
 	btn(loc("Zeitbudget"),869,618,269,69,go.bind("budget"),"teal",22,p,"budget")
 	btn(loc("Zum Prüfsaal   ›"),1150,618,315,69,go.bind("exam"),"gold",22,p,"exam")
 
@@ -200,8 +203,9 @@ func course_view():
 		var row=rows[i]
 		var b=box(2,i*135,1402,124,Color("173c42"),CLEAR,11,q)
 		var done=row.id in s.coverage
-		txt(row.topic,16,7,801,45,22,ACC[pf],"strong",b)
-		txt(row.gap,16,51,796,65,20,PAPER,"body",b)
+		txt(row.topic,16,7,645,45,22,ACC[pf],"strong",b)
+		txt(row.gap,16,51,645,65,20,PAPER,"body",b)
+		btn("Academy   ›",672,28,143,64,open_lesson.bind(row.id,q.get_parent()),"ghost",19,b,"lesson"+str(i))
 		var quick="praxis"+str(i)
 		var summary=s.get("practice_review",{}).get("items",{}).get(row.id,{})
 		var state_line=""
@@ -221,6 +225,10 @@ func course_view():
 		btn(loc("✓  Selbst geprüft") if done else loc("Selbst geprüft?"),1205,27,180,65,check_own.bind(row.id,q.get_parent()),"teal" if done else "ghost",19,b,"deep"+str(i))
 	if rows.is_empty():txt(loc("Alle Felder markiert. Plane jetzt einen selbstständigen Abruf ein."),42,34,1324,88,23,GREEN,"strong",q)
 	q.get_parent().set_deferred("scroll_vertical",course_scroll)
+func open_lesson(id,sc):
+	course_scroll=sc.scroll_vertical
+	academy.direct(self,id.get_slice("-",1),"course")
+
 func from_course(k):
 	if open_case(k):enter(k)
 	else:open_district(cards[k].f)
@@ -283,7 +291,7 @@ func dates_view():
 		txt(loc(H_NAME[k]),41,y,360,52,21,PAPER,"strong",p)
 		txt(loc(LABELS[k]),409,y,312,51,19,GOLD,"strong",p)
 		inputs[k]=field(743,y,279,49,loc("JJJJ-MM-TT"),s.deadlines.get(k,""),p)
-		txt((loc("Bestätigt") if k in s.deadlines else loc("Szenario"))+"   ·   "+loc(verdict(k)),1052,y,413,51,19,GREEN if k in s.deadlines else MUTED,"strong",p)
+		txt((loc("Bestätigt") if k in s.deadlines else loc("Szenario"))+"   ·   "+reserve_label(k),1052,y,413,51,19,GREEN if k in s.deadlines else MUTED,"strong",p)
 	var maxday=0
 	for key in DEFAULTS:maxday=max(maxday,pdeadline(key))
 	txt(loc("Nur bestätigte Termine eintragen. Leer gilt das Szenario. Präsentation und Fachgespräch sind mit 10. Juni nur angenommen."),42,575,1030,55,19,MUTED,"body",p)
@@ -310,12 +318,12 @@ func sources_view():
 	txt(loc("Alle Spielfälle sind eigenes Trainingsmaterial. Stand 12.12.2026. Nur beim Anklicken öffnet sich die jeweilige externe Seite."),40,89,1405,57,21,MUTED,"body",p)
 	for i in LINKS.size():
 		btn(loc(LINKS[i][0])+"   ↗",38+(i%2)*725,161+int(i/2)*85,697,70,link_to.bind(LINKS[i][1]),"ghost",20,p)
-	txt(loc("Aufstieg   /   Originalmusik und Spielregeln für diese Ausgabe. Illustrationen mit OpenAI ImageGen. Spielstand lokal und unverschlüsselt. Originale bleiben für deine Proben reserviert."),39,588,970,114,20,MUTED,"body",p)
-	btn(loc("Lizenzen   /   Engine & Schriften"),1018,608,415,67,license_view,"ghost",20,p)
+	txt(loc("FLUX   /   Originalmusik und Spielregeln für diese Ausgabe. Illustrationen mit OpenAI ImageGen. Spielstand lokal und unverschlüsselt. Originale bleiben für deine Proben reserviert."),39,588,970,114,20,MUTED,"body",p)
+	btn(loc("Lizenzen   /   Engine, Schrift & Texturen"),1018,608,415,67,license_view,"ghost",20,p)
 func license_view():
 	page("map",.65)
 	var p=panel(75,45,1450,806)
-	txt(loc("Godot Engine 4.5.1 und Barlow"),38,20,1158,66,34,GOLD,"title",p)
+	txt("Godot Engine 4.5.1  ·  Barlow  ·  Poly Haven",38,20,1158,66,34,GOLD,"title",p)
 	var n=field(40,109,1370,575,"",FileAccess.get_file_as_string("res://Lizenzen.txt")+"\n\nBarlow\n"+FileAccess.get_file_as_string("res://art/fonts/barlow-OFL.txt")+"\n\nBarlow Condensed\n"+FileAccess.get_file_as_string("res://art/fonts/barlowcondensed-OFL.txt"),p,true)
 	n.editable=false
 	btn(loc("‹   Zurück"),40,706,282,66,go.bind("sources"),"gold",21,p)

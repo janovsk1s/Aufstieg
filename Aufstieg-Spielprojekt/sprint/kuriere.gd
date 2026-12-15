@@ -1,10 +1,12 @@
 extends Node3D
 ## Two forearms, hinged thumbs and four separate chains of finger joints.
 ## The wrists lead the running stride. Landing, slides and jumps bias the pose.
-const Geo=preload("res://sprint/geo.gd")
-const FABRIC=Color("202331")
-const RUBBER=Color("10141e")
-const GRIP=Color("363c47")
+const Geo=preload("res://sprint/parts.gd")
+const Finish=preload("res://art/surface/finish.gd")
+const FABRIC=Color("252f39")
+const RUBBER=Color("101622")
+const GRIP=Color("374451")
+const THREAD=Color("8e998e")
 const IVORY=Color("f7f3e1")
 const ZIP=Color("ff5512")
 const COBALT=Color("2246f5")
@@ -23,10 +25,9 @@ func equip(style:int,mat:ShaderMaterial,light:StandardMaterial3D):
 	sides.clear()
 	stripe=PALETTES[style][0]
 	trim=PALETTES[style][1]
-	fabric=mat.duplicate()
-	fabric.set_shader_parameter("gloss",.24)
-	fabric.set_shader_parameter("grit",2.0)
-	fabric.set_shader_parameter("fill",.086)
+	fabric=Finish.textile()
+	var bounce=mat.get_shader_parameter("bounce")
+	if bounce!=null:fabric.set_shader_parameter("bounce",bounce)
 	leds=light
 	for signum in [-1,1]:
 		var arm:=Node3D.new()
@@ -47,10 +48,16 @@ func equip(style:int,mat:ShaderMaterial,light:StandardMaterial3D):
 		var thumb_geo:=Geo.new()
 		var a:=Vector3(-.036,.022,-.043)
 		var b:=a+Vector3(-.018,-.003,-.045)
-		thumb_geo.rod(Vector3.ZERO,a,.024,FABRIC,10,.019)
-		thumb_geo.rod(a,b,.019,RUBBER,10,.014)
-		thumb_geo.rod(a+(b-a)*.16,a+(b-a)*.73,.0195,GRIP,10,.017)
-		thumb_geo.rod(b,b+Vector3(0,0,-.011),.014,FABRIC,10,.009)
+		thumb_geo.rod(Vector3.ZERO,a,.024,FABRIC,16,.019)
+		thumb_geo.pad(a,Vector3(.020,.019,.019),RUBBER)
+		thumb_geo.rod(a,b,.019,RUBBER,16,.014)
+		thumb_geo.rod(a+(b-a)*.16,a+(b-a)*.73,.0195,GRIP,16,.017)
+		thumb_geo.pad(b,Vector3(.014,.014,.017),FABRIC,Basis(Vector3.UP,.27))
+		thumb_geo.pad(a.lerp(b,.55)+Vector3(-.013,.003,.006),Vector3(.006,.011,.021),RUBBER,Basis(Vector3.UP,.28))
+		for i in 4:
+			var at:=a.lerp(b,.25+i*.12)+Vector3(-.013,.013,.004)
+			thumb_geo.rod(at,at+Vector3(-.001,0,-.003),.00087,THREAD,5)
+		thumb_geo.rod(a+(b-a)*.71,a+(b-a)*.748,.0174,trim,16)
 		thumb_geo.deploy(thumb,fabric,false)
 		sides.append([arm,signum,wrist,fingers,thumb])
 	pose(0.,0.,0.,0.,0.,0.,0.,true)
@@ -85,10 +92,25 @@ func sleeve(parent:Node3D):
 	g.rod(Vector3(0,0,.036),Vector3(0,0,.052),.048,IVORY,16,.05)
 	g.rod(Vector3(0,0,.059),Vector3(0,0,.086),.052,RUBBER,16,.056)
 	g.rod(Vector3(0,0,.085),Vector3(0,0,.092),.056,trim,16,.058)
+	for i in 5:
+		var z:=.061+.0042*i
+		g.rod(Vector3(0,0,z),Vector3(0,0,z+.0017),.0536+i*.00073,GRIP,24)
+	for side in [-1,1]:
+		var z:=.028 if side==-1 else .053
+		for j in 17:
+			var a:=1.06+j*.164
+			var cord:=Vector3(cos(a),sin(a),0.)
+			var at:=cord*(.047 if side==-1 else .0506)+Vector3.BACK*z
+			g.rod(at,at+Vector3(-cord.y,cord.x,0)*.0046,.00083,THREAD if side<0 else GRIP,5)
 	# Wrist telemetry and an angled protective plate.
 	var display:=Basis(Vector3.BACK,.29)*Basis(Vector3.RIGHT,-1.69)
 	g.plate(Vector3(-.015,.046,.054),Vector3(.071,.064,.022),.013,IVORY,display)
 	g.plate(Vector3(-.017,.055,.054),Vector3(.06,.053,.012),.009,RUBBER,display)
+	for end in [-1,1]:
+		for side in [-1,1]:
+			g.screw(Vector3(-.017,.055,.054)+display*Vector3(.023*side,.019*end,.0061),.0024,display.z)
+	g.grille(Vector3(-.017,.055,.054)+display*Vector3(-.023,0,.0063),.007,.019,4,display)
+	g.plate(Vector3(-.017,.055,.054)+display*Vector3(.023,0,.0064),Vector3(.004,.012,.002),.001,trim,display)
 	var glows:=Geo.new()
 	for i in 4:
 		glows.box(Vector3(-.017,.055,.054)+display*Vector3((i-1.5)*.011,0,.006),Vector3(.007,.03,.002),stripe if i!=0 else IVORY,display)
@@ -96,6 +118,10 @@ func sleeve(parent:Node3D):
 	var guard:=Basis(Vector3.UP,-1.37)
 	g.plate(Vector3(-.079,0,.168),Vector3(.124,.093,.027),.022,RUBBER,guard)
 	g.plate(Vector3(-.092,.002,.166),Vector3(.111,.078,.018),.019,IVORY,guard)
+	for a in [-1,1]:
+		for b in [-1,1]:
+			g.screw(Vector3(-.092,.002,.166)+guard*Vector3(.038*a,.024*b,.0091),.0037,guard.z)
+	g.grille(Vector3(-.092,.002,.166)+guard*Vector3(.025,0,.0092),.016,.031,5,guard)
 	for j in 3:
 		g.box(Vector3(-.097,.005,.169)+guard*Vector3(j*.016-.029,.009,.006),Vector3(.008,.04,.013),COBALT,guard*Basis(Vector3.BACK,-.36))
 	for i in 2:
@@ -106,14 +132,26 @@ func sleeve(parent:Node3D):
 func palm(wrist):
 	var g:=Geo.new()
 	g.rod(Vector3(0,0,.006),Vector3(0,0,-.046),.042,RUBBER,12,.052)
-	g.plate(Vector3(.001,0,-.065),Vector3(.067,.117,.086),.022,FABRIC)
-	g.plate(Vector3(-.012,0,-.07),Vector3(.061,.108,.069),.022,RUBBER)
+	g.pad(Vector3(0.,0.,-.056),Vector3(.042,.061,.067),FABRIC,Basis.IDENTITY,24)
+	g.plate(Vector3(.001,0,-.068),Vector3(.067,.108,.075),.021,FABRIC)
+	g.pad(Vector3(-.024,.0,-.060),Vector3(.023,.055,.046),RUBBER)
+	g.pad(Vector3(-.037,-.014,-.044),Vector3(.011,.033,.031),GRIP)
+	g.pad(Vector3(-.036,.025,-.054),Vector3(.011,.021,.035),GRIP,Basis(Vector3.RIGHT,-.23))
+	for i in 3:
+		var p:=Vector3(-.047,.001-i*.008,-.059)
+		g.beam(p,p+Vector3(0,-.006,.022),.0012,.0027,RUBBER)
+	for j in 10:
+		var angle:=j*.161-.75
+		var edge:=Vector3(-cos(angle)*.0466,sin(angle)*.0466,-.021)
+		g.rod(edge,edge+Vector3(sin(angle),cos(angle),0.)*.0041,.00085,THREAD,5)
 	# Back of the hand and reflective tape.
 	var b:=Basis(Vector3.UP,PI*.5)
 	g.plate(Vector3(.035,0,-.058),Vector3(.082,.091,.012),.013,GRIP,b)
 	g.plate(Vector3(.036,0,-.065),Vector3(.061,.078,.014),.012,IVORY,b)
 	g.plate(Vector3(.018,.049,-.061),Vector3(.067,.042,.016),.012,IVORY,Basis(Vector3.RIGHT,-PI*.5)*Basis(Vector3.BACK,PI*.5))
 	g.box(Vector3(.015,.056,-.066),Vector3(.035,.006,.017),trim)
+	for i in 3:
+		g.box(Vector3(.009+i*.005,.0592,-.066),Vector3(.002,.0008,.012),RUBBER)
 	for j in 4:
 		var a:=Vector3(.02,.041-j*.027,-.095)
 		g.rod(a,a+Vector3(.012,0,-.025),.018,GRIP,8,.014)
@@ -132,12 +170,19 @@ func finger(wrist:Node3D,i:int) -> Array:
 		part.position=Vector3(.004,.044-i*.029,-.094+i*.003) if j==0 else Vector3(0,0,-previous_length)
 		var geo:=Geo.new()
 		var seg:float=[.047,.031,.023][j]*length
-		geo.rod(Vector3.BACK*r*.61,Vector3(0,0,-seg),r,FABRIC,10,r*.89)
-		geo.rod(Vector3.FORWARD*.004,Vector3.FORWARD*seg*.67,r*1.04,GRIP if j==0 else RUBBER,9,r)
+		geo.rod(Vector3.BACK*r*.61,Vector3(0,0,-seg),r,FABRIC,16,r*.89)
+		geo.pad(Vector3.FORWARD*seg,Vector3(r*.907,r*.907,r*.86),FABRIC if j==2 else RUBBER)
+		geo.rod(Vector3.FORWARD*.004,Vector3.FORWARD*seg*.67,r*1.04,GRIP if j==0 else RUBBER,16,r)
+		geo.pad(Vector3(-r*.72,0.,-seg*.5),Vector3(r*.47,r*.84,seg*.45),GRIP)
+		for s in [-1,1]:
+			var seam:=Vector3(-.26*r,s*r*.954,-seg*.16)
+			geo.rod(seam,seam+Vector3.FORWARD*seg*.49,r*.056,THREAD if j==0 else FABRIC,6)
+		if j!=2:
+			for k in 2:
+				var start:=Vector3.FORWARD*seg*(.703+.109*k)
+				geo.rod(start,start+Vector3.FORWARD*.00183,r*.996,RUBBER,16)
 		if j==0:
-			geo.rod(Vector3(.006,0,-.014),Vector3(.006,0,-seg*.86),r*.92,IVORY if i<2 else GRIP,9,r*.83)
-		elif j==2:
-			geo.rod(Vector3.FORWARD*seg*.78,Vector3.FORWARD*(seg+.005),r*.93,FABRIC,9,r*.53)
+			geo.pad(Vector3(r*.86,0,-seg*.51),Vector3(r*.51,r*.91,seg*.42),IVORY if i<2 else GRIP)
 		geo.deploy(part,fabric,false)
 		n=part
 		previous_length=seg

@@ -1,0 +1,2699 @@
+[
+	{
+		"id": "d1",
+		"prev": [],
+		"aliases": "deutsch satzbau satzglieder subjekt prädikat verb klammer german sentence structure fundamentals",
+		"lesson": [
+			"Den Kern eines Satzes finden",
+			"Wer tut was, und welche Wörter gehören zusammen?",
+			"Suche die gebeugte Verbform. Du erkennst sie daran, dass sie sich mit Person oder Zeit ändert. Das Subjekt antwortet auf „Wer oder was?“. Weitere Teile können ganze Gruppen bilden. Ein Satzglied lässt sich oft gemeinsam vor das gebeugte Verb verschieben.",
+			"Im Aussagesatz steht das gebeugte Verb an zweiter Stelle. Gezählt werden Satzglieder.",
+			"Lies „Im letzten Winter hat meine Schwester in Wien gearbeitet“. Drei Wörter bilden zusammen das erste Satzglied. „hat“ und „gearbeitet“ umklammern den Rest.",
+			"Ein Satz kann mehr als ein Verb enthalten. Markiere zuerst die gebeugten Formen. Nicht jede weitere Verbform eröffnet einen neuen Teilsatz."
+		],
+		"ex": [
+			"Stell die Zeit an den Anfang von „Die Werkstatt hat den Termin gestern verschoben.“",
+			"Suche die Klammer „hat … verschoben“. Wer hat gehandelt? Die Werkstatt.",
+			"Setze „Gestern“ zuerst. „hat“ bleibt an zweiter Stelle, das Subjekt rückt dahinter.",
+			"„Gestern hat die Werkstatt den Termin verschoben.“ Der Zeitpunkt ist jetzt der Ausgangspunkt der Aussage.",
+			"Nimm eine eigene Nachricht und ändere nur das erste Satzglied. Lies beide Fassungen laut und vergleiche die Betonung."
+		],
+		"lab": [
+			"Was ändert sich durch die erste Position?",
+			"Mara hat die Kisten am Montag geliefert.",
+			"Mara ist das Thema. Die Information über die Lieferung folgt.",
+			"Am Montag hat Mara die Kisten geliefert.",
+			"Die Zeit eröffnet den Satz. Jetzt passt er gut in eine Chronologie.",
+			"Die Kisten hat Mara am Montag geliefert.",
+			"Die Kisten sind hervorgehoben. Die Verbform steht immer noch an zweiter Stelle."
+		]
+	},
+	{
+		"id": "d2",
+		"prev": [
+			"d1"
+		],
+		"aliases": "kasus fall nominativ akkusativ dativ genitiv deklination german cases",
+		"lesson": [
+			"Fälle über die Rolle erkennen",
+			"Woran erkennst du, ob „den“ oder „dem“ passt?",
+			"Ein Fall zeigt, welche Aufgabe eine Wortgruppe erfüllt. In „Der Bote gibt dem Gast den Brief“ benennt der Nominativ den Handelnden, der Dativ den Empfänger und der Akkusativ das Überreichte. Ein Genitiv kann Zugehörigkeit zeigen. Andere Verben und Präpositionen können andere Fälle verlangen.",
+			"Wer? der Bote    ·    Wem? dem Gast    ·    Wen oder was? den Brief    ·    Wessen? des Gasts",
+			"Ersetze ein schwer erkennbares Wort durch „der Mann“. An der Form der, den, dem oder des erkennst du oft, welchen Fall das Verb verlangt.",
+			"Die erste Position ist kein Beweis für den Nominativ. „Den Brief erhält der Gast“ beginnt mit dem Akkusativ."
+		],
+		"ex": [
+			"Ergänze die Artikel in „Die Leiterin zeigt … Kollegen … Plan des Gebäudes.“ Gemeint ist ein Kollege.",
+			"Frage zuerst nach der Person, der etwas gezeigt wird. „Wem zeigt sie etwas?“ verlangt bei „zeigen“ den Dativ.",
+			"Im Singular heißt es „dem Kollegen“. Was zeigt sie? „den Plan“ im Akkusativ.",
+			"„Die Leiterin zeigt dem Kollegen den Plan des Gebäudes.“ Der Genitiv „des Gebäudes“ gehört zu „Plan“.",
+			"Formuliere denselben Vorgang mit „übergeben“ und danach mit „sich bedanken bei“. Markiere die jeweils verlangten Fälle."
+		],
+		"lab": [
+			"Welche Rolle hat der Kollege?",
+			"Der Kollege hilft dem Gast.",
+			"„Der Kollege“ steht im Nominativ. Das Verb stimmt mit diesem Subjekt überein.",
+			"Den Kollegen fragt der Gast.",
+			"„Den Kollegen“ ist das Akkusativobjekt. Der Gast stellt die Frage.",
+			"Dem Kollegen hilft der Gast.",
+			"„helfen“ verlangt den Dativ. Der Gast leistet die Hilfe."
+		]
+	},
+	{
+		"id": "51",
+		"prev": [
+			"d1"
+		],
+		"aliases": "hören zuhören gespräch aktives zuhören tonfall absicht rückfrage",
+		"lesson": [
+			"Hören, deuten, nachfragen",
+			"Wie erkennst du den Unterschied zwischen einer Zusage und einer Hoffnung?",
+			"Halte zuerst hörbare Angaben fest. Unterscheide Inhalt, Absicht und deine Deutung. Wörter wie „vielleicht“ oder „voraussichtlich“ begrenzen die Verbindlichkeit. Lautstärke, Pausen und Blickkontakt können Hinweise geben. Prüfe unsichere Schlüsse mit einer offenen Rückfrage.",
+			"Wortlaut → mögliche Bedeutung → gezielte Rückfrage",
+			"Stell dir vor, du musst den Inhalt an eine dritte Person weitergeben. Was kannst du sicher wiederholen? Was müsste die andere Person noch bestätigen?",
+			"Ein Zögern kann viele Gründe haben. Schreibe niemandem allein aufgrund des Tonfalls ein Motiv zu."
+		],
+		"ex": [
+			"Die Kollegin sagt „Wenn das Teil ankommt, schaffen wir es vielleicht bis Freitag.“ Was gibst du weiter?",
+			"Die Lieferung ist eine Bedingung. „Vielleicht“ kennzeichnet eine unsichere Prognose. Freitag ist kein fest zugesagter Termin.",
+			"Fasse knapp zusammen. „Die Reparatur könnte bis Freitag fertig sein, falls das Teil rechtzeitig eintrifft.“",
+			"Frage nach dem nächsten verlässlichen Signal. „Wann können Sie mir nach der Lieferung einen verbindlichen Termin nennen?“",
+			"Lass dir eine unbekannte Sprachnachricht vorspielen. Notiere zwei Tatsachen, eine Vermutung und eine Rückfrage. Höre erst danach noch einmal hinein."
+		],
+		"lab": [
+			"Wie sicher ist die Auskunft?",
+			"Wir schicken das Teil am Mittwoch.",
+			"Eine konkrete Aussage über den Versand. Der Ankunftstag bleibt offen.",
+			"Wir dürften das Teil am Mittwoch schicken können.",
+			"Die Formulierung drückt hier eine Erwartung aus. Ein Vorbehalt gehört in die Weitergabe.",
+			"Sobald es freigegeben ist, schicken wir das Teil.",
+			"Eine Bedingung bestimmt die Reihenfolge. Ein Kalenderdatum fehlt."
+		]
+	},
+	{
+		"id": "52",
+		"prev": [
+			"51"
+		],
+		"aliases": "sprechen moderieren feedback register rede aussprache mündlich",
+		"lesson": [
+			"Ein Gespräch führen",
+			"Wie leitest du von zwei gegensätzlichen Beiträgen zu einem Ergebnis über?",
+			"Kläre zuerst den Zweck des Gesprächs. Gib die Positionen fair wieder, nenne den gemeinsamen Punkt und formuliere die offene Entscheidung. Passe Anrede, Wortwahl und Sprechtempo dem Gegenüber an. Kurze Pausen helfen, neue Gedanken zu trennen.",
+			"Zusammenfassen → offene Frage → nächsten Schritt vereinbaren",
+			"Gutes Feedback benennt ein beobachtbares Verhalten, seine Wirkung und einen konkreten Wunsch. Lass deinem Gegenüber Zeit, darauf zu reagieren.",
+			"„Du bist unvorbereitet“ bewertet eine Person. „Mir fehlen die Kosten für die zweite Variante“ macht eine bearbeitbare Lücke sichtbar."
+		],
+		"ex": [
+			"Eine Person möchte früher öffnen, die andere warnt vor Mehrarbeit. Moderiere den nächsten Schritt.",
+			"Benenne beide Anliegen ohne Wertung. „Wir möchten vor dem Unterricht erreichbar sein und die Arbeitszeit einhalten.“",
+			"Stelle eine beantwortbare Frage. „An welchen zwei Tagen gäbe es genug Nachfrage für eine frühere Öffnung?“",
+			"Schließe mit Verantwortung und Termin. „Lea prüft die Anfragen bis Donnerstag. Danach entscheiden wir über einen Probetag.“",
+			"Nimm eine einminütige Moderation auf. Prüfe mit einer zweiten Person, welche Entscheidung und welcher Termin tatsächlich angekommen sind."
+		],
+		"lab": [
+			"Welche Formulierung bringt die Diskussion weiter?",
+			"Das ist doch völlig unrealistisch.",
+			"Eine Wertung ohne Begründung. Die andere Seite erfährt nicht, was sie ändern könnte.",
+			"Wie sollen wir das denn schaffen?",
+			"Eine Frage, die je nach Tonfall wie eine Zurückweisung wirken kann. Die konkrete Hürde bleibt offen.",
+			"Welche Schicht könnte die erste Stunde übernehmen?",
+			"Der Engpass ist benannt. Die Gruppe kann eine prüfbare Antwort entwickeln."
+		]
+	},
+	{
+		"id": "53",
+		"prev": [
+			"d1"
+		],
+		"aliases": "lesen quelle statistik diagramm aussage beleg interessen fakten",
+		"lesson": [
+			"Einen Text auf Belege prüfen",
+			"Wie weit trägt die Überschrift, wenn du die Zahlen dahinter liest?",
+			"Überfliege Titel, Quelle, Datum und Zwischenüberschriften. Lies dann gezielt die Stellen, auf die sich eine Behauptung stützt. Trenne Aussage, Beleg und Schluss. Frage bei Zahlen, wer erfasst wurde und womit verglichen wird. Prüfe, welche Perspektiven fehlen.",
+			"Wer sagt was, worauf gestützt und mit welcher Reichweite?",
+			"Stell dir vor, du musst die stärkste noch belegbare Überschrift selbst schreiben. Jedes Wort darin braucht Rückhalt im Material.",
+			"Ein Interesse des Herausgebers ist ein Anlass zur Prüfung. Es widerlegt eine Zahl für sich genommen ebenso wenig wie ein Diagramm sie automatisch bestätigt."
+		],
+		"ex": [
+			"„Ganz Wien fährt Rad“, titelt ein Fahrradverein. Von 200 befragten Mitgliedern fahren 160 täglich Rad. Was ist belegt?",
+			"Quelle und Auswahl eingrenzen. Befragt wurden Vereinsmitglieder. Für alle Wienerinnen und Wiener fehlt die Datengrundlage.",
+			"160 von 200 sind 80 %. Die Angabe „täglich“ ist konkreter als die Überschrift.",
+			"Eine gedeckte Fassung lautet „Vier von fünf befragten Vereinsmitgliedern fahren täglich Rad“. Offen bleibt die Nutzung außerhalb des Vereins.",
+			"Suche in einem Artikel eine Zahl. Notiere die Bezugsgruppe und formuliere eine zweite Überschrift, die den Befund genauer eingrenzt."
+		],
+		"lab": [
+			"Wo endet die Aussagekraft einer Befragung?",
+			"80 % der Befragten fahren täglich Rad.",
+			"Mit einer vorher erklärten Stichprobe ist die Angabe überprüfbar.",
+			"Die meisten Menschen fahren täglich Rad.",
+			"Die Gruppe ist erweitert. Die Auswahl der Mitglieder trägt das nicht.",
+			"Die Mitgliedschaft bringt Menschen aufs Rad.",
+			"Aus einer Momentaufnahme wird eine Ursache. Wer ohnehin Rad fährt, tritt vielleicht eher bei."
+		]
+	},
+	{
+		"id": "54",
+		"prev": [
+			"53",
+			"d1"
+		],
+		"aliases": "schreiben überarbeiten belege quelle redaktion paraphrase grafiken mitschrift",
+		"lesson": [
+			"Von Notizen zum belegten Absatz",
+			"Wie kennzeichnest du, was aus einer Quelle stammt und was du selbst schließt?",
+			"Notiere beim Lesen je Aussage die Fundstelle, die Kernaussage in eigenen Worten und deine Frage dazu getrennt. Wörtliche Übernahmen brauchen Anführungszeichen. Auch bei einer Paraphrase bleibt die Quelle erkennbar. Verbinde die Information anschließend mit ihrem Zweck im Absatz.",
+			"Quellenbezug → genaue Information → eigene, erkennbare Einordnung",
+			"Schreibe zuerst ohne Blick auf die Vorlage. Vergleiche danach Zahlen, Einschränkungen und die Stärke der Aussage mit dem Original. Benenne Gruppen so präzise und inklusiv wie möglich.",
+			"Wörter auszutauschen macht aus fremden Gedanken keine eigenen. Eine anschauliche Grafik ersetzt keine Angabe zu Zeitraum und Bezugsgröße."
+		],
+		"ex": [
+			"Aus einer fiktiven Bibliotheksstatistik geht hervor, dass im Mai 120 Personen den Lernraum nutzten, im April 100. Schreibe einen Absatz.",
+			"Halte fest, was gezählt wurde. „Personen“ darf ohne weitere Angabe nicht zu „Besuchen“ werden.",
+			"„Laut Monatsstatistik der Bibliothek nutzten im Mai 120 Personen den Lernraum, im April waren es 100.“ Die Quelle steht am Anfang.",
+			"„Damit stieg die Zahl um ein Fünftel. Ob die längeren Öffnungszeiten dazu beitrugen, bleibt offen.“ Der letzte Satz markiert die Grenze der Deutung.",
+			"Wähle eine Grafik. Erstelle eine Notiz mit Quelle und Vergleich, schreibe einen Absatz und prüfe jede Mengenangabe erneut."
+		],
+		"lab": [
+			"Welche Folge hat die Änderung des Verbs?",
+			"Die Grafik belegt, dass die Werbung wirkte.",
+			"Das Verb verspricht einen Wirkungsnachweis. Zwei Monatswerte genügen dafür nicht.",
+			"Die Grafik zeigt im Mai mehr Nutzende als im April.",
+			"Der Satz bleibt beim sichtbaren Vergleich. Mit Zahlen wird er genauer.",
+			"Die Bibliothek führt den Anstieg auf Werbung zurück.",
+			"Das ist eine zugeschriebene Deutung. Verwende sie nur, wenn die Bibliothek das wirklich erklärt hat."
+		]
+	},
+	{
+		"id": "55",
+		"prev": [
+			"d2",
+			"54"
+		],
+		"aliases": "sprachbewusstsein wortschatz register sprache wandel österreich wörterbuch grammatik",
+		"lesson": [
+			"Sprache bewusst wählen",
+			"Wie formulierst du denselben Sachverhalt für Freunde und für eine Behörde?",
+			"Register ist die Sprachebene einer Situation. Beziehung, Zweck und Medium bestimmen Wortwahl, Satzbau und Höflichkeit. Prüfe bei Zweifeln im Wörterbuch Bedeutung, typische Wortverbindungen, Flexion und regionale Kennzeichnung. Auch österreichische Standardformen sind Teil der Standardsprache.",
+			"Aussage sichern → Adressat bestimmen → Form prüfen",
+			"Eine Nachricht kann vom Dialekt in die Standardsprache wechseln, ohne den Sachverhalt zu verändern. Manchmal braucht ein Fachwort zusätzlich eine Erklärung für Außenstehende.",
+			"Ein langes Fremdwort macht eine Mitteilung nicht automatisch präziser. Prüfe besonders Übersetzungen, die in zwei Sprachen ähnlich klingen."
+		],
+		"ex": [
+			"Verwandle „Schickts ma bitte die Sachen bis Freitag“ in eine klare berufliche Bitte. Gemeint sind zwei Angebote.",
+			"Bestimme den Kern. Jemand soll bis Freitag zwei Angebote senden. Wähle eine passende Anrede und benenne die Unterlagen.",
+			"„Könnten Sie mir bitte beide Angebote bis Freitag schicken?“ enthält Empfänger, Gegenstand und Frist.",
+			"Bei mehreren möglichen Freitagen ergänze das konkrete Datum. Kontrolliere „mir“ als Dativ und „beide Angebote“ als Akkusativ.",
+			"Schreibe denselben Hinweis für einen privaten Chat und für eine offizielle E-Mail. Erkläre zwei sprachliche Entscheidungen."
+		],
+		"lab": [
+			"Welche Wortwahl passt wozu?",
+			"Passt das für dich?",
+			"Die vertraute Anrede eignet sich bei vereinbartem Du. Der Bezug muss aus dem Gespräch klar sein.",
+			"Können Sie den Termin bestätigen?",
+			"Konkrete formelle Bitte. Eine Zeitangabe macht sie unabhängig vom Gesprächsverlauf.",
+			"Um zeitnahe Rückäußerung wird ersucht.",
+			"Die unpersönliche Verwaltungssprache lässt Anlass und genaue Frist offen. Eine direkte Frage ist hier leichter zu beantworten."
+		]
+	},
+	{
+		"id": "56",
+		"prev": [
+			"53",
+			"55"
+		],
+		"aliases": "reflexion kreativ perspektive framing medien popkultur weltbild",
+		"lesson": [
+			"Perspektiven wechseln",
+			"Wie verändert sich die Wirkung durch den Blickwinkel?",
+			"Medien wählen Ausschnitte. Beschreibe zuerst, was zu sehen oder zu lesen ist. Frage danach, wessen Stimme vorkommt, welche Wertung Wörter oder Bildausschnitte nahelegen und welche Erfahrungen fehlen. Bei einer kreativen Umformung behältst du die überprüfbaren Fakten bei.",
+			"Beobachtung → Gestaltungsmittel → mögliche Wirkung → Gegenperspektive",
+			"Erzähle dieselbe Situation aus zwei Rollen. Welche Einzelheit rückt nach vorne? So erkennst du, an welcher Stelle aus Auswahl eine Wertung wird.",
+			"Eine Wirkung ist eine begründete Lesart. Die tatsächliche Absicht der Autorin oder die Reaktion aller Lesenden kennst du dadurch noch nicht."
+		],
+		"ex": [
+			"Ein Betrieb schließt um 18 statt um 20 Uhr. Eine Anzeige nennt das „Mehr Zeit für uns“. Wer ist „uns“?",
+			"Der überprüfbare Kern sind zwei Stunden kürzere Öffnungszeit. Die Anzeige nennt keine Gruppe ausdrücklich.",
+			"„Uns“ erzeugt Nähe. Beschäftigte könnten darin mehr gemeinsame Freizeit sehen. Für spät arbeitende Kundschaft kann die Änderung den Einkauf erschweren.",
+			"Gegenfassung aus Kundensicht „Wenn meine Schicht endet, ist die Tür schon zu.“ Die Fakten bleiben gleich, die Wahrnehmung wechselt.",
+			"Vergleiche eine Schlagzeile und den dazugehörigen Bildausschnitt. Entwirf eine andere Bildunterschrift und begründe den Wechsel."
+		],
+		"lab": [
+			"Welchen Deutungsrahmen erzeugt der Ausdruck?",
+			"Zwei Stunden früher geschlossen",
+			"Die zeitliche Veränderung steht im Vordergrund. Gründe und Folgen bleiben offen.",
+			"Endlich früher Feierabend",
+			"„Endlich“ legt nahe, dass die Änderung schon lange gewünscht war. Die Arbeitszeiten müssten gesondert geprüft werden.",
+			"Weniger Zeit für den Einkauf",
+			"Das Angebot wird von der Kundschaft her betrachtet. Beschäftigte bleiben außerhalb des Blicks."
+		]
+	},
+	{
+		"id": "64",
+		"prev": [
+			"53"
+		],
+		"aliases": "operator aufgabenstellung beschreiben analysieren bewerten erläutern begründen vergleichen",
+		"lesson": [
+			"Den Arbeitsauftrag entschlüsseln",
+			"Was genau soll am Ende in deinem Text stehen?",
+			"Ein Operator ist das Tätigkeitswort im Auftrag. „Beschreiben“ verlangt geordnete Merkmale, „analysieren“ den Zusammenhang von Merkmal und Funktion. „Erläutern“ macht einen Zusammenhang etwa durch ein Beispiel verständlich. „Bewerten“ braucht ein nachvollziehbares Kriterium und ein begründetes Urteil.",
+			"Markiere Tätigkeit, Gegenstand, Material und Einschränkung je Teilauftrag.",
+			"Zeichne am Rand für jeden Teilauftrag ein leeres Kästchen. Trage erst beim Gegenlesen die Nummer des Absatzes ein, der ihn tatsächlich erfüllt.",
+			"Ein treffender Absatz zum Thema kann trotzdem am Auftrag vorbeigehen. Beim Vergleich brauchst du einen gemeinsamen Maßstab und beide Seiten."
+		],
+		"ex": [
+			"„Geben Sie die Position wieder und bewerten Sie eine vorgeschlagene Maßnahme hinsichtlich ihrer Kosten.“",
+			"Trenne die Verben „wiedergeben“ und „bewerten“. Der erste Teil berichtet die Position, der zweite verlangt ein eigenes Urteil.",
+			"Lege für den zweiten Teil die Kosten als Maßstab fest. Suche in der Quelle Hinweise auf Anschaffung und laufenden Aufwand.",
+			"Plane zwei Absätze. Der erste gibt die Position mit Quellenbezug wieder. Der zweite vergleicht Aufwand und Nutzen und benennt fehlende Zahlen als Grenze.",
+			"Nimm einen unbekannten Schreibauftrag. Erstelle vor dem Schreiben eine Liste aus Operator, Bezug und geplantem Absatz. Kontrolliere sie am Ende."
+		],
+		"lab": [
+			"Wie verändert das Verb deine Aufgabe?",
+			"Beschreiben Sie das Diagramm.",
+			"Ordne sichtbare Werte und Trends. Eine Ursache brauchst du dafür nicht zu behaupten.",
+			"Erläutern Sie den Rückgang anhand der Beilage.",
+			"Verknüpfe den Rückgang mit Informationen aus der Beilage. Erkläre den Zusammenhang und seine Grenze.",
+			"Bewerten Sie die vorgeschlagene Lösung.",
+			"Nenne ein geeignetes Kriterium. Wäge die Belege ab und formuliere ein Urteil."
+		]
+	},
+	{
+		"id": "57",
+		"prev": [
+			"54",
+			"64"
+		],
+		"aliases": "erörterung pro kontra argumentieren einwand diskussion synthese",
+		"lesson": [
+			"Eine Erörterung aufbauen",
+			"Wie kommst du nach einer Abwägung zu einem nachvollziehbaren Urteil?",
+			"Formuliere die Streitfrage. Ordne Argumente nach Kriterien, etwa Zugang, Aufwand und Fairness. Entfalte eine Behauptung durch Begründung und Beleg. Prüfe ein ernsthaftes Gegenargument und erkläre, nach welchem Maßstab du die Positionen gewichtest. Der Schluss beantwortet die Ausgangsfrage.",
+			"These → Begründung → Beleg → Einwand → Abwägung",
+			"Ein Argument beantwortet zwei Fragen. Warum sollte das stimmen? Und warum ist gerade dieser Punkt für die Entscheidung wichtig? Eine bloße Aufzählung beantwortet die zweite Frage selten.",
+			"Gleich viele Absätze pro Seite ersetzen keine Gewichtung. Erfinde keine Befragungswerte, um die eigene Position stärker erscheinen zu lassen."
+		],
+		"ex": [
+			"Soll ein Lernraum abends offen bleiben? Ein Versuch hatte 18 Gäste pro Abend, die zusätzliche Aufsicht ist ungeklärt.",
+			"Bestimme ein Kriterium. „Die Abendöffnung erleichtert Berufstätigen den Zugang.“ Die 18 Gäste belegen Nutzung, aber noch keinen Beruf der Gäste.",
+			"Formuliere den Einwand stark. Ohne Aufsicht ist der Betrieb nicht gesichert. Prüfe, ob ein begrenzter Test diese Hürde reduziert.",
+			"„Ich befürworte zunächst zwei feste Abende, sofern die Aufsicht geregelt ist. So lässt sich der Bedarf prüfen, bevor dauerhafte Kosten entstehen.“",
+			"Lies zwei unterschiedliche Texte zur selben Frage. Verfasse eine Erörterung mit Beleg aus beiden Texten und markiere den Satz, in dem du abwägst."
+		],
+		"lab": [
+			"Welcher Satz leistet welchen Schritt?",
+			"Eine längere Öffnung wäre gut.",
+			"Position vorhanden. Der Maßstab dafür fehlt noch.",
+			"Ein Abendtermin erreicht auch Personen, die bis 18 Uhr arbeiten.",
+			"Der Mechanismus wird sichtbar. Ein Beleg zur Nachfrage könnte ihn stützen.",
+			"Der Zugang wiegt für mich schwerer, solange die zusätzlichen Dienste freiwillig besetzt sind.",
+			"Der Satz wägt ab und nennt eine Grenze, an der sich das Urteil ändern könnte."
+		]
+	},
+	{
+		"id": "58",
+		"prev": [
+			"54",
+			"64"
+		],
+		"aliases": "kommentar meinung leitartikel these pointe leser publikum",
+		"lesson": [
+			"Ein Kommentar mit Haltung",
+			"Wie schreibst du pointiert, ohne mehr zu behaupten, als du weißt?",
+			"Ein Kommentar bewertet einen öffentlichen Anlass für ein bestimmtes Publikum. Titel und Einstieg eröffnen einen Blickwinkel. Führe eine erkennbare These durch wenige gut entwickelte Argumente. Eine Gegenposition kann die eigene Wertung schärfen. Der Schluss zieht eine Konsequenz.",
+			"Anlass aufgreifen → Position zeigen → begründen → zuspitzen",
+			"Stell dir eine skeptische Leserin vor. Welcher Satz macht ihr klar, wofür du eintrittst? Welcher gibt ihr einen Grund, dir trotz anderer Interessen zuzuhören?",
+			"Spott kann einen Gegensatz sichtbar machen. Er ersetzt keine Belege und entwertet den Text, wenn er nur eine Person angreift."
+		],
+		"ex": [
+			"Eine Stadt nimmt Anmeldungen nur noch online an. Schreibe für die Lokalzeitung.",
+			"Titelidee „Offen für alle mit Passwort“. Der Gegensatz weckt Interesse am Zugangsproblem.",
+			"„Das Formular spart Wege. Wer keinen Zugang zum Netz hat, steht trotzdem vor einer verschlossenen Tür.“ Die Wertung berücksichtigt beide Seiten.",
+			"„Ein fester Termin am Schalter pro Woche würde zeigen, wie ernst es die Stadt mit dem Wort alle meint.“ Der Schluss greift den Titel auf.",
+			"Formuliere zwei Titel für denselben Kommentar. Schreibe einen Absatz für skeptische Lesende und überarbeite jede unbelegte Verallgemeinerung."
+		],
+		"lab": [
+			"Was verändert die letzte Zeile?",
+			"Das wäre meine Meinung dazu.",
+			"Der Satz markiert das Ende, gewinnt aber keinen neuen Gedanken.",
+			"Niemand kommt mit dieser Seite zurecht.",
+			"Die Zuspitzung behauptet eine unbelegte Allgemeingültigkeit.",
+			"Ein Formular kann den Weg verkürzen. Es darf ihn nicht versperren.",
+			"Der Schluss verdichtet die Position und knüpft an das Bild des Zugangs an."
+		]
+	},
+	{
+		"id": "59",
+		"prev": [
+			"54",
+			"55",
+			"64"
+		],
+		"aliases": "leserbrief zeitung anrede schlussformel reaktion redaktion",
+		"lesson": [
+			"Einen Leserbrief schreiben",
+			"Wie reagierst du auf einen konkreten Artikel mit einem eigenen Anliegen?",
+			"Ein Leserbrief richtet sich an ein Medium und dessen Leserschaft. Nutze eine passende Anrede. Identifiziere den Anlass mit den vorhandenen Angaben wie Titel, Datum und Medium. Greife eine konkrete Aussage fair auf, begründe deine Reaktion und schließe mit einem Anliegen und einer passenden Grußformel.",
+			"Bezug → Reaktion → Begründung → Anliegen",
+			"Stell dir vor, der Artikel liegt dem Publikum gerade nicht vor. Ein präziser Bezug genügt, damit die Lesenden deine Antwort verstehen. Danach brauchen sie deinen eigenen Beitrag.",
+			"Unterstelle dem Ausgangstext keine Aussage, die dort nicht steht. Eine persönliche Erfahrung belegt einen Fall, keine allgemeine Häufigkeit."
+		],
+		"ex": [
+			"Im fiktiven Stadtblatt vom 6. Mai steht „Die letzte Bahn fährt früh genug“. Du arbeitest bis 22 Uhr.",
+			"„Sehr geehrte Redaktion, im Beitrag ‚Die letzte Bahn fährt früh genug‘ vom 6. Mai geht es um die Verbindung nach Schichtende.“",
+			"„Meine Schicht endet um 22 Uhr. Für den Weg zur Haltestelle brauche ich zwölf Minuten. Die Bahn um 22.05 Uhr erreiche ich deshalb nicht.“",
+			"„Bitte greifen Sie auch die Heimwege der Spätschicht auf.“ Ergänze eine Grußformel und deinen Namen entsprechend der Schreibsituation.",
+			"Wähle einen wirklichen Artikel. Schreibe einen Leserbrief mit Bezug, begründetem Widerspruch und realistischem Wunsch. Prüfe den Ton durch lautes Lesen."
+		],
+		"lab": [
+			"Welche Reichweite hat die Aussage?",
+			"Die Verbindung nützt niemandem.",
+			"Das behauptet etwas über alle Fahrgäste, wofür ein einzelner Fall nicht reicht.",
+			"Ich erreiche die Bahn an meinen Arbeitstagen nicht.",
+			"Die persönliche Erfahrung ist klar eingegrenzt und kann mit Zeiten belegt werden.",
+			"Könnten Sie die Zeiten für weitere Schichten recherchieren?",
+			"Das Anliegen richtet sich an die Redaktion und verlangt eine überprüfbare Recherche."
+		]
+	},
+	{
+		"id": "60",
+		"prev": [
+			"57",
+			"52"
+		],
+		"aliases": "meinungsrede rhetorik publikum appell rede manuskript",
+		"lesson": [
+			"Eine Meinungsrede, die man hören kann",
+			"Wie schreibst du für Menschen, die nicht zurückblättern können?",
+			"Stelle Kontakt zum konkreten Publikum her. Ein Bild, eine Frage oder eine Szene kann den Anlass öffnen. Benenne deine Position, ordne wenige Gründe in hörbare Abschnitte und kennzeichne Übergänge. Schließe mit einem Appell, den dieses Publikum umsetzen kann.",
+			"Anrede → gemeinsamer Anlass → Standpunkt → Argumente → Appell",
+			"Beim Vorlesen brauchst du Atemstellen. Teile einen langen Satz dort, wo ein neuer Gedanke beginnt. Eine gezielte Wiederholung kann den roten Faden hörbar machen.",
+			"Ein rhetorisches Mittel wirkt nur im Zusammenhang. Eine Frage nach der anderen kann die Begründung verdrängen. Beachte den Auftrag zur schriftlichen Fassung."
+		],
+		"ex": [
+			"Vor der Schulgemeinschaft sprichst du für ruhige Arbeitsplätze in der Mittagspause.",
+			"„Liebe Mitschülerinnen und Mitschüler, wer von euch hat gestern einen freien Tisch zum Lernen gesucht?“ Die Anrede und die Szene richten sich an die Gruppe.",
+			"„Wir brauchen einen Raum, in dem wir ungestört arbeiten können. Ein freier Klassenraum könnte probeweise dafür dienen.“ Begründe den Nutzen und behandle den Aufsichtsbedarf.",
+			"„Stimmt heute für vier Probewochen und gebt danach Rückmeldung.“ Der Appell nennt eine Handlung und einen Zeitpunkt.",
+			"Schreibe einen Abschnitt deiner Rede. Lies ihn ohne Blick auf die nächste Zeile vor. Lass jemanden den Appell und die zwei wichtigsten Gründe wiedergeben."
+		],
+		"lab": [
+			"Wie wirkt der Appell?",
+			"Es wäre etwas zu unternehmen.",
+			"Unbestimmter Wunsch ohne handelnde Person.",
+			"Liebe Gäste, lösen Sie das Problem der Raumknappheit!",
+			"Die Anrede ist direkt, doch der Auftrag kann die Möglichkeiten des Publikums übersteigen.",
+			"Tragt euch nach der Sitzung für einen der vier Probetage ein.",
+			"Eine konkrete Handlung, ein Zeitpunkt und eine überschaubare Aufgabe werden hörbar."
+		]
+	},
+	{
+		"id": "61",
+		"prev": [
+			"53",
+			"64"
+		],
+		"aliases": "textanalyse sachtext stilmittel argumentationsstruktur rhetorik beleg",
+		"lesson": [
+			"Eine Textanalyse belegen",
+			"Wie kommst du von einer auffälligen Formulierung zu einer überprüfbaren Analyse?",
+			"Eine Analyse untersucht, wie ein Sachtext aufgebaut ist und wie sprachliche Entscheidungen seine Funktion unterstützen. Verorte Textsorte, Thema und Adressaten. Teile den Gedankengang in Sinnabschnitte. Verbinde Beobachtung, genaue Textstelle und plausible Wirkung. Prüfe, ob deine Erklärung zum Gesamttext passt.",
+			"Was fällt auf? Wo steht es? Welche Funktion kann es hier erfüllen?",
+			"Ein Stilmittel ist ein Werkzeug. Sein Name verrät noch nicht, was es gerade leistet. Eine Wiederholung kann etwa Dringlichkeit zeigen oder zwei gegensätzliche Aussagen verbinden.",
+			"Schreibe Wirkungen als begründete Möglichkeiten. Weder die tatsächliche Leserreaktion noch die private Absicht der schreibenden Person lassen sich direkt ablesen."
+		],
+		"ex": [
+			"Eine Ankündigung beginnt mit „Wir warten auf den Bus. Wir warten auf die Zusage. Wir warten seit Jahren.“",
+			"Die drei Sätze beginnen mit „Wir warten“. Diese Wiederholung am Satzanfang heißt Anapher.",
+			"Der letzte Satz wechselt von den Gegenständen des Wartens zur Dauer. Die kurzen Sätze bündeln unterschiedliche Anliegen.",
+			"„Die Anapher ‚Wir warten‘ verbindet die Betroffenen sprachlich. Der Schluss ‚seit Jahren‘ kann die Forderung nach einer raschen Entscheidung dringlicher wirken lassen.“",
+			"Markiere in einem Kommentar die Funktion jedes Absatzes. Verfasse zu einer auffälligen Stelle drei Sätze aus Beobachtung, Beleg und Wirkung."
+		],
+		"lab": [
+			"Wie weit reicht die Analyse?",
+			"Der Text hat eine Anapher.",
+			"Das Mittel ist benannt. Textstelle und Funktion fehlen.",
+			"„Wir warten“ steht am Anfang dreier Sätze.",
+			"Ein genauer und überprüfbarer Befund. Er verlangt noch eine Deutung im Zusammenhang.",
+			"Die Wiederholung „Wir warten“ macht aus einzelnen Beschwerden eine gemeinsame Forderung.",
+			"Der Befund steht in Beziehung zur Funktion. Prüfe, ob der weitere Text eine Forderung tatsächlich enthält."
+		]
+	},
+	{
+		"id": "62",
+		"prev": [
+			"61"
+		],
+		"aliases": "textinterpretation gedicht literatur erzähler lyrisches ich metapher deutung",
+		"lesson": [
+			"Literatur interpretieren",
+			"Wie kann ein Text mehrere Lesarten tragen, ohne beliebig zu werden?",
+			"Eine Deutungshypothese ist eine prüfbare Vermutung über Bedeutung. Untersuche Stimme, Perspektive, Bilder, Aufbau und Rhythmus. Frage, welche Einzelheiten deine Vermutung stützen und welche ihr widersprechen. Eine zweite plausible Lesart hilft, die erste genauer zu begrenzen.",
+			"Hypothese → Formbeleg → Zusammenhang → Gegenprobe",
+			"Denke an eine Spurensuche. Eine offene Tür kann Freiheit, Unsicherheit oder Verlust bedeuten. Die Wörter davor und danach entscheiden, welche Lesart am meisten erklärt.",
+			"Die sprechende Stimme eines Gedichts ist nicht automatisch die Person, die es geschrieben hat. Eine Inhaltsangabe allein erklärt die Gestaltung noch nicht."
+		],
+		"ex": [
+			"Kurzer eigener Vers „Der Zug ist fort. / Am leeren Gleis / hält mich der Wind.“ Wie deutest du das Bleiben?",
+			"Die erste Zeile schließt eine Bewegung mit einem Punkt ab. Der Satz danach spannt sich über zwei Zeilen. Achte auf „leer“ und „hält“.",
+			"Das lyrische Ich könnte sich nach einem Abschied wie festgehalten fühlen. Die Personifikation des Windes gibt einem unsichtbaren Einfluss Handlungskraft.",
+			"Eine zweite Lesart sieht bloß körperlichen Widerstand im Sturm. „Leeren“ und der Stillstand nach der Abfahrt stützen zusätzlich die Abschiedsdeutung.",
+			"Schreibe zwei verschiedene Deutungen eines kurzen Gedichts. Suche pro Deutung eine starke Textstelle und eine Stelle, die schwer dazu passt."
+		],
+		"lab": [
+			"Was lässt die Stimme erkennen?",
+			"Die Autorin hat ihren Zug verpasst.",
+			"Das setzt Stimme und Autorin gleich. Auch ein Abschied von einer anderen Person wäre möglich.",
+			"Das Ich steht nach der Abfahrt am Gleis.",
+			"Eine textnahe Beschreibung der Situation. Sie bereitet die Interpretation vor.",
+			"Das Verb „hält“ gibt dem Wind die Rolle einer Kraft, die das Ich am Aufbruch hindert.",
+			"Die Deutung geht vom Wortlaut aus. Die Art dieser Kraft bleibt offen."
+		]
+	},
+	{
+		"id": "63",
+		"prev": [
+			"54",
+			"64"
+		],
+		"aliases": "zusammenfassung wiedergeben indirekte rede paraphrase distanz sachlichkeit",
+		"lesson": [
+			"Eine Zusammenfassung verdichten",
+			"Welche Informationen dürfen beim Kürzen nicht verloren gehen?",
+			"Bestimme zuerst, welche Aspekte der Arbeitsauftrag verlangt. Nenne die verfügbaren Basisinformationen der Quelle und das Thema. Bündele zusammengehörige Aussagen in eigenen Worten, meist im Präsens. Kennzeichne zugeschriebene Aussagen und erhalte Einschränkungen. Prüfe, ob man deinen Text ohne Vorlage versteht.",
+			"Kernaussage wählen → bündeln → Distanz wahren → mit der Quelle abgleichen",
+			"Decke die Vorlage ab und erkläre die Aussage in einem Satz. Schau danach nach, ob du Zahlen, Gruppen, Zeit oder Gewissheit verändert hast.",
+			"Eine Zusammenfassung enthält keine eigene Bewertung. „Könnte“ darf beim Kürzen nicht unbemerkt zu „wird“ werden."
+		],
+		"ex": [
+			"Eine Meldung berichtet von zwei zusätzlichen Kursen im Mai. Bei ausreichender Nachfrage sei im Juni ein dritter möglich. Gib die Planung wieder.",
+			"Trenne die beschlossenen Kurse im Mai von der Möglichkeit im Juni. Beide gehören zur Planung.",
+			"Verbinde die Angaben mit einem Quellenbezug und erhalte die Bedingung.",
+			"„Der Meldung zufolge sind im Mai zwei weitere Kurse vorgesehen. Ein dritter könne im Juni bei ausreichender Nachfrage hinzukommen.“",
+			"Wähle einen Bericht. Fasse Anlass und Folgen sachlich zusammen. Markiere für jede Aussage die Belegstelle im Original."
+		],
+		"lab": [
+			"Was überlebt die Kürzung?",
+			"Drei Kurse kommen im Frühjahr hinzu.",
+			"Die Möglichkeit wurde zur Zusage. Monatsangaben und Bedingung gehen verloren.",
+			"Zum Glück wird das Angebot größer.",
+			"Eine eigene Wertung verdrängt die Information.",
+			"Zwei Kurse sind für Mai geplant, ein weiterer hängt von der Nachfrage ab.",
+			"Der Unterschied zwischen Plan und Möglichkeit bleibt erkennbar. Je nach Auftrag ergänze Juni und den Quellenbezug."
+		]
+	},
+	{
+		"id": "65",
+		"prev": [
+			"64",
+			"54"
+		],
+		"aliases": "themenpaket zeit wortgrenzen wortumfang textlänge klausur planung",
+		"lesson": [
+			"Zwei Texte in einer Klausur planen",
+			"Wie verteilst du 300 Minuten, ohne den zweiten Text zu opfern?",
+			"Überfliege alle drei Pakete und lies beide Aufträge deines gewählten Pakets vollständig. Plane für beide Texte getrennt Textsorte, Publikum, Operatoren und Wortbereich. Die beiden zusammen zielen auf 900 Wörter mit zehn Prozent Spielraum. Jede einzelne Vorgabe bleibt wichtig.",
+			"Gesamtbereich 810 bis 990 Wörter    ·    Einzelbereiche im konkreten Auftrag prüfen",
+			"Arbeite mit rückwärts gesetzten Kontrollpunkten. Reserviere zuerst Korrekturzeit. Lege dann fest, wann der erste Text den zweiten freigeben muss. Passe die Aufteilung nach einer echten Probe an.",
+			"Ein passender Gesamtumfang kann einen viel zu kurzen Einzeltext verdecken. Eine Zeiteinteilung im Spiel ist eine Übungsidee und keine Prüfungsvorschrift."
+		],
+		"ex": [
+			"Ein Übungspaket verlangt 270–330 und 540–660 Wörter. Plane für beide 300 Minuten.",
+			"Ziele auf 300 und 600 Wörter. Zusammen sind das 900. Markiere die beiden Grenzen vor dem Schreiben.",
+			"Eine mögliche Aufteilung sind 30 Minuten zum Lesen und Planen, 85 für den kurzen und 145 für den langen Text.",
+			"40 Minuten bleiben zur getrennten Prüfung von Auftrag, Aufbau, Wortzahl und Sprache. 30 + 85 + 145 + 40 = 300.",
+			"Bearbeite ein ganzes unbekanntes Paket. Notiere die tatsächlichen Wechselzeiten und lass beide Texte getrennt beurteilen."
+		],
+		"lab": [
+			"Welche Prüfung besteht dieses Wortpaar bei den Beispielgrenzen?",
+			"250 und 650 Wörter",
+			"Die Summe 900 passt. Der erste Text unterschreitet 270.",
+			"320 und 670 Wörter",
+			"Die Summe 990 liegt am Gesamtrand. Der zweite Text überschreitet 660.",
+			"310 und 580 Wörter",
+			"Beide Einzelbereiche und die Summe 890 passen. Inhalt und sprachliche Qualität müssen separat geprüft werden."
+		]
+	},
+	{
+		"id": "66",
+		"prev": [
+			"52",
+			"61",
+			"65"
+		],
+		"aliases": "vortrag folien präsentation mündlich VBS diskussion klausurgespräch",
+		"lesson": [
+			"Präsentieren und den eigenen Text verteidigen",
+			"Wie reagierst du, wenn jemand eine schwache Passage deiner Klausur anspricht?",
+			"Bereite für die mündliche VBS-Route zwei unterschiedliche Leistungen vor. Verdichte für die etwa fünfminütige Präsentation einen neuen Beitrag zum Themenbereich auf eine klare Frage, Kernbefunde und eine Schlussfolgerung. Für die Diskussion lies Aufgaben, Beilagen und eigene Formulierungen erneut kritisch.",
+			"Zeige die Stelle → erkläre deine Entscheidung → benenne eine Grenze → formuliere präziser.",
+			"Eine Folie trägt einen Gedanken. Nutze eine Zahl oder ein Bild als Halt und erkläre seine Bedeutung frei. Bei Rückfragen hilft eine konkrete Stelle mehr als eine allgemeine Rechtfertigung.",
+			"Eine Schwäche anzuerkennen kann eine begründete Überarbeitung einleiten. Verwechsle die Diskussion der eigenen Klausur nicht mit dem Vortrag über neues Material."
+		],
+		"ex": [
+			"Dein Text sagt „Alle Jugendlichen wünschen mehr Busse“. Belegt ist eine Umfrage in einer Klasse. Wie reagierst du?",
+			"Zeige die Stelle. Erkläre, dass du den Wunsch der befragten Klasse hervorheben wolltest.",
+			"Räume die zu große Reichweite ein. Eine Klasse trägt keine Aussage über alle Jugendlichen.",
+			"„In der befragten Klasse wurde der Wunsch nach häufigeren Verbindungen geäußert.“ Benenne anschließend, welche breitere Erhebung nötig wäre.",
+			"Halte einen fünfminütigen Vortrag mit eigenen Folien. Bitte eine Person, anschließend eine konkrete Formulierung aus deinem geschriebenen Text infrage zu stellen."
+		],
+		"lab": [
+			"Wie gehst du mit der Nachfrage „Woher wissen Sie das?“ um?",
+			"Das habe ich so gemeint.",
+			"Eine Absicht ist genannt. Der Beleg bleibt offen.",
+			"Das steht in meiner zweiten Beilage.",
+			"Die Quelle ist eingegrenzt. Zeige noch die Stelle und erkläre ihre Reichweite.",
+			"In der zweiten Beilage äußert eine Klasse diesen Wunsch. Ich würde meine Aussage auf diese Gruppe beschränken.",
+			"Quelle, Grenze und Überarbeitung ergeben eine überprüfbare Antwort."
+		]
+	},
+	{
+		"id": "e1",
+		"prev": [],
+		"aliases": "englisch sprechen english basics claim reason evidence argument B2 because supporting",
+		"lesson": [
+			"Build a spoken answer",
+			"How do you turn a one-word opinion into a reasoned answer?",
+			"A claim tells the listener what you think. A reason explains why. A concrete example shows how it could work. A qualification names a limit. Start with short sentences and connect ideas only when you can hear the relationship between them.",
+			"I would … because …   /   For example …   /   This depends on …",
+			"Imagine your listener interrupts with three questions. What do you mean? Why would it help? When might it fail? Answering each once gives you a useful speaking turn.",
+			"Adding “therefore” does not create a logical link. Say what connects the example to your recommendation."
+		],
+		"ex": [
+			"Should an evening class start half an hour later?",
+			"State a position. “I would move the start to six because most of our group works until five.”",
+			"Make the mechanism clear. “A fifty-minute journey leaves very little time to get here before six.”",
+			"Add a genuine constraint. “That only works if learners can still catch the last bus home.” The condition tells the listener what to check.",
+			"Record a 45-second answer about a change at work. Listen once for the claim, once for the example and once for the limit."
+		],
+		"lab": [
+			"What does the connector do?",
+			"I would move the class because the bus arrives late.",
+			"“Because” gives the reason for the move.",
+			"I would move the class although the room costs more.",
+			"“Although” introduces a drawback that does not overturn the decision.",
+			"I would move the class provided that a room is free.",
+			"“Provided that” makes room availability a condition of the move."
+		]
+	},
+	{
+		"id": "e2",
+		"prev": [
+			"e1"
+		],
+		"aliases": "englisch grafik diagramm prozent trend describe chart compare data presentation percent figures B2",
+		"lesson": [
+			"Talk about a chart",
+			"How do you make numbers easy to follow aloud?",
+			"Name what the chart measures, its unit, group and period. Give the main pattern before individual figures. Use “rose from … to …” for endpoints and “rose by …” for the size of the change. Separate what the graphic shows from possible explanations.",
+			"Overview → two figures → comparison → limit",
+			"Picture a listener who cannot see the graph. They need a reference point and a direction before a long number makes sense. Pause briefly between groups.",
+			"A change in a percentage can be given in percentage points or relative percent. Neither measure tells you on its own what caused the change."
+		],
+		"ex": [
+			"The share of commuters who cycled went from 20% to 30% in two comparable surveys. Describe it.",
+			"“The chart compares the share of commuters travelling by bicycle in two surveys.” Name the group before the change.",
+			"“It rose from twenty to thirty percent, an increase of ten percentage points.” A relative comparison would give ten divided by twenty, or fifty percent.",
+			"“We would need further evidence to say whether new cycle lanes caused the rise.” The change is observed. Its cause is still open.",
+			"Read an unfamiliar chart aloud without pointing at it. Ask a listener to sketch the main comparison from what you said."
+		],
+		"lab": [
+			"Which change is being described?",
+			"The rate rose to 30%.",
+			"This names only the endpoint. We still need the old rate.",
+			"The rate rose by 10 percentage points.",
+			"This gives an absolute gap between two percentage levels.",
+			"The rate rose by 50%.",
+			"This states a relative increase. Starting at 20%, half of that starting rate is 10 points."
+		]
+	},
+	{
+		"id": "67",
+		"prev": [
+			"e2"
+		],
+		"aliases": "tourism tourismus seasonal visitors business travel hospitality overtourism",
+		"lesson": [
+			"Tourism beyond visitor counts",
+			"How can more visitors help a town and also put pressure on it?",
+			"Visitor spending becomes local income when it pays local employees or suppliers. Some spending leaves the region through outside owners or imported goods. Seasonality means demand is concentrated in part of the year. A bed-night measures one person staying for one night, so arrivals alone miss length of stay.",
+			"Compare local spending, length of stay, pressure on services and who benefits.",
+			"A business meeting on a quiet weekday and a festival on a full weekend may bring the same number of visitors. One fills unused rooms. The other may strain transport and housing.",
+			"More arrivals alone cannot tell you whether residents are better off. Check how costs and benefits are distributed."
+		],
+		"ex": [
+			"A town can promote a winter conference or another event during an already busy summer weekend. Recommend one.",
+			"“The summer event may attract more day visitors, whereas the conference could fill rooms outside the peak season.”",
+			"“I would ask hotels for occupancy figures and compare spending with the extra transport costs.” The comparison needs a baseline.",
+			"“I favour the conference if delegates can arrive by rail and local venues have capacity. A smaller online option could reduce unnecessary trips.”",
+			"Give a one-minute recommendation for a town you know. Defend it when a resident asks who will pay for extra buses."
+		],
+		"lab": [
+			"What does a room booking tell you?",
+			"Occupancy rose in January.",
+			"More of the available capacity was used. You still need the number of rooms available.",
+			"Visitors stayed longer on average.",
+			"This concerns length of stay. It does not establish how many new visitors arrived.",
+			"Local suppliers received a larger share of spending.",
+			"This addresses money retained locally. A supplier survey could support this particular claim."
+		]
+	},
+	{
+		"id": "68",
+		"prev": [
+			"e2"
+		],
+		"aliases": "transport verkehr freight rail logistics commuting public transport emissions",
+		"lesson": [
+			"Compare journeys fairly",
+			"How do you compare a train and a van carrying different loads?",
+			"A fair comparison fixes the service being delivered. A passenger-kilometre means one passenger carried one kilometre. A tonne-kilometre is the freight equivalent. Also consider door-to-door time, reliability, accessibility, transfers and the final leg from a hub to the destination.",
+			"Same service and distance → total burden → burden per unit → practical constraints",
+			"A nearly empty vehicle may use less fuel in total but more per passenger. For a traveller the whole journey includes waiting, changes and getting to the station.",
+			"Avoid a blanket claim that one mode is always best. Name the route, load and assumptions behind your comparison."
+		],
+		"ex": [
+			"A delivery train reaches a depot in two hours. A van goes directly to the shop in three. The depot transfer takes 80 minutes.",
+			"“Rail is faster on the main leg, but the shop is beyond the depot.” Explain the boundary of each figure.",
+			"“Including the transfer, rail takes three hours and twenty minutes. The van arrives twenty minutes earlier.”",
+			"“For urgent orders I would consider the van. For planned bulk deliveries I would compare cost and emissions per tonne delivered.”",
+			"Choose a recent transport change from a local notice. Explain how it changes a door-to-door journey for two different travellers."
+		],
+		"lab": [
+			"Which figure helps the decision?",
+			"The train takes two hours.",
+			"Useful for the main leg. It leaves out the transfer to the shop.",
+			"The van is twenty minutes faster door to door.",
+			"Addresses the time question for this route. It still leaves cost and capacity open.",
+			"The train carries more freight per trip.",
+			"Useful when comparing capacity. A full cost comparison still needs actual load and price."
+		]
+	},
+	{
+		"id": "69",
+		"prev": [
+			"e1",
+			"e2"
+		],
+		"aliases": "marketing trade fair advertising public relations campaign target customer zielgruppe messe",
+		"lesson": [
+			"Design a marketing test",
+			"How can you tell whether a campaign reached the right people?",
+			"A target audience is the group whose problem the offer solves. A channel carries the message. Advertising buys placement. Public relations builds relationships and may earn coverage. A trade fair offers demonstrations and direct questions. Match the measure to the objective before choosing the channel.",
+			"Audience → need → channel → action → evidence of value",
+			"Think of a path from hearing about a product to actually trying it. A view, an enquiry and a purchase are different steps. A useful measure tells you where people drop out.",
+			"An attractive cost per click may hide a poor conversion rate. Decide what counts as a qualified enquiry in advance."
+		],
+		"ex": [
+			"A small firm sells specialist printers to workshops. It can buy a local ad or show the machine at a trade fair.",
+			"“Workshop managers need to know whether the printer handles their materials.” This identifies a decision maker and a concern.",
+			"“A live demonstration lets buyers test a sample. An advert reaches more people, but cannot show how their material behaves.”",
+			"“I would book a small stand and track booked trials per euro. Compare later orders with similar firms that did not attend.”",
+			"Pitch a launch for a local service in one minute. Respond when the budget is halved and explain which measure you would keep."
+		],
+		"lab": [
+			"What does the campaign measure?",
+			"The video received 20,000 views.",
+			"This measures exposure. It does not establish buying intent.",
+			"Thirty workshop managers requested trials.",
+			"The measure is closer to the target action if the audience was defined in advance.",
+			"Four firms placed repeat orders.",
+			"This is evidence of repeat business. Matching buyers to the campaign and comparing a baseline still matter."
+		]
+	},
+	{
+		"id": "70",
+		"prev": [
+			"e1"
+		],
+		"aliases": "menschenrechte rechte inklusion teilhabe human rights inclusion discrimination participation access",
+		"lesson": [
+			"Participation and human rights",
+			"How can a service be open to everyone yet difficult to use?",
+			"Equal treatment can describe the same written rule for everyone. Practical access asks who can actually use the service. Identify the affected group, the barrier and the interest the rule serves. Compare alternatives that protect that interest while giving people a meaningful route to participate.",
+			"Barrier → people affected → legitimate aim → alternative → way to check it",
+			"Invite a person affected by the rule to walk you through each step. The difficulty may be an inaccessible form, the opening hours or a lack of privacy rather than the stated requirement.",
+			"A classroom scenario alone cannot establish a legal violation. Separate the practical disadvantage, the ethical argument and any legal claim that would need a source."
+		],
+		"ex": [
+			"A town requires a smartphone to book a sports hall. Staff want to prevent double bookings. Suggest a response.",
+			"“An online calendar helps staff avoid clashes, yet a phone-only system leaves some residents without a way to book.”",
+			"“Staff could enter telephone requests into the same calendar. Everyone would see the same remaining slots.”",
+			"“I would check waiting times and rejected bookings for both routes. If telephone users always get the leftovers, the problem remains.”",
+			"Defend the proposal when staff raise cost and privacy concerns. Ask a follow-up that invites the affected group to shape the trial."
+		],
+		"lab": [
+			"What does the sentence contribute?",
+			"The same rule applies to everyone.",
+			"This describes formal consistency. It leaves access open.",
+			"A caller without a smartphone cannot reserve a slot.",
+			"A concrete mechanism connects the rule to a barrier.",
+			"Use one calendar for telephone and online bookings.",
+			"The alternative preserves coordination. Staffing and access outcomes still need checking."
+		]
+	},
+	{
+		"id": "71",
+		"prev": [
+			"e1",
+			"e2"
+		],
+		"aliases": "international trade wirtschaft globalisierung CSR outsourcing supply chain corporate social responsibility global economy",
+		"lesson": [
+			"Trace a global supply chain",
+			"Who gains and who bears the risk when production moves abroad?",
+			"A supply chain connects raw materials, production, transport and sales. Imports bring goods into a country and exports take them out. A multinational operates across countries. Corporate social responsibility concerns the effects of business decisions on people and the environment. Look for evidence of action and results.",
+			"Map the chain → compare total costs → identify effects on workers and communities.",
+			"Follow a product backwards from the till. A lower factory price may come with longer delivery times, larger inventories and new risks for workers or local employers. International organisations can set standards or support dialogue. Ask how those standards are checked.",
+			"A company policy describes an intention. To judge implementation, look for independent evidence, workers’ accounts and what happened when a problem was found."
+		],
+		"ex": [
+			"A firm wants to import cheaper fabric. Local suppliers warn of job losses and delays abroad are possible.",
+			"“A lower purchase price may help the firm compete, but the landed cost includes freight and handling.”",
+			"“Local workers may lose orders. The overseas supplier may gain jobs, so working conditions there also matter.”",
+			"“I would test one order, compare full costs and delivery times, and ask how workers can report problems before moving more production.”",
+			"Choose one object you own. Sketch a plausible chain, mark what you know and what you inferred, and explain which source could verify one link."
+		],
+		"lab": [
+			"Which claim is supported?",
+			"The supplier signed a code of conduct.",
+			"There is a documented commitment. Actual conditions remain to be checked.",
+			"An independent visit found a problem.",
+			"There is a specific finding. Ask how representative the visit was and who was heard.",
+			"A later check confirmed that unpaid hours had been compensated.",
+			"This reports an outcome for one problem. It still cannot establish conditions at every site."
+		]
+	},
+	{
+		"id": "72",
+		"prev": [
+			"e1"
+		],
+		"aliases": "company business forms partnership sole trader company profile start up entrepreneur gründung gesellschaftsform",
+		"lesson": [
+			"Explain a business clearly",
+			"What does a potential partner need to know about a small firm?",
+			"A company profile explains who the customers are, what problem the firm solves, how it earns money and who makes decisions. A sole trader has one owner. A partnership involves shared business activity. A limited company is a separate legal entity. Specific obligations vary with the legal system and agreement.",
+			"Customer → problem → offer → revenue → roles and responsibilities",
+			"Explain the business from the customer's side first. Then describe the internal choices needed to keep the promise. In an international conversation check expectations about titles, dates and follow-up directly.",
+			"Working for a business does not by itself make someone an owner. Avoid inferring responsibilities or personal preferences from a job title or nationality."
+		],
+		"ex": [
+			"One friend owns a repair service. Another employee manages bookings. Introduce the business to a supplier.",
+			"“We repair bicycles for commuters who cannot leave their bikes overnight. We charge a fixed inspection fee plus parts and labour.”",
+			"“Our booking coordinator arranges delivery slots. The owner approves contracts.” This separates operations from authority.",
+			"“Could we confirm the price in euros and write the delivery date as 6 May?” Clear terms help people using different date conventions.",
+			"Pitch a business in 60 seconds. Answer a partner who asks why you would share ownership rather than hire another employee."
+		],
+		"lab": [
+			"What would a supplier learn?",
+			"We are an innovative company.",
+			"This is an evaluation with no specific customer or service.",
+			"We repair commuter bikes on the day they arrive.",
+			"This states a customer problem and a testable promise.",
+			"Our coordinator arranges delivery. The owner confirms prices.",
+			"This identifies the right contacts for two different decisions."
+		]
+	},
+	{
+		"id": "73",
+		"prev": [
+			"e1"
+		],
+		"aliases": "personal life education training priorities work life balance bildung career plans persönliches umfeld",
+		"lesson": [
+			"Explain a personal choice",
+			"How do you compare two paths without sounding rehearsed?",
+			"Name the decision and the priorities behind it. Use a past example to explain why one criterion matters. Describe the trade-off in the present and use a conditional to say what would change your choice. A clear answer can include uncertainty.",
+			"I used to …   /   What matters now is …   /   If … changed, I would …",
+			"Imagine two versions of an ordinary Tuesday. How would travel, study time, money and relationships differ? A specific day makes broad claims about quality of life easier to evaluate.",
+			"Comparing the best version of one option with the worst version of another is unfair. Apply the same criteria to both and avoid sharing personal details you want to keep private."
+		],
+		"ex": [
+			"Compare a weekend course with evening classes while working shifts.",
+			"“I used to study after late shifts, but I struggled to concentrate.” Give one relevant experience.",
+			"“Evening classes offer regular contact. A weekend course protects my weeknights but leaves less time for family.”",
+			"“I would take the weekend course for one term. If my shifts became predictable, I would reconsider the evening option.”",
+			"Compare two training routes using the same two criteria. Ask a partner to change one condition and respond without starting your whole talk again."
+		],
+		"lab": [
+			"Which time relationship is clear?",
+			"I used to work nights.",
+			"A previous habit or situation is contrasted with the present.",
+			"I am used to working nights.",
+			"This says night work is familiar. It does not say you stopped.",
+			"I would work nights if the course ran during the day.",
+			"This describes a hypothetical arrangement and its condition."
+		]
+	},
+	{
+		"id": "74",
+		"prev": [
+			"e2",
+			"70"
+		],
+		"aliases": "society culture diversity identity social media information misinformation gesellschaft medien",
+		"lesson": [
+			"Discuss society and media",
+			"How do you challenge a claim about a whole group without dismissing an experience?",
+			"An anecdote describes a particular experience. A trend needs comparable observations over time. A sample can miss people outside a platform. Selection and recommendation systems may affect what a person sees. Treat popularity, accuracy and representativeness as three separate questions.",
+			"Acknowledge the experience → specify the group → ask how the evidence was collected.",
+			"Imagine asking everyone at a concert how much they like the band. Even thousands of replies may say more about who came than about the whole city.",
+			"Avoid turning a pattern into a stereotype. Describe the group actually observed and give a plausible alternative explanation for the result."
+		],
+		"ex": [
+			"A viral poll says young adults have stopped reading books. It was posted on a short-video channel.",
+			"“The poll may reflect the habits of some followers. People who never use this channel could not take part.”",
+			"“We would need a broader sample and a consistent definition of reading, including a decision about e-books.”",
+			"“I would compare two surveys using the same age range and questions before claiming a decline.” This tests a change over time.",
+			"Take a cultural claim from a headline. Discuss the evidence, an alternative interpretation and a question that could be investigated fairly."
+		],
+		"lab": [
+			"Which inference is available?",
+			"The post was shared 5,000 times.",
+			"This is evidence of distribution, assuming the count is reliable. A share may express criticism.",
+			"Most respondents agreed.",
+			"The claim refers to respondents. Check the question and who participated.",
+			"Most young adults agree.",
+			"The group has expanded beyond the sample. You would need evidence for that extension."
+		]
+	},
+	{
+		"id": "75",
+		"prev": [
+			"e2",
+			"71"
+		],
+		"aliases": "environment sustainability greenwashing climate waste economics ecological trade-off wirtschaft ökologie",
+		"lesson": [
+			"Compare environmental choices",
+			"How do you discuss a greener option without ignoring cost or side effects?",
+			"A life-cycle comparison considers production, use and disposal. A functional unit is one equivalent service, such as serving one drink. A fixed production burden can be spread across repeated uses. Include washing, transport, damage and actual returns. Compare money and environmental indicators separately.",
+			"Burden per use = production burden ÷ actual uses + burden each use",
+			"A reusable cup starts with one larger production cost. Each refill spreads that cost across another drink. The benefit depends on how long people keep returning the cup.",
+			"A lower price does not prove a smaller footprint. State what your indicator measures, which stages it includes and where the numbers come from."
+		],
+		"ex": [
+			"A fictional reusable cup costs 60 impact units to produce and two per wash. A disposable cup costs eight units per drink.",
+			"“After ten uses the reusable option costs 60 divided by ten plus two, which is eight units per drink.”",
+			"“The two options are level at ten uses. The reusable cup does better from the eleventh use, under these assumptions.”",
+			"“I would test a deposit scheme and count actual returns. Extra transport could shift the threshold.”",
+			"Argue for a trial and then take the supplier’s side. Identify a missing life-cycle cost and a different indicator that might change the recommendation."
+		],
+		"lab": [
+			"Which comparison is fair?",
+			"One reusable cup against one disposable cup at purchase",
+			"This compares single objects. It misses how many drinks each will serve.",
+			"Impact per drink at the observed return rate",
+			"This compares the same service and uses observed behaviour. State which stages are included.",
+			"The longest possible lifetime printed on the box",
+			"This describes a favourable scenario. Lost and broken cups can shorten actual use."
+		]
+	},
+	{
+		"id": "76",
+		"prev": [
+			"73",
+			"e2"
+		],
+		"aliases": "arbeitswelt remote work skills labour market recruitment career work trends employment",
+		"lesson": [
+			"Discuss a changing workplace",
+			"How can you judge a change to working conditions?",
+			"A labour market connects employers seeking skills and people seeking work. A vacancy measures an unfilled role. Applications measure interest. Retention describes who stays. Compare the effect of a policy on employees, customers and the organisation, using a clear time period and a realistic alternative.",
+			"Change → mechanism → people affected → measure → decision",
+			"One workplace can attract more applicants while losing experienced staff. Recruitment and retention measure different parts of working life. A flexible arrangement may benefit one role more than another.",
+			"A before-and-after difference alone cannot isolate the cause. Check workload, season and staffing changes before explaining a trend."
+		],
+		"ex": [
+			"A company is considering two remote days a week. Customer calls still need to be covered.",
+			"“Remote days could cut commuting time and help some staff concentrate. New employees may need more face-to-face support.”",
+			"“I would schedule shared office days for training and compare response times, overtime and staff feedback over a trial month.”",
+			"“If waiting times rise, I would adjust coverage first. I would also ask whether seasonal demand changed during the trial.”",
+			"Give a short talk on one change in the labour market using a current article. Separate the article's evidence from your prediction and invite an objection."
+		],
+		"lab": [
+			"Which measure fits the question?",
+			"Applications per vacancy",
+			"Useful for interest in advertised roles. This does not measure how long people stay.",
+			"Proportion of new starters remaining after a year",
+			"A retention measure. Compare similar groups and define the start date.",
+			"Median response time for customers",
+			"A service measure. A good median can still hide a group with very long waits."
+		]
+	},
+	{
+		"id": "77",
+		"prev": [
+			"e1",
+			"e2"
+		],
+		"aliases": "monolog vbs B2 prompt monologue structure speech englisch vorbereitung mündlich",
+		"lesson": [
+			"Build a four-minute talk",
+			"How do you keep speaking when your notes run out?",
+			"Read every part of the task. Give each a heading on a small note sheet. Add one observation from the supplied material, one example and one limitation where relevant. Open by telling the listener what question you are answering. Finish with a conclusion that answers it directly.",
+			"Opening → evidence → implications and alternatives → conclusion",
+			"For a four-minute rehearsal try 30 seconds to frame the question, 75 to interpret the material, 105 for reasons and alternatives, and 30 to conclude. Adjust this practice split to the actual instructions.",
+			"Memorising a full script can make an unfamiliar prompt harder. Use keywords and practise recovering after a pause. A timer alone cannot assess spoken English."
+		],
+		"ex": [
+			"A chart shows fewer evening train passengers. A short article asks for service cuts. Organise a response.",
+			"Open with “Should the last train be cancelled?” Explain what period the chart covers and quote one comparison from it.",
+			"Separate evidence from policy. “Lower use may increase cost per passenger, but people on late shifts may have no alternative.” Consider a smaller train.",
+			"Conclude with a testable decision. “I would compare a shorter service with the current one and record missed connections before deciding.”",
+			"Use a fresh prompt from the speaking workshop. Prepare brief notes and deliver four minutes. Ask a listener which required point is hardest to identify."
+		],
+		"lab": [
+			"Which line helps a listener follow the talk?",
+			"Let me first explain what the graph measures.",
+			"A signpost prepares the audience. Follow it immediately with the measure and period.",
+			"That brings me to the effect on shift workers.",
+			"A transition connects evidence to one group affected by the proposal.",
+			"On balance I would keep the service for a trial period.",
+			"A conclusion states a judgement. Follow it with the most important reason and a condition for review."
+		]
+	},
+	{
+		"id": "78",
+		"prev": [
+			"e1"
+		],
+		"aliases": "dialog B2 interaction clarify clarify repair Gespräch verständigung flüssigkeit speaking objections",
+		"lesson": [
+			"Handle an unexpected question",
+			"What do you do when you only understand half a question?",
+			"Identify the missing piece and ask a narrow clarification. Paraphrase the other speaker’s point. Give a direct answer, a reason and a question that keeps the exchange moving. If a word escapes you, describe its function. A clear repair often helps more than restarting the whole sentence.",
+			"Check meaning → answer the point → add a reason → invite a response",
+			"Imagine the other person is helping you solve a problem together. Use “Do you mean …?” to test an interpretation and “Let me put that another way” to repair your own wording.",
+			"“I agree” alone may close a conversation. A long unrelated speech also loses the other speaker. React to the specific concern first."
+		],
+		"ex": [
+			"Someone asks “Wouldn't that leave people out?” after your proposal for online registration.",
+			"“Do you mean people without internet access, or people who need help with the form?” Identify the uncertainty.",
+			"After clarification reply “That’s a fair concern. I would keep a telephone option because it uses the same booking system.”",
+			"Invite a concrete response. “Would a callback service solve the waiting-time problem you mentioned?”",
+			"Have a partner challenge two different parts of your talk without warning. Record the point you misunderstood and practise a shorter repair."
+		],
+		"lab": [
+			"How do you handle the objection?",
+			"Could you say the last part again, please?",
+			"Useful if you missed the wording. It is polite and specific about what to repeat.",
+			"Are you asking about the cost to users or to the company?",
+			"Useful when you heard the words but the intended meaning is unclear.",
+			"I said monthly earlier. I meant the annual cost.",
+			"This repairs your own error directly. State the corrected figure if it affects the argument."
+		]
+	},
+	{
+		"id": "b1",
+		"prev": [],
+		"aliases": "buchhaltung wirtschaft basics einnahme ausgabe ertrag aufwand gewinn liquidität zahlung geld cash accounting",
+		"lesson": [
+			"Geld und Erfolg unterscheiden",
+			"Wie kann ein Betrieb Gewinn machen und trotzdem zu wenig Geld haben?",
+			"Ein Zahlungseingang erhöht die verfügbaren Geldmittel. Ertrag ist der einem Zeitraum zugerechnete Wertzuwachs aus Geschäftsvorgängen. Aufwand ist der zugehörige Werteverzehr. Ihre Differenz ergibt den Erfolg. Liquidität beschreibt, ob fällige Zahlungen geleistet werden können. In einer periodengerechten Rechnung fallen Erfolg und Zahlung oft auseinander.",
+			"Erfolg = Erträge − Aufwendungen    ·    Geldänderung = Einzahlungen − Auszahlungen",
+			"Führe zwei Kalender. Einer enthält Leistung und Verbrauch, der andere tatsächliche Kontobewegungen. Ein Verkauf auf Ziel bringt zunächst eine Forderung. Geld folgt erst, wenn die Kundschaft zahlt.",
+			"Ein Kredit erhöht den Bankbestand und gleichzeitig die Schuld. Der Kreditbetrag ist kein Verkaufsertrag. Im Beispiel lassen wir Steuern weg."
+		],
+		"ex": [
+			"Eine Werkstatt stellt im März 600 € für eine erledigte Arbeit in Rechnung. Material von 200 € wird im März verbraucht und bezahlt. Die Kundin zahlt im April.",
+			"Im März entsteht ein Ertrag von 600 € und Materialaufwand von 200 €. Die offene Rechnung ist eine Forderung.",
+			"Der Erfolg aus diesem Fall beträgt im März 400 €. Die einzige Geldbewegung im März sind −200 €.",
+			"Im April kommen 600 € aufs Konto. Die Forderung verschwindet. Ein zweiter Ertrag würde dieselbe Leistung doppelt zählen.",
+			"März mit Barverkauf 100 €, Zielverkauf 200 € und Kreditaufnahme 500 €. Im April zahlt der Kunde. Zeige je Monat Erlöse und Geldzuflüsse ohne Steuer."
+		],
+		"lab": [
+			"Was ändert sich bei welchem Ereignis?",
+			"Die Werkstatt schreibt eine Rechnung für geleistete Arbeit.",
+			"Ertrag und Forderung entstehen in diesem Modell. Der Bankstand bleibt vorerst gleich.",
+			"Die Kundin begleicht die offene Rechnung.",
+			"Das Bankguthaben steigt und die Forderung sinkt um denselben Betrag.",
+			"Ein Kredit wird auf das Bankkonto ausgezahlt.",
+			"Guthaben und Schuld wachsen. Ohne weitere Vorgänge bleibt der Erfolg gleich."
+		]
+	},
+	{
+		"id": "b2",
+		"prev": [
+			"b1"
+		],
+		"aliases": "soll haben doppelte buchführung aktiv passiv bilanz konten grundlagen debit credit",
+		"lesson": [
+			"Soll und Haben verstehen",
+			"Warum steht dieselbe Summe auf zwei Konten?",
+			"Ein Konto sammelt Veränderungen einer Art. Soll ist links, Haben rechts. Aktivkonten zeigen Werte wie Bankguthaben und Forderungen. Mehrung steht links. Passivkonten zeigen Finanzierung wie Schulden und Eigenkapital. Mehrung steht rechts. Aufwand steht im Soll, Ertrag im Haben. Minderungen buchst du jeweils umgekehrt.",
+			"Buchungssatz „Soll an Haben“    ·    Summe Soll = Summe Haben",
+			"Betrachte den Beleg aus Sicht des eigenen Betriebs. Welche zwei oder mehr Bestände ändern sich? Bestimme je Konto die Art und dann erst die Seite.",
+			"Soll bedeutet nicht automatisch Schulden. Eine ausgeglichene Buchung kann trotzdem die falschen Konten enthalten. Prüfe deshalb auch den Inhalt."
+		],
+		"ex": [
+			"Eine offene Lieferrechnung von 300 € wird vom positiven Bankguthaben bezahlt. Sie war bereits vollständig gebucht.",
+			"Die Lieferverbindlichkeit ist eine Schuld. Sie sinkt um 300 €. Ein Passivkonto nimmt im Soll ab.",
+			"Das Bankguthaben ist ein Aktivkonto. Die Abnahme von 300 € gehört ins Haben.",
+			"„Lieferverbindlichkeiten 300 an Bank 300“. Der Aufwand entsteht nicht erneut. Vergleiche die Kontenbezeichnungen mit deinem Kontenplan.",
+			"Zeichne die beiden T-Konten und danach den Zahlungseingang einer bereits gebuchten Kundenrechnung. Begründe den Seitenwechsel der Bank."
+		],
+		"lab": [
+			"Auf welcher Seite nimmt das Konto zu?",
+			"Bankguthaben steigt.",
+			"Das Guthaben ist ein Vermögenswert. Sein Zugang steht links im Soll.",
+			"Lieferverbindlichkeit steigt.",
+			"Das Unternehmen schuldet mehr. Die Verbindlichkeit nimmt rechts im Haben zu.",
+			"Mietaufwand entsteht.",
+			"Der Verbrauch mindert den Erfolg. Der Aufwand wird links im Soll erfasst."
+		]
+	},
+	{
+		"id": "79",
+		"prev": [
+			"b1"
+		],
+		"aliases": "vbs projektmanagement meilenstein projekthandbuch auftrag ressourcen zeitplan protokoll",
+		"lesson": [
+			"Ein durchführbares Projekt planen",
+			"Woran erkennt ein Betrieb, was er am Ende von dir bekommt?",
+			"Ein Projektauftrag legt Ziel, Ergebnis, Grenzen und Verantwortliche fest. Die Kontextanalyse betrachtet Vorgeschichte, Zeit und fachliche Abhängigkeiten. Die Umweltanalyse fragt nach Betroffenen und Interessen. Ein Strukturplan zerlegt das Ergebnis in Arbeitspakete. Meilensteine, Ressourcen, Kosten und Tätigkeitsprotokoll machen den Ablauf prüfbar.",
+			"Die erste Handbuchfassung ist laut VBS binnen drei Wochen nach der Anmeldung vorgesehen. Prüfe deinen konkreten Termin.",
+			"Ein Meilenstein ist ein überprüfbarer Zustand wie „Daten freigegeben“. Ein Arbeitspaket beschreibt den Weg dorthin. Plane vor dem Rechnen, wer welche Daten liefern darf.",
+			"„Marketing verbessern“ lässt sich kaum abnehmen. Begrenze Zeitraum, Zielgruppe, Datenzugang und das tatsächlich abzugebende Ergebnis."
+		],
+		"ex": [
+			"Eine Werkstatt will Leerzeiten reduzieren. Entwirf einen kleinen Projektauftrag.",
+			"Lege das Ergebnis fest. „Ich vergleiche zwei Terminmodelle anhand von vier Wochen anonymisierter Buchungen und übergebe eine Empfehlung.“",
+			"Plane Freigabe, Datenprüfung, Modellvergleich und Besprechung. Kläre mit der Leitung, wie Ausfälle und Pausen erfasst wurden.",
+			"Setze Meilensteine für die bestätigte Datengrundlage und den geprüften Modellvergleich. Halte Zeit, Kosten, Ansprechpartner und offene Risiken fest.",
+			"Skizziere einen einseitigen Projektauftrag für deinen Betrieb. Prüfe ihn am aktuellen VBS-Leitfaden und kläre vorab, welche Daten du verwenden darfst."
+		],
+		"lab": [
+			"Welche Art von Eintrag ist das?",
+			"Die Leitung bestätigt die anonymisierte Datei.",
+			"Ein abnehmbarer Meilenstein. Lege fest, wann die Bestätigung vorliegen soll.",
+			"Buchungen auf Doppelerfassungen prüfen.",
+			"Eine Tätigkeit. Lege Zuständigkeit, Dauer und Ergebnis fest.",
+			"Vier Stunden Analyse zu einem kalkulierten Stundensatz.",
+			"Ein Ressourcenansatz für den Kostenplan. Kennzeichne den Satz als Annahme."
+		]
+	},
+	{
+		"id": "80",
+		"prev": [
+			"79",
+			"54"
+		],
+		"aliases": "projektarbeit schriftlich theorie praxis literatur quellen zitieren evaluation",
+		"lesson": [
+			"Ein Projekt begründet auswerten",
+			"Wie verbindest du die Literatur mit einer eigenen Entscheidung?",
+			"Formuliere eine Frage, die dein Praxispartner tatsächlich beantwortet braucht. Leite aus nachvollziehbaren Quellen Begriffe und Kriterien ab. Erkläre Daten, Auswahl und Rechenweg so, dass jemand anderes deine Auswertung prüfen kann. Vergleiche Alternativen und benenne Grenzen. Für die VBS-Arbeit sind etwa 20–25 Seiten Haupttext mit annähernd gleichen Theorie- und Praxisanteilen vorgesehen.",
+			"Frage → fachliches Kriterium → eigene Daten → Vergleich → Empfehlung mit Grenze",
+			"Wenn du einen Theorieabsatz streichen könntest, ohne dass sich die Analyse ändert, fehlt vielleicht die Verbindung. Verweise an der Rechenstelle auf das Kriterium, das du vorher definiert hast.",
+			"Übernimm nur nachprüfbare Quellen. Trenne eigene Messwerte, Fremddaten und Annahmen sichtbar. Eine hohe Zahl an Seiten ist noch kein Beleg für eine belastbare Entscheidung."
+		],
+		"ex": [
+			"Welches von zwei Terminmodellen einer Werkstatt verringert ungenutzte Zeit?",
+			"Definiere „ungenutzt“. Ziehe geplante Pausen von der verfügbaren Zeit ab und entscheide, wie kurzfristige Absagen zählen.",
+			"Vergleiche beide Modelle auf denselben vier Wochen mit demselben Nenner. Lege eine Beispielrechnung und eine anonymisierte Tabelle bei.",
+			"Empfiehl das Modell mit weniger Leerlauf nur dann, wenn Wartezeiten vertretbar bleiben. Beschreibe, warum vier Wochen keine Aussage über das ganze Jahr erlauben.",
+			"Schreibe aus einem Abschnitt deiner eigenen Arbeit die Kette Quelle, Methode, Ergebnis, Grenze heraus. Ergänze das fehlende Glied und lass die Rechnung nachprüfen."
+		],
+		"lab": [
+			"Was für eine Aussage liegt vor?",
+			"Unter Leerlauf verstehen wir freie verfügbare Arbeitszeit.",
+			"Eine Definition. Präzisiere die Behandlung von Pausen und abgesagten Terminen.",
+			"Im Mai blieben 21 von 160 verfügbaren Stunden frei.",
+			"Ein Befund. Er braucht eine nachvollziehbare Datenquelle und denselben Zeitraum für beide Größen.",
+			"Wir empfehlen einen Test mit kürzeren Zeitfenstern.",
+			"Eine Entscheidung. Begründe sie mit Daten, Alternativen und einem Kriterium für den Abbruch."
+		]
+	},
+	{
+		"id": "81",
+		"prev": [
+			"80"
+		],
+		"aliases": "abgabe checkliste seiten dokumentation stunden anhang plagiat KI scan VBS",
+		"lesson": [
+			"Eine prüfbare Abgabe vorbereiten",
+			"Kann jemand deine wichtigste Zahl bis zum Ursprung zurückverfolgen?",
+			"Prüfe Haupttext, Projektmanagement und Anhänge am aktuellen Abgabeblatt. Gleiche Überschriften, Inhaltsverzeichnis und Seitenzahlen ab. Ordne jeder Abbildung einen Titel, eine Nummer und eine Quelle zu. Dokumentiere Datum, Tätigkeit, Dauer und Anmerkung. Die letzte Protokollseite weist die Gesamtstunden aus.",
+			"VBS-Checkliste und Projektleitfaden gemeinsam lesen. Auch Bindung und den verlangten Plagiats- und KI-Scan einplanen.",
+			"Arbeite einmal rückwärts. Starte bei einer Kernaussage, finde ihre Tabelle, dann den Anhang, dann die anonymisierten Ausgangswerte und den Rechenweg.",
+			"Ein vollständiges Verzeichnis ersetzt die Belege im Text nicht. Prüfe die finale Fassung nach dem Export erneut und beachte die Vorgaben zur Vertraulichkeit."
+		],
+		"ex": [
+			"Drei protokollierte Arbeitsschritte dauern 1 h 45 min, 2 h 30 min und 55 min. Was gehört auf die letzte Seite?",
+			"Wandle die Zeiten in Minuten um. Du erhältst 105, 150 und 55 Minuten.",
+			"Addiere 310 Minuten. Fünf volle Stunden sind 300 Minuten. Zehn Minuten bleiben.",
+			"Trage 5 h 10 min als Summe dieser Einträge ein. Bei weiteren Seiten müssen deren Zeiten ebenfalls einfließen. 5,10 Dezimalstunden wäre falsch.",
+			"Wähle die letzte Fassung deines Projekts und kontrolliere drei Querverweise sowie die Gesamtstunden. Öffne anschließend die aktuelle offizielle Checkliste."
+		],
+		"lab": [
+			"Welche Lücke fällt beim Gegenlesen auf?",
+			"Abbildung 4 hat einen Titel, aber keinen Herkunftsnachweis.",
+			"Die Herkunft ist offen. Kennzeichne eigene Daten oder belege die Quelle passend zum Verzeichnis.",
+			"Im Anhang liegt eine Tabelle ohne Bezug im Haupttext.",
+			"Erkläre im Text, welche Frage die Tabelle beantwortet und wo man sie findet.",
+			"Im Protokoll stehen tägliche Stunden ohne Gesamtsumme.",
+			"Addiere alle Seiten und trage die Summe auf der letzten Protokollseite ein."
+		]
+	},
+	{
+		"id": "82",
+		"prev": [
+			"80",
+			"52"
+		],
+		"aliases": "präsentation VBS projekt vortrag powerpoint folien",
+		"lesson": [
+			"Das Projekt in fünf bis sechs Minuten",
+			"Wie stellst du den Wert deiner Arbeit in wenigen Folien dar?",
+			"Beginne bei einer Entscheidung des Betriebs. Zeige die Ausgangslage, dein wichtigstes Kriterium und eine aussagekräftige Abbildung. Erkläre das Ergebnis frei und schließe mit Empfehlung und Grenze. Für die VBS-Projektpräsentation sind fünf bis sechs Minuten vorgesehen.",
+			"Problem → Methode → Ergebnis → Entscheidung → offene Frage",
+			"Eine gute Folie beantwortet genau eine Frage. Ein kurzer Aussagesatz als Überschrift macht ihren Beitrag sichtbar. Erläutere beim Zeigen zuerst Achsen und Grundgesamtheit, dann die Schlussfolgerung.",
+			"Eine Folie mit der gesamten Tabelle verleitet zum Vorlesen. Zeige die entscheidenden Werte und halte die genaue Rechnung für Rückfragen bereit."
+		],
+		"ex": [
+			"Plane einen Vortrag über die Termine einer Werkstatt mit einer Zielzeit von 5 min 30 s.",
+			"Reserviere 45 Sekunden für die Ausgangslage und 75 Sekunden für die Datenauswahl. Erkläre, warum Pausenzeiten abgezogen wurden.",
+			"Nutze 120 Sekunden für den Vergleich der beiden Modelle einschließlich einer Grafik. Das Publikum muss die Einheiten erkennen können.",
+			"60 Sekunden Empfehlung und 30 Sekunden Grenze ergeben zusammen mit den ersten Teilen 330 Sekunden. Nimm die Zeit beim freien Sprechen.",
+			"Erstelle drei Folien und sprich mit einer Stoppuhr frei. Lass eine Person danach die Entscheidung, den Hauptbeleg und die wichtigste Grenze nennen."
+		],
+		"lab": [
+			"Was verspricht der Folientitel?",
+			"Ergebnisse",
+			"Eine Gliederungsmarke ohne Aussage. Das Publikum muss die Richtung erst suchen.",
+			"Weniger Leerlauf im Testmonat",
+			"Die Kernaussage ist schnell erkennbar. Zeige die Vergleichswerte und den Monat.",
+			"So lösen wir das Problem für immer",
+			"Die sehr weitreichende Behauptung übersteigt den Testzeitraum."
+		]
+	},
+	{
+		"id": "83",
+		"prev": [
+			"79",
+			"b2"
+		],
+		"aliases": "mündlich fachgespräch BW RW bwrw antworten vorbereitung",
+		"lesson": [
+			"Eine Fachfrage unter Druck beantworten",
+			"Wie kommst du vom Begriff zu einer Entscheidung im Betrieb?",
+			"Der mündliche VBS-Fachbereich verbindet vier RW- und fünf BW-Kapitel. Übe je Kapitel einen Begriff, einen konkreten Beleg, die Rechnung oder Begründung und eine geänderte Annahme. Der mündliche Teil zählt 60 %, Arbeit und Präsentation je 20 %. Jeder Teil muss für sich positiv sein.",
+			"Begriff → Fall → Rechenweg → Entscheidung → geänderte Annahme",
+			"Wenn du stockst, beginne mit der Einheit. Stück, Euro, Euro je Stück und Prozent beantworten unterschiedliche Fragen. Erkläre der prüfenden Person, welche Information für den nächsten Schritt fehlt.",
+			"Eine flüssige Definition ersetzt die Anwendung nicht. Ebenso wenig beweist ein gespeicherter Vortrag die fachliche Richtigkeit. Nutze eine zweite Person für Rückfragen."
+		],
+		"ex": [
+			"„Der Betrieb schreibt Gewinn. Warum ist trotzdem die Rechnung offen?“",
+			"Trenne Erfolg und Liquidität. Gewinn vergleicht Erträge und Aufwendungen. Zahlung erfordert verfügbare Mittel zum Fälligkeitstag.",
+			"Nenne einen Beleg. Eine eigene, noch unbezahlte Ausgangsrechnung erhöht die Forderungen. Das Geld steht erst nach Eingang bereit.",
+			"Prüfe die Fälligkeiten und plane die Zahlungen. Bei verspätetem Geldeingang wächst die Lücke, selbst wenn der ursprüngliche Gewinn gleich bleibt.",
+			"Ziehe ein RW- und ein BW-Kapitel. Erkläre je einen anonymisierten Beleg laut. Bitte dein Gegenüber, eine Annahme zu ändern und einen Begründungsfehler zu suchen."
+		],
+		"lab": [
+			"Welche Antwortstufe hörst du?",
+			"Liquidität heißt, fällige Zahlungen leisten zu können.",
+			"Eine Definition. Es fehlt noch der konkrete Fall.",
+			"Unser Kunde zahlt erst nächste Woche, die Miete ist heute fällig.",
+			"Der zeitliche Konflikt ist greifbar. Die Höhe der Lücke fehlt noch.",
+			"Ich vergleiche die heutige Miete mit dem verfügbaren Guthaben und den sicheren Eingängen bis heute.",
+			"Ein prüfbarer nächster Schritt. Unsichere Eingänge sollten separat betrachtet werden."
+		]
+	},
+	{
+		"id": "84",
+		"prev": [
+			"b2",
+			"4"
+		],
+		"aliases": "umsatzsteuer vorsteuer mehrwertsteuer skonto rabatt buchungssatz wareneinkauf lieferverbindlichkeit VAT",
+		"lesson": [
+			"Einkauf, Vorsteuer und Skonto",
+			"Was buchst du, wenn eine Lieferrechnung nachträglich kleiner wird?",
+			"Im Übungsfall ist der Betrieb voll vorsteuerabzugsberechtigt. Ein sofortiger Rabatt mindert den Preis vor der Steuerberechnung. Beim Zieleinkauf trennst du Nettowert und Vorsteuer. Die Bruttoschuld steht im Haben. Ein später genutzter Skonto verringert das Entgelt und den dazugehörigen Steuerbetrag.",
+			"Brutto = Netto × 1,20 im Beispiel mit 20 % USt    ·    Steueranteil aus Brutto = Brutto ÷ 6",
+			"Stell dir die Schuld in zwei Schichten vor. Bei 120 € brutto entfallen 100 € auf Ware und 20 € auf Steuer. Ein Nachlass auf die ganze Rechnung verkleinert beide Schichten im selben Verhältnis.",
+			"20 % sind hier vorgegeben. Andere Umsätze können anders behandelt werden. Verwende für die Kontenbezeichnungen den eigenen Kurskontenplan."
+		],
+		"ex": [
+			"Listenpreis 1 000 € netto, 10 % Rabatt, 20 % USt. Kauf auf Ziel und Zahlung mit 2 % Skonto. Buche aus Käufersicht.",
+			"Nach Rabatt bleiben 900 € netto. Steuer 180 €, Schuld 1 080 €. Buchung im Aufwandsmodell „Wareneinkauf 900 und Vorsteuer 180 an Lieferverbindlichkeiten 1 080“.",
+			"Der Skonto beträgt brutto 21,60 €. Davon entfallen 18 € auf den Einkauf und 3,60 € auf die Vorsteuer. Die Überweisung beträgt 1 058,40 €.",
+			"„Lieferverbindlichkeiten 1 080 an Bank 1 058,40, Lieferantenskonti 18 und Vorsteuer 3,60“. Das Haben summiert sich auf 1 080 €. Die Schuld ist ausgeglichen.",
+			"Erstelle zwei erfundene Belege mit und ohne Skonto. Prüfe jede Kontenseite und erkläre, welcher Steuerbetrag nach der Zahlung übrig bleibt."
+		],
+		"lab": [
+			"Welche Folge hat die Zahlungsart auf dieselbe Rechnung?",
+			"Sofortiger Rabatt vor Rechnungslegung",
+			"Berechne den Nettobetrag nach Rabatt. Erst darauf folgt die vorgegebene Umsatzsteuer.",
+			"Spätere Zahlung ohne Skonto",
+			"Die volle Bruttoschuld wird gegen die Bank ausgebucht. Es entsteht kein weiterer Warenaufwand.",
+			"Spätere Zahlung mit Skonto",
+			"Teile den Nachlass in Netto- und Steueranteil. Bankabgang plus beide Korrekturen gleichen die Schuld aus."
+		]
+	},
+	{
+		"id": "85",
+		"prev": [
+			"b2",
+			"4"
+		],
+		"aliases": "jahresabschluss bilanz guv afa abschreibung halbjahresregel rückstellung vorrat abgrenzung inventur",
+		"lesson": [
+			"Was gehört in dieses Geschäftsjahr?",
+			"Wie trennst du den heutigen Geldfluss vom Verbrauch eines Jahres?",
+			"Die Bilanz zeigt Vermögen und Finanzierung zu einem Stichtag. Die Gewinn- und Verlustrechnung erfasst Erträge und Aufwendungen eines Zeitraums. Zähle und bewerte Vorräte, verteile die Nutzung abnutzbarer Anlagen und prüfe zeitliche Abgrenzungen. Rückstellungen berücksichtigen bestimmte ungewisse Verpflichtungen.",
+			"Vereinfachte lineare Jahres-AfA = Anschaffungskosten ÷ Nutzungsdauer in Jahren",
+			"Bei im Voraus bezahlter Miete für das Folgejahr liegt der Geldabfluss schon vor dem Aufwand. Bei einer offenen Rechnung für eine schon erbrachte Leistung kann es umgekehrt sein.",
+			"Unterscheide steuerliche und unternehmensrechtliche Vorgaben. Im steuerlichen Standardbeispiel gilt bei Nutzung von höchstens sechs Monaten im Wirtschaftsjahr die halbe Jahres-AfA."
+		],
+		"ex": [
+			"Eine Maschine kostet netto 12 000 €, Nutzungsdauer sechs Jahre. Inbetriebnahme im Oktober, Abschluss am 31. Dezember. Berechne die lineare steuerliche AfA im Standardfall.",
+			"Bei voller Jahresnutzung wären es 12 000 ÷ 6 = 2 000 €. Das Modell rechnet ohne Restwert oder Sonderregelung.",
+			"Die Nutzung von Oktober bis Jahresende dauert höchstens sechs Monate. Setze für das erste Jahr 2 000 ÷ 2 = 1 000 € an.",
+			"Der steuerliche Buchwert zum Jahresende beträgt 11 000 €. Beim direkten Buchen vermindert die Abschreibung den Anlagenwert. Die Zahlung an den Lieferanten ist getrennt zu behandeln.",
+			"Nimm einen Übungsabschluss mit Maschine, vorausbezahlter Versicherung, Waren und ungewisser Verpflichtung. Begründe die Ansätze mit Belegen zum Stichtag."
+		],
+		"lab": [
+			"Welcher Abschlussgedanke passt?",
+			"Im Dezember wird die Jännermiete bezahlt.",
+			"Der betroffene Zeitraum liegt später. Prüfe eine aktive Rechnungsabgrenzung.",
+			"Im Lager liegen am Stichtag noch Waren.",
+			"Ermittle die tatsächlich vorhandene Menge und bewerte sie nach der Aufgabenstellung. Verbrauch und Endbestand sind getrennt zu bestimmen.",
+			"Eine konkrete Verpflichtung ist wahrscheinlich, die Höhe noch unsicher.",
+			"Prüfe die Voraussetzungen für eine Rückstellung und begründe die Schätzung. Eine allgemeine Sorge reicht nicht."
+		]
+	},
+	{
+		"id": "86",
+		"prev": [
+			"b1",
+			"m5"
+		],
+		"aliases": "kostenrechnung kostenarten kostenstellen kostenträger vollkosten teilkosten BAB break even deckungsbeitrag gewinnschwelle",
+		"lesson": [
+			"Wer trägt welche Kosten?",
+			"Wie viele Stück musst du verkaufen, damit der Betrieb die Fixkosten deckt?",
+			"Kostenarten fragen, was verbraucht wurde. Kostenstellen zeigen, wo die Kosten anfallen. Kostenträger sind Produkte oder Aufträge. Gemeinkosten verteilst du über begründete Schlüssel, etwa im Betriebsabrechnungsbogen. Vollkosten enthalten auch fixe Anteile. In der kurzfristigen Teilkostenrechnung zeigt der Deckungsbeitrag, was nach variablen Kosten bleibt.",
+			"Stück-DB = Preis − variable Stückkosten    ·    Gewinnschwelle = Fixkosten ÷ positiver Stück-DB im linearen Modell",
+			"Jedes verkaufte Stück füllt mit seinem Beitrag zuerst den gemeinsamen Fixkostentopf. Ist er voll, trägt der nächste Beitrag zum Gewinn bei. Bei Kapazitätsengpässen ist auch der Beitrag je knapper Stunde wichtig.",
+			"Verkaufsmenge, Preis und variable Kosten müssen zum selben Modell passen. Ein positiver Beitrag pro Stück allein garantiert keinen Gesamtgewinn."
+		],
+		"ex": [
+			"Ein Heft erzielt netto 8 €. Papier und variable Arbeit kosten 5 €. Der Monat verursacht 920 € Fixkosten. Wie viele Hefte decken sie?",
+			"Pro verkauftem Heft bleiben 8−5=3 € für die Fixkosten. Bei 300 Heften wären das 900 €.",
+			"Rechne 920 ÷ 3 = 306,66… Hefte. Verkaufen kannst du nur ganze Hefte.",
+			"306 × 3 − 920 = −2 €. Bei 307 × 3 − 920 = 1 € sind die Kosten erstmals gedeckt. Prüfe die verfügbare Kapazität.",
+			"Verteile fiktive Raumkosten auf zwei Kostenstellen nach Fläche. Rechne danach die Gewinnschwelle eines Produkts bei zwei verschiedenen Verkaufspreisen."
+		],
+		"lab": [
+			"Welche Frage möchtest du beantworten?",
+			"Welche Ausgabenart steckt hinter der Rechnung?",
+			"Die Kostenart beschreibt den bewerteten Verbrauch, etwa Material oder Energie. Der Zahlungszeitpunkt ist getrennt zu prüfen.",
+			"In welcher Abteilung wird die Energie verbraucht?",
+			"Die Kostenstelle zeigt den Entstehungsort. Geteilte Kosten brauchen einen begründeten Schlüssel.",
+			"Welcher Auftrag soll die Kosten tragen?",
+			"Der Kostenträger verbindet zurechenbare Einzelkosten und zugerechnete Gemeinkosten im jeweiligen Modell."
+		]
+	},
+	{
+		"id": "87",
+		"prev": [
+			"b2",
+			"4"
+		],
+		"aliases": "personalverrechnung lohnzettel gehalt lohn netto brutto SV lohnsteuer arbeitgeber payroll",
+		"lesson": [
+			"Eine Lohnabrechnung lesen",
+			"Warum unterscheiden sich Brutto, Auszahlung und Personalaufwand?",
+			"Ordne zuerst Zeitraum, Grundbezug und weitere Bestandteile zu. Das Brutto ist der Bezug vor den Abzügen. Prüfe die ausgewiesenen Bemessungsgrundlagen für Sozialversicherung und Lohnsteuer getrennt. Vom Netto können weitere Be- oder Abzüge zur Auszahlung führen. Auf Arbeitgeberseite entstehen zusätzliche Kosten.",
+			"Im vereinfachten Fall    ·    Netto = Brutto − Dienstnehmer-SV − Lohnsteuer",
+			"Stelle drei Fragen an jede Zeile. Gehört der Betrag zur Person oder zum Betrieb? Ist er eine Bemessungsgrundlage oder eine Zahlung? Ist er in der Überweisung enthalten?",
+			"Die folgenden Abzüge sind erfundene Übungsbeträge. Reale Abrechnungen benötigen aktuelle Tarif-, SV- und Kursunterlagen. Sonderzahlungen und persönliche Merkmale können das Ergebnis ändern."
+		],
+		"ex": [
+			"Übungsblatt mit 2 800 € Brutto, 490 € Dienstnehmer-SV, 310 € Lohnsteuer und 100 € bereits ausgezahltem Vorschuss. Was wird überwiesen?",
+			"Ordne die beiden vorgegebenen Abzüge zu. 2 800 − 490 − 310 ergibt 2 000 € Netto in diesem Modell.",
+			"Der Vorschuss ist bereits zugeflossen. Ziehe ihn erst für die Restzahlung ab. 2 000 − 100 = 1 900 €.",
+			"Prüfe 1 900 + 100 + 490 + 310 = 2 800 €. Beim Buchen trennst du Aufwand, Verbindlichkeiten und die Verrechnung des Vorschusses. Die Dienstgeberkosten fehlen im Modell.",
+			"Markiere auf einer anonymisierten Musterabrechnung die beiden Bemessungsgrundlagen, das Netto und die Überweisung. Kläre Abweichungen anhand aktueller Kursunterlagen. Verwende keine persönlichen Daten im Tutor."
+		],
+		"lab": [
+			"Welche Größe liest du gerade?",
+			"Bemessungsgrundlage",
+			"Auf diesen Wert wird die jeweilige Berechnung angewendet. Der Betrag selbst ist kein zusätzlicher Abzug.",
+			"Einbehaltener Dienstnehmeranteil",
+			"Er vermindert im Modell die Auszahlung und führt zu einer Verpflichtung gegenüber dem zuständigen Träger.",
+			"Zusätzlicher Dienstgeberanteil",
+			"Er erhöht die Kosten des Betriebs. Ziehe ihn nicht als zweiten Dienstnehmeranteil vom Netto ab."
+		]
+	},
+	{
+		"id": "88",
+		"prev": [
+			"b1"
+		],
+		"aliases": "kaufvertrag angebot bestellung annahme lieferverzug mängelrüge gewährleistung garantie österreich kaufrecht",
+		"lesson": [
+			"Vom Angebot zur Lieferung",
+			"Wie merkst du, dass zwei Unternehmen noch nicht dasselbe vereinbart haben?",
+			"Ordne die Erklärungen zeitlich. Ein hinreichend bestimmtes verbindliches Angebot und seine übereinstimmende Annahme führen im einfachen Modell zum Vertrag. Ändert die Gegenseite eine Bedingung, fehlt zunächst die Übereinstimmung. Eine solche Antwort kann selbst ein neues Angebot sein. Prüfe danach, was fällig und was geliefert wurde.",
+			"Angebot ↔ Annahme    ·    Soll-Leistung ↔ tatsächliche Leistung    ·    Parteien und Zeitpunkt prüfen",
+			"Lege Angebot und Antwort nebeneinander. Markiere Menge, Preis, Termin und Zahlungsart. Bei einer verspäteten Lieferung fragst du nach Fälligkeit und Verzug. Bei fehlerhafter Ware prüfst du Mangel und Gewährleistung.",
+			"Bei einem beiderseits unternehmensbezogenen Warenkauf beachte die Untersuchung und Mängelanzeige in angemessener Frist nach § 377 UGB. Eine Garantie ist eine eigene Zusage. Prüfe im Einzelfall die geltenden Regeln."
+		],
+		"ex": [
+			"Ein Betrieb bietet verbindlich 40 Ordner zu je 4 € an. Die Antwort lautet „Wir nehmen 40 zu je 3,50 €.“ Wurde der angebotene Preis angenommen?",
+			"Menge und Ware stimmen überein. Beim Preis liegt eine klare Änderung vor. Das ursprüngliche Angebot nennt insgesamt 160 €.",
+			"Die Antwort bietet nur 140 €. Diese Erklärung allein ist keine unveränderte Annahme. Im Übungsfall ist sie als Gegenangebot zu prüfen.",
+			"Kläre, ob die Gegenseite diesem Preis später zugestimmt hat. Ohne weitere Angaben lässt sich für 3,50 € keine Einigung feststellen.",
+			"Lege zwei fiktive Bestellmails nebeneinander. Markiere Abweichungen und formuliere eine präzise Rückfrage. Prüfe reale Rechtsfolgen nur anhand aktueller Fachquellen."
+		],
+		"lab": [
+			"Welche Frage gehört zum Sachverhalt?",
+			"Die Bestellung ändert den Stückpreis.",
+			"Prüfe zuerst die Übereinstimmung der Erklärungen. Eine spätere Zustimmung könnte entscheidend sein.",
+			"Die Lieferung bleibt am vereinbarten Tag aus.",
+			"Prüfe Fälligkeit, Vereinbarungen zum Termin und möglichen Verzug. Ein Kalendertag allein erklärt nicht jede Rechtsfolge.",
+			"Die gelieferte Ware weicht von der vereinbarten Qualität ab.",
+			"Vergleiche Vereinbarung und Befund. Sichere Belege und prüfe die für diese Parteien geltenden Anzeige- und Gewährleistungsregeln."
+		]
+	},
+	{
+		"id": "89",
+		"prev": [
+			"b1"
+		],
+		"aliases": "führung führungsstile personalbedarf personalentwicklung controlling organisation management delegieren",
+		"lesson": [
+			"Menschen und Arbeit organisieren",
+			"Wann hilft eine klare Vorgabe, wann eine gemeinsame Entscheidung?",
+			"Planung legt Ziel und Mittel fest. Organisation ordnet Aufgaben, Verantwortung und Entscheidungsrechte zu. Führung koordiniert Menschen. Kontrolle vergleicht Soll und Ist und führt zu Anpassungen. Ein direktiver Stil setzt klare Vorgaben, ein kooperativer bezieht Wissen ein, Delegation überträgt Entscheidungsspielraum innerhalb klarer Grenzen.",
+			"Benötigte Arbeitsstunden ÷ verfügbare Stunden je Vollzeitkraft = rechnerischer Personalbedarf",
+			"Auf einem Dienstplan siehst du Menschen. In einer Kapazitätsrechnung siehst du Stunden. Verbinde beides erst nach der Prüfung von Fähigkeiten, Anwesenheit und Arbeitszeiten.",
+			"Ein rechnerischer Wert von 2,5 Vollzeitäquivalenten sagt weder, dass drei beliebige Personen reichen, noch wie ihre Dienste verteilt werden können."
+		],
+		"ex": [
+			"300 Kundenanfragen brauchen je 12 Minuten pro Woche. Pro Vollzeitkraft sind 24 Stunden für diese Anfragen verfügbar.",
+			"Der Bedarf beträgt 300 × 12 = 3 600 Minuten, also 60 Stunden. Die 24 Stunden sind bereits die verfügbare Zeit für diese Tätigkeit.",
+			"60 ÷ 24 = 2,5 Vollzeitäquivalente. Zwei volle Kapazitäten und zwölf weitere Stunden würden die reine Menge decken.",
+			"Prüfe Spitzenzeiten und Qualifikationen. Plane eine Einschulung mit Rückmeldung und vergleiche nach dem Test Wartezeit und Fehlerquote mit dem Ziel.",
+			"Entwirf eine Aufgabenverteilung für ein kleines Team. Vergleiche für denselben Auftrag eine klare Anweisung mit einer delegierten Lösung und begründe deine Wahl."
+		],
+		"lab": [
+			"Wie viel Entscheidungsspielraum bleibt?",
+			"Bitte bearbeite diese Liste genau nach dem Ablaufplan.",
+			"Direktive Vorgabe. Bei einem neuen, klar geregelten Ablauf kann sie Orientierung schaffen.",
+			"Welche Reihenfolge hilft uns, die Wartezeit zu verkürzen?",
+			"Kooperative Frage. Das Team bringt Erfahrungen ein. Die Entscheidung muss anschließend festgehalten werden.",
+			"Du planst die Reihenfolge innerhalb der Frist und berichtest am Freitag.",
+			"Delegierter Spielraum mit Grenze und Rückmeldezeit. Prüfe, ob die nötigen Befugnisse mitgegeben wurden."
+		]
+	},
+	{
+		"id": "90",
+		"prev": [
+			"b1",
+			"m5"
+		],
+		"aliases": "lagerbestand meldebestand sicherheitsbestand lieferzeit bestellmenge lagerumschlag beschaffung einstandspreis",
+		"lesson": [
+			"Bestellen, bevor der Bestand kippt",
+			"Wie spät darfst du bei einer Lieferzeit von mehreren Tagen bestellen?",
+			"Der Meldebestand ist die Menge, bei der du nachbestellst. Der erwartete Verbrauch während der Lieferzeit und der Sicherheitsbestand bilden die Schwelle. Die Bestellmenge ist eine andere Entscheidung. Größere Mengen können Bestellkosten senken und zugleich mehr Kapital binden. Vergleiche Angebote einschließlich Bezugskosten.",
+			"Meldebestand = Tagesverbrauch × Lieferzeit + Reserve    ·    Umschlag = Periodenverbrauch ÷ Durchschnittsbestand bei gleicher Einheit",
+			"Zeichne den Bestand als abfallende Linie. Der senkrechte Abstand beim Eintreffen der Lieferung zur Nulllinie ist die verbleibende Reserve. Verzögerung oder Mehrverbrauch verkleinern diesen Abstand.",
+			"Die Reserve ist schon im Meldebestand enthalten. Addiere sie beim Prüfen des verbliebenen Bestands nicht erneut. Gleiche Arbeits- und Kalendertage ab."
+		],
+		"ex": [
+			"Pro Arbeitstag brauchst du 35 Stück. Die Lieferung dauert sechs Arbeitstage, die Reserve beträgt 40 Stück. Was ändert ein siebter Tag?",
+			"Sechs Tage erfordern 35 × 6 = 210 Stück. Mit 40 Stück Reserve liegt der Meldebestand bei 250.",
+			"Sieben Tage erfordern 245 Stück. Bei Start mit 250 bleiben nur noch fünf übrig. Damit ist das Reservenziel unterschritten.",
+			"Soll die Reserve von 40 auch bei sieben Tagen bleiben, löse schon bei 245 + 40 = 285 Stück aus. Prüfe, wie oft die längere Lieferzeit vorkommt.",
+			"Vergleiche zwei Lieferanten mit unterschiedlichen Frachtkosten und Lieferzeiten. Rechne den Meldebestand je Anbieter für normalen und erhöhten Verbrauch."
+		],
+		"lab": [
+			"Welche Zahl beantwortet welche Frage?",
+			"Meldebestand 250 Stück",
+			"Diese Schwelle bestimmt den Bestellzeitpunkt im Modell.",
+			"Bestellmenge 400 Stück",
+			"Diese Zahl bestimmt, wie viel bei einer Bestellung beschafft wird.",
+			"Sicherheitsbestand 40 Stück",
+			"Das ist der geplante Puffer. Seine Angemessenheit hängt von Schwankungen und dem gewünschten Liefergrad ab."
+		]
+	},
+	{
+		"id": "91",
+		"prev": [
+			"b1",
+			"4"
+		],
+		"aliases": "marketing mix 4p zielgruppe produkt preis distribution kommunikation werbung positionierung",
+		"lesson": [
+			"Vom Kundenproblem zum Marketingmix",
+			"Wie wird aus einer Umfrage ein überprüfbares Angebot?",
+			"Marktforschung sammelt Daten zu Bedarf, Alternativen und Zahlungsbereitschaft. Segmentierung bildet Gruppen mit ähnlichen Bedürfnissen. Für eine ausgewählte Zielgruppe formulierst du einen konkreten Nutzen. Stimme Produkt, Preis, Vertrieb und Kommunikation auf diesen Nutzen ab. Prüfe den Erfolg mit einer vorher festgelegten Kennzahl.",
+			"Für wen? Welcher Nutzen? Zu welchem Preis? Wo erhältlich? Wie erfahren sie davon?",
+			"Wenn ein Angebot Zeit spart, sollte auch der Vertriebsweg schnell sein. Eine Botschaft über bequemes Abholen verliert an Glaubwürdigkeit, wenn der Laden während der gesamten Zielzeit geschlossen ist.",
+			"Reichweite allein belegt keinen Absatz. Erfrage bei einer Umfrage auch, wer gefehlt hat. Ein Test mit Bestellungen ist näher an der Kaufentscheidung als eine bloße Zustimmung."
+		],
+		"ex": [
+			"Eine Bäckerei möchte Pendelnde vor dem Frühzug erreichen. Eine kurze Befragung nennt vor allem Zeitdruck.",
+			"Wähle als Angebot ein vorbestellbares Frühstück. Vergleiche die Zahlungsbereitschaft mit den Stückkosten, bevor du den Paketpreis festlegst.",
+			"Richte einen Abholpunkt zur passenden Uhrzeit ein. Kommuniziere die Bestellfrist und den kurzen Weg zum Bahnsteig.",
+			"Prüfe über zwei Wochen bezahlte Vorbestellungen, Wartezeit und übrig gebliebene Ware. Vergleiche mit ähnlichen Tagen ohne Angebot.",
+			"Entwirf für dieselbe Bäckerei einen zweiten Marketingmix für Familien am Wochenende. Erkläre mindestens zwei geänderte Entscheidungen anhand des Bedarfs."
+		],
+		"lab": [
+			"An welcher Stellschraube drehst du?",
+			"Ein Paket mit Getränk und belegtem Brot",
+			"Produktpolitik. Stelle die Leistung passend zum Kundenproblem zusammen.",
+			"Fixer Paketpreis und Abholung am Bahnsteig",
+			"Preis- und Vertriebspolitik wirken gemeinsam. Beurteile Kosten und Erreichbarkeit getrennt.",
+			"Ein Aushang mit QR-Code für Vorbestellungen",
+			"Kommunikation macht das Angebot sichtbar. Der Code kann zugleich zum Bestellweg führen."
+		]
+	},
+	{
+		"id": "92",
+		"prev": [
+			"b2",
+			"4",
+			"22"
+		],
+		"aliases": "bilanz eigenkapital fremdkapital kennzahlen finanzierung investition kapitalwert cashflow npv",
+		"lesson": [
+			"Eine Investition beurteilen",
+			"Kann sich eine Anschaffung rechnen und trotzdem heute nicht finanzierbar sein?",
+			"Die Aktivseite zeigt, wo Kapital gebunden ist. Die Passivseite zeigt Eigen- und Fremdfinanzierung. Die Eigenkapitalquote setzt Eigenkapital ins Verhältnis zur Bilanzsumme. Für eine Investition vergleichst du künftige Zahlungsüberschüsse mit der Auszahlung heute. Abzinsen macht verschiedene Zeitpunkte vergleichbar.",
+			"Kapitalwert = −Anfangsauszahlung + Summe der Überschüsse Zₜ/(1+i)ᵗ    ·    i als Dezimalzahl",
+			"Eigenmittel, Kredit und Leasing verändern Zahlungsverlauf und Verpflichtungen. Stelle einen zeitlichen Finanzplan neben die Rentabilitätsrechnung. Eine Investition kann langfristig positiv sein, aber heute eine Finanzierungslücke lassen.",
+			"Ein positiver Modellwert hängt an den angenommenen Zahlungen und am Zinssatz. Er ist keine Renditezusage. Prüfe besonders die Folgen geringerer Rückflüsse."
+		],
+		"ex": [
+			"Eine Übungsmaschine kostet heute 1 000 €. In einem Jahr bringt sie einmalig 1 155 € Überschuss. Verwende 5 % Kalkulationszins.",
+			"Ein heutiger Euro wäre im Modell nach einem Jahr 1,05 € wert. Teile den späteren Betrag durch 1,05, um ihn auf heute zu beziehen.",
+			"1 155 ÷ 1,05 = 1 100 €. Ziehe die Anfangsauszahlung ab. Der Kapitalwert ist 100 €.",
+			"Bei nur 950 € verfügbarer Liquidität fehlen heute dennoch 50 €. Kläre Finanzierung und Risiko getrennt vom Kapitalwert.",
+			"Vergleiche zwei erfundene Investitionen mit Zahlungen zu verschiedenen Zeitpunkten. Variiere einen Rückfluss und prüfe zusätzlich den größten kurzfristigen Geldbedarf."
+		],
+		"lab": [
+			"Was zeigt die Kennzahl?",
+			"Eigenkapitalquote von 40 %",
+			"Vier Zehntel der Bilanzsumme sind durch Eigenkapital finanziert. Daraus folgt kein bestimmter Bankbestand.",
+			"Positiver Kapitalwert",
+			"Die abgezinsten Modellüberschüsse übersteigen die Anfangsauszahlung zum gewählten Zinssatz.",
+			"Negativer geplanter Bankstand im ersten Monat",
+			"Es gibt eine zeitliche Finanzierungslücke im Plan. Prüfe Fälligkeiten und gesicherte Mittel."
+		]
+	},
+	{
+		"id": "g0",
+		"prev": [
+			"d1"
+		],
+		"aliases": "konjunktiv I indirekte rede vergangenheit perfekt zitat berichtet habe sei Modalverb",
+		"lesson": [
+			"Vergangenes indirekt wiedergeben",
+			"Wie bleibt hörbar, wer etwas behauptet und wann es geschah?",
+			"Bei indirekter Rede gibst du eine Äußerung aus deiner Perspektive wieder. Nenne die Quelle und passe Person, Ort und Zeitbezug an. Für eine Handlung vor der Äußerung verwendest du im Konjunktiv I der Vergangenheit meist „habe“ oder „sei“ mit Partizip II. Das Hilfsverb richtet sich nach dem üblichen Perfekt.",
+			"„Ich bin gefahren.“ → Sie sagt, sie sei gefahren.    ·    „Ich schrieb.“ → Er sagt, er habe geschrieben.",
+			"Baue zuerst den Perfektsatz in der dritten Person. „Er hat geprüft“ wird zu „er habe geprüft“. Im Vorgangspassiv wird aus „ist geprüft worden“ die Form „sei geprüft worden“.",
+			"Mit einem Modalverb und einem weiteren Infinitiv steht oft der Ersatzinfinitiv. „Sie hat warten müssen“ wird zu „sie habe warten müssen“. Prüfe, von welchem Tag aus du berichtest."
+		],
+		"ex": [
+			"Am Dienstag sagt Nils „Ich musste gestern länger arbeiten.“ Berichte noch am Dienstag im Konjunktiv I.",
+			"Das Arbeiten liegt vor dem Sprechen. Der Bezug „gestern“ bleibt wegen desselben Berichtstags erhalten. „Ich“ wird zu „er“.",
+			"Das Perfekt lautet „Er hat gestern länger arbeiten müssen“. Übernimm beide Infinitive und setze das Hilfsverb in den Konjunktiv I.",
+			"„Nils sagt, er habe gestern länger arbeiten müssen.“ Berichtest du erst am Mittwoch, ist „am Montag“ eindeutiger.",
+			"Schreibe drei Sätze aus einem Gespräch als Gesprächsnotiz. Kennzeichne, was berichtet wird und was du selbst überprüft hast."
+		],
+		"lab": [
+			"Was verändert die Zeitform?",
+			"Nils sagt, er arbeite länger.",
+			"Die berichtete Handlung liegt hier gleichzeitig mit der Aussage oder beschreibt eine Gewohnheit.",
+			"Nils sagt, er habe länger gearbeitet.",
+			"Die Arbeit liegt vor dem Bericht. Eine Verpflichtung wird nicht genannt.",
+			"Nils sagt, er habe länger arbeiten müssen.",
+			"Die Verpflichtung ist erhalten. Die beiden Infinitive gehören zusammen."
+		]
+	},
+	{
+		"id": "g1",
+		"prev": [
+			"g0"
+		],
+		"aliases": "ersatzformen konjunktiv II würden indirekte rede formen synkretismus",
+		"lesson": [
+			"Eindeutige Formen im Bericht",
+			"Was hilft, wenn der Konjunktiv wie die gewöhnliche Aussage klingt?",
+			"Vergleiche bei der gewünschten Person den Konjunktiv I mit dem Indikativ. Fallen sie zusammen, kann der Konjunktiv II die Wiedergabe sichtbar machen. Bleibt auch diese Form mehrdeutig, ist „würde“ mit Infinitiv eine mögliche Lösung. In echten Texten trägt oft schon die Quellenangabe zur Klarheit bei.",
+			"sie haben → sie hätten    ·    sie prüfen → sie prüften → sie würden prüfen",
+			"Die Form ist ein Signal für die Herkunft der Aussage. Ein Ersatzkonjunktiv kann diese Funktion übernehmen, ohne damit automatisch Zweifel an der Wahrheit auszudrücken.",
+			"„Würden“ kann auch eine Bedingung oder Zukunft nahelegen. Prüfe, ob ein präziser Quellenbezug und eine andere Form den Zeitpunkt klarer machen."
+		],
+		"ex": [
+			"Zwei Gäste erklären „Wir haben keine Bestätigung.“ Gib die Aussage mit einer erkennbaren Ersatzform wieder.",
+			"„Wir“ wird im Bericht zu „sie“. Der Konjunktiv I „sie haben“ sieht genauso aus wie der Indikativ.",
+			"„Sie hätten“ ist als Konjunktiv II deutlich erkennbar. Der Besitz bezieht sich weiterhin auf den Zeitpunkt der Aussage.",
+			"„Die Gäste erklären, sie hätten keine Bestätigung.“ Mit nur einem Gast wäre „er habe“ eindeutig.",
+			"Nimm je eine Aussage in Einzahl und Mehrzahl. Notiere Indikativ, Konjunktiv I und eine mögliche Ersatzform. Begründe deine endgültige Wahl."
+		],
+		"lab": [
+			"Welche Kennzeichnung leistet die Form?",
+			"Sie sagt, sie habe Zeit.",
+			"Bei einer Sprecherin ist „habe“ als Konjunktiv I in der dritten Person eindeutig.",
+			"Sie sagen, sie haben Zeit.",
+			"Die Verbform allein unterscheidet den Indikativ nicht vom Konjunktiv I. Das einleitende Verb nennt die Quelle.",
+			"Sie sagen, sie hätten Zeit.",
+			"Der Konjunktiv II dient hier als gut erkennbare Ersatzform."
+		]
+	},
+	{
+		"id": "g2",
+		"prev": [
+			"d1"
+		],
+		"aliases": "irrealis hätte wäre konjunktiv II vergangenheit bedingung kontrafaktisch wenn",
+		"lesson": [
+			"Was hätte anders laufen können?",
+			"Wie formulierst du eine nicht erfüllte Bedingung in der Vergangenheit?",
+			"Bestimme zuerst die Wirklichkeit. Im Rückblick beschreibst du dann eine abweichende Bedingung und ihre gedachte Folge. Für beides eignet sich der Konjunktiv II der Vergangenheit mit „hätte“ oder „wäre“ und Partizip II. Das Hilfsverb folgt dem üblichen Perfekt.",
+			"Wenn ich früher gegangen wäre, hätte ich den Zug erreicht.",
+			"Trenne die beiden tatsächlichen Ereignisse auf einer Zeitleiste. Schreibe darunter die alternative Abfolge. Prüfe, ob sich die gedachte Folge ebenfalls auf die Vergangenheit bezieht.",
+			"Bei einem Modalverb mit weiterem Infinitiv stehen zwei Infinitive. „Ich hätte den Zug nehmen können.“ Eine noch heutige Folge kann dagegen im Konjunktiv II der Gegenwart stehen."
+		],
+		"ex": [
+			"Der Akku war leer. Wir konnten die Fahrkarte nicht zeigen. Bilde einen Bedingungssatz über die verpasste Möglichkeit.",
+			"Kehre die Bedingung um. „Wenn der Akku geladen gewesen wäre“ beschreibt den anderen Zustand in der Vergangenheit.",
+			"Die gedachte Folge enthält „zeigen können“. Im Hauptsatz steht das Hilfsverb nach dem vorangestellten Nebensatz.",
+			"„Wenn der Akku geladen gewesen wäre, hätten wir die Fahrkarte zeigen können.“ Die Form nennt eine Möglichkeit und behauptet keine tatsächliche Kontrolle.",
+			"Beschreibe eine verpasste Gelegenheit einmal mit vergangener Folge und einmal mit einer Wirkung bis heute. Markiere den Zeitunterschied."
+		],
+		"lab": [
+			"Wo liegt die Folge in der Zeit?",
+			"Wenn ich Zeit hätte, käme ich mit.",
+			"Die Möglichkeit betrifft die Gegenwart oder Zukunft.",
+			"Wenn ich Zeit gehabt hätte, wäre ich mitgekommen.",
+			"Bedingung und Folge liegen in der Vergangenheit.",
+			"Wenn ich damals geübt hätte, wäre ich heute sicherer.",
+			"Die Bedingung liegt zurück. „Heute“ verankert die Folge in der Gegenwart."
+		]
+	},
+	{
+		"id": "g3",
+		"prev": [
+			"d2"
+		],
+		"aliases": "passiv aktiv modalverb dativ vorgang werden müssen sollen",
+		"lesson": [
+			"Pflichten im Passiv ausdrücken",
+			"Was passiert mit den Fällen, wenn die handelnde Person zurücktritt?",
+			"Das Vorgangspassiv hebt einen Vorgang hervor. Ein Akkusativobjekt des Aktivsatzes wird zum Subjekt im Nominativ. Das Modalverb richtet sich nach diesem neuen Subjekt. Das Vollverb erscheint als Partizip II mit „werden“. Ein Dativ bleibt bestehen. Fehlt ein Subjekt, steht das gebeugte Verb in der dritten Person Singular.",
+			"Die Firma muss die Türen prüfen. → Die Türen müssen geprüft werden.",
+			"Frage zuerst, was von der Handlung betroffen ist. Frage danach, ob der Handelnde wirklich unwichtig ist. Bei einer Zuständigkeitsregel ist die aktive Form oft hilfreicher.",
+			"„Die Tür ist geschlossen“ beschreibt einen Zustand. „Die Tür wird geschlossen“ stellt den Vorgang dar. „Dem Gast muss geholfen werden“ hat kein Nominativsubjekt."
+		],
+		"ex": [
+			"Forme „Der Betrieb muss den Kundinnen die Rechnungen schicken“ ohne Nennung des Betriebs ins Passiv um.",
+			"Was muss der Betrieb schicken? „Die Rechnungen“ ist das Akkusativobjekt und wird zum Subjekt im Plural. „Den Kundinnen“ bleibt Dativ.",
+			"Passe „muss“ an das neue Subjekt an. Es wird „müssen“. Aus „schicken“ entsteht „geschickt werden“.",
+			"„Die Rechnungen müssen den Kundinnen geschickt werden.“ Die Empfängerinnen bleiben genannt, die ausführende Stelle tritt zurück.",
+			"Formuliere eine Arbeitsanweisung aktiv und passiv. Prüfe an einer zweiten Person, in welcher Fassung die Zuständigkeit klarer ist."
+		],
+		"lab": [
+			"Was steuert die Verbform?",
+			"Der Antrag muss beantwortet werden.",
+			"Ein Antrag ist das Subjekt im Singular.",
+			"Die Anträge müssen beantwortet werden.",
+			"Mehrere Anträge sind das Subjekt im Plural.",
+			"Den Antragstellern muss geantwortet werden.",
+			"„Den Antragstellern“ ist Dativ. Ohne Subjekt bleibt „muss“ im Singular."
+		]
+	},
+	{
+		"id": "g4",
+		"prev": [
+			"d2"
+		],
+		"aliases": "relativpronomen dessen deren denen genitiv relativsatz bezug",
+		"lesson": [
+			"Bezug und Fall im Relativsatz",
+			"Wie erkennst du, ob „dessen“, „deren“ oder „denen“ passt?",
+			"Suche das Bezugswort im Hauptsatz. Es legt Geschlecht und Zahl fest. Die Aufgabe des Relativpronomens im Nebensatz bestimmt den Fall. Bei Zugehörigkeit stehen „dessen“ für ein männliches oder sächliches Bezugswort im Singular und „deren“ für ein weibliches oder ein Bezugswort im Plural.",
+			"der Mann, dessen Rad …    ·    die Frau, deren Rad …    ·    die Leute, denen ich helfe …",
+			"Baue den Relativsatz zunächst als eigenen Satz. „Ich helfe den Gästen“ verlangt den Dativ. „Die Koffer der Gäste“ zeigt Zugehörigkeit und verlangt den Genitiv.",
+			"Richte „dessen“ und „deren“ am Besitzer oder zugeordneten Bezugswort aus. Ob danach „Pass“ oder „Pässe“ steht, entscheidet diese Wahl nicht."
+		],
+		"ex": [
+			"Verbinde „Die Technikerin ist da. Ihr Werkzeug fehlt.“ Setze den Relativsatz direkt nach dem Bezugswort.",
+			"Das Bezugswort „Technikerin“ ist feminin und steht in der Einzahl. „Ihr Werkzeug“ zeigt, wem das Werkzeug zugeordnet ist.",
+			"Ersetze „ihr“ durch das Genitivpronomen „deren“. Im Relativsatz steht „fehlt“ am Ende.",
+			"„Die Technikerin, deren Werkzeug fehlt, ist da.“ Lies auch den Hauptsatz ohne Einschub. Er bleibt vollständig.",
+			"Verbinde zwei eigene Satzpaare. Verwende einmal einen Genitiv für Zugehörigkeit und einmal einen vom Verb verlangten Dativ."
+		],
+		"lab": [
+			"Welche Rolle hat das Pronomen?",
+			"Die Gäste, die anrufen, brauchen Hilfe.",
+			"„Die“ ist Subjekt des Relativsatzes. Wer ruft an? Die Gäste.",
+			"Die Gäste, denen wir helfen, reisen morgen ab.",
+			"„Helfen“ verlangt den Dativ. Im Plural lautet die Form „denen“.",
+			"Die Gäste, deren Zug ausfällt, bleiben hier.",
+			"Der Zug ist den Gästen zugeordnet. Deshalb steht der Genitiv „deren“."
+		]
+	},
+	{
+		"id": "g5",
+		"prev": [
+			"d2"
+		],
+		"aliases": "präposition da wo worauf daran feste verbverbindungen rektion",
+		"lesson": [
+			"Feste Verbindungen mit Präpositionen",
+			"Wann heißt es „worauf“ und wann „auf wen“?",
+			"Lerne ein Verb mit seiner festen Präposition und dem verlangten Fall. „Warten auf“ verlangt hier den Akkusativ. Für eine Sache oder einen Sachverhalt fragst du häufig mit wo- und verweist mit da-. Beginnt die Präposition mit einem Vokal, füge ein r ein. Für Personen nimmst du Präposition und Pronomen.",
+			"auf etwas → worauf, darauf    ·    mit jemandem → mit wem, mit ihr",
+			"Stelle dir zwei Antwortkarten vor. Auf der einen steht ein Name, auf der anderen ein Ereignis. Die Präposition bleibt am Verb, doch das Fragewort wechselt mit der Art der Antwort.",
+			"„Worauf“ und „woran“ sind nicht austauschbar. Du wartest auf eine Antwort, denkst an eine Antwort und rechnest mit einer Antwort."
+		],
+		"ex": [
+			"Nora freut sich auf die Reise. Später freut sie sich über die Nachricht. Formuliere zwei passende Fragen.",
+			"„Sich freuen auf“ bezeichnet hier die Erwartung. Die Reise ist eine Sache. Verbinde wo + r + auf.",
+			"„Worauf freut sich Nora?“ Die zweite Aussage nennt mit „über“ den Anlass einer bereits empfundenen Freude.",
+			"„Worüber freut sich Nora?“ Die Antwort kann lauten „Sie freut sich darüber, dass die Buchung bestätigt ist.“",
+			"Notiere zu drei beruflich wichtigen Verben die Präposition, den Fall und eine vollständige Frage. Ersetze eine Sache durch eine Person."
+		],
+		"lab": [
+			"Wie ändert der Bezug die Frage?",
+			"Wir warten auf den Bus. Worauf wartet ihr?",
+			"Ein Sachbezug. Vor dem Vokal in „auf“ erscheint das r.",
+			"Wir warten auf Paul. Auf wen wartet ihr?",
+			"Eine Person. „Warten auf“ verlangt hier den Akkusativ.",
+			"Wir sprechen mit Paul. Mit wem sprecht ihr?",
+			"Eine Person nach „mit“. Der Dativ ergibt „wem“."
+		]
+	},
+	{
+		"id": "g6",
+		"prev": [
+			"d2"
+		],
+		"aliases": "adjektivendung starke schwache gemischte deklination adjektiv nominalgruppe",
+		"lesson": [
+			"Adjektivendungen entschlüsseln",
+			"Welche Endung trägt die Information über die Wortgruppe?",
+			"Bestimme zuerst Genus, Zahl und Fall des Nomens. Prüfe, ob der Begleiter diese Informationen deutlich anzeigt. Nach einem bestimmten Artikel folgen schwache Formen mit -e oder -en. Bei „ein“ ohne sichtbare Endung oder ganz ohne Artikel muss das Adjektiv oft mehr Information tragen.",
+			"der neue Plan    ·    ein neuer Plan    ·    mit neuem Plan    ·    mit dem neuen Plan",
+			"Lege über eine lange Gruppe ein kurzes Muster mit demselben Nomen. Ergänze danach die zusätzlichen Adjektive. Bei gleichrangigen Adjektiven in den folgenden Gruppen tragen beide dieselbe Endung.",
+			"Bei „mit einem guten Plan“ zeigt „einem“ den Dativ an. „Mit ein gutem Plan“ verteilt die Endungen falsch. Achte auch auf die Endung des Nomens im Dativ Plural."
+		],
+		"ex": [
+			"Ergänze „mit … zuverlässig… , schnell… Dienst“ zuerst mit „ein“, dann ohne Artikel.",
+			"„Mit“ verlangt den Dativ. „Dienst“ ist maskulin und steht im Singular. Der Artikel lautet „einem“.",
+			"Mit Artikel heißt es „mit einem zuverlässigen, schnellen Dienst“. Beide Adjektive sind schwach flektiert.",
+			"Ohne Artikel heißt es bei gleichrangigen Attributen „mit zuverlässigem, schnellem Dienst“. Vergleiche die Endungen mit „dem“.",
+			"Suche in einer Stellenanzeige eine lange Nominalgruppe. Setze sie in den Akkusativ und danach hinter „mit“. Prüfe Artikel und Endungen getrennt."
+		],
+		"lab": [
+			"Wer trägt das sichtbare Kasuszeichen?",
+			"Ein kurzer Bericht liegt vor.",
+			"„Ein“ hat hier keine Endung. Das Adjektiv zeigt mit -er die maskuline Nominativform.",
+			"Den kurzen Bericht lesen wir.",
+			"Der Artikel „den“ markiert den Akkusativ. Das Adjektiv trägt -en.",
+			"Mit kurzem Bericht schließen wir ab.",
+			"Ohne Artikel trägt „kurzem“ die starke Dativendung -em."
+		]
+	},
+	{
+		"id": "g7",
+		"prev": [
+			"d1"
+		],
+		"aliases": "indirekte frage ob w frage wortstellung verb nebensatz fragen",
+		"lesson": [
+			"Indirekte Fragen einbetten",
+			"Warum steht nach „Ich weiß nicht“ das Verb plötzlich hinten?",
+			"Eine direkte Frage kann ein Teil eines größeren Satzes werden. Bei einer offenen Frage behältst du das Fragewort. Bei einer Entscheidungsfrage ohne Fragewort leitest du den Nebensatz mit „ob“ ein. Im einfachen indirekten Fragesatz steht der gebeugte Verbteil am Schluss.",
+			"Wann kommt sie? → Ich frage, wann sie kommt.    ·    Kommt sie? → Ich frage, ob sie kommt.",
+			"Entferne für einen Moment die eingebettete Frage. Ist der äußere Satz eine Frage oder eine Aussage? Davon hängt das Schlusszeichen ab.",
+			"„Ich frage mich, ob er kommt.“ bleibt eine Aussage. „Weißt du, ob er kommt?“ ist insgesamt eine direkte Frage."
+		],
+		"ex": [
+			"Forme „Hat das Büro am Freitag geöffnet?“ in eine höfliche Frage mit „Wissen Sie“ um.",
+			"Eine Antwort mit ja oder nein ist möglich. Deshalb leitet „ob“ den eingebetteten Teil ein.",
+			"Die Verbgruppe „hat … geöffnet“ wird im Nebensatz zu „geöffnet hat“. Setze die Zeitangabe davor.",
+			"„Wissen Sie, ob das Büro am Freitag geöffnet hat?“ Das Fragezeichen gehört zum äußeren „Wissen Sie“.",
+			"Formuliere eine offene und eine geschlossene Frage aus einem Telefonat erst direkt, dann als Teil einer sachlichen Gesprächsnotiz."
+		],
+		"lab": [
+			"Wo steht das gebeugte Verb?",
+			"Wann fährt der Zug ab?",
+			"Direkte W-Frage. „fährt“ folgt dem Fragewort, der abgetrennte Teil steht am Ende.",
+			"Ich sehe nach, wann der Zug abfährt.",
+			"Indirekte W-Frage. „abfährt“ steht zusammen am Schluss.",
+			"Ich prüfe, ob der Zug abfährt.",
+			"Die Ja-Nein-Frage beginnt eingebettet mit „ob“. Das Fragewort „wann“ würde eine andere Information verlangen."
+		]
+	},
+	{
+		"id": "g8",
+		"prev": [
+			"d1",
+			"d2"
+		],
+		"aliases": "parallel parallelität korrelat sowohl als auch weder noch sondern paarige konjunktionen",
+		"lesson": [
+			"Paare gleich aufbauen",
+			"Warum stolpert man über „sowohl am Montag als auch die Besprechung“?",
+			"Paarige Bindewörter verbinden Ausdrücke mit derselben Aufgabe. Stelle jeden Teil direkt vor das, was er einleitet. Frage beide Teile mit demselben Fragewort ab und prüfe jede Hälfte als vollständigen Satz. Wiederhole eine Präposition, wenn sie den Bezug klarer macht.",
+			"sowohl A als auch B    ·    weder A noch B    ·    nicht nur A, sondern auch B",
+			"Baue den gemeinsamen Satzrahmen einmal. Setze danach nacheinander jede Hälfte ein. Wenn der Rahmen nur mit einer Hälfte funktioniert, ist die Konstruktion noch nicht parallel.",
+			"Bei einfachen gleichrangigen Wortgruppen steht vor „als auch“ und „noch“ kein Komma. Vor „sondern“ steht eines. Zusätzliche Nebensätze können weitere Kommas verlangen."
+		],
+		"ex": [
+			"Verbessere „Sie hat sowohl den Bericht geprüft als auch die Zahlen.“ Gemeint sind zwei Prüfgegenstände.",
+			"Der gemeinsame Rahmen lautet „Sie hat … geprüft“. Beide Gegenstände beantworten die Frage „Was hat sie geprüft?“",
+			"Platziere „sowohl“ vor „den Bericht“ und „als auch“ vor „die Zahlen“. Setze das gemeinsame Verb danach.",
+			"„Sie hat sowohl den Bericht als auch die Zahlen geprüft.“ Beide Einzelfassungen sind grammatisch vollständig.",
+			"Verbinde mit „sowohl … als auch“ zuerst zwei Tätigkeiten, dann zwei Gegenstände. Erkläre die Stellung der Bindewörter."
+		],
+		"lab": [
+			"Was wird jeweils verbunden?",
+			"Sie arbeitet sowohl in Graz als auch in Wien.",
+			"Zwei Ortsangaben. Beide beantworten „Wo?“.",
+			"Sie berät nicht nur Kunden, sondern auch Betriebe.",
+			"Zwei Akkusativobjekte mit Komma vor „sondern“.",
+			"Sie will weder absagen noch verschieben.",
+			"Zwei Infinitive teilen sich das Modalverb. Vor „noch“ steht in dieser Wortgruppe kein Komma."
+		]
+	},
+	{
+		"id": "g9",
+		"prev": [
+			"d1"
+		],
+		"aliases": "konzessiv obwohl obgleich dennoch trotzdem hauptsatz nebensatz einräumung",
+		"lesson": [
+			"Einen Einwand einräumen",
+			"Wie bleibt ein Gegensatz erhalten, wenn du den Satz umbaust?",
+			"Eine Einräumung nennt einen Umstand, der eine andere Folge erwarten ließe. „Obwohl“ und „obgleich“ eröffnen einen Nebensatz. Im anschließenden Hauptsatz steht das gebeugte Verb direkt nach dem Komma. „Trotzdem“ und „dennoch“ können die erste Stelle eines selbstständigen Aussagesatzes besetzen.",
+			"Obwohl es regnet, gehen wir.    ↔    Es regnet. Trotzdem gehen wir.",
+			"Benenne die übliche Erwartung. Regen spricht vielleicht gegen einen Spaziergang. Wenn der Spaziergang trotzdem stattfindet, kannst du diesen gebrochenen Zusammenhang sprachlich markieren.",
+			"„Weil“ macht den Umstand zum Grund. Es ist deshalb kein beliebiger Ersatz für „obwohl“. Nach „dennoch“ ganz vorne folgt im Hauptsatz das gebeugte Verb."
+		],
+		"ex": [
+			"Verbinde „Die Nachfrage ist gering. Der Kurs findet statt.“ Beginne mit „Obwohl“.",
+			"Mache den unerwarteten Umstand zum Nebensatz. „Obwohl die Nachfrage gering ist“ endet mit der gebeugten Verbform.",
+			"Der ganze Nebensatz besetzt die erste Stelle des Satzgefüges. Im Hauptsatz folgt direkt „findet“.",
+			"„Obwohl die Nachfrage gering ist, findet der Kurs statt.“ Als Alternative „Die Nachfrage ist gering. Dennoch findet der Kurs statt.“",
+			"Formuliere eine Gegenposition aus deiner Erörterung einmal mit „obwohl“ und einmal mit „dennoch“. Bewahre die logische Richtung."
+		],
+		"lab": [
+			"Wie ändert das Bindewort die Beziehung?",
+			"Weil es spät ist, gehen wir.",
+			"Die Uhrzeit begründet das Gehen.",
+			"Obwohl es spät ist, bleiben wir.",
+			"Die Uhrzeit lässt das Gehen erwarten. Das Bleiben widerspricht der Erwartung.",
+			"Es ist spät. Dennoch bleiben wir.",
+			"Zwei Hauptsätze tragen dieselbe Einräumung. „Bleiben“ steht direkt nach „dennoch“."
+		]
+	},
+	{
+		"id": "g10",
+		"prev": [
+			"d1"
+		],
+		"aliases": "zeitfolge plusquamperfekt präteritum perfekt nachdem während vorzeitigkeit vergangenheit",
+		"lesson": [
+			"Die Zeitfolge im Satz sichtbar machen",
+			"Welche Handlung war schon abgeschlossen?",
+			"Bestimme den zeitlichen Bezugspunkt, bevor du das Tempus wählst. Liegt er in der Vergangenheit, zeigt das Plusquamperfekt einen Rückblick. Bei einem Bezugspunkt in der Gegenwart kann das Perfekt die abgeschlossene frühere Handlung anzeigen. „Während“ eignet sich für zeitliche Überschneidungen.",
+			"hatte geprüft → schickte    ·    hat geprüft → schickt",
+			"Beschrifte zwei Punkte auf einer Zeitachse. Verschiebe dann die erzählte Gegenwart vom heutigen Tag zum gestrigen. Die Reihenfolge der Ereignisse bleibt gleich, die Verbformen ändern sich.",
+			"Der erste erwähnte Vorgang muss nicht der früheste sein. Ein nachgestellter „nachdem“-Satz kann den älteren Vorgang nennen."
+		],
+		"ex": [
+			"Gestern traf der Bus um 8 Uhr ein. Um 8.05 Uhr stiegen wir ein. Beginne mit „Wir stiegen ein“.",
+			"Der Hauptsatz steht im Präteritum. Der Bus war bereits angekommen, als das Einsteigen begann.",
+			"Bilde das Plusquamperfekt von „eintreffen“ mit „war eingetroffen“. Ergänze das Subjekt im Nebensatz.",
+			"„Wir stiegen ein, nachdem der Bus eingetroffen war.“ Beide Ereignisse gehören zur Vergangenheit, der Nebensatz liegt zeitlich früher.",
+			"Schreibe drei Sätze über eine Panne. Erzähle zuerst das Ergebnis, ergänze einen Rückblick und beschreibe ein gleichzeitig ablaufendes Ereignis."
+		],
+		"lab": [
+			"Wie liegen die Ereignisse zueinander?",
+			"Nachdem sie gezahlt hatte, ging sie.",
+			"Zuerst die abgeschlossene Zahlung, dann das Gehen. Das Plusquamperfekt blickt zurück.",
+			"Während sie zahlte, wartete ich.",
+			"Die beiden Vorgänge überschneiden sich zeitlich.",
+			"Nachdem sie gezahlt hat, geht sie.",
+			"Der Bezugspunkt liegt im Präsens. Die Zahlung ist dann schon abgeschlossen."
+		]
+	},
+	{
+		"id": "g11",
+		"prev": [
+			"g4",
+			"g6"
+		],
+		"aliases": "partizip I II attribut relativsatz auflösen präsens partizip perfekt",
+		"lesson": [
+			"Lange Attribute entwirren",
+			"Wer handelt in „die gestern verschickten Angebote“?",
+			"Ein Partizip kann wie ein Adjektiv vor einem Nomen stehen. Das Partizip I bezeichnet oft eine laufende aktive Handlung. Ein Partizip II kann bei einem transitiven Verb ein betroffenes Objekt näher bestimmen. Löse die Gruppe als Relativsatz auf. Bestimme zuerst, ob das Bezugswort handelt oder betroffen ist.",
+			"die prüfende Stelle → die Stelle, die prüft    ·    der geprüfte Plan → der Plan, der geprüft wurde",
+			"Ziehe den Kern aus der langen Gruppe. Wer hat was getan? Ordne Zeit, Ort und handelnde Person erst danach wieder zu. So wird aus einem dichten Attribut ein übersichtlicher Teilsatz.",
+			"„Der angekommene Zug“ ist ein Zug, der angekommen ist. Das Partizip II verlangt nicht bei jedem Verb ein Passiv."
+		],
+		"ex": [
+			"Löse „Die von der Gemeinde im Mai erneuerte Brücke hält.“ mit einem Relativsatz auf.",
+			"Kern des Hauptsatzes ist „Die Brücke hält“. Die Gemeinde hat die Brücke erneuert. Die Brücke ist betroffen.",
+			"Setze den Relativsatz direkt hinter „Brücke“. Übernimm „im Mai“ und „von der Gemeinde“. Wähle das Vorgangspassiv.",
+			"„Die Brücke, die im Mai von der Gemeinde erneuert wurde, hält.“ Die beiden Kommas begrenzen den Einschub.",
+			"Suche in einer Zeitung ein langes Attribut. Verwandle es in einen Relativsatz und prüfe, ob die handelnde Person gleich geblieben ist."
+		],
+		"lab": [
+			"Wer prüft wen?",
+			"Die prüfende Mitarbeiterin kommt.",
+			"Die Mitarbeiterin führt die Prüfung durch. Das Partizip I ist aktiv.",
+			"Die geprüfte Rechnung liegt vor.",
+			"Die Rechnung war Gegenstand der Prüfung. Das Partizip II bezeichnet hier das Ergebnis.",
+			"Die gestern eingetroffene Rechnung liegt vor.",
+			"Die Rechnung ist eingetroffen. Beim Auflösen entsteht ein Aktivsatz mit „sein“."
+		]
+	},
+	{
+		"id": "g12",
+		"prev": [
+			"g4",
+			"g9"
+		],
+		"aliases": "nominalstil verbalstil nominalisierung verbalisierung genitiv fachdeutsch",
+		"lesson": [
+			"Aus Nomen wieder Handlungen machen",
+			"Wie machst du eine dichte Verwaltungsaussage verständlicher?",
+			"Im Nominalstil trägt oft ein Nomen die eigentliche Handlung. Suche das passende Verb und frage nach handelnder Person und Gegenstand. Bestimme anschließend die logische Beziehung. „Wegen“ kann einen Grund ausdrücken, „trotz“ eine Einräumung und „nach“ eine zeitliche Abfolge.",
+			"wegen der Sperre → weil gesperrt wurde    ·    trotz der Sperre → obwohl gesperrt wurde",
+			"Unterstreiche alle Wörter, hinter denen eine Handlung steckt. Versuche für jeden wichtigen Vorgang einen kurzen Satz. Verbinde die Sätze erst, wenn die Rollen klar sind.",
+			"Ein Genitiv kann mehrdeutig sein. „Die Prüfung der Leitung“ kann je nach Kontext eine Prüfung durch die Leitung oder eine Untersuchung der Leitung meinen. Erfinde die Rolle nicht."
+		],
+		"ex": [
+			"Formuliere „Nach der Prüfung der Unterlagen durch die Direktion begann die Auszahlung“ mit „nachdem“.",
+			"Die Direktion prüfte die Unterlagen. „Durch die Direktion“ nennt die Handelnde, „der Unterlagen“ das Objekt.",
+			"Die Prüfung war abgeschlossen, ehe die Auszahlung begann. Wähle dafür das Plusquamperfekt im Nebensatz.",
+			"„Nachdem die Direktion die Unterlagen geprüft hatte, begann die Auszahlung.“ Die zeitliche Beziehung und beide Rollen sind erhalten.",
+			"Überarbeite eine Nachricht mit drei Nominalisierungen. Behalte eine, wenn sie als Fachbegriff präziser ist, und begründe die beiden anderen Änderungen."
+		],
+		"lab": [
+			"Welchen Zusammenhang drückt die Form aus?",
+			"Wegen der Verzögerung änderten wir den Plan.",
+			"Ursache. Die Verzögerung begründet die Änderung.",
+			"Trotz der Verzögerung änderten wir den Plan nicht.",
+			"Einräumung. Die Verzögerung hätte eine Änderung erwarten lassen.",
+			"Nach der Verzögerung änderten wir den Plan.",
+			"Zeitliche Reihenfolge. Eine Ursache wird dadurch allein nicht festgelegt."
+		]
+	},
+	{
+		"id": "g13",
+		"prev": [
+			"d1"
+		],
+		"aliases": "ziel zweck finalsatz damit um zu subjekt",
+		"lesson": [
+			"Ziele mit „damit“ und „um … zu“",
+			"Wessen Ziel wird beschrieben, und wer führt die zweite Handlung aus?",
+			"Eine Zweckangabe beantwortet „Wozu?“. Handelt dieselbe Person in beiden Teilen, kannst du oft „um … zu“ verwenden. Braucht der zweite Teil ein eigenes Subjekt, macht „damit“ es sichtbar. Im damit-Satz steht bei einfachem Prädikat das gebeugte Verb am Schluss.",
+			"Ich schreibe mit, um mich zu erinnern.    ·    Ich schreibe mit, damit du nachlesen kannst.",
+			"Entfalte zuerst zwei vollständige Sätze. Kreise die Personen ein, die jeweils handeln. Änderst du die Person, kann ein gekürzter Infinitiv den Sinn verschieben.",
+			"„Damit“ kann auch auf eine Sache zurückverweisen, etwa „Damit öffne ich die Tür“. Nur die Funktion im konkreten Satz entscheidet über den Satzbau."
+		],
+		"ex": [
+			"Verbinde „Wir teilen die Karte. Die Gäste sollen den Eingang finden.“ zu einer Zweckangabe.",
+			"Im Hauptsatz teilen wir die Karte. Finden sollen den Eingang die Gäste. Die Handelnden unterscheiden sich.",
+			"Verwende „damit“ und nenne das zweite Subjekt ausdrücklich. Das Ziel ist bereits durch das Bindewort ausgedrückt.",
+			"„Wir teilen die Karte, damit die Gäste den Eingang finden.“ Die Fassung mit „um den Eingang zu finden“ würde hier uns zu den Suchenden machen.",
+			"Schreibe eine Anleitung mit einem Ziel für dich selbst und einem Ziel für das Publikum. Begründe jeweils die gewählte Konstruktion."
+		],
+		"lab": [
+			"Wer kann den Plan lesen?",
+			"Wir drucken den Plan, um ihn unterwegs zu lesen.",
+			"Wir drucken und wir lesen. Die Infinitivgruppe hat kein eigenes ausgesprochenes Subjekt.",
+			"Wir drucken den Plan, damit die Gäste ihn lesen können.",
+			"Die Gäste lesen. Das eigene Subjekt ist im Nebensatz ausdrücklich genannt.",
+			"Damit wir ihn unterwegs lesen können, drucken wir den Plan.",
+			"Dasselbe Subjekt ist auch mit „damit“ möglich. Die vorangestellte Zweckangabe hebt das Ziel hervor."
+		]
+	},
+	{
+		"id": "g14",
+		"prev": [
+			"g13"
+		],
+		"aliases": "komma zeichensetzung §73 infinitivgruppen infinitiv mit zu orthografie 2024",
+		"lesson": [
+			"Infinitivgruppen abgrenzen",
+			"Woran erkennst du, wo die Kommas stehen müssen?",
+			"Ein zu-Infinitiv mit Erweiterungen kann eine eigene satzwertige Gruppe bilden. Grenze sie nach der amtlichen Regelung von 2024 mit Komma ab. Bei einer eingeschobenen Gruppe brauchst du in den gezeigten Fällen zwei Grenzen. Bei Teilen eines mehrteiligen Prädikats wie „scheint zu fehlen“ steht an dieser Stelle kein Komma.",
+			"Sie plant, früh zu starten.    ·    Ihr Plan, früh zu starten, steht fest.",
+			"Ersetze die gesamte Gruppe probeweise durch „das“. Aus „Sie plant, im Mai zu reisen“ wird „Sie plant das“. Die Probe hilft beim Finden der Gruppe. Prüfe danach, ob wirklich ein satzwertiger Infinitiv vorliegt.",
+			"Die bloße Zeichenfolge „zu“ reicht nicht als Signal. Ein einfacher, nicht erweiterter Infinitiv kann je nach Satzbau anders zu beurteilen sein. Lies im Zweifel § 73 nach."
+		],
+		"ex": [
+			"Setze die fehlenden Zeichen in „Der Vorschlag die Sitzung um eine Stunde zu kürzen fand Zustimmung.“",
+			"Bestimme den Hauptsatz. „Der Vorschlag fand Zustimmung.“ Der Zusatz erläutert das Nomen „Vorschlag“.",
+			"Die Gruppe reicht von „die Sitzung“ bis „zu kürzen“. Sie enthält ein Objekt und eine Angabe zum Umfang.",
+			"„Der Vorschlag, die Sitzung um eine Stunde zu kürzen, fand Zustimmung.“ Das zweite Komma führt zurück zum Hauptsatz.",
+			"Prüfe in einem Entwurf alle zu-Infinitive. Markiere je eine satzwertige Gruppe und ein mehrteiliges Prädikat. Erkläre den Unterschied."
+		],
+		"lab": [
+			"Was genau wird abgetrennt?",
+			"Sie versucht, den Termin zu verschieben.",
+			"Die erweiterte satzwertige Infinitivgruppe folgt dem Hauptteil. Ein Komma öffnet sie.",
+			"Der Versuch, den Termin zu verschieben, scheitert.",
+			"Der Hauptsatz geht nach dem Einschub weiter. Zwei Kommas markieren die Grenzen.",
+			"Der Termin scheint zu passen.",
+			"„Scheint zu passen“ ist hier ein mehrteiliges Prädikat. Zwischen den Bestandteilen steht kein Komma."
+		]
+	},
+	{
+		"id": "g15",
+		"prev": [
+			"g4"
+		],
+		"aliases": "kommasetzung einschub apposition relativsatz zusatz komma deutsch",
+		"lesson": [
+			"Einschübe sicher schließen",
+			"Warum fehlt vor dem Hauptverb oft ein zweites Komma?",
+			"Ein eingeschobener Nebensatz oder ein lockerer erklärender Zusatz unterbricht einen übergeordneten Satz. Eine lockere Apposition benennt dasselbe Bezugsobjekt mit einer zweiten Wortgruppe. Stelle zuerst den Hauptsatz ohne Zusatz her. Suche danach Anfang und Ende der Unterbrechung.",
+			"Der Termin, ein Montag im Mai, passt uns.    ·    Der Termin, den du nennst, passt uns.",
+			"Behandle die Kommas wie zwei Klammern um den Einschub. Ist der Einschub der letzte Satzteil, übernimmt der Schlusspunkt die äußere Grenze. Im Satzinneren muss die Rückkehr sichtbar sein.",
+			"Nicht jede Folge aus Titel und Name ist ein lockerer Zusatz. „Architektin Berger“ kann als feste Einheit stehen. Bestimme, ob tatsächlich eine nachgetragene Erläuterung vorliegt."
+		],
+		"ex": [
+			"Ergänze die Kommas in „Unser Treffpunkt das Café am Markt öffnet um acht.“",
+			"Ohne die Erläuterung lautet der Satz „Unser Treffpunkt öffnet um acht.“ Der Treffpunkt ist zugleich das Café.",
+			"Die Gruppe „das Café am Markt“ nennt denselben Ort nochmals. Hier handelt es sich um eine lockere Apposition ohne eigenes gebeugtes Verb.",
+			"„Unser Treffpunkt, das Café am Markt, öffnet um acht.“ Das Komma vor „öffnet“ schließt den Zusatz.",
+			"Schreibe einen Satz mit einem eingeschobenen Relativsatz und ersetze ihn durch eine lockere Apposition. Prüfe, wie sich die Informationsdichte ändert."
+		],
+		"lab": [
+			"Welche Struktur steht zwischen den Kommas?",
+			"Der Bus, der nach Linz fährt, wartet.",
+			"„Der nach Linz fährt“ enthält das gebeugte Verb „fährt“. Es ist ein Relativsatz.",
+			"Der Bus, ein alter Doppeldecker, wartet.",
+			"„Ein alter Doppeldecker“ bezeichnet denselben Bus. Die Apposition hat kein eigenes gebeugtes Verb.",
+			"Der alte Doppeldecker wartet.",
+			"Das Adjektiv ist in die Wortgruppe integriert. Es gibt keinen eingeschobenen Zusatz."
+		]
+	},
+	{
+		"id": "v1",
+		"prev": [],
+		"aliases": "latviešu valoda latvian lettisch pamati subjekts izteicējs gramatiskais centrs teikums",
+		"lesson": [
+			"Teikuma gramatiskais centrs",
+			"Kā atšķirt divas teikuma daļas no diviem vārdiem vienā daļā?",
+			"Sāc ar izteicēju. Tas pasaka, ko kāds dara, kas notiek vai kāds ir teikuma priekšmets. Tad pajautā, uz ko šī ziņa attiecas. Teikuma priekšmets un izteicējs kopā veido gramatisko centru. Dažos teikumos darītāju nenosauc, bet to var saprast no darbības vārda formas.",
+			"Vilciens kavējas.    ·    Mēs gaidām.    ·    Gaidām jau stundu.",
+			"Izstāsti notikumu divās īsās ziņās. Tad savieno tās un pārbaudi, vai mainās darītājs. Tā vieglāk pamanīt robežu, kuru runā reizēm nedzird.",
+			"Darbības vārdu skaits vien nepasaka, cik ir teikuma daļu. Vienam darītājam var būt vairāki vienlīdzīgi izteicēji."
+		],
+		"ex": [
+			"Salīdzini «Māra atvēra logu un pasmaidīja» ar «Māra atvēra logu, un telpā ieplūda gaiss».",
+			"Pirmajā teikumā gan logu atvēra, gan pasmaidīja Māra. Vienu priekšmetu raksturo divi izteicēji.",
+			"Otrajā teikumā atrodi divus pārus. Māra atvēra, gaiss ieplūda. Otrajā daļā vārds «gaiss» ir aiz darbības vārda.",
+			"Pirmajā piemērā pirms vienreizēja «un» komata nav. Otrajā tas atdala divas patstāvīgas teikuma daļas bez kopīga teikuma locekļa.",
+			"Izvēlies trīs teikumus no savas pēdējās vēstules. Pasvītro centrus un pamato pieturzīmes, pirms pārlasi tekstu balsī."
+		],
+		"lab": [
+			"Kas veic darbību?",
+			"Lasu un pierakstu.",
+			"Abās darbībās darītājs ir tas pats «es». To atklāj galotnes, lai gan vietniekvārda nav.",
+			"Es lasu, bet māsa pieraksta.",
+			"Divi darītāji un divi izteicēji. «Bet» izceļ pretstatījumu.",
+			"Vakarā es lasu un māsa pieraksta.",
+			"Abām daļām ir kopīgs laika apstāklis «vakarā». Šādā saistījumā pirms «un» komatu neliek."
+		]
+	},
+	{
+		"id": "v2",
+		"prev": [
+			"v1"
+		],
+		"aliases": "latviešu valoda locījumi kas kā kam ko kur nominativ dativ fall lietvārds",
+		"lesson": [
+			"Locījums un vārda uzdevums",
+			"Kāpēc vārdam «māsa» vienā teikumā ir viena galotne, bet citā pavisam cita?",
+			"Locījumu izvēlas pēc vārda saistījuma ar citiem vārdiem. Nominatīvs atbild uz «kas?», ģenitīvs uz «kā?», datīvs uz «kam?», akuzatīvs uz «ko?». Vietu bieži izsaka ar lokatīvu. Uzrunā var lietot vokatīvu. Pārbaudi arī skaitli un dzimti.",
+			"Māsa raksta.    ·    Māsas vēstule.    ·    Rakstu māsai.    ·    Satieku māsu.",
+			"Vispirms izveido īsu teikumu tikai ar darbības vārdu un tā papildinātāju. «Palīdzu māsai.» Paplašinot teikumu, attiecība nepazūd. «Šovakar atkal palīdzu jaunākajai māsai.»",
+			"Netulko prievārdu vai locījumu no vācu valodas mehāniski. Pārbaudi, kādu formu prasa konkrētais latviešu valodas darbības vārds."
+		],
+		"ex": [
+			"Ievieto vārdu «draudzene» teikumā «Vakar es nosūtīju ... vēstuli». Adresāte ir draudzene.",
+			"Pajautā, ko nosūtīji. «Vēstuli» jau nosauc nosūtīto priekšmetu akuzatīvā.",
+			"Kam nosūtīji vēstuli? Adresātu šeit izsaka datīvā. Vienskaitlī vajadzīga forma «draudzenei».",
+			"«Vakar es nosūtīju draudzenei vēstuli.» Salīdzini ar «draudzenes vēstuli», kur runa būtu par viņas vēstuli.",
+			"Uzraksti vienu ziņu, kurā tā pati persona ir darītāja, saņēmēja un vēlāk sarunas temats. Pārbaudi katru formu atsevišķi."
+		],
+		"lab": [
+			"Kas mainās līdz ar galotni?",
+			"Draudzene lasa vēstuli.",
+			"Nominatīvs nosauc lasītāju.",
+			"Draudzenei lasu vēstuli.",
+			"Es lasu, un draudzene ir klausītāja. To parāda datīvs.",
+			"Lasu draudzenes vēstuli.",
+			"Ģenitīvs saista vēstuli ar draudzeni. No teikuma vien nezinām, kurš klausās."
+		]
+	},
+	{
+		"id": "l0",
+		"prev": [
+			"v1"
+		],
+		"aliases": "komats salikts pakārtots teikums palīgteikums latvian comma",
+		"lesson": [
+			"Kur beidzas palīgteikums?",
+			"Kāpēc aiz pirmā darbības vārda reizēm komata vēl nav?",
+			"Palīgteikums paskaidro virsteikumu vai kādu tā vārdu. Tas var norādīt laiku, iemeslu, nosacījumu vai ko citu. Atrodi abu daļu gramatiskos centrus. Ja palīgteikums ir sākumā, atdali visu tā domu kopā ar tai piederīgajiem vārdiem.",
+			"Kad satiksme atjaunojās, mēs turpinājām ceļu.",
+			"Vispirms izrunā tikai galveno ziņu. Tad pajautā «kad?», «kāpēc?» vai «ar kādu nosacījumu?». Atbilde bieži sakrīt ar visu palīgteikumu.",
+			"Komats uzreiz aiz pirmā darbības vārda var atraut no tā papildinātāju. Pārbaudi, pie kuras darbības pieder laika vai vietas norāde."
+		],
+		"ex": [
+			"Saliec pieturzīmi teikumā «Ja saņemšu atbildi līdz vakaram došu tev ziņu».",
+			"Galvenā ziņa ir «došu tev ziņu». Nosacījums sākas ar «ja».",
+			"Svarīgi atbildi saņemt tieši līdz vakaram. Tātad laika norāde pieder pirmajai daļai.",
+			"«Ja saņemšu atbildi līdz vakaram, došu tev ziņu.» Pārvietojot nosacījumu beigās, komats nonāk pirms «ja».",
+			"Uzraksti vienu solījumu ar nosacījumu. Maini daļu secību, saglabājot termiņu pie tās pašas darbības."
+		],
+		"lab": [
+			"Kurai darbībai pieder laiks?",
+			"Kad atgriezos vakarā, piezvanīju mātei.",
+			"Vakarā notika atgriešanās. Laika apstāklis ir palīgteikumā.",
+			"Kad atgriezos, vakarā piezvanīju mātei.",
+			"Vārds «vakarā» te attiecas uz zvanīšanu. Atgriešanās brīdis nav precizēts.",
+			"Vakarā piezvanīju mātei, jo biju atgriezies.",
+			"«Jo» izsaka iemeslu. Attiecība vairs nav tikai laika secība."
+		]
+	},
+	{
+		"id": "l1",
+		"prev": [
+			"l0"
+		],
+		"aliases": "palīgteikums vidū virsteikums kuru kas komati",
+		"lesson": [
+			"Divas robežas teikuma vidū",
+			"Kā atgūt virsteikuma turpinājumu pēc gara paskaidrojuma?",
+			"Ja palīgteikums iesprausts virsteikumā, viena robeža atklāj paskaidrojumu, otra atgriež lasītāju pie pārtrauktās domas. Atrodi vārdu, kuru palīgteikums paskaidro. Pārbaudi, vai bez paskaidrojuma paliek gramatiski saistīts virsteikums.",
+			"Ziņa, kuru gaidījām visu rītu, pienāca pusdienlaikā.",
+			"Uz brīdi aizsedz visu daļu, kas sākas ar «kuru». Savieno vārdus pirms un pēc aizsegtās vietas. Ja doma turpinās, meklē abas robežas.",
+			"Otrais komats var būt tieši pirms virsteikuma izteicēja. Tas noslēdz palīgteikumu. Teikuma priekšmetu un izteicēju pašu par sevi ar komatu neatdala."
+		],
+		"ex": [
+			"Atrodi abas robežas teikumā «Sūtījums ko pasūtījām pagājušajā nedēļā šodien pienāca».",
+			"Pamatdoma ir «Sūtījums šodien pienāca». Tā ir pilnīga arī bez papildu ziņas.",
+			"Kas tas par sūtījumu? «Ko pasūtījām pagājušajā nedēļā.» Iekļauj arī pasūtīšanas laiku.",
+			"«Sūtījums, ko pasūtījām pagājušajā nedēļā, šodien pienāca.» Pirmais komats atver paskaidrojumu, otrais to noslēdz.",
+			"Izvērs īsu paziņojumu ar palīgteikumu uzreiz aiz lietvārda. Pēc tam pārraksti to bez paskaidrojuma un salīdzini kodolu."
+		],
+		"lab": [
+			"Cik robežu jāiezīmē?",
+			"Rēķins pienāca vakar.",
+			"Viens gramatiskais centrs. Paskaidrojoša palīgteikuma nav.",
+			"Vakar pienāca rēķins, kuru gaidīju.",
+			"Palīgteikums atrodas beigās. Tā beigas sakrīt ar teikuma beigām.",
+			"Rēķins, kuru gaidīju, pienāca vakar.",
+			"Virsteikums turpinās aiz palīgteikuma. Vajadzīgi abi komati."
+		]
+	},
+	{
+		"id": "l2",
+		"prev": [
+			"v1",
+			"l0"
+		],
+		"aliases": "divdabja teiciens -ot komats darītājs participle",
+		"lesson": [
+			"Divdabja teiciena robežas",
+			"Kam pieder papildu darbība teikumā?",
+			"Divdabja teicienā divdabim ir pakārtots vismaz viens patstāvīgs vārds. Šajos piemēros grupa ar divdabi, kura izskaņa ir «-ot», izsaka papildu darbību un ir savrupināta. Noskaidro, kas veic galveno darbību un kas veic papildu darbību.",
+			"Lasot vēstuli, es pamanīju kļūdu.",
+			"Izvērs īso grupu par palīgteikumu. «Kad es lasīju vēstuli, es pamanīju kļūdu.» Ja iznākums apgalvo ko neiespējamu, maini teikuma uzbūvi.",
+			"«Braucot uz darbu, man salūza ritenis» var radīt neskaidru saikni ar darītāju. Skaidrāk «Kad braucu uz darbu, man salūza ritenis»."
+		],
+		"ex": [
+			"Saliec komatus teikumā «Ilze pārbaudot vilcienu sarakstu pamanīja izmaiņas».",
+			"Galvenā darbība ir «Ilze pamanīja izmaiņas». Sarakstu pārbaudīja tā pati Ilze.",
+			"Atrodi visu grupu. «Pārbaudot» piesaista «vilcienu sarakstu». Komati aptver arī šos vārdus.",
+			"«Ilze, pārbaudot vilcienu sarakstu, pamanīja izmaiņas.» Ja teiciens atrastos sākumā, būtu vajadzīgs komats tikai aiz tā.",
+			"Pārveido vienu savu laika palīgteikumu par divdabja teicienu. Pārliecinies, ka abām darbībām ir saprotams veicējs."
+		],
+		"lab": [
+			"Kur atrodas papildu darbība?",
+			"Pārbaudot datumu, pamanīju kļūdu.",
+			"Sākuma grupa beidzas aiz vārda «datumu». Darītājs ir nojaušamais «es».",
+			"Es, pārbaudot datumu, pamanīju kļūdu.",
+			"Teiciens ir vidū. Atdali to no abām pusēm.",
+			"Kļūdu pamanīju, kad pārbaudīju datumu.",
+			"Otrajā daļā ir personas forma «pārbaudīju». Tas ir palīgteikums."
+		]
+	},
+	{
+		"id": "l3",
+		"prev": [
+			"v1"
+		],
+		"aliases": "iespraudums manuprāt viņuprāt diemžēl varbūt komats viedoklis",
+		"lesson": [
+			"Viedoklis un varbūtība",
+			"Kāpēc pēc «manuprāt» liek komatu, bet pēc «varbūt» bieži neliek?",
+			"Iespraudums parāda, piemēram, kam pieder viedoklis. «Manuprāt», «tavuprāt» un «mūsuprāt» kā iespraudumus atdala no pārējā teikuma. Vārdi «diemžēl» un «varbūt» vieni paši šādās frāzēs nav savrupināmi.",
+			"Manuprāt, mums pietiks laika.    ·    Varbūt mums pietiks laika.",
+			"Aizstāj pirmo vārdu ar veselu teikuma daļu. «Es domāju, ka mums pietiks laika.» Tad atgriezies pie īsās formas un pārbaudi tieši tās rakstību.",
+			"Ar pauzi vien nepietiek, lai pamatotu komatu. «Varbūt, ja pasteigsimies, paspēsim» komats ievada palīgteikumu."
+		],
+		"ex": [
+			"Izrediģē ziņu «Rīt manuprāt būs par vēlu».",
+			"Pamatdoma ir «Rīt būs par vēlu». Papildus ir pateikts, kam pieder vērtējums.",
+			"«Manuprāt» ir teikuma vidū, tāpēc jāiezīmē abas iesprauduma robežas.",
+			"«Rīt, manuprāt, būs par vēlu.» Aizstājot vērtējumu ar nožēlu, iznāk «Rīt diemžēl būs par vēlu».",
+			"Uzraksti prognozi trīs veidos. Parādi savu spriedumu, nenoteiktību un nožēlu. Pārbaudi katru komatu."
+		],
+		"lab": [
+			"Ko autors pasaka par savu attieksmi?",
+			"Manuprāt, tā ir iespēja.",
+			"Autors uzsver, ka tas ir viņa vērtējums. Komats atdala iespraudumu.",
+			"Varbūt tā ir iespēja.",
+			"Vārds «varbūt» izsaka iespējamību. Aiz tā šeit nav komata.",
+			"Diemžēl tā ir vienīgā iespēja.",
+			"Nožēla izteikta ar «diemžēl». Atdaloša komata šeit nav."
+		]
+	},
+	{
+		"id": "l4",
+		"prev": [
+			"v1",
+			"v2"
+		],
+		"aliases": "uzruna uzrunas grupa vokatīvs komats vēstule",
+		"lesson": [
+			"Pie kā es vēršos?",
+			"Kā atšķirt sarunas biedru no teikuma priekšmeta?",
+			"Uzruna nosauc to, kam vēstījums adresēts. Ja uzrunu papildina apzīmētāji, atdala visu uzrunas grupu. Pārbaudi, vai cilvēku uzrunā tieši vai par šo cilvēku kādam stāsta.",
+			"Mīļā māsa, uzraksti man!    ·    Mana māsa uzrakstīja man.",
+			"Iztēlojies divas sarunas. Vienā tu skaties uz adresātu un lūdz palīdzību. Otrā tu kādam citam ziņo, ka palīdzība jau saņemta. Vārda loma mainās.",
+			"Neievieto komatu starp uzrunas apzīmētāju un pašu uzrunu. Teikumā «Labie draugi, nāciet tuvāk!» kopā paliek abi vārdi."
+		],
+		"ex": [
+			"Saliec komatus lūgumā «Atsūti mīļā Anna savu adresi!»",
+			"To, kas jāizdara, var pateikt ar vārdiem «Atsūti savu adresi!».",
+			"Kam to lūdz? Uzrunas grupa ir «mīļā Anna». Tā atrodas lūguma vidū.",
+			"«Atsūti, mīļā Anna, savu adresi!» Pārvietojot uzrunu uz sākumu, paliek «Mīļā Anna, atsūti savu adresi!».",
+			"Uzraksti īsu aicinājumu kolēģiem. Pārvieto uzrunu no sākuma uz beigām un pēc tam pārvērt lūgumu ziņojumā par kolēģiem."
+		],
+		"lab": [
+			"Kam adresēts teikums?",
+			"Dārgie viesi, ienāciet!",
+			"Sākumā uzrunāti ciemiņi. Komats ir aiz visas grupas.",
+			"Ienāciet, dārgie viesi!",
+			"Uzruna pārvietota uz beigām. Pirms tās ir komats.",
+			"Dārgie viesi ienāca.",
+			"Viesi ir tie, kas ienāca. Viņi ir teikuma priekšmets, tāpēc šeit nav uzrunas komata."
+		]
+	},
+	{
+		"id": "l5",
+		"prev": [
+			"v1"
+		],
+		"aliases": "pāru saikļi gan ne tikai bet arī kā tā arī ne komats",
+		"lesson": [
+			"Pāru saikļi un līdzsvars",
+			"Kur tieši atkārtotā konstrukcijā vajadzīgs komats?",
+			"Atrodi vienlīdzīgās daļas, ko saista vārdu pāris. Abām jāatbild uz vienu jautājumu. Pirms otrās daļas liec komatu. Pārliecinies, vai pirmā daļa nav nolikta par agru un līdz ar to nav mainījies salīdzinājums.",
+			"gan A, gan B    ·    ne tikai A, bet arī B    ·    kā A, tā arī B",
+			"Uz brīdi atstāj tikai A un pēc tam tikai B. Ja katrs no tiem iederas tajā pašā teikumā, esi atradis līdzvērtīgas daļas.",
+			"Ja runa ir par divām valodām, raksti «Mācu gan latviešu, gan vācu valodu». Ja gribi izcelt divas darbības, pāris jāliek pie darbības vārdiem."
+		],
+		"ex": [
+			"Precizē teikumu «Mēs ne tikai rīkojam lekcijas bet arī darbnīcas». Izcel divus pasākumu veidus.",
+			"Kas abām daļām ir kopīgs? Rīkojam lekcijas un rīkojam darbnīcas. Darbības vārds ir kopīgs.",
+			"Pārvieto «ne tikai» tieši pirms vārda «lekcijas». Pirms otrās saikļa daļas «bet arī» liec komatu.",
+			"«Mēs rīkojam ne tikai lekcijas, bet arī darbnīcas.» Tagad izcelti abi pasākumu veidi.",
+			"Uzraksti sludinājumam teikumu par diviem ieguvumiem un otru teikumu par divām darbībām. Pārbaudi, vai saikļu novietojums atšķiras."
+		],
+		"lab": [
+			"Kas teikumā sastatīts?",
+			"Gan Ieva, gan Oskars raksta.",
+			"Savienoti divi darītāji. Komats atrodas pirms otrā «gan».",
+			"Ieva gan raksta, gan tulko.",
+			"Savienotas divas darbības. Darītājs ir viens.",
+			"Ieva raksta un tulko.",
+			"Darbības savienotas ar vienreizēju «un». Šajā vienkāršajā teikumā komats nav vajadzīgs."
+		]
+	},
+	{
+		"id": "l6",
+		"prev": [
+			"v2"
+		],
+		"aliases": "vajadzības izteiksme jā- debitive datīvs nominatīvs objekts",
+		"lesson": [
+			"Kas kam jāpaveic?",
+			"Kāpēc rakstām «man jānosūta vēstule», bet «es nosūtu vēstuli»?",
+			"Vajadzības izteiksme norāda uz nepieciešamu darbību. Darītāju izsaka ar datīvu. Šeit darbības objektu nosauc lietvārds nominatīvā. Darbības vārdu raksti kopā ar «jā-».",
+			"Es lasu grāmatu.    →    Man jālasa grāmata.",
+			"Nošķir divas lomas. Kam tas jādara? Man. Kas ir jālasa? Grāmata. Pārbaudi katru atsevišķi un pēc tam savieno.",
+			"Šo modeli nepārnes uz visiem vietniekvārdiem. Salīdzini «man jāsatiek draugs» un «man jāsatiek tevi». Piemēros vispirms vingrinies ar lietvārdiem."
+		],
+		"ex": [
+			"Pārveido «Direktore paraksta līgumu», lai pateiktu, ka tas ir pienākums.",
+			"Darītāja «direktore» kļūst par «direktorei». Tā ir atbilde uz jautājumu «kam?».",
+			"Tagadnes forma «paraksta» dod «jāparaksta». Objekts «līgumu» kļūst par «līgums».",
+			"«Direktorei jāparaksta līgums.» Pagātni izsaka ar «bija», piemēram, «Direktorei bija jāparaksta līgums».",
+			"Pārraksti šodienas darāmo darbu sarakstu pilnos teikumos. Maini darītāju un pārbaudi katra objekta galotni."
+		],
+		"lab": [
+			"Maini izteikumu par vienu un to pašu darbu.",
+			"Marta pārbauda rēķinu.",
+			"Nosaukta norise. «Rēķinu» ir akuzatīvā.",
+			"Martai jāpārbauda rēķins.",
+			"Nosaukta vajadzība. Darītāja ir datīvā, bet «rēķins» ir nominatīvā.",
+			"Martai būs jāpārbauda rēķins.",
+			"«Būs» norāda uz nākotni. Lietvārdu locījumi saglabājas."
+		]
+	},
+	{
+		"id": "l7",
+		"prev": [
+			"v2"
+		],
+		"aliases": "prievārdi ar bez līdz ģenitīvs datīvs akuzatīvs",
+		"lesson": [
+			"Prievārds maina galotni",
+			"Kāpēc der «bez kolēģa», bet daudzskaitlī «bez kolēģiem»?",
+			"Nosaki prievārdu un skaitli. Vienskaitlī «bez» saistās ar ģenitīvu, «ar» lieto ar instrumentāļa formu, kas sakrīt ar akuzatīvu. Daudzskaitlī abos piemēros ir datīva galotne. Prievārds «līdz» šajās vietas norādēs prasa datīvu.",
+			"ar māsu    ·    bez māsas    ·    ar māsām    ·    bez māsām    ·    līdz mājām",
+			"Salīdzini vienu un vairākus ceļabiedrus. Saglabā vienu prievārdu un maini skaitli. Pēc tam saglabā skaitli un maini prievārdu.",
+			"Pārbaudi visu vārdu grupu. Jāmainās arī apzīmētāja formai, piemēram, «bez mana drauga» un «bez maniem draugiem»."
+		],
+		"ex": [
+			"Pabeidz ziņu «Braukšu ar (jaunā kolēģe) līdz (stacija)».",
+			"Pēc «ar» šeit vajadzīga vienskaitļa forma «jauno kolēģi». Arī īpašības vārda galotne mainās.",
+			"Kurp braukšu? «Līdz stacijai.» Vietas nosaukums ir datīvā.",
+			"«Braukšu ar jauno kolēģi līdz stacijai.» Ja kolēģes ir divas, raksti «ar jaunajām kolēģēm».",
+			"Apraksti savu ceļu uz darbu kopā ar vienu cilvēku un pēc tam bez vairākiem cilvēkiem. Iekļauj galapunktu ar «līdz»."
+		],
+		"lab": [
+			"Ar ko ceļo?",
+			"Ar draugu līdz tiltam.",
+			"Viens ceļabiedrs. «Draugu» un «tiltam» ir atšķirīgas galotnes, jo prievārdi ir atšķirīgi.",
+			"Bez drauga līdz tiltam.",
+			"«Bez» vienskaitlī pieprasa ģenitīvu «drauga». Galapunkts nemainās.",
+			"Bez draugiem līdz tiltam.",
+			"Vairāki ceļabiedri. «Bez draugiem» ir forma ar daudzskaitļa datīva galotni."
+		]
+	},
+	{
+		"id": "l8",
+		"prev": [
+			"l7"
+		],
+		"aliases": "dēļ aiz vārda cēlonis ģenitīvs prievārds",
+		"lesson": [
+			"Kā nosaukt iemeslu ar «dēļ»",
+			"Kur jāatrodas vārdam «dēļ», ja cēlonim ir vairāki apzīmētāji?",
+			"Cēloni var izteikt ar vārdu grupu ģenitīvā un tai sekojošu «dēļ». Arī daudzskaitlī saglabā ģenitīvu. Ja cēloni ievadi ar «tāpēc ka», iegūsti palīgteikumu ar savu izteicēju.",
+			"stipra vēja dēļ    ·    neparedzētu apstākļu dēļ",
+			"Pajautā «kā dēļ?» un vispirms izveido visu atbildi bez «dēļ». Pēc tam novieto «dēļ» aiz pēdējā grupas vārda.",
+			"Teikuma sākumā esošu cēloņa apstākli automātiski neatdala ar komatu. «Lietus dēļ spēle nenotika.»"
+		],
+		"ex": [
+			"Pārveido «Ceļu slēdza, jo notika remontdarbi», izmantojot «dēļ».",
+			"Iemeslu nosauc daudzskaitļa lietvārds «remontdarbi». Vajadzīgs ģenitīvs «remontdarbu».",
+			"Aiz lietvārda pievieno «dēļ». «Jo notika» vairs nav vajadzīgs, jo teikumā paliek viens izteicējs.",
+			"«Ceļu slēdza remontdarbu dēļ.» Ja pievieno apzīmētāju, raksti «steidzamu remontdarbu dēļ».",
+			"Pārveido paziņojumu par kavēšanos divreiz. Vienreiz izsaki cēloni ar «jo», otrreiz ar «dēļ». Salīdzini pieturzīmes."
+		],
+		"lab": [
+			"Kā mainās cēloņa forma?",
+			"Reisu atcēla vētras dēļ.",
+			"«Vētras» ir vienskaitļa ģenitīvs. Atcelšanai ir viens nosaukts iemesls.",
+			"Reisu atcēla vairāku vētru dēļ.",
+			"Lietvārds un tā apzīmētājs ir daudzskaitļa ģenitīvā.",
+			"Reisu atcēla, jo tuvojās vētra.",
+			"Ir divas daļas ar izteicējiem «atcēla» un «tuvojās». Pirms «jo» vajadzīgs komats."
+		]
+	},
+	{
+		"id": "l9",
+		"prev": [
+			"v2"
+		],
+		"aliases": "īpašības vārds noteiktā nenoteiktā galotne saskaņojums",
+		"lesson": [
+			"Kuru tieši tu domā?",
+			"Kā izvēlēties starp «jauns plāns» un «jaunais plāns»?",
+			"Nenoteiktā galotne ļauj nosaukt pazīmi vai iepazīstināt ar kaut ko jaunu. Noteiktā galotne var norādīt uz jau zināmu vai īpaši izceltu priekšmetu. Šajos piemēros to palīdz atpazīt norādāmais vai piederības vietniekvārds.",
+			"redzu jaunu māju    ·    redzu šo jauno māju    ·    tuvojos jaunajai mājai",
+			"Iztēlojies divas mapes uz galda. Palīgs atnes jaunu mapi. Vēlāk abi jau zināt, kura ir jaunā mape. Norāde kļuvusi konkrēta.",
+			"Noteiktību izvēlies kopā ar locījumu. «Šai jaunajai kolēģei» datīva galotne ir arī īpašības vārdam."
+		],
+		"ex": [
+			"Ievieto «garš» teikumā «Atbildēšu uz šo … vēstuli».",
+			"«Šo» norāda uz konkrētu vēstuli. Lietvārds ir sieviešu dzimtes vienskaitļa akuzatīvā.",
+			"Salīdzini «garu vēstuli» un «garo vēstuli». Kopā ar «šo» šeit vajadzīga noteiktā forma.",
+			"«Atbildēšu uz šo garo vēstuli.» Pārejot uz datīvu, der «šai garajai vēstulei».",
+			"Nosauc kādu jaunu priekšmetu un tad atsaucies uz to vēl divos teikumos. Vienā izmanto «šis» vai «šī» atbilstošā locījumā."
+		],
+		"lab": [
+			"Cik daudz lasītājs jau zina?",
+			"Saņēmām jaunu ziņu.",
+			"Iepazīstinām ar ziņu. Tās pazīme izteikta ar nenoteikto galotni.",
+			"Izlasīju šo jauno ziņu.",
+			"Norāde «šo» izceļ konkrētu ziņu. Īpašības vārdam ir noteiktā galotne.",
+			"Šajā jaunajā ziņā nav datuma.",
+			"Konteksts ir konkrēts, taču tagad lietots lokatīvs. Mainās visa grupa."
+		]
+	},
+	{
+		"id": "l10",
+		"prev": [
+			"v2",
+			"l1"
+		],
+		"aliases": "kurš kura relatīvais vietniekvārds palīgteikums locījums",
+		"lesson": [
+			"Kurš, kuru vai kuram?",
+			"Kāpēc vārdam «kolēģis» var sekot gan «kurš», gan «kuram»?",
+			"Dzimti un skaitli atrodi pēc paskaidrotā vārda. Locījumu noskaidro palīgteikumā. Aizvieto «kurš» ar pašu lietvārdu un izveido īsu patstāvīgu teikumu. Galvenā teikuma locījums šo izvēli nenosaka.",
+			"Kolēģis, kuram palīdzēju, piezvanīja.    ↔    Palīdzēju kolēģim.",
+			"Veic divus atsevišķus soļus. Vispirms atrodi, par kuru cilvēku vai priekšmetu ir runa. Tad nosaki, ko šis cilvēks dara vai ko kāds dara viņam.",
+			"Teikumā «Redzēju sievieti, kura dziedāja» vārds «sievieti» ir akuzatīvā. Palīgteikumā viņa pati dziedāja, tāpēc «kura» ir nominatīvā."
+		],
+		"ex": [
+			"Aizpildi «Satikām draugus, … pagājušonedēļ nosūtījām kartīti».",
+			"«Draugus» norāda uz vīriešu dzimtes daudzskaitli. Pagaidām locījums vēl nav izvēlēts.",
+			"«Nosūtījām kartīti draugiem.» Kam nosūtījām? Draugiem. Vajadzīgs datīvs.",
+			"«Satikām draugus, kuriem pagājušonedēļ nosūtījām kartīti.» Vārds «kuriem» pieder palīgteikumam.",
+			"Apraksti vienu personu trīs teikumos. Lai tā vienreiz pati veic darbību, otrreiz saņem palīdzību, trešoreiz tiek aicināta ciemos."
+		],
+		"lab": [
+			"Kāda ir kolēģes loma?",
+			"Kolēģe, kura zvana, ir Rīgā.",
+			"Viņa zvana pati. «Kura» ir nominatīvā.",
+			"Kolēģe, kuru meklēju, ir Rīgā.",
+			"Es meklēju kolēģi. «Kuru» ir akuzatīvā.",
+			"Kolēģe, kurai zvanu, ir Rīgā.",
+			"Es zvanu kolēģei. «Kurai» ir datīvā."
+		]
+	},
+	{
+		"id": "l11",
+		"prev": [
+			"l2",
+			"v2"
+		],
+		"aliases": "daļēji lokāms divdabis -dams -dama -dami -damas saskaņa",
+		"lesson": [
+			"Kas dara abas darbības?",
+			"Kā izvēlēties starp «iedams», «iedama», «iedami» un «iedamas»?",
+			"Daļēji lokāmais divdabis ar «-dams» nosauc papildu darbību. To veic tas pats darītājs, kas veic galveno darbību. Divdabja formu pieskaņo darītāja dzimtei un skaitlim. Darbības parasti notiek vienlaikus.",
+			"Jānis iet svilpodams.    ·    Anna iet svilpodama.    ·    Māsas iet svilpodamas.",
+			"Izvērs abas darbības ar saikli «un». Ja vari paturēt vienu darītāju, atjauno divdabi un izvēlies tā galotni pēc šī darītāja.",
+			"Nesaskaņo divdabi ar tuvāko lietvārdu tikai tādēļ, ka tas atrodas blakus. «Meitenes, nesdamas somu, sarunājās.» Somu nes meitenes."
+		],
+		"ex": [
+			"Pārveido «Sportistes skrēja gar upi un sarunājās», izmantojot «skriedams» pareizajā formā.",
+			"Abas darbības veic sportistes. Tātad vajadzīga sieviešu dzimtes daudzskaitļa forma.",
+			"Izvēlies «skriedamas». Pievieno vietas norādi «gar upi» un atdali visu grupu.",
+			"«Skriedamas gar upi, sportistes sarunājās.» Ja skrējēja būtu viena, rakstītu «skriedama».",
+			"Apraksti pastaigu vienatnē un kopā ar draugiem. Pārbaudi divdabja dzimti un skaitli abos variantos."
+		],
+		"lab": [
+			"Maini darītāju, saglabājot abas darbības.",
+			"Iedams uz skolu, zēns dziedāja.",
+			"Viens zēns. Forma «iedams» ir vīriešu dzimtes vienskaitlī.",
+			"Iedama uz skolu, meitene dziedāja.",
+			"Viena meitene. Papildu darbību izsaka «iedama».",
+			"Iedamas uz skolu, māsas dziedāja.",
+			"Vairākas māsas. Darbības vārds «dziedāja» formu nemaina, bet divdabis gan."
+		]
+	},
+	{
+		"id": "l12",
+		"prev": [
+			"v2"
+		],
+		"aliases": "darbības nosaukums lietvārdi -šana -šanās atvasināšana",
+		"lesson": [
+			"No darbības līdz procesa nosaukumam",
+			"Kā no vārda «lasīt» iegūt «lasīšanai»?",
+			"Vispirms izveido procesa nosaukumu ar «-šana». Atgriezeniskam darbības vārdam bieži atbilst «-šanās». Pēc tam pārbaudi, kādā locījumā jaunais lietvārds teikumā vajadzīgs. Pievērs uzmanību celma pārmaiņām.",
+			"lasīt → lasīšana → lasīšanai    ·    nest → nešana    ·    mazgāties → mazgāšanās",
+			"Izmēģini procesu kā teikuma priekšmetu. «Lasīšana prasa laiku.» Pārveido to par mērķi. «Atvēlu laiku lasīšanai.»",
+			"Nepievieno «-šana» visai nenoteiksmei. «Nest» dod «nešana», bet «vest» dod «vešana». Ja forma nav pazīstama, pārbaudi to vārdnīcā."
+		],
+		"ex": [
+			"No «rakstīt» izveido vārdu teikumam «Vakaru veltīju vēstules …».",
+			"Par kādu darbību ir runa? «Rakstīt» kļūst par procesa nosaukumu «rakstīšana».",
+			"Kam veltīju vakaru? Darbības vārds «veltīt» šeit piesaista datīvu. Tātad «rakstīšanai».",
+			"«Vakaru veltīju vēstules rakstīšanai.» Vārds «vēstules» ir ģenitīvā un precizē procesu.",
+			"Izvēlies trīs darbības savai darba dienai. Izveido īsu darbu sarakstu ar procesu nosaukumiem, pēc tam pārraksti to ar darbības vārdiem."
+		],
+		"lab": [
+			"Kā mainās viena procesa loma?",
+			"Plānošana aizņem stundu.",
+			"Procesa nosaukums ir teikuma priekšmets. Vajadzīgs nominatīvs.",
+			"Atvēlu stundu plānošanai.",
+			"Darbība nosauc mērķi. «Plānošanai» ir datīvs.",
+			"Sākām ar plānošanu.",
+			"Prievārds «ar» nosaka vienskaitļa formu «plānošanu»."
+		]
+	},
+	{
+		"id": "l13",
+		"prev": [
+			"v2"
+		],
+		"aliases": "apstākļa vārdi adverbs kā īpašības vārds darbības norise",
+		"lesson": [
+			"Ātra atbilde vai atbild ātri?",
+			"Kā noteikt, vai vārds raksturo priekšmetu vai darbību?",
+			"Īpašības vārds raksturo lietvārdu un saskaņojas ar to. Ja no īpašības vārda veidots apstākļa vārds raksturo darbības norisi, uzdod jautājumu «kā?». Šāda apstākļa vārda forma nemainās atkarībā no darītāja dzimtes vai skaitļa.",
+			"rūpīga pārbaude    ↔    pārbauda rūpīgi",
+			"Maini darītāju. «Kolēģe uzmanīgi klausās.» Arī kolēģi klausās «uzmanīgi». Toties «uzmanīga kolēģe» kļūst par «uzmanīgiem kolēģiem», ja to prasa skaitlis un locījums.",
+			"Tāda pati burtu virkne var veikt citu uzdevumu. «Ātri soļi» atbild uz «kādi?», bet «soļo ātri» atbild uz «kā?»."
+		],
+		"ex": [
+			"Pārveido «Viņas skaidrojums ir precīzs» par teikumu ar darbības vārdu «skaidro».",
+			"Pirmajā variantā pazīme «precīzs» saistīta ar lietvārdu «skaidrojums».",
+			"Otrajā teikumā nosauc darītāju un darbību. «Viņa skaidro.» Kā viņa skaidro? «Precīzi.»",
+			"«Viņa skaidro precīzi.» Arī daudzskaitlī saglabājas «viņas skaidro precīzi».",
+			"Pārveido trīs darba novērtējuma frāzes. Aizstāj īpašības vārdus un lietvārdus ar darbībām un paskaidro, kā tās veiktas."
+		],
+		"lab": [
+			"Ko raksturo vārds «skaidri»?",
+			"Skaidri noteikumi palīdz.",
+			"Raksturoti noteikumi. Jautājums «kādi?» atklāj īpašības vārdu.",
+			"Viņa noteikumus izskaidro skaidri.",
+			"Raksturota izskaidrošana. Jautājums «kā?» atklāj apstākļa vārdu.",
+			"Viņi noteikumus izskaidro skaidri.",
+			"Darītāji ir vairāki. Apstākļa vārds paliek nemainīgs."
+		]
+	},
+	{
+		"id": "l14",
+		"prev": [
+			"v1",
+			"l0"
+		],
+		"aliases": "vēlējuma izteiksme nosacījums -tu -tos atgriezeniskie darbības vārdi",
+		"lesson": [
+			"Ko es darītu, ja…",
+			"Kā atšķirt ieplānotu darbību no iedomātas iespējas?",
+			"Vēlējuma izteiksme ļauj izteikt vēlēšanos, pieklājīgu lūgumu vai nosacītu iespēju. Vienkāršajā formā visās personās ir «-tu», bet atgriezeniskajiem darbības vārdiem ir «-tos». Darītāju palīdz atpazīt konteksts vai vietniekvārds.",
+			"es lasītu    ·    mēs lasītu    ·    viņi mācītos",
+			"Nomaini īstu rītdienas plānu pret iespēju. «Rīt iešu peldēt.» Tagad iztēlojies šķērsli. «Ja būtu siltāks, es ietu peldēt.»",
+			"Nesajauc vēlējuma formu ar nākotni. «Ja rīt līs, palikšu mājās» raksturo iespējamu reālu situāciju. Ar «ja» vien vēl nepietiek, lai noteiktu izteiksmi."
+		],
+		"ex": [
+			"Pārveido «Mēs piesakāmies kursiem» par vēlmi ar nosacījumu «ja būtu vietas».",
+			"Nenoteiksme ir «pieteikties». Darbības vārds ir atgriezenisks, tāpēc jāmeklē forma ar «-tos».",
+			"Tā ir «pieteiktos». Kopā ar darītāju iznāk «mēs pieteiktos».",
+			"«Ja būtu vietas, mēs pieteiktos kursiem.» Palīgteikumu sākumā atdala ar komatu.",
+			"Uzraksti vienu darba plānu kā apņemšanos, kā vēlmi un kā nosacītu iespēju. Paskaidro, kas katrā variantā ir droši zināms."
+		],
+		"lab": [
+			"Cik noteikti izteikts lēmums?",
+			"Mēs pieteiksimies.",
+			"Nākotnes forma izsaka plānu vai paredzējumu.",
+			"Mēs labprāt pieteiktos.",
+			"Vēlējuma izteiksme nosauc vēlmi. Konkrēts nosacījums nav pateikts.",
+			"Ja būtu laiks, mēs pieteiktos.",
+			"Ar palīgteikumu ir nosaukts nosacījums. Darbības vārds «pieteiktos» paliek tajā pašā formā."
+		]
+	},
+	{
+		"id": "l15",
+		"prev": [
+			"v1"
+		],
+		"aliases": "atstāstījuma izteiksme avots -ot -oties teikts esot",
+		"lesson": [
+			"Kā saglabāt ziņas avotu",
+			"Kā nodot tālāk cita teikto, neuzdodot to par savu novērojumu?",
+			"Atstāstījuma izteiksme rāda, ka ziņa iegūta no cita avota. Vienkāršajā tagadnē lieto formu ar «-ot» vai «-oties». Ja svarīgi, nosauc avotu arī vārdos. Pati forma nepierāda, ka ziņa ir nepatiesa.",
+			"Viņa saka, ka tiltu labo.    →    Pēc viņas teiktā, tiltu labojot.",
+			"Iedomājies divus ziņu kanālus. Vienā tu pats redzi notikumu. Otrā tev par to pastāsta. Izvēloties formu, parādi lasītājam, pa kuru ceļu ziņa pie tevis nonākusi.",
+			"«Lasot» var būt arī divdabis, piemēram, «Lasot avīzi, dzēru tēju». Meklē, vai ar šo vārdu nodod ziņu vai nosauc papildu darbību."
+		],
+		"ex": [
+			"Atstāsti pašreizējo situāciju, ko apraksta kolēģe. «Pieteikumu skaits palielinās.»",
+			"Ziņas avots ir kolēģe. Tu pats skaitļus vēl neesi pārbaudījis.",
+			"«Palielināties» ir atgriezenisks darbības vārds. Vienkāršajā tagadnē der «palielinoties».",
+			"«Pēc kolēģes teiktā, pieteikumu skaits palielinoties.» Var arī rakstīt «Kolēģe stāsta, ka pieteikumu skaits palielinās».",
+			"Pārstāsti kādu nesenu ziņu. Vienu faktu formulē kā savu novērojumu, otru kā cita cilvēka teikto un trešo kā secinājumu."
+		],
+		"lab": [
+			"Kāda ir rakstītāja attiecība pret ziņu?",
+			"Veikals strādā arī svētdienās.",
+			"Rakstītājs apgalvo, ka tā ir. Avots šajā teikumā nav norādīts.",
+			"Veikals strādājot arī svētdienās.",
+			"Atstāstījuma izteiksme norāda uz saņemtu ziņu. Lasītājs joprojām nezina konkrēto avotu.",
+			"Pēc pārdevējas teiktā, veikals strādājot arī svētdienās.",
+			"Nosaukts arī avots. Pirms došanās ceļā vēl var pārbaudīt aktuālo darba laiku."
+		]
+	},
+	{
+		"id": "l16",
+		"prev": [
+			"v1"
+		],
+		"aliases": "pareizrakstība kopā šķirti pagaidām ik pēc kaut kas tikko varbūt var būt",
+		"lesson": [
+			"Kopā vai atsevišķi?",
+			"Kā izvēlēties starp «varbūt» un «var būt»?",
+			"Vienā vārdā rakstīts «varbūt» norāda uz iespējamību. To bieži var aizstāt ar «iespējams». Savienojumā «var būt» katrs darbības vārds veic savu uzdevumu. Citi rakstības gadījumi jāapgūst kopā ar to lietojumu.",
+			"Varbūt šodien līs.    ·    Ceļš var būt slidens.    ·    kaut kas    ·    pagaidām",
+			"Pārfrāzē domu. «Ceļš mēdz būt slidens.» Ja atsevišķi vari aizstāt vārdu «var», redzami abi darbības vārdi. «Iespējams, šodien līs» izsaka atsevišķu pieņēmumu.",
+			"Aizstāšana ir nozīmes pārbaude. Pārveidotajam teikumam pieturzīmes jāizvēlas no jauna. Nevienu paņēmienu nevar attiecināt uz visiem salikteņiem."
+		],
+		"ex": [
+			"Izvēlies rakstību divās vietās «… šis ceļš … īsāks». Abās vietās izmanto «varbūt» vai «var būt».",
+			"Pirmajā vietā var ievietot «iespējams». Tā ir pieļāvuma nozīme, tātad «varbūt».",
+			"Otrajā vietā vārdi saistīti ar pazīmi «īsāks». Ceļš var būt īsāks vai garāks. Tie ir divi vārdi.",
+			"«Varbūt šis ceļš var būt īsāks.» Stilistiski skaidrāk izvēlēties vienu pieļāvumu, piemēram, «Varbūt šis ceļš ir īsāks».",
+			"Pieraksti piecus izteikumus, par kuru rakstību šaubies. Pārbaudi tos vārdnīcā un katram izveido savu īsu piemēru."
+		],
+		"lab": [
+			"Kuru pārbaudi vari izmantot?",
+			"Varbūt vilciens kavēsies.",
+			"«Iespējams, vilciens kavēsies.» Pieņēmums izteikts ar vienu vārdu.",
+			"Vilciens var būt pilns.",
+			"«Vilciens mēdz būt pilns.» Redzami divi darbības vārdi.",
+			"Pagaidām gaidām kaut ko citu.",
+			"«Pagaidām» raksta vienā vārdā. «Kaut ko» ir divi vārdi, tāpat kā «kaut kas»."
+		]
+	},
+	{
+		"id": "l17",
+		"prev": [
+			"v2"
+		],
+		"aliases": "pareizrakstība sakne līdzskaņi patskaņi vārda sastāvs izruna auksts augsts",
+		"lesson": [
+			"Kad ar dzirdi nepietiek",
+			"Kā atjaunot burtu, ko runā grūti sadzirdēt?",
+			"Atsevišķu līdzskaņu izruna var maldināt. Vispirms pārbaudi nozīmi. Tad izvēlies radniecīgu vārdu vai citu tā paša vārda formu, kurā vajadzīgais burts ir vieglāk pamanāms. Ja ar to nepietiek, izmanto vārdnīcu.",
+			"auksts piens → aukstums    ·    augsts plaukts → augstums    ·    labs → laba",
+			"Iztēlojies, ka pārbaudi redaktora labojumu. Vai jaunais vārds joprojām nosauc to pašu pazīmi? Tad salīdzini abus rakstītos variantus pa sastāvdaļām.",
+			"Radniecīgā vārdā var būt arī skaņu mija. Nepārnes burtus mehāniski un nejauc līdzīgi skanošu vārdu nozīmes."
+		],
+		"ex": [
+			"Izvēlies «labs» vai «laps» teikumā «Tas ir … ieteikums».",
+			"Domāta laba īpašība. Pārveido teikumu, izmantojot sieviešu dzimtes vārdu «doma».",
+			"Iznāk «Tā ir laba doma». Pirms patskaņa var skaidri sadzirdēt «b».",
+			"«Tas ir labs ieteikums.» Rakstībā saglabājas «b», lai gan pirms «s» tas skan kā «p».",
+			"Izvēlies savā tekstā trīs vārdus, kuros izruna var maldināt. Pieraksti pārbaudes formu un pārbaudi vārdnīcā arī galotni."
+		],
+		"lab": [
+			"Kāda pazīme ir domāta?",
+			"Auksts ūdens.",
+			"Runa ir par temperatūru. Salīdzini ar vārdu «aukstums».",
+			"Augsts kalns.",
+			"Runa ir par augstumu. Saglabā «g» pirms «s».",
+			"Augsts kalns un auksts vējš.",
+			"Vienā teikumā vajadzīgi abi vārdi. Izšķirošā ir katras vārdkopas nozīme."
+		]
+	},
+	{
+		"id": "l18",
+		"prev": [
+			"v2",
+			"l7"
+		],
+		"aliases": "personu vietniekvārdi man mani tevi viņu manis pārvaldījums datīvs akuzatīvs",
+		"lesson": [
+			"Man, mani vai manis?",
+			"Kā izvairīties no citas valodas ietekmes, izvēloties vietniekvārdu?",
+			"Meklē vārdu, kas piesaista vietniekvārdu. «Uzticēties» prasa datīvu, «uzklausīt» akuzatīvu. Ja pirms vietniekvārda ir prievārds, pārbaudi arī to. Īpašu uzmanību pievērs formām pēc «bez» un «pie».",
+			"man uzticas    ·    mani uzklausa    ·    ar mani    ·    bez manis",
+			"Uz brīdi ieliec cilvēka vārdu. «Uzticas Ievai» ļauj ieraudzīt datīvu. Atgriežoties pie runātāja, lieto «man». «Uzklausa Ievu» atklāj akuzatīvu «mani».",
+			"Vienā teikumā viena persona var būt vairākās lomās. «Viņš man piezvanīja un mani uzklausīja.» Pārbaudi abus darbības vārdus."
+		],
+		"ex": [
+			"Aizstāj vārdu «Anna» ar pirmās personas vietniekvārdu teikumā «Viņi gaidīja Annu, bet aizgāja bez Annas».",
+			"«Gaidīja ko?» Annu. Pirmās personas akuzatīva forma ir «mani».",
+			"«Bez kā?» Bez Annas. Pēc «bez» vajadzīga vienskaitļa ģenitīva forma «manis».",
+			"«Viņi gaidīja mani, bet aizgāja bez manis.» Divas atšķirīgas saiknes ar vienu un to pašu cilvēku.",
+			"Pārstāsti kādu sarunu no cita cilvēka skatpunkta. Maini «es» pret «viņa» vai «viņš» un pārbaudi katru vietniekvārdu."
+		],
+		"lab": [
+			"Kā mainās vietniekvārds?",
+			"Draugi man uzticas.",
+			"Darbības vārds «uzticēties» piesaista datīvu. Kam? Man.",
+			"Draugi mani pazīst.",
+			"«Pazīt» piesaista akuzatīvu. Ko? Mani.",
+			"Draugi atnāca pie manis.",
+			"Prievārds «pie» šeit prasa ģenitīvu. Pie kā? Pie manis."
+		]
+	},
+	{
+		"id": "l19",
+		"prev": [
+			"l9"
+		],
+		"aliases": "vispārākā pakāpe pārākā pakāpe vis- īpašības vārds noteiktā galotne",
+		"lesson": [
+			"Kā nosaukt pašu labāko",
+			"Kā no «īss» iegūt «visīsākajam»?",
+			"Pārākā pakāpe rāda atšķirību, piemēram, «īsāks». Vispārāko pakāpi šajos piemēros veido ar «vis-», pārākās pakāpes celmu un noteikto galotni. Izvēlies to pēc lietvārda dzimtes, skaitļa un locījuma.",
+			"īss → īsāks → visīsākais    ·    visīsākajam ceļam",
+			"Vispirms izsaki salīdzinājumu parastā teikumā. «Šis ceļš ir īsāks.» Pēc tam izvēlies vienu no visa kopuma un pārveido frāzi atbilstoši tās lomai.",
+			"«Vis-» raksta kopā ar īpašības vārdu. Ja celms sākas ar «s», abi burti paliek redzami, piemēram, «vissiltākais». Pārbaudi arī noteikto galotni."
+		],
+		"ex": [
+			"Pabeidz «Balsis atdevām par … ideju», izmantojot vārda «drosmīgs» vispārāko pakāpi.",
+			"No «drosmīgs» iegūsti «drosmīgāks». Pievieno «vis-» un izveido sieviešu dzimtes formu «visdrosmīgākā».",
+			"Par ko balsojām? Par ideju. Vajadzīgs sieviešu dzimtes vienskaitļa akuzatīvs ar noteikto galotni «-o».",
+			"«Balsis atdevām par visdrosmīgāko ideju.» Datīvā forma būtu «visdrosmīgākajai idejai».",
+			"Salīdzini trīs iespējas, ko šobrīd apsver. Nosauc vienu priekšrocību un pasaki, kuru izvēlētos. Lieto divus atšķirīgus locījumus."
+		],
+		"lab": [
+			"Cik plašs ir salīdzinājums?",
+			"Tas ir silts mētelis.",
+			"Pazīme ir nosaukta bez salīdzinājuma.",
+			"Šis mētelis ir siltāks par otru.",
+			"Salīdzināti divi mēteļi, nosaucot arī otru salīdzinājuma dalībnieku.",
+			"Izvēlējos vissiltāko mēteli.",
+			"Izcelts viens no visiem aplūkotajiem mēteļiem. «Vis-» un «silt-» savienojas ar diviem «s»."
+		]
+	}
+]

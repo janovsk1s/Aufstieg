@@ -1,0 +1,102 @@
+{
+  "apply/m4": {
+    "issue": "Reference volume unclear",
+    "previous": "Markiere an einem Messbecher zuerst 3/4 und dann die Hälfte davon. Prüfe, wie oft 1/8 hineinpasst.",
+    "previous_en": "Mark 3/4 on a measuring jug, then half of that quantity. Check how many eighths it contains."
+  },
+  "apply/8": {
+    "issue": "Base unspecified",
+    "previous": "Zähle, wie viele Verdopplungen von 1 zu 32 führen. Erkläre damit die Differenz der Logarithmen von 32 und 8.",
+    "previous_en": "Count doublings from 1 to 32. Use them to explain the difference between the logarithms of 32 and 8."
+  },
+  "apply/10": {
+    "issue": "Body and target unspecified",
+    "previous": "Skizziere einen Behälter. Vergleiche doppelten Radius bei gleicher Höhe mit einer Verdopplung aller Längen.",
+    "previous_en": "Sketch a container. Compare doubling the radius alone with doubling every length."
+  },
+  "apply/21": {
+    "issue": "Only the coefficient changes",
+    "previous": "Skizziere den Bogen mit halbem Betrag von a. Prüfe, wie sich Breite und Höhe verändern. Vergleiche anschließend mit einem kubischen Graphen.",
+    "previous_en": "Sketch the arch with half the magnitude of a. Check how width and height change. Then compare a cubic graph."
+  },
+  "apply/23": {
+    "issue": "Models need equal steps for the ratio rule",
+    "previous": "Suche eine Messreihe mit fünf Zeitpunkten. Nutze vier zur Modellwahl, halte den fünften zum Prüfen zurück und beschreibe den Fehler.",
+    "previous_en": "Find five evenly spaced readings. Choose a model with the first four, reserve the fifth for checking and describe the error."
+  },
+  "apply/29": {
+    "issue": "Time stamps alone do not give a speed",
+    "previous": "Schätze ein momentanes Tempo aus drei Zeitmarken. Vergleiche die Rate links und rechts und begründe, warum Messungen nur eine Näherung liefern.",
+    "previous_en": "Estimate velocity from three time stamps. Compare the rate on the left with the rate on the right. Explain why readings give an approximation."
+  },
+  "apply/35": {
+    "issue": "Simultaneous flow could mask gross movement",
+    "previous": "Vergleiche bei einem Behälter mit wechselndem Zu- und Abfluss die Bestandsänderung mit der insgesamt bewegten Flüssigkeit.",
+    "previous_en": "For a container with inflow and outflow compare the change in contents with the total liquid moved."
+  },
+  "apply/38": {
+    "issue": "Equally likely pairs require assumptions",
+    "previous": "Erstelle eine Tabelle aller Paare zweier Würfel. Vergleiche die Chance auf Summe 7 mit der Chance auf Summe 2.",
+    "previous_en": "Draw a table of all pairs of dice. Compare the chance of a total of 7 with the chance of 2."
+  },
+  "apply/39": {
+    "issue": "RR and BB could be read as a different initial mix",
+    "previous": "Zeichne auch die fehlenden Pfade für zwei rote und zwei blaue Lose. Prüfe, ob die vier Pfade zusammen 1 ergeben.",
+    "previous_en": "Draw the remaining paths for two red and two blue. Verify that all four paths add to one."
+  },
+  "apply/45": {
+    "issue": "Height and width alone do not fix shape",
+    "previous": "Baue ein symmetrisches Profil mit dreifacher Mittehöhe und gleicher Breite. Prüfe, welche Größen sich ebenfalls verdreifachen.",
+    "previous_en": "Design a symmetric profile three times as high with the same width. Check which quantities also triple."
+  },
+  "apply/50": {
+    "issue": "Mean and lower bound missing from independent screen",
+    "previous": "Erfinde einen dritten Fall mit gleichem Mittel, aber anderem Risiko. Zeichne die Treppe und entscheide zuerst mit einer Untergrenze und dann ohne.",
+    "previous_en": "Invent a third case with the same mean but different risk. Draw its staircase. Decide once with a minimum target and once without."
+  },
+  "apply/b1": {
+    "issue": "Missing transaction dates and direction",
+    "previous": "Zeichne für einen fiktiven Betrieb zwei Monatsleisten. Trage eine sofortige Zahlung, einen Zielverkauf und eine Kreditaufnahme jeweils richtig ein."
+  },
+  "apply/63": {
+    "issue": "No aspects supplied",
+    "previous": "Kürze einen Bericht auf die zwei im Auftrag verlangten Aspekte. Markiere im Original die Belegstelle für jede Aussage deiner Fassung."
+  },
+  "apply/g8": {
+    "issue": "Specify the pair of connectors",
+    "previous": "Schreibe eine Aufzählung mit zwei Tätigkeiten und eine mit zwei Gegenständen. Verschiebe das erste Bindewort und beschreibe den Bedeutungswechsel."
+  },
+  "apply/85": {
+    "issue": "No amounts, dates or source given",
+    "previous": "Ordne im Übungsabschluss eine Maschine, eine vorausbezahlte Versicherung, einen Warenbestand und eine ungewisse Verpflichtung zu. Begründe jeweils Stichtag und Betrag mit den Kursregeln."
+  },
+  "mission/en10/transfer": {
+    "issue": "Short model could be mistaken for a full talk",
+    "previous": "More items were repaired, yet the success rate fell from 60 to 50 per cent. The team may have received harder cases. I’d record the main reasons repairs fail before funding a workshop on the most common problem. A larger workload alone doesn’t tell us which skill is missing."
+  },
+  "hall/BM/0/0": {
+    "issue": "Booking and balance effect depend on asset, amount and settlement",
+    "previous": "Du kaufst auf Ziel und zahlst später. Buche beide Schritte ohne Steuer und erkläre die Bilanzwirkung."
+  },
+  "case/case-1-2/1": {
+    "issue": "The credit depends on returned value",
+    "previous": "Der Kunde schickt ein Drittel der Ware zurück und erhält eine Gutschrift. Welcher Betrag bleibt offen?"
+  },
+  "case/case-1-5/1": {
+    "issue": "Missing requested operation",
+    "previous": "Für 300 € netto plus 20 % USt montiert ein zweiter Betrieb die Maschine vor dem ersten Einsatz. Die Montage gehört laut Aufgabe zu den Anschaffungskosten. Zahlung per Bank."
+  },
+  "case/case-7-3/0": {
+    "issue": "Target warehouse ratios missing",
+    "previous": "Der Jahreswareneinsatz beträgt 240.000 €. Das Lager steht zu Beginn mit 50.000 € und am Ende mit 30.000 € zu Einstandspreisen in den Büchern. Nutze das einfache Mittel und ein 360-Tage-Jahr."
+  },
+  "case/case-8-4/0": {
+    "issue": "Place versus entire course",
+    "previous": "Ein Studio verkauft monatlich 100 Kurse zu 50 €. Variable Kosten 20 € je Kurs. Ein Preis von 45 € soll neue Käufer bringen. Wie viele Kurse wären für denselben gesamten Deckungsbeitrag nötig?",
+    "previous_solution": "Bisher 100 × 30 = 3.000 €. Neu 25 € Beitrag je Kurs, also 3.000 ÷ 25 = 120 Kurse. Absatz müsste bei unveränderten übrigen Kosten um 20 % steigen."
+  },
+  "case/case-1-1/0": {
+    "issue": "VAT recovery originally implicit",
+    "previous": "Ein Händler kauft auf Ziel Waren um 1.000 € netto. Auf der Rechnung stehen 10 % Sofortrabatt und 20 % USt. Nutze das Konto Wareneinkauf. Erkläre und buche die Rechnung."
+  }
+}

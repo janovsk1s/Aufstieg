@@ -1,0 +1,66 @@
+[
+  {
+    "id": "de-paket-1",
+    "topic": "Wem gehört der Abend?",
+    "headline": "Der freie Platz nach acht",
+    "body": "Kurz nach acht zieht der Hausmeister einen zweiten Stapel Stühle aus dem Abstellraum. Im Erdgeschoß des Bezirksamts beginnt die offene Lernzeit. Wer still arbeiten will, darf hier bis zehn bleiben. Im September erprobte die Gemeinde eine Reservierung. Die Hälfte der vierzig Plätze war bis zum Vorabend buchbar. Die andere Hälfte blieb für spontane Gäste frei.\n\nDas Amt meldet für zwanzig Abende 356 Reservierungen. An 96 dieser gebuchten Plätze erschien niemand. Wie viele Menschen ohne Reservierung abgewiesen wurden, ist unbekannt. Die Mitarbeiterinnen zählten nur im Saal. Eine Besucherin aus der Pflege erzählt, sie kenne ihren Dienstschluss oft erst am selben Nachmittag. Eine Reservierung hätte ihr bisher selten geholfen.\n\nDer Hausmeister möchte freie Plätze nach einer Viertelstunde weitergeben. Ein Vater hält das für unfair gegenüber Menschen, die auf einen verspäteten Bus angewiesen sind. Nun überlegt der Bezirk, auch die übrigen Plätze buchbar zu machen. In der Begründung heißt es, das rege Interesse zeige, dass die Reservierung für alle funktioniere.",
+    "prompts": [
+      "Erkläre die Zugangsregeln und den Streit um nicht genutzte Plätze.",
+      "Prüfe die Behauptung des Bezirks mit zwei Textbelegen. Benenne eine fehlende Information.",
+      "Empfiehl eine Regel für vier Wochen und erläutere, woran ihr ihren Erfolg erkennen würdet."
+    ],
+    "questions": [
+      "Lies aus deiner Erörterung eine Stelle vor, an der du zwei Interessen gegeneinander abwägst. Welche Seite kommt zu kurz?",
+      "Dein Leserbrief erreicht auch Menschen mit festen Arbeitszeiten. Zeige, wie du sie ansprichst, und rechtfertige den Ton.",
+      "Ein Leser hält jede Ausnahme für unfair. Antworte und formuliere einen Satz aus deinem Leserbrief präziser."
+    ]
+  },
+  {
+    "id": "de-paket-2",
+    "topic": "Lernen im Betrieb",
+    "headline": "Drei Minuten vor dem Wechsel",
+    "body": "In der Verpackungshalle eines Versandbetriebs beginnt jede Spätschicht seit Kurzem mit einer Frage. Eine Kollegin aus der Frühschicht beschreibt ein Problem vom Vormittag. Die nächste Schicht soll erklären, wie sie in diesem Fall vorgehen würde. Erst danach wird die Lösung gezeigt. Pro Übergabe sind drei Minuten vorgesehen.\n\nIm ersten Monat meldete die Halle neun falsch etikettierte Sendungen, im Monat davor waren es vierzehn. Die Leitung wertet das als Erfolg. Allerdings wurden im selben Monat die Etiketten größer gedruckt. Auch die Zahl der insgesamt verschickten Pakete veröffentlichte der Betrieb nicht. Eine Mitarbeiterin berichtet, sie traue sich inzwischen, bei unklaren Aufträgen nachzufragen. Ein Kollege sagt, die schnelle Runde sei für neue Beschäftigte schwer zu verfolgen.\n\nDie Personalvertretung schlägt vor, zusätzlich eine bezahlte Viertelstunde pro Woche für schwierige Fälle vorzusehen. Dagegen wendet die Leitung ein, ein längeres Treffen lasse sich mit den Abholzeiten nur schwer vereinbaren. Im nächsten Monat soll der Versuch auf eine zweite Halle ausgedehnt werden.",
+    "prompts": [
+      "Stelle den Ablauf und zwei unterschiedliche Beobachtungen aus dem Betrieb vor.",
+      "Erkläre, warum die Fehlerzahlen mehrere Deutungen zulassen. Nenne zwei Einflüsse.",
+      "Entwirf einen Vergleich für die zweite Halle. Begründe deinen Vorschlag gegenüber der Leitung."
+    ],
+    "questions": [
+      "Zeige in deiner Zusammenfassung, wie du fremde Aussagen wiedergibst. Welche Formulierung klingt nach deiner eigenen Wertung?",
+      "Mit welchem Satz deiner Meinungsrede willst du skeptische Kolleginnen und Kollegen überzeugen? Erkläre das sprachliche Mittel.",
+      "Die Leitung lehnt bezahlte Lernzeit ab. Formuliere den Schluss der Rede mit einem konkreten Gegenangebot neu."
+    ]
+  },
+  {
+    "id": "de-paket-3",
+    "topic": "Stadt und Geschwindigkeit",
+    "headline": "Eine Minute am Übergang",
+    "body": "Vom Rathaus zum Markt kommt die Straßenbahn seit Oktober eine Minute schneller. Das ergibt eine Auswertung von zehn Fahrten an Werktagen zwischen sieben und acht Uhr. An zwei Kreuzungen erhält die Bahn nun früher Grün. Die Stadt spricht von einer gewonnenen Minute für alle, die sich im Viertel bewegen.\n\nFür einen Übergang vor der Bücherei hat die Nachbarschaft eigene Zahlen gesammelt. An einem Dienstag warteten dort zwanzig Personen im Schnitt 74 Sekunden auf Grün. Eine Messung vor der Umstellung fehlt. Ein Schüler sagt, er gehe inzwischen einen Umweg. Die Leiterin der Bücherei freut sich dagegen über die verlässlichere Ankunft der Straßenbahn. Zwei Mal pro Woche kommen Schulklassen mit ihr zur ersten Lesestunde.\n\nDer Verkehrsbeirat muss über eine zweite Strecke entscheiden. Ein Mitglied schlägt vor, vor dem Beschluss neben den Fahrzeiten auch die Wartezeiten an den Übergängen zu erfassen. Der Vorsitzende fürchtet, damit gehe wieder ein ganzer Monat verloren. Auf dem Tisch liegt bereits ein Plakat mit der Aufschrift „Unsere Stadt gewinnt Zeit“.",
+    "prompts": [
+      "Fasse die beiden Messungen zusammen und grenze ihre Aussagekraft ein.",
+      "Analysiere die Wirkung des Wortes „alle“ und des Plakats anhand des Textes.",
+      "Formuliere eine begründete Empfehlung für den Beirat. Gehe auf den Einwand des Vorsitzenden ein."
+    ],
+    "questions": [
+      "Lies eine Passage deiner Textanalyse vor. Wie leitest du die behauptete Wirkung tatsächlich von einer Textstelle ab?",
+      "Welche Formulierung in deinem Kommentar bewertet, welche informiert? Belege den Unterschied an deinem Wortlaut.",
+      "Eine Person mit eingeschränkter Mobilität widerspricht deinem Vorschlag. Überarbeite einen Satz und begründe die Änderung."
+    ]
+  },
+  {
+    "id": "de-paket-4",
+    "topic": "Was wir aufbewahren",
+    "headline": "Eine Stimme, zwei Geschichten",
+    "body": "Als die Gemeindebücherei im Frühjahr alte Tonaufnahmen sammelte, brachte ein Mann eine Kassette mit. Zu hören ist seine Mutter beim Erzählen über ihren ersten Arbeitstag. Nach sieben Minuten unterbricht ein Kind die Aufnahme mit einer Frage. Dann folgt eine lange Pause. Für eine Hörstation kürzte die Bücherei das Gespräch auf drei Minuten. Frage und Pause sind darin nicht mehr zu hören.\n\nDer Sohn hatte der Vorführung in der Bücherei zugestimmt. Von einer Veröffentlichung im Internet sei damals keine Rede gewesen, sagt er. Eine Mitarbeiterin will mit einem Onlinearchiv auch frühere Bewohnerinnen und Bewohner erreichen. Sie schlägt vor, neben dem Ausschnitt eine Inhaltsangabe und einen Hinweis auf die Kürzungen anzubieten. Der Sohn entgegnet, gerade die Pause erzähle etwas, das in keiner Inhaltsangabe stehe.\n\nEine Schulklasse hörte beide Fassungen. Einige Jugendliche fanden den Ausschnitt verständlicher, andere bezeichneten ihn als zu glatt. Über die Aufnahme selbst wurde lange diskutiert. Wer künftig entscheiden soll, welche Fassung zugänglich ist, blieb offen.",
+    "prompts": [
+      "Beschreibe, was in den beiden Fassungen zu hören ist und was fehlt.",
+      "Erläutere zwei mögliche Wirkungen der Pause. Trenne Beobachtung und Deutung.",
+      "Entwirf eine Empfehlung zum Umgang mit dem Material. Beziehe Reichweite und Zustimmung ein."
+    ],
+    "questions": [
+      "Lies eine Deutung aus deiner Textinterpretation vor. Welche Beobachtung am Original spricht dafür, welche andere Lesart ist möglich?",
+      "Welchen Bezug zum Zeitungsbeitrag stellst du in deinem Leserbrief her? Zeige, wo du zum eigenen Standpunkt übergehst.",
+      "Der Redaktion ist dein Vorschlag zu pauschal. Formuliere eine konkrete Bedingung für die Veröffentlichung und begründe sie."
+    ]
+  }
+]

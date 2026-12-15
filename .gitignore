@@ -4,7 +4,14 @@
 *.zip
 *.mp4
 *.avi
+*.lnk
 *.partial
+*.apk
+*.apk.idsig
+/FLUX-Mobile-*.html
+/FLUX-Mobile/build/
+FLUX-Academy-*.json
+FLUX-Mobile-*.json
 
 # Godot caches and local settings
 .godot/
@@ -14,6 +21,8 @@ export_credentials.cfg
 *.key
 *.pfx
 *.p12
+*.jks
+*.dpapi
 
 # Player profiles and test output
 stand.json
@@ -25,3 +34,13 @@ flux2.json
 __pycache__/
 .DS_Store
 Thumbs.db
+
+# Local BRP evidence, outside the distributable assets and reports
+brp-evidence-v*/
+*.jsonl
+brp-private/
+
+# Local study priorities and printable derivatives
+/output/pdf/FLUX-Weeks/
+/output/pdf/
+/output/recordings/

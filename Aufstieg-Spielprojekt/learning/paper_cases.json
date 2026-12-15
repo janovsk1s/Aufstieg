@@ -1,0 +1,3734 @@
+[
+  {
+    "id": "paper-04-0-0",
+    "catalogue": 4,
+    "kind": "open",
+    "form": 0,
+    "draw": 0,
+    "params": [
+      136,
+      15
+    ],
+    "places": 0,
+    "key": 160.0,
+    "de": [
+      "Der alte Preis",
+      "Nach 15 % Rabatt steht ein Gerät um 136 € im Regal. Wie hoch war der Preis vor dem Rabatt?",
+      "Der alte Preis x entspricht 100 %. Vom alten Preis bleiben 85 %. Daher x · 0,85 = 136. Durch den Faktor teilen ergibt 160 €.",
+      "€"
+    ],
+    "en": [
+      "Original price",
+      "A device costs €136 after a 15% discount. What was its price before the reduction?",
+      "The old price x is the 100% base. The shop charges 85% of it. Divide 136 by 0.85 to get €160.",
+      "€"
+    ],
+    "diagnostic": {
+      "value": 156.4,
+      "de": "Rabatt aufgeschlagen? War der Preis vor oder nach dem Rabatt die Bezugsgröße?",
+      "en": "Added the discount back? Which price was the original base?"
+    }
+  },
+  {
+    "id": "paper-04-0-1",
+    "catalogue": 4,
+    "kind": "open",
+    "form": 0,
+    "draw": 1,
+    "params": [
+      220,
+      12
+    ],
+    "places": 0,
+    "key": 250.0,
+    "de": [
+      "Der alte Preis",
+      "Nach 12 % Rabatt steht ein Gerät um 220 € im Regal. Wie hoch war der Preis vor dem Rabatt?",
+      "Der alte Preis x entspricht 100 %. Vom alten Preis bleiben 88 %. Daher x · 0,88 = 220. Durch den Faktor teilen ergibt 250 €.",
+      "€"
+    ],
+    "en": [
+      "Original price",
+      "A device costs €220 after a 12% discount. What was its price before the reduction?",
+      "The old price x is the 100% base. The shop charges 88% of it. Divide 220 by 0.88 to get €250.",
+      "€"
+    ],
+    "diagnostic": {
+      "value": 246.4,
+      "de": "Rabatt aufgeschlagen? War der Preis vor oder nach dem Rabatt die Bezugsgröße?",
+      "en": "Added the discount back? Which price was the original base?"
+    }
+  },
+  {
+    "id": "paper-04-0-2",
+    "catalogue": 4,
+    "kind": "open",
+    "form": 0,
+    "draw": 2,
+    "params": [
+      324,
+      10
+    ],
+    "places": 0,
+    "key": 360.0,
+    "de": [
+      "Der alte Preis",
+      "Nach 10 % Rabatt steht ein Gerät um 324 € im Regal. Wie hoch war der Preis vor dem Rabatt?",
+      "Der alte Preis x entspricht 100 %. Vom alten Preis bleiben 90 %. Daher x · 0,9 = 324. Durch den Faktor teilen ergibt 360 €.",
+      "€"
+    ],
+    "en": [
+      "Original price",
+      "A device costs €324 after a 10% discount. What was its price before the reduction?",
+      "The old price x is the 100% base. The shop charges 90% of it. Divide 324 by 0.9 to get €360.",
+      "€"
+    ],
+    "diagnostic": {
+      "value": 356.4,
+      "de": "Rabatt aufgeschlagen? War der Preis vor oder nach dem Rabatt die Bezugsgröße?",
+      "en": "Added the discount back? Which price was the original base?"
+    }
+  },
+  {
+    "id": "paper-04-0-3",
+    "catalogue": 4,
+    "kind": "open",
+    "form": 0,
+    "draw": 3,
+    "params": [
+      238,
+      15
+    ],
+    "places": 0,
+    "key": 280.0,
+    "de": [
+      "Der alte Preis",
+      "Nach 15 % Rabatt steht ein Gerät um 238 € im Regal. Wie hoch war der Preis vor dem Rabatt?",
+      "Der alte Preis x entspricht 100 %. Vom alten Preis bleiben 85 %. Daher x · 0,85 = 238. Durch den Faktor teilen ergibt 280 €.",
+      "€"
+    ],
+    "en": [
+      "Original price",
+      "A device costs €238 after a 15% discount. What was its price before the reduction?",
+      "The old price x is the 100% base. The shop charges 85% of it. Divide 238 by 0.85 to get €280.",
+      "€"
+    ],
+    "diagnostic": {
+      "value": 273.7,
+      "de": "Rabatt aufgeschlagen? War der Preis vor oder nach dem Rabatt die Bezugsgröße?",
+      "en": "Added the discount back? Which price was the original base?"
+    }
+  },
+  {
+    "id": "paper-04-1-0",
+    "catalogue": 4,
+    "kind": "open",
+    "form": 1,
+    "draw": 0,
+    "params": [
+      12
+    ],
+    "places": 1,
+    "key": 13.6,
+    "de": [
+      "Wieder aufholen",
+      "Die Fahrgastzahl ist um 12 % gesunken. Um wie viel Prozent muss sie vom neuen Stand aus steigen, um den alten Stand zu erreichen? Runde auf eine Dezimalstelle.",
+      "Setze den alten Stand auf 100. Jetzt sind es 88. Die fehlenden 12 beziehen sich auf 88. Gesucht ist 100 · 12 / 88 = 13,6 %.",
+      "%"
+    ],
+    "en": [
+      "Back to normal",
+      "Passenger numbers fell by 12%. By what percentage must the new figure rise to return to the original level? Round to one decimal place.",
+      "Start at 100. The new base is 88. Restoring 12 relative to 88 takes a rise of 100 × 12 / 88 = 13.6%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 12,
+      "de": "Gleicher Prozentsatz? Worauf beziehen sich die 100 % jetzt?",
+      "en": "Same percentage? Which amount represents 100% now?"
+    }
+  },
+  {
+    "id": "paper-04-1-1",
+    "catalogue": 4,
+    "kind": "open",
+    "form": 1,
+    "draw": 1,
+    "params": [
+      16
+    ],
+    "places": 1,
+    "key": 19.0,
+    "de": [
+      "Wieder aufholen",
+      "Die Fahrgastzahl ist um 16 % gesunken. Um wie viel Prozent muss sie vom neuen Stand aus steigen, um den alten Stand zu erreichen? Runde auf eine Dezimalstelle.",
+      "Setze den alten Stand auf 100. Jetzt sind es 84. Die fehlenden 16 beziehen sich auf 84. Gesucht ist 100 · 16 / 84 = 19 %.",
+      "%"
+    ],
+    "en": [
+      "Back to normal",
+      "Passenger numbers fell by 16%. By what percentage must the new figure rise to return to the original level? Round to one decimal place.",
+      "Start at 100. The new base is 84. Restoring 16 relative to 84 takes a rise of 100 × 16 / 84 = 19%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 16,
+      "de": "Gleicher Prozentsatz? Worauf beziehen sich die 100 % jetzt?",
+      "en": "Same percentage? Which amount represents 100% now?"
+    }
+  },
+  {
+    "id": "paper-04-1-2",
+    "catalogue": 4,
+    "kind": "open",
+    "form": 1,
+    "draw": 2,
+    "params": [
+      20
+    ],
+    "places": 1,
+    "key": 25.0,
+    "de": [
+      "Wieder aufholen",
+      "Die Fahrgastzahl ist um 20 % gesunken. Um wie viel Prozent muss sie vom neuen Stand aus steigen, um den alten Stand zu erreichen? Runde auf eine Dezimalstelle.",
+      "Setze den alten Stand auf 100. Jetzt sind es 80. Die fehlenden 20 beziehen sich auf 80. Gesucht ist 100 · 20 / 80 = 25 %.",
+      "%"
+    ],
+    "en": [
+      "Back to normal",
+      "Passenger numbers fell by 20%. By what percentage must the new figure rise to return to the original level? Round to one decimal place.",
+      "Start at 100. The new base is 80. Restoring 20 relative to 80 takes a rise of 100 × 20 / 80 = 25%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 20,
+      "de": "Gleicher Prozentsatz? Worauf beziehen sich die 100 % jetzt?",
+      "en": "Same percentage? Which amount represents 100% now?"
+    }
+  },
+  {
+    "id": "paper-04-1-3",
+    "catalogue": 4,
+    "kind": "open",
+    "form": 1,
+    "draw": 3,
+    "params": [
+      25
+    ],
+    "places": 1,
+    "key": 33.3,
+    "de": [
+      "Wieder aufholen",
+      "Die Fahrgastzahl ist um 25 % gesunken. Um wie viel Prozent muss sie vom neuen Stand aus steigen, um den alten Stand zu erreichen? Runde auf eine Dezimalstelle.",
+      "Setze den alten Stand auf 100. Jetzt sind es 75. Die fehlenden 25 beziehen sich auf 75. Gesucht ist 100 · 25 / 75 = 33,3 %.",
+      "%"
+    ],
+    "en": [
+      "Back to normal",
+      "Passenger numbers fell by 25%. By what percentage must the new figure rise to return to the original level? Round to one decimal place.",
+      "Start at 100. The new base is 75. Restoring 25 relative to 75 takes a rise of 100 × 25 / 75 = 33.3%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 25,
+      "de": "Gleicher Prozentsatz? Worauf beziehen sich die 100 % jetzt?",
+      "en": "Same percentage? Which amount represents 100% now?"
+    }
+  },
+  {
+    "id": "paper-12-0-0",
+    "catalogue": 12,
+    "kind": "open",
+    "form": 0,
+    "draw": 0,
+    "params": [
+      73,
+      12,
+      7,
+      746
+    ],
+    "places": 0,
+    "key": 47,
+    "de": [
+      "An der Kassa",
+      "73 Tickets bringen 746 €. Jedes kostet entweder 12 € für Erwachsene oder 7 € für Kinder. Wie viele Erwachsenentickets wurden verkauft?",
+      "x + y = 73 und 12x + 7y = 746. Setze y = 73 − x ein. Jedes Erwachsenenticket bringt 5 € mehr. Daraus folgen 47 Erwachsenentickets.",
+      "Tickets"
+    ],
+    "en": [
+      "Box office",
+      "A venue sells 73 tickets for €746. Each ticket costs either €12 for an adult or €7 for a child. How many adult tickets were sold?",
+      "x + y = 73 and 12x + 7y = 746. Substitute y = 73 − x. Each adult adds €5 over a child. The result is 47 adult tickets.",
+      "tickets"
+    ],
+    "diagnostic": {
+      "value": 26.0,
+      "de": "Kindertickets gezählt? Welche Gruppe war gesucht?",
+      "en": "Counted child tickets? Which group was requested?"
+    }
+  },
+  {
+    "id": "paper-12-0-1",
+    "catalogue": 12,
+    "kind": "open",
+    "form": 0,
+    "draw": 1,
+    "params": [
+      86,
+      14,
+      9,
+      964
+    ],
+    "places": 0,
+    "key": 38,
+    "de": [
+      "An der Kassa",
+      "86 Tickets bringen 964 €. Jedes kostet entweder 14 € für Erwachsene oder 9 € für Kinder. Wie viele Erwachsenentickets wurden verkauft?",
+      "x + y = 86 und 14x + 9y = 964. Setze y = 86 − x ein. Jedes Erwachsenenticket bringt 5 € mehr. Daraus folgen 38 Erwachsenentickets.",
+      "Tickets"
+    ],
+    "en": [
+      "Box office",
+      "A venue sells 86 tickets for €964. Each ticket costs either €14 for an adult or €9 for a child. How many adult tickets were sold?",
+      "x + y = 86 and 14x + 9y = 964. Substitute y = 86 − x. Each adult adds €5 over a child. The result is 38 adult tickets.",
+      "tickets"
+    ],
+    "diagnostic": {
+      "value": 48.0,
+      "de": "Kindertickets gezählt? Welche Gruppe war gesucht?",
+      "en": "Counted child tickets? Which group was requested?"
+    }
+  },
+  {
+    "id": "paper-12-0-2",
+    "catalogue": 12,
+    "kind": "open",
+    "form": 0,
+    "draw": 2,
+    "params": [
+      91,
+      15,
+      8,
+      1190
+    ],
+    "places": 0,
+    "key": 66,
+    "de": [
+      "An der Kassa",
+      "91 Tickets bringen 1190 €. Jedes kostet entweder 15 € für Erwachsene oder 8 € für Kinder. Wie viele Erwachsenentickets wurden verkauft?",
+      "x + y = 91 und 15x + 8y = 1190. Setze y = 91 − x ein. Jedes Erwachsenenticket bringt 7 € mehr. Daraus folgen 66 Erwachsenentickets.",
+      "Tickets"
+    ],
+    "en": [
+      "Box office",
+      "A venue sells 91 tickets for €1190. Each ticket costs either €15 for an adult or €8 for a child. How many adult tickets were sold?",
+      "x + y = 91 and 15x + 8y = 1190. Substitute y = 91 − x. Each adult adds €7 over a child. The result is 66 adult tickets.",
+      "tickets"
+    ],
+    "diagnostic": {
+      "value": 25.0,
+      "de": "Kindertickets gezählt? Welche Gruppe war gesucht?",
+      "en": "Counted child tickets? Which group was requested?"
+    }
+  },
+  {
+    "id": "paper-12-0-3",
+    "catalogue": 12,
+    "kind": "open",
+    "form": 0,
+    "draw": 3,
+    "params": [
+      68,
+      11,
+      6,
+      618
+    ],
+    "places": 0,
+    "key": 42,
+    "de": [
+      "An der Kassa",
+      "68 Tickets bringen 618 €. Jedes kostet entweder 11 € für Erwachsene oder 6 € für Kinder. Wie viele Erwachsenentickets wurden verkauft?",
+      "x + y = 68 und 11x + 6y = 618. Setze y = 68 − x ein. Jedes Erwachsenenticket bringt 5 € mehr. Daraus folgen 42 Erwachsenentickets.",
+      "Tickets"
+    ],
+    "en": [
+      "Box office",
+      "A venue sells 68 tickets for €618. Each ticket costs either €11 for an adult or €6 for a child. How many adult tickets were sold?",
+      "x + y = 68 and 11x + 6y = 618. Substitute y = 68 − x. Each adult adds €5 over a child. The result is 42 adult tickets.",
+      "tickets"
+    ],
+    "diagnostic": {
+      "value": 26.0,
+      "de": "Kindertickets gezählt? Welche Gruppe war gesucht?",
+      "en": "Counted child tickets? Which group was requested?"
+    }
+  },
+  {
+    "id": "paper-12-1-0",
+    "catalogue": 12,
+    "kind": "open",
+    "form": 1,
+    "draw": 0,
+    "params": [
+      31,
+      4,
+      7,
+      166
+    ],
+    "places": 0,
+    "key": 68,
+    "de": [
+      "Volle Kisten",
+      "Eine Lieferung umfasst 31 volle Kisten zu je 4 oder 7 Flaschen. Es sind insgesamt 166 Flaschen. Wie viele Flaschen befinden sich in den kleinen Kisten zusammen?",
+      "Mit x kleinen Kisten gilt 4x + 7(31 − x) = 166. Das ergibt x = 17 Kisten. Jede enthält 4 Flaschen, also insgesamt 68 Flaschen.",
+      "Flaschen"
+    ],
+    "en": [
+      "Full crates",
+      "A shipment of 31 full crates contains 166 bottles. Each crate holds 4 or 7 bottles. How many bottles in total are in the small crates?",
+      "For x small crates, 4x + 7(31 − x) = 166. There are 17 small crates. Multiply by 4 bottles per crate to get 68 bottles.",
+      "bottles"
+    ],
+    "diagnostic": {
+      "value": 17.0,
+      "de": "Kisten gezählt? Wie viele Flaschen enthält jede kleine Kiste?",
+      "en": "Counted crates? How many bottles does each small crate hold?"
+    }
+  },
+  {
+    "id": "paper-12-1-1",
+    "catalogue": 12,
+    "kind": "open",
+    "form": 1,
+    "draw": 1,
+    "params": [
+      25,
+      6,
+      10,
+      214
+    ],
+    "places": 0,
+    "key": 54,
+    "de": [
+      "Volle Kisten",
+      "Eine Lieferung umfasst 25 volle Kisten zu je 6 oder 10 Flaschen. Es sind insgesamt 214 Flaschen. Wie viele Flaschen befinden sich in den kleinen Kisten zusammen?",
+      "Mit x kleinen Kisten gilt 6x + 10(25 − x) = 214. Das ergibt x = 9 Kisten. Jede enthält 6 Flaschen, also insgesamt 54 Flaschen.",
+      "Flaschen"
+    ],
+    "en": [
+      "Full crates",
+      "A shipment of 25 full crates contains 214 bottles. Each crate holds 6 or 10 bottles. How many bottles in total are in the small crates?",
+      "For x small crates, 6x + 10(25 − x) = 214. There are 9 small crates. Multiply by 6 bottles per crate to get 54 bottles.",
+      "bottles"
+    ],
+    "diagnostic": {
+      "value": 9.0,
+      "de": "Kisten gezählt? Wie viele Flaschen enthält jede kleine Kiste?",
+      "en": "Counted crates? How many bottles does each small crate hold?"
+    }
+  },
+  {
+    "id": "paper-12-1-2",
+    "catalogue": 12,
+    "kind": "open",
+    "form": 1,
+    "draw": 2,
+    "params": [
+      42,
+      3,
+      8,
+      206
+    ],
+    "places": 0,
+    "key": 78,
+    "de": [
+      "Volle Kisten",
+      "Eine Lieferung umfasst 42 volle Kisten zu je 3 oder 8 Flaschen. Es sind insgesamt 206 Flaschen. Wie viele Flaschen befinden sich in den kleinen Kisten zusammen?",
+      "Mit x kleinen Kisten gilt 3x + 8(42 − x) = 206. Das ergibt x = 26 Kisten. Jede enthält 3 Flaschen, also insgesamt 78 Flaschen.",
+      "Flaschen"
+    ],
+    "en": [
+      "Full crates",
+      "A shipment of 42 full crates contains 206 bottles. Each crate holds 3 or 8 bottles. How many bottles in total are in the small crates?",
+      "For x small crates, 3x + 8(42 − x) = 206. There are 26 small crates. Multiply by 3 bottles per crate to get 78 bottles.",
+      "bottles"
+    ],
+    "diagnostic": {
+      "value": 26.0,
+      "de": "Kisten gezählt? Wie viele Flaschen enthält jede kleine Kiste?",
+      "en": "Counted crates? How many bottles does each small crate hold?"
+    }
+  },
+  {
+    "id": "paper-12-1-3",
+    "catalogue": 12,
+    "kind": "open",
+    "form": 1,
+    "draw": 3,
+    "params": [
+      39,
+      5,
+      9,
+      287
+    ],
+    "places": 0,
+    "key": 80,
+    "de": [
+      "Volle Kisten",
+      "Eine Lieferung umfasst 39 volle Kisten zu je 5 oder 9 Flaschen. Es sind insgesamt 287 Flaschen. Wie viele Flaschen befinden sich in den kleinen Kisten zusammen?",
+      "Mit x kleinen Kisten gilt 5x + 9(39 − x) = 287. Das ergibt x = 16 Kisten. Jede enthält 5 Flaschen, also insgesamt 80 Flaschen.",
+      "Flaschen"
+    ],
+    "en": [
+      "Full crates",
+      "A shipment of 39 full crates contains 287 bottles. Each crate holds 5 or 9 bottles. How many bottles in total are in the small crates?",
+      "For x small crates, 5x + 9(39 − x) = 287. There are 16 small crates. Multiply by 5 bottles per crate to get 80 bottles.",
+      "bottles"
+    ],
+    "diagnostic": {
+      "value": 16.0,
+      "de": "Kisten gezählt? Wie viele Flaschen enthält jede kleine Kiste?",
+      "en": "Counted crates? How many bottles does each small crate hold?"
+    }
+  },
+  {
+    "id": "paper-13-0-0",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 0,
+    "draw": 0,
+    "params": [
+      60,
+      574,
+      242
+    ],
+    "places": 0,
+    "key": 19,
+    "de": [
+      "Drei Menüs",
+      "Eine Küche verkauft 60 Menüs. A, B und C kosten 6, 9 bzw. 13 € und erfordern 2, 3 bzw. 7 Arbeitsminuten. Erlös 574 €, Aufwand 242 Minuten. Wie oft wurde C verkauft? Löse am Gerät und prüfe.",
+      "x, y, z zählen A, B, C. Löse am Gerät x+y+z=60, 6x+9y+13z=574, 2x+3y+7z=242. Ergebnis (14 | 27 | 19). Prüfe jede Summe durch Einsetzen. z zählt Verkäufe, keine Euro.",
+      "Menüs C"
+    ],
+    "en": [
+      "Three meals",
+      "A kitchen sells 60 meals. A, B and C cost €6, €9 and €13 and take 2, 3 and 7 staff minutes respectively. Revenue is €574 for 242 staff minutes. How many C meals? Solve with a tool and check.",
+      "x, y, z count A, B, C. Enter x+y+z=60, 6x+9y+13z=574, 2x+3y+7z=242 in a system solver. It returns (14, 27, 19). Substitute to check all three totals. z counts sales, not euros.",
+      "C meals"
+    ],
+    "diagnostic": {
+      "value": 27.0,
+      "de": "Menü B abgelesen? Ordne die Variablen den drei Menüs zu.",
+      "en": "Read the count for B? Link each variable to its meal."
+    }
+  },
+  {
+    "id": "paper-13-0-1",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 0,
+    "draw": 1,
+    "params": [
+      64,
+      617,
+      275
+    ],
+    "places": 0,
+    "key": 26,
+    "de": [
+      "Drei Menüs",
+      "Eine Küche verkauft 64 Menüs. A, B und C kosten 6, 9 bzw. 13 € und erfordern 2, 3 bzw. 7 Arbeitsminuten. Erlös 617 €, Aufwand 275 Minuten. Wie oft wurde C verkauft? Löse am Gerät und prüfe.",
+      "x, y, z zählen A, B, C. Löse am Gerät x+y+z=64, 6x+9y+13z=617, 2x+3y+7z=275. Ergebnis (21 | 17 | 26). Prüfe jede Summe durch Einsetzen. z zählt Verkäufe, keine Euro.",
+      "Menüs C"
+    ],
+    "en": [
+      "Three meals",
+      "A kitchen sells 64 meals. A, B and C cost €6, €9 and €13 and take 2, 3 and 7 staff minutes respectively. Revenue is €617 for 275 staff minutes. How many C meals? Solve with a tool and check.",
+      "x, y, z count A, B, C. Enter x+y+z=64, 6x+9y+13z=617, 2x+3y+7z=275 in a system solver. It returns (21, 17, 26). Substitute to check all three totals. z counts sales, not euros.",
+      "C meals"
+    ],
+    "diagnostic": {
+      "value": 17.0,
+      "de": "Menü B abgelesen? Ordne die Variablen den drei Menüs zu.",
+      "en": "Read the count for B? Link each variable to its meal."
+    }
+  },
+  {
+    "id": "paper-13-0-2",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 0,
+    "draw": 2,
+    "params": [
+      54,
+      476,
+      188
+    ],
+    "places": 0,
+    "key": 11,
+    "de": [
+      "Drei Menüs",
+      "Eine Küche verkauft 54 Menüs. A, B und C kosten 6, 9 bzw. 13 € und erfordern 2, 3 bzw. 7 Arbeitsminuten. Erlös 476 €, Aufwand 188 Minuten. Wie oft wurde C verkauft? Löse am Gerät und prüfe.",
+      "x, y, z zählen A, B, C. Löse am Gerät x+y+z=54, 6x+9y+13z=476, 2x+3y+7z=188. Ergebnis (18 | 25 | 11). Prüfe jede Summe durch Einsetzen. z zählt Verkäufe, keine Euro.",
+      "Menüs C"
+    ],
+    "en": [
+      "Three meals",
+      "A kitchen sells 54 meals. A, B and C cost €6, €9 and €13 and take 2, 3 and 7 staff minutes respectively. Revenue is €476 for 188 staff minutes. How many C meals? Solve with a tool and check.",
+      "x, y, z count A, B, C. Enter x+y+z=54, 6x+9y+13z=476, 2x+3y+7z=188 in a system solver. It returns (18, 25, 11). Substitute to check all three totals. z counts sales, not euros.",
+      "C meals"
+    ],
+    "diagnostic": {
+      "value": 25.0,
+      "de": "Menü B abgelesen? Ordne die Variablen den drei Menüs zu.",
+      "en": "Read the count for B? Link each variable to its meal."
+    }
+  },
+  {
+    "id": "paper-13-0-3",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 0,
+    "draw": 3,
+    "params": [
+      68,
+      608,
+      264
+    ],
+    "places": 0,
+    "key": 23,
+    "de": [
+      "Drei Menüs",
+      "Eine Küche verkauft 68 Menüs. A, B und C kosten 6, 9 bzw. 13 € und erfordern 2, 3 bzw. 7 Arbeitsminuten. Erlös 608 €, Aufwand 264 Minuten. Wie oft wurde C verkauft? Löse am Gerät und prüfe.",
+      "x, y, z zählen A, B, C. Löse am Gerät x+y+z=68, 6x+9y+13z=608, 2x+3y+7z=264. Ergebnis (32 | 13 | 23). Prüfe jede Summe durch Einsetzen. z zählt Verkäufe, keine Euro.",
+      "Menüs C"
+    ],
+    "en": [
+      "Three meals",
+      "A kitchen sells 68 meals. A, B and C cost €6, €9 and €13 and take 2, 3 and 7 staff minutes respectively. Revenue is €608 for 264 staff minutes. How many C meals? Solve with a tool and check.",
+      "x, y, z count A, B, C. Enter x+y+z=68, 6x+9y+13z=608, 2x+3y+7z=264 in a system solver. It returns (32, 13, 23). Substitute to check all three totals. z counts sales, not euros.",
+      "C meals"
+    ],
+    "diagnostic": {
+      "value": 13.0,
+      "de": "Menü B abgelesen? Ordne die Variablen den drei Menüs zu.",
+      "en": "Read the count for B? Link each variable to its meal."
+    }
+  },
+  {
+    "id": "paper-13-1-0",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 1,
+    "draw": 0,
+    "params": [
+      55,
+      216,
+      257
+    ],
+    "places": 0,
+    "key": 32,
+    "de": [
+      "Verpackung",
+      "55 Packungen enthalten insgesamt 216 Gläser und kosten zusammen 257 €. Packungen zu 2, 4 bzw. 6 Gläsern kosten 3, 5 bzw. 6 €. Wie viele Gläser sind in allen Zweierpacks? Löse am Gerät und prüfe.",
+      "x, y, z zählen Packungen. Löse am Gerät x+y+z=55, 2x+4y+6z=216, 3x+5y+6z=257. Setze (16 | 25 | 14) zur Probe ein. Gefragt sind Gläser, also 2 · 16 = 32.",
+      "Gläser"
+    ],
+    "en": [
+      "Packaging",
+      "55 packs contain 216 jars in total and cost €257 altogether. Packs of 2, 4 and 6 jars cost €3, €5 and €6 respectively. How many jars are in the two-packs combined? Solve with a tool and check.",
+      "x, y, z count packs. Enter x+y+z=55, 2x+4y+6z=216, 3x+5y+6z=257 in a solver. Check (16, 25, 14) by substitution. The question asks for jars, so use 2 × 16 = 32.",
+      "jars"
+    ],
+    "diagnostic": {
+      "value": 16.0,
+      "de": "Packungen statt Gläser? Was zählt die erste Variable?",
+      "en": "Packs or jars? What does the first variable count?"
+    }
+  },
+  {
+    "id": "paper-13-1-1",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 1,
+    "draw": 1,
+    "params": [
+      55,
+      196,
+      242
+    ],
+    "places": 0,
+    "key": 42,
+    "de": [
+      "Verpackung",
+      "55 Packungen enthalten insgesamt 196 Gläser und kosten zusammen 242 €. Packungen zu 2, 4 bzw. 6 Gläsern kosten 3, 5 bzw. 6 €. Wie viele Gläser sind in allen Zweierpacks? Löse am Gerät und prüfe.",
+      "x, y, z zählen Packungen. Löse am Gerät x+y+z=55, 2x+4y+6z=196, 3x+5y+6z=242. Setze (21 | 25 | 9) zur Probe ein. Gefragt sind Gläser, also 2 · 21 = 42.",
+      "Gläser"
+    ],
+    "en": [
+      "Packaging",
+      "55 packs contain 196 jars in total and cost €242 altogether. Packs of 2, 4 and 6 jars cost €3, €5 and €6 respectively. How many jars are in the two-packs combined? Solve with a tool and check.",
+      "x, y, z count packs. Enter x+y+z=55, 2x+4y+6z=196, 3x+5y+6z=242 in a solver. Check (21, 25, 9) by substitution. The question asks for jars, so use 2 × 21 = 42.",
+      "jars"
+    ],
+    "diagnostic": {
+      "value": 21.0,
+      "de": "Packungen statt Gläser? Was zählt die erste Variable?",
+      "en": "Packs or jars? What does the first variable count?"
+    }
+  },
+  {
+    "id": "paper-13-1-2",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 1,
+    "draw": 2,
+    "params": [
+      57,
+      206,
+      246
+    ],
+    "places": 0,
+    "key": 56,
+    "de": [
+      "Verpackung",
+      "57 Packungen enthalten insgesamt 206 Gläser und kosten zusammen 246 €. Packungen zu 2, 4 bzw. 6 Gläsern kosten 3, 5 bzw. 6 €. Wie viele Gläser sind in allen Zweierpacks? Löse am Gerät und prüfe.",
+      "x, y, z zählen Packungen. Löse am Gerät x+y+z=57, 2x+4y+6z=206, 3x+5y+6z=246. Setze (28 | 12 | 17) zur Probe ein. Gefragt sind Gläser, also 2 · 28 = 56.",
+      "Gläser"
+    ],
+    "en": [
+      "Packaging",
+      "57 packs contain 206 jars in total and cost €246 altogether. Packs of 2, 4 and 6 jars cost €3, €5 and €6 respectively. How many jars are in the two-packs combined? Solve with a tool and check.",
+      "x, y, z count packs. Enter x+y+z=57, 2x+4y+6z=206, 3x+5y+6z=246 in a solver. Check (28, 12, 17) by substitution. The question asks for jars, so use 2 × 28 = 56.",
+      "jars"
+    ],
+    "diagnostic": {
+      "value": 28.0,
+      "de": "Packungen statt Gläser? Was zählt die erste Variable?",
+      "en": "Packs or jars? What does the first variable count?"
+    }
+  },
+  {
+    "id": "paper-13-1-3",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 1,
+    "draw": 3,
+    "params": [
+      49,
+      182,
+      221
+    ],
+    "places": 0,
+    "key": 34,
+    "de": [
+      "Verpackung",
+      "49 Packungen enthalten insgesamt 182 Gläser und kosten zusammen 221 €. Packungen zu 2, 4 bzw. 6 Gläsern kosten 3, 5 bzw. 6 €. Wie viele Gläser sind in allen Zweierpacks? Löse am Gerät und prüfe.",
+      "x, y, z zählen Packungen. Löse am Gerät x+y+z=49, 2x+4y+6z=182, 3x+5y+6z=221. Setze (17 | 22 | 10) zur Probe ein. Gefragt sind Gläser, also 2 · 17 = 34.",
+      "Gläser"
+    ],
+    "en": [
+      "Packaging",
+      "49 packs contain 182 jars in total and cost €221 altogether. Packs of 2, 4 and 6 jars cost €3, €5 and €6 respectively. How many jars are in the two-packs combined? Solve with a tool and check.",
+      "x, y, z count packs. Enter x+y+z=49, 2x+4y+6z=182, 3x+5y+6z=221 in a solver. Check (17, 22, 10) by substitution. The question asks for jars, so use 2 × 17 = 34.",
+      "jars"
+    ],
+    "diagnostic": {
+      "value": 17.0,
+      "de": "Packungen statt Gläser? Was zählt die erste Variable?",
+      "en": "Packs or jars? What does the first variable count?"
+    }
+  },
+  {
+    "id": "paper-17-0-0",
+    "catalogue": 17,
+    "kind": "open",
+    "form": 0,
+    "draw": 0,
+    "params": [
+      230,
+      12,
+      481
+    ],
+    "places": 1,
+    "key": 529.9,
+    "de": [
+      "Am Hang",
+      "Ein gerader Weg steigt mit 12° zur Waagrechten an. Die waagrechte Entfernung beträgt 230 m, die Starthöhe 481 m über dem Meer. Wie hoch liegt das Ziel über dem Meer? Runde auf eine Dezimalstelle.",
+      "Im Gradmaß gilt tan(12°) = Höhengewinn / 230. Die waagrechte Entfernung ist die Ankathete. Zielhöhe = 481 + 230 · tan(12°) ≈ 529,9 m.",
+      "m"
+    ],
+    "en": [
+      "On the hillside",
+      "A straight trail climbs at 12° above horizontal. The horizontal distance is 230 m and the starting altitude is 481 m. Find the final altitude above sea level. Round to one decimal place.",
+      "In degree mode tan(12°) = vertical rise / 230. The horizontal side is adjacent. Add the rise to the start, 481 + 230 × tan(12°) ≈ 529.9 m.",
+      "m"
+    ],
+    "diagnostic": {
+      "value": 48.9,
+      "de": "Nur den Höhengewinn berechnet? Auf welcher Höhe beginnt der Weg?",
+      "en": "Only calculated the rise? What is the starting altitude?"
+    }
+  },
+  {
+    "id": "paper-17-0-1",
+    "catalogue": 17,
+    "kind": "open",
+    "form": 0,
+    "draw": 1,
+    "params": [
+      340,
+      17,
+      512
+    ],
+    "places": 1,
+    "key": 615.9,
+    "de": [
+      "Am Hang",
+      "Ein gerader Weg steigt mit 17° zur Waagrechten an. Die waagrechte Entfernung beträgt 340 m, die Starthöhe 512 m über dem Meer. Wie hoch liegt das Ziel über dem Meer? Runde auf eine Dezimalstelle.",
+      "Im Gradmaß gilt tan(17°) = Höhengewinn / 340. Die waagrechte Entfernung ist die Ankathete. Zielhöhe = 512 + 340 · tan(17°) ≈ 615,9 m.",
+      "m"
+    ],
+    "en": [
+      "On the hillside",
+      "A straight trail climbs at 17° above horizontal. The horizontal distance is 340 m and the starting altitude is 512 m. Find the final altitude above sea level. Round to one decimal place.",
+      "In degree mode tan(17°) = vertical rise / 340. The horizontal side is adjacent. Add the rise to the start, 512 + 340 × tan(17°) ≈ 615.9 m.",
+      "m"
+    ],
+    "diagnostic": {
+      "value": 103.9,
+      "de": "Nur den Höhengewinn berechnet? Auf welcher Höhe beginnt der Weg?",
+      "en": "Only calculated the rise? What is the starting altitude?"
+    }
+  },
+  {
+    "id": "paper-17-0-2",
+    "catalogue": 17,
+    "kind": "open",
+    "form": 0,
+    "draw": 2,
+    "params": [
+      190,
+      22,
+      325
+    ],
+    "places": 1,
+    "key": 401.8,
+    "de": [
+      "Am Hang",
+      "Ein gerader Weg steigt mit 22° zur Waagrechten an. Die waagrechte Entfernung beträgt 190 m, die Starthöhe 325 m über dem Meer. Wie hoch liegt das Ziel über dem Meer? Runde auf eine Dezimalstelle.",
+      "Im Gradmaß gilt tan(22°) = Höhengewinn / 190. Die waagrechte Entfernung ist die Ankathete. Zielhöhe = 325 + 190 · tan(22°) ≈ 401,8 m.",
+      "m"
+    ],
+    "en": [
+      "On the hillside",
+      "A straight trail climbs at 22° above horizontal. The horizontal distance is 190 m and the starting altitude is 325 m. Find the final altitude above sea level. Round to one decimal place.",
+      "In degree mode tan(22°) = vertical rise / 190. The horizontal side is adjacent. Add the rise to the start, 325 + 190 × tan(22°) ≈ 401.8 m.",
+      "m"
+    ],
+    "diagnostic": {
+      "value": 76.8,
+      "de": "Nur den Höhengewinn berechnet? Auf welcher Höhe beginnt der Weg?",
+      "en": "Only calculated the rise? What is the starting altitude?"
+    }
+  },
+  {
+    "id": "paper-17-0-3",
+    "catalogue": 17,
+    "kind": "open",
+    "form": 0,
+    "draw": 3,
+    "params": [
+      270,
+      14,
+      614
+    ],
+    "places": 1,
+    "key": 681.3,
+    "de": [
+      "Am Hang",
+      "Ein gerader Weg steigt mit 14° zur Waagrechten an. Die waagrechte Entfernung beträgt 270 m, die Starthöhe 614 m über dem Meer. Wie hoch liegt das Ziel über dem Meer? Runde auf eine Dezimalstelle.",
+      "Im Gradmaß gilt tan(14°) = Höhengewinn / 270. Die waagrechte Entfernung ist die Ankathete. Zielhöhe = 614 + 270 · tan(14°) ≈ 681,3 m.",
+      "m"
+    ],
+    "en": [
+      "On the hillside",
+      "A straight trail climbs at 14° above horizontal. The horizontal distance is 270 m and the starting altitude is 614 m. Find the final altitude above sea level. Round to one decimal place.",
+      "In degree mode tan(14°) = vertical rise / 270. The horizontal side is adjacent. Add the rise to the start, 614 + 270 × tan(14°) ≈ 681.3 m.",
+      "m"
+    ],
+    "diagnostic": {
+      "value": 67.3,
+      "de": "Nur den Höhengewinn berechnet? Auf welcher Höhe beginnt der Weg?",
+      "en": "Only calculated the rise? What is the starting altitude?"
+    }
+  },
+  {
+    "id": "paper-17-1-0",
+    "catalogue": 17,
+    "kind": "open",
+    "form": 1,
+    "draw": 0,
+    "params": [
+      310,
+      92
+    ],
+    "places": 1,
+    "key": 17.3,
+    "de": [
+      "Die Verbindung",
+      "Eine geradlinige Verbindung zwischen zwei Stationen ist 310 m lang und steigt insgesamt um 92 m. Unter welchem Winkel zur Waagrechten verläuft sie? Runde auf eine Dezimalstelle.",
+      "Hier ist 310 m die schräge Länge. Mit sin(α) = 92/310 erhältst du im Gradmaß α = arcsin(92/310) ≈ 17,3°.",
+      "Grad"
+    ],
+    "en": [
+      "Between stations",
+      "The straight line between stations is 310 m long and rises 92 m. Find its angle above the horizontal in degrees. Round to one decimal place.",
+      "The given length 310 m is the hypotenuse. In degree mode use sin(α) = 92/310 and α = arcsin(92/310) ≈ 17.3°.",
+      "degrees"
+    ],
+    "diagnostic": {
+      "value": 16.5,
+      "de": "Tangens verwendet? Liegt die bekannte Strecke waagrecht oder schräg?",
+      "en": "Used tangent? Is the known distance horizontal or sloping?"
+    }
+  },
+  {
+    "id": "paper-17-1-1",
+    "catalogue": 17,
+    "kind": "open",
+    "form": 1,
+    "draw": 1,
+    "params": [
+      230,
+      68
+    ],
+    "places": 1,
+    "key": 17.2,
+    "de": [
+      "Die Verbindung",
+      "Eine geradlinige Verbindung zwischen zwei Stationen ist 230 m lang und steigt insgesamt um 68 m. Unter welchem Winkel zur Waagrechten verläuft sie? Runde auf eine Dezimalstelle.",
+      "Hier ist 230 m die schräge Länge. Mit sin(α) = 68/230 erhältst du im Gradmaß α = arcsin(68/230) ≈ 17,2°.",
+      "Grad"
+    ],
+    "en": [
+      "Between stations",
+      "The straight line between stations is 230 m long and rises 68 m. Find its angle above the horizontal in degrees. Round to one decimal place.",
+      "The given length 230 m is the hypotenuse. In degree mode use sin(α) = 68/230 and α = arcsin(68/230) ≈ 17.2°.",
+      "degrees"
+    ],
+    "diagnostic": {
+      "value": 16.5,
+      "de": "Tangens verwendet? Liegt die bekannte Strecke waagrecht oder schräg?",
+      "en": "Used tangent? Is the known distance horizontal or sloping?"
+    }
+  },
+  {
+    "id": "paper-17-1-2",
+    "catalogue": 17,
+    "kind": "open",
+    "form": 1,
+    "draw": 2,
+    "params": [
+      420,
+      119
+    ],
+    "places": 1,
+    "key": 16.5,
+    "de": [
+      "Die Verbindung",
+      "Eine geradlinige Verbindung zwischen zwei Stationen ist 420 m lang und steigt insgesamt um 119 m. Unter welchem Winkel zur Waagrechten verläuft sie? Runde auf eine Dezimalstelle.",
+      "Hier ist 420 m die schräge Länge. Mit sin(α) = 119/420 erhältst du im Gradmaß α = arcsin(119/420) ≈ 16,5°.",
+      "Grad"
+    ],
+    "en": [
+      "Between stations",
+      "The straight line between stations is 420 m long and rises 119 m. Find its angle above the horizontal in degrees. Round to one decimal place.",
+      "The given length 420 m is the hypotenuse. In degree mode use sin(α) = 119/420 and α = arcsin(119/420) ≈ 16.5°.",
+      "degrees"
+    ],
+    "diagnostic": {
+      "value": 15.8,
+      "de": "Tangens verwendet? Liegt die bekannte Strecke waagrecht oder schräg?",
+      "en": "Used tangent? Is the known distance horizontal or sloping?"
+    }
+  },
+  {
+    "id": "paper-17-1-3",
+    "catalogue": 17,
+    "kind": "open",
+    "form": 1,
+    "draw": 3,
+    "params": [
+      370,
+      146
+    ],
+    "places": 1,
+    "key": 23.2,
+    "de": [
+      "Die Verbindung",
+      "Eine geradlinige Verbindung zwischen zwei Stationen ist 370 m lang und steigt insgesamt um 146 m. Unter welchem Winkel zur Waagrechten verläuft sie? Runde auf eine Dezimalstelle.",
+      "Hier ist 370 m die schräge Länge. Mit sin(α) = 146/370 erhältst du im Gradmaß α = arcsin(146/370) ≈ 23,2°.",
+      "Grad"
+    ],
+    "en": [
+      "Between stations",
+      "The straight line between stations is 370 m long and rises 146 m. Find its angle above the horizontal in degrees. Round to one decimal place.",
+      "The given length 370 m is the hypotenuse. In degree mode use sin(α) = 146/370 and α = arcsin(146/370) ≈ 23.2°.",
+      "degrees"
+    ],
+    "diagnostic": {
+      "value": 21.5,
+      "de": "Tangens verwendet? Liegt die bekannte Strecke waagrecht oder schräg?",
+      "en": "Used tangent? Is the known distance horizontal or sloping?"
+    }
+  },
+  {
+    "id": "paper-21-0-0",
+    "catalogue": 21,
+    "kind": "short",
+    "form": 0,
+    "draw": 0,
+    "params": [
+      2,
+      20
+    ],
+    "places": 0,
+    "key": 5.0,
+    "de": [
+      "Am höchsten Punkt",
+      "Für 0 ≤ t ≤ 10 beschreibt h(t) = −2t² + 20t die Höhe eines Wasserstrahls in m. Ergänze den Zeitpunkt der größten Höhe.",
+      "h′(t) = −4t + 20 ist bei t = 5 null. Die Parabel ist nach unten geöffnet. Hier ist die Zeit gefragt, die Höhe wäre h(5).",
+      "t = ___ s"
+    ],
+    "en": [
+      "At the top",
+      "For 0 ≤ t ≤ 10, a water jet has height h(t) = −2t² + 20t in metres. Complete the time at which it reaches its greatest height.",
+      "h′(t) = −4t + 20 vanishes at t = 5. This downward-opening parabola has its maximum there. Report the time.",
+      "t = ___ s"
+    ],
+    "diagnostic": {
+      "value": 50.0,
+      "de": "Höhe angegeben? Prüfe, ob die Aufgabe nach Metern oder Sekunden fragt.",
+      "en": "Reported height? Does the question ask for metres or seconds?"
+    }
+  },
+  {
+    "id": "paper-21-0-1",
+    "catalogue": 21,
+    "kind": "short",
+    "form": 0,
+    "draw": 1,
+    "params": [
+      3,
+      24
+    ],
+    "places": 0,
+    "key": 4.0,
+    "de": [
+      "Am höchsten Punkt",
+      "Für 0 ≤ t ≤ 8 beschreibt h(t) = −3t² + 24t die Höhe eines Wasserstrahls in m. Ergänze den Zeitpunkt der größten Höhe.",
+      "h′(t) = −6t + 24 ist bei t = 4 null. Die Parabel ist nach unten geöffnet. Hier ist die Zeit gefragt, die Höhe wäre h(4).",
+      "t = ___ s"
+    ],
+    "en": [
+      "At the top",
+      "For 0 ≤ t ≤ 8, a water jet has height h(t) = −3t² + 24t in metres. Complete the time at which it reaches its greatest height.",
+      "h′(t) = −6t + 24 vanishes at t = 4. This downward-opening parabola has its maximum there. Report the time.",
+      "t = ___ s"
+    ],
+    "diagnostic": {
+      "value": 48.0,
+      "de": "Höhe angegeben? Prüfe, ob die Aufgabe nach Metern oder Sekunden fragt.",
+      "en": "Reported height? Does the question ask for metres or seconds?"
+    }
+  },
+  {
+    "id": "paper-21-0-2",
+    "catalogue": 21,
+    "kind": "short",
+    "form": 0,
+    "draw": 2,
+    "params": [
+      1,
+      14
+    ],
+    "places": 0,
+    "key": 7.0,
+    "de": [
+      "Am höchsten Punkt",
+      "Für 0 ≤ t ≤ 14 beschreibt h(t) = −1t² + 14t die Höhe eines Wasserstrahls in m. Ergänze den Zeitpunkt der größten Höhe.",
+      "h′(t) = −2t + 14 ist bei t = 7 null. Die Parabel ist nach unten geöffnet. Hier ist die Zeit gefragt, die Höhe wäre h(7).",
+      "t = ___ s"
+    ],
+    "en": [
+      "At the top",
+      "For 0 ≤ t ≤ 14, a water jet has height h(t) = −1t² + 14t in metres. Complete the time at which it reaches its greatest height.",
+      "h′(t) = −2t + 14 vanishes at t = 7. This downward-opening parabola has its maximum there. Report the time.",
+      "t = ___ s"
+    ],
+    "diagnostic": {
+      "value": 49.0,
+      "de": "Höhe angegeben? Prüfe, ob die Aufgabe nach Metern oder Sekunden fragt.",
+      "en": "Reported height? Does the question ask for metres or seconds?"
+    }
+  },
+  {
+    "id": "paper-21-0-3",
+    "catalogue": 21,
+    "kind": "short",
+    "form": 0,
+    "draw": 3,
+    "params": [
+      2,
+      36
+    ],
+    "places": 0,
+    "key": 9.0,
+    "de": [
+      "Am höchsten Punkt",
+      "Für 0 ≤ t ≤ 18 beschreibt h(t) = −2t² + 36t die Höhe eines Wasserstrahls in m. Ergänze den Zeitpunkt der größten Höhe.",
+      "h′(t) = −4t + 36 ist bei t = 9 null. Die Parabel ist nach unten geöffnet. Hier ist die Zeit gefragt, die Höhe wäre h(9).",
+      "t = ___ s"
+    ],
+    "en": [
+      "At the top",
+      "For 0 ≤ t ≤ 18, a water jet has height h(t) = −2t² + 36t in metres. Complete the time at which it reaches its greatest height.",
+      "h′(t) = −4t + 36 vanishes at t = 9. This downward-opening parabola has its maximum there. Report the time.",
+      "t = ___ s"
+    ],
+    "diagnostic": {
+      "value": 162.0,
+      "de": "Höhe angegeben? Prüfe, ob die Aufgabe nach Metern oder Sekunden fragt.",
+      "en": "Reported height? Does the question ask for metres or seconds?"
+    }
+  },
+  {
+    "id": "paper-21-1-0",
+    "catalogue": 21,
+    "kind": "open",
+    "form": 1,
+    "draw": 0,
+    "params": [
+      9,
+      33
+    ],
+    "places": 0,
+    "key": 3,
+    "de": [
+      "Der Wechsel",
+      "Die Messkurve f(t) = t³ − 9t² + 33t gilt für 0 ≤ t ≤ 6. Bestimme, wann die Änderungsrate ihren kleinsten Wert hat. Begründe den Wechsel.",
+      "Gesucht ist das Minimum von f′(t) = 3t² − 18t + 33. Die Ableitung davon, f″(t) = 6t − 18, wechselt bei t = 3 von negativ zu positiv.",
+      "t"
+    ],
+    "en": [
+      "Turning the corner",
+      "A sensor follows f(t) = t³ − 9t² + 33t for 0 ≤ t ≤ 6. When is its rate of change smallest? Justify the change in behaviour.",
+      "Minimise f′(t) = 3t² − 18t + 33. Its derivative f″(t) = 6t − 18 changes from negative to positive at t = 3.",
+      "t"
+    ],
+    "diagnostic": {
+      "value": 6.0,
+      "de": "Kleinste Rate berechnet? Gefragt ist der Zeitpunkt. Wo liegt das Minimum?",
+      "en": "Found the smallest rate? At what time does it occur?"
+    }
+  },
+  {
+    "id": "paper-21-1-1",
+    "catalogue": 21,
+    "kind": "open",
+    "form": 1,
+    "draw": 1,
+    "params": [
+      6,
+      18
+    ],
+    "places": 0,
+    "key": 2,
+    "de": [
+      "Der Wechsel",
+      "Die Messkurve f(t) = t³ − 6t² + 18t gilt für 0 ≤ t ≤ 4. Bestimme, wann die Änderungsrate ihren kleinsten Wert hat. Begründe den Wechsel.",
+      "Gesucht ist das Minimum von f′(t) = 3t² − 12t + 18. Die Ableitung davon, f″(t) = 6t − 12, wechselt bei t = 2 von negativ zu positiv.",
+      "t"
+    ],
+    "en": [
+      "Turning the corner",
+      "A sensor follows f(t) = t³ − 6t² + 18t for 0 ≤ t ≤ 4. When is its rate of change smallest? Justify the change in behaviour.",
+      "Minimise f′(t) = 3t² − 12t + 18. Its derivative f″(t) = 6t − 12 changes from negative to positive at t = 2.",
+      "t"
+    ],
+    "diagnostic": {
+      "value": 6.0,
+      "de": "Kleinste Rate berechnet? Gefragt ist der Zeitpunkt. Wo liegt das Minimum?",
+      "en": "Found the smallest rate? At what time does it occur?"
+    }
+  },
+  {
+    "id": "paper-21-1-2",
+    "catalogue": 21,
+    "kind": "open",
+    "form": 1,
+    "draw": 2,
+    "params": [
+      18,
+      114
+    ],
+    "places": 0,
+    "key": 6,
+    "de": [
+      "Der Wechsel",
+      "Die Messkurve f(t) = t³ − 18t² + 114t gilt für 0 ≤ t ≤ 12. Bestimme, wann die Änderungsrate ihren kleinsten Wert hat. Begründe den Wechsel.",
+      "Gesucht ist das Minimum von f′(t) = 3t² − 36t + 114. Die Ableitung davon, f″(t) = 6t − 36, wechselt bei t = 6 von negativ zu positiv.",
+      "t"
+    ],
+    "en": [
+      "Turning the corner",
+      "A sensor follows f(t) = t³ − 18t² + 114t for 0 ≤ t ≤ 12. When is its rate of change smallest? Justify the change in behaviour.",
+      "Minimise f′(t) = 3t² − 36t + 114. Its derivative f″(t) = 6t − 36 changes from negative to positive at t = 6.",
+      "t"
+    ],
+    "diagnostic": {}
+  },
+  {
+    "id": "paper-21-1-3",
+    "catalogue": 21,
+    "kind": "open",
+    "form": 1,
+    "draw": 3,
+    "params": [
+      24,
+      198
+    ],
+    "places": 0,
+    "key": 8,
+    "de": [
+      "Der Wechsel",
+      "Die Messkurve f(t) = t³ − 24t² + 198t gilt für 0 ≤ t ≤ 16. Bestimme, wann die Änderungsrate ihren kleinsten Wert hat. Begründe den Wechsel.",
+      "Gesucht ist das Minimum von f′(t) = 3t² − 48t + 198. Die Ableitung davon, f″(t) = 6t − 48, wechselt bei t = 8 von negativ zu positiv.",
+      "t"
+    ],
+    "en": [
+      "Turning the corner",
+      "A sensor follows f(t) = t³ − 24t² + 198t for 0 ≤ t ≤ 16. When is its rate of change smallest? Justify the change in behaviour.",
+      "Minimise f′(t) = 3t² − 48t + 198. Its derivative f″(t) = 6t − 48 changes from negative to positive at t = 8.",
+      "t"
+    ],
+    "diagnostic": {
+      "value": 6.0,
+      "de": "Kleinste Rate berechnet? Gefragt ist der Zeitpunkt. Wo liegt das Minimum?",
+      "en": "Found the smallest rate? At what time does it occur?"
+    }
+  },
+  {
+    "id": "paper-22-0-0",
+    "catalogue": 22,
+    "kind": "open",
+    "form": 0,
+    "draw": 0,
+    "params": [
+      960,
+      8,
+      7
+    ],
+    "places": 1,
+    "key": 535.5,
+    "de": [
+      "Nach der Trocknung",
+      "Eine Probe hat anfangs 960 g. Beim Trocknen verliert sie jede Stunde 8 % der jeweils vorhandenen Masse. Welche Masse hat sie nach 7 Stunden? Runde auf eine Dezimalstelle.",
+      "Jede Stunde bleibt der Faktor 0,92 der vorigen Masse. Der Faktor wird 7-mal angewendet. 960 · 0,92^7 ≈ 535,5 g.",
+      "g"
+    ],
+    "en": [
+      "After drying",
+      "A sample starts at 960 g. It loses 8% of its current mass each hour while drying. What mass remains after 7 hours? Round to one decimal place.",
+      "Each hour retains 0.92 of the previous mass. Apply that factor 7 times. 960 × 0.92^7 ≈ 535.5 g.",
+      "g"
+    ],
+    "diagnostic": {
+      "value": 422.4,
+      "de": "Gleich viel pro Stunde abgezogen? Von welcher Masse wird der Verlust berechnet?",
+      "en": "Subtracted a fixed amount? Which mass is each loss based on?"
+    }
+  },
+  {
+    "id": "paper-22-0-1",
+    "catalogue": 22,
+    "kind": "open",
+    "form": 0,
+    "draw": 1,
+    "params": [
+      750,
+      9,
+      5
+    ],
+    "places": 1,
+    "key": 468.0,
+    "de": [
+      "Nach der Trocknung",
+      "Eine Probe hat anfangs 750 g. Beim Trocknen verliert sie jede Stunde 9 % der jeweils vorhandenen Masse. Welche Masse hat sie nach 5 Stunden? Runde auf eine Dezimalstelle.",
+      "Jede Stunde bleibt der Faktor 0,91 der vorigen Masse. Der Faktor wird 5-mal angewendet. 750 · 0,91^5 ≈ 468 g.",
+      "g"
+    ],
+    "en": [
+      "After drying",
+      "A sample starts at 750 g. It loses 9% of its current mass each hour while drying. What mass remains after 5 hours? Round to one decimal place.",
+      "Each hour retains 0.91 of the previous mass. Apply that factor 5 times. 750 × 0.91^5 ≈ 468 g.",
+      "g"
+    ],
+    "diagnostic": {
+      "value": 412.5,
+      "de": "Gleich viel pro Stunde abgezogen? Von welcher Masse wird der Verlust berechnet?",
+      "en": "Subtracted a fixed amount? Which mass is each loss based on?"
+    }
+  },
+  {
+    "id": "paper-22-0-2",
+    "catalogue": 22,
+    "kind": "open",
+    "form": 0,
+    "draw": 2,
+    "params": [
+      430,
+      12,
+      8
+    ],
+    "places": 1,
+    "key": 154.6,
+    "de": [
+      "Nach der Trocknung",
+      "Eine Probe hat anfangs 430 g. Beim Trocknen verliert sie jede Stunde 12 % der jeweils vorhandenen Masse. Welche Masse hat sie nach 8 Stunden? Runde auf eine Dezimalstelle.",
+      "Jede Stunde bleibt der Faktor 0,88 der vorigen Masse. Der Faktor wird 8-mal angewendet. 430 · 0,88^8 ≈ 154,6 g.",
+      "g"
+    ],
+    "en": [
+      "After drying",
+      "A sample starts at 430 g. It loses 12% of its current mass each hour while drying. What mass remains after 8 hours? Round to one decimal place.",
+      "Each hour retains 0.88 of the previous mass. Apply that factor 8 times. 430 × 0.88^8 ≈ 154.6 g.",
+      "g"
+    ],
+    "diagnostic": {
+      "value": 17.2,
+      "de": "Gleich viel pro Stunde abgezogen? Von welcher Masse wird der Verlust berechnet?",
+      "en": "Subtracted a fixed amount? Which mass is each loss based on?"
+    }
+  },
+  {
+    "id": "paper-22-0-3",
+    "catalogue": 22,
+    "kind": "open",
+    "form": 0,
+    "draw": 3,
+    "params": [
+      650,
+      6,
+      9
+    ],
+    "places": 1,
+    "key": 372.4,
+    "de": [
+      "Nach der Trocknung",
+      "Eine Probe hat anfangs 650 g. Beim Trocknen verliert sie jede Stunde 6 % der jeweils vorhandenen Masse. Welche Masse hat sie nach 9 Stunden? Runde auf eine Dezimalstelle.",
+      "Jede Stunde bleibt der Faktor 0,94 der vorigen Masse. Der Faktor wird 9-mal angewendet. 650 · 0,94^9 ≈ 372,4 g.",
+      "g"
+    ],
+    "en": [
+      "After drying",
+      "A sample starts at 650 g. It loses 6% of its current mass each hour while drying. What mass remains after 9 hours? Round to one decimal place.",
+      "Each hour retains 0.94 of the previous mass. Apply that factor 9 times. 650 × 0.94^9 ≈ 372.4 g.",
+      "g"
+    ],
+    "diagnostic": {
+      "value": 299.0,
+      "de": "Gleich viel pro Stunde abgezogen? Von welcher Masse wird der Verlust berechnet?",
+      "en": "Subtracted a fixed amount? Which mass is each loss based on?"
+    }
+  },
+  {
+    "id": "paper-22-1-0",
+    "catalogue": 22,
+    "kind": "open",
+    "form": 1,
+    "draw": 0,
+    "params": [
+      960,
+      8,
+      380
+    ],
+    "places": 0,
+    "key": 12,
+    "de": [
+      "Messprotokoll",
+      "Ein Messsignal fällt von 960 Einheiten jede Stunde um 8 % des aktuellen Werts. Nur zu vollen Stunden wird gemessen. Nach wie vielen Stunden liegt die erste Messung unter 380?",
+      "Löse 960 · 0,92^t < 380. Beim Teilen durch ln(0,92) dreht sich das Zeichen um. Nach 11 h sind es noch 383,7, nach 12 h nur 353.",
+      "h"
+    ],
+    "en": [
+      "Recorded signal",
+      "An instrument starts at 960 units and loses 8% of the current reading each hour. It records only at whole hours. After how many hours is the first reading below 380?",
+      "Solve 960 × 0.92^t < 380. Dividing by ln(0.92) reverses the inequality. The reading is 383.7 at hour 11 and 353 at hour 12.",
+      "h"
+    ],
+    "diagnostic": {
+      "value": 11,
+      "de": "Eine Stunde zu früh? Setze beide benachbarten Messzeiten in die Formel ein.",
+      "en": "An hour early? Substitute both adjacent recording times."
+    }
+  },
+  {
+    "id": "paper-22-1-1",
+    "catalogue": 22,
+    "kind": "open",
+    "form": 1,
+    "draw": 1,
+    "params": [
+      750,
+      9,
+      300
+    ],
+    "places": 0,
+    "key": 10,
+    "de": [
+      "Messprotokoll",
+      "Ein Messsignal fällt von 750 Einheiten jede Stunde um 9 % des aktuellen Werts. Nur zu vollen Stunden wird gemessen. Nach wie vielen Stunden liegt die erste Messung unter 300?",
+      "Löse 750 · 0,91^t < 300. Beim Teilen durch ln(0,91) dreht sich das Zeichen um. Nach 9 h sind es noch 320,9, nach 10 h nur 292,1.",
+      "h"
+    ],
+    "en": [
+      "Recorded signal",
+      "An instrument starts at 750 units and loses 9% of the current reading each hour. It records only at whole hours. After how many hours is the first reading below 300?",
+      "Solve 750 × 0.91^t < 300. Dividing by ln(0.91) reverses the inequality. The reading is 320.9 at hour 9 and 292.1 at hour 10.",
+      "h"
+    ],
+    "diagnostic": {
+      "value": 9,
+      "de": "Eine Stunde zu früh? Setze beide benachbarten Messzeiten in die Formel ein.",
+      "en": "An hour early? Substitute both adjacent recording times."
+    }
+  },
+  {
+    "id": "paper-22-1-2",
+    "catalogue": 22,
+    "kind": "open",
+    "form": 1,
+    "draw": 2,
+    "params": [
+      430,
+      12,
+      155
+    ],
+    "places": 0,
+    "key": 8,
+    "de": [
+      "Messprotokoll",
+      "Ein Messsignal fällt von 430 Einheiten jede Stunde um 12 % des aktuellen Werts. Nur zu vollen Stunden wird gemessen. Nach wie vielen Stunden liegt die erste Messung unter 155?",
+      "Löse 430 · 0,88^t < 155. Beim Teilen durch ln(0,88) dreht sich das Zeichen um. Nach 7 h sind es noch 175,7, nach 8 h nur 154,6.",
+      "h"
+    ],
+    "en": [
+      "Recorded signal",
+      "An instrument starts at 430 units and loses 12% of the current reading each hour. It records only at whole hours. After how many hours is the first reading below 155?",
+      "Solve 430 × 0.88^t < 155. Dividing by ln(0.88) reverses the inequality. The reading is 175.7 at hour 7 and 154.6 at hour 8.",
+      "h"
+    ],
+    "diagnostic": {
+      "value": 7,
+      "de": "Eine Stunde zu früh? Setze beide benachbarten Messzeiten in die Formel ein.",
+      "en": "An hour early? Substitute both adjacent recording times."
+    }
+  },
+  {
+    "id": "paper-22-1-3",
+    "catalogue": 22,
+    "kind": "open",
+    "form": 1,
+    "draw": 3,
+    "params": [
+      650,
+      6,
+      350
+    ],
+    "places": 0,
+    "key": 11,
+    "de": [
+      "Messprotokoll",
+      "Ein Messsignal fällt von 650 Einheiten jede Stunde um 6 % des aktuellen Werts. Nur zu vollen Stunden wird gemessen. Nach wie vielen Stunden liegt die erste Messung unter 350?",
+      "Löse 650 · 0,94^t < 350. Beim Teilen durch ln(0,94) dreht sich das Zeichen um. Nach 10 h sind es noch 350,1, nach 11 h nur 329,1.",
+      "h"
+    ],
+    "en": [
+      "Recorded signal",
+      "An instrument starts at 650 units and loses 6% of the current reading each hour. It records only at whole hours. After how many hours is the first reading below 350?",
+      "Solve 650 × 0.94^t < 350. Dividing by ln(0.94) reverses the inequality. The reading is 350.1 at hour 10 and 329.1 at hour 11.",
+      "h"
+    ],
+    "diagnostic": {
+      "value": 10,
+      "de": "Eine Stunde zu früh? Setze beide benachbarten Messzeiten in die Formel ein.",
+      "en": "An hour early? Substitute both adjacent recording times."
+    }
+  },
+  {
+    "id": "paper-35-0-0",
+    "catalogue": 35,
+    "kind": "open",
+    "form": 0,
+    "draw": 0,
+    "params": [
+      8,
+      2,
+      10
+    ],
+    "places": 0,
+    "key": -20.0,
+    "de": [
+      "Am Behälter",
+      "Ein Tank enthält anfangs 200 l. Der Nettozufluss ist r(t) = 8 − 2t in l/min für 0 ≤ t ≤ 10. Bestimme die Änderung des Inhalts mit Vorzeichen in Litern.",
+      "Integriere r von 0 bis 10. Mit R(t) = 8t − 1t² folgt R(10) − R(0) = −20 l. Ab Minute 4 fließt mehr ab als zu. Die Anfangsmenge gehört erst zum Endbestand.",
+      "l"
+    ],
+    "en": [
+      "Storage tank",
+      "A tank initially holds 200 L. The net inflow is r(t) = 8 − 2t in L/min for 0 ≤ t ≤ 10. Find the signed change in contents in litres.",
+      "Integrate r from 0 to 10. An antiderivative is R(t) = 8t − 1t². Thus R(10) − R(0) = −20 L. Outflow dominates after minute 4. Only add the initial contents to find the final stock.",
+      "L"
+    ],
+    "diagnostic": {
+      "value": 180.0,
+      "de": "Endbestand berechnet? Wie unterscheidet er sich von der Änderung?",
+      "en": "Calculated the final stock? How does it differ from the change?"
+    }
+  },
+  {
+    "id": "paper-35-0-1",
+    "catalogue": 35,
+    "kind": "open",
+    "form": 0,
+    "draw": 1,
+    "params": [
+      12,
+      4,
+      8
+    ],
+    "places": 0,
+    "key": -32.0,
+    "de": [
+      "Am Behälter",
+      "Ein Tank enthält anfangs 200 l. Der Nettozufluss ist r(t) = 12 − 4t in l/min für 0 ≤ t ≤ 8. Bestimme die Änderung des Inhalts mit Vorzeichen in Litern.",
+      "Integriere r von 0 bis 8. Mit R(t) = 12t − 2t² folgt R(8) − R(0) = −32 l. Ab Minute 3 fließt mehr ab als zu. Die Anfangsmenge gehört erst zum Endbestand.",
+      "l"
+    ],
+    "en": [
+      "Storage tank",
+      "A tank initially holds 200 L. The net inflow is r(t) = 12 − 4t in L/min for 0 ≤ t ≤ 8. Find the signed change in contents in litres.",
+      "Integrate r from 0 to 8. An antiderivative is R(t) = 12t − 2t². Thus R(8) − R(0) = −32 L. Outflow dominates after minute 3. Only add the initial contents to find the final stock.",
+      "L"
+    ],
+    "diagnostic": {
+      "value": 168.0,
+      "de": "Endbestand berechnet? Wie unterscheidet er sich von der Änderung?",
+      "en": "Calculated the final stock? How does it differ from the change?"
+    }
+  },
+  {
+    "id": "paper-35-0-2",
+    "catalogue": 35,
+    "kind": "open",
+    "form": 0,
+    "draw": 2,
+    "params": [
+      15,
+      3,
+      12
+    ],
+    "places": 0,
+    "key": -36.0,
+    "de": [
+      "Am Behälter",
+      "Ein Tank enthält anfangs 200 l. Der Nettozufluss ist r(t) = 15 − 3t in l/min für 0 ≤ t ≤ 12. Bestimme die Änderung des Inhalts mit Vorzeichen in Litern.",
+      "Integriere r von 0 bis 12. Mit R(t) = 15t − 1,5t² folgt R(12) − R(0) = −36 l. Ab Minute 5 fließt mehr ab als zu. Die Anfangsmenge gehört erst zum Endbestand.",
+      "l"
+    ],
+    "en": [
+      "Storage tank",
+      "A tank initially holds 200 L. The net inflow is r(t) = 15 − 3t in L/min for 0 ≤ t ≤ 12. Find the signed change in contents in litres.",
+      "Integrate r from 0 to 12. An antiderivative is R(t) = 15t − 1.5t². Thus R(12) − R(0) = −36 L. Outflow dominates after minute 5. Only add the initial contents to find the final stock.",
+      "L"
+    ],
+    "diagnostic": {
+      "value": 164.0,
+      "de": "Endbestand berechnet? Wie unterscheidet er sich von der Änderung?",
+      "en": "Calculated the final stock? How does it differ from the change?"
+    }
+  },
+  {
+    "id": "paper-35-0-3",
+    "catalogue": 35,
+    "kind": "open",
+    "form": 0,
+    "draw": 3,
+    "params": [
+      18,
+      3,
+      10
+    ],
+    "places": 0,
+    "key": 30.0,
+    "de": [
+      "Am Behälter",
+      "Ein Tank enthält anfangs 200 l. Der Nettozufluss ist r(t) = 18 − 3t in l/min für 0 ≤ t ≤ 10. Bestimme die Änderung des Inhalts mit Vorzeichen in Litern.",
+      "Integriere r von 0 bis 10. Mit R(t) = 18t − 1,5t² folgt R(10) − R(0) = 30 l. Ab Minute 6 fließt mehr ab als zu. Die Anfangsmenge gehört erst zum Endbestand.",
+      "l"
+    ],
+    "en": [
+      "Storage tank",
+      "A tank initially holds 200 L. The net inflow is r(t) = 18 − 3t in L/min for 0 ≤ t ≤ 10. Find the signed change in contents in litres.",
+      "Integrate r from 0 to 10. An antiderivative is R(t) = 18t − 1.5t². Thus R(10) − R(0) = 30 L. Outflow dominates after minute 6. Only add the initial contents to find the final stock.",
+      "L"
+    ],
+    "diagnostic": {
+      "value": 230.0,
+      "de": "Endbestand berechnet? Wie unterscheidet er sich von der Änderung?",
+      "en": "Calculated the final stock? How does it differ from the change?"
+    }
+  },
+  {
+    "id": "paper-35-1-0",
+    "catalogue": 35,
+    "kind": "open",
+    "form": 1,
+    "draw": 0,
+    "params": [
+      8,
+      2,
+      10
+    ],
+    "places": 0,
+    "key": 52.0,
+    "de": [
+      "Hin und zurück",
+      "Ein Wagen fährt auf einer Geraden mit v(t) = 8 − 2t in m/s für 0 ≤ t ≤ 10. Wie viele Meter legt er insgesamt zurück? Begründe, wie du den Richtungswechsel berücksichtigst.",
+      "Bei t = 4 wechselt v das Vorzeichen. Integriere |v|. Die beiden Dreiecke ergeben 16 m und 36 m. Addiere die Beträge zu 52 m.",
+      "m"
+    ],
+    "en": [
+      "There and back",
+      "A trolley moves on a straight line with velocity v(t) = 8 − 2t in m/s for 0 ≤ t ≤ 10. Find the total distance travelled. Explain the change of direction.",
+      "At t = 4 the sign changes. Integrate |v|. The triangles have areas 16 m and 36 m. Add both magnitudes to get 52 m.",
+      "m"
+    ],
+    "diagnostic": {
+      "value": 20.0,
+      "de": "Betrag erst am Ende? Wie verändert der Rückweg die zurückgelegte Strecke?",
+      "en": "Absolute value only at the end? What does the return add to distance?"
+    }
+  },
+  {
+    "id": "paper-35-1-1",
+    "catalogue": 35,
+    "kind": "open",
+    "form": 1,
+    "draw": 1,
+    "params": [
+      12,
+      4,
+      8
+    ],
+    "places": 0,
+    "key": 68.0,
+    "de": [
+      "Hin und zurück",
+      "Ein Wagen fährt auf einer Geraden mit v(t) = 12 − 4t in m/s für 0 ≤ t ≤ 8. Wie viele Meter legt er insgesamt zurück? Begründe, wie du den Richtungswechsel berücksichtigst.",
+      "Bei t = 3 wechselt v das Vorzeichen. Integriere |v|. Die beiden Dreiecke ergeben 18 m und 50 m. Addiere die Beträge zu 68 m.",
+      "m"
+    ],
+    "en": [
+      "There and back",
+      "A trolley moves on a straight line with velocity v(t) = 12 − 4t in m/s for 0 ≤ t ≤ 8. Find the total distance travelled. Explain the change of direction.",
+      "At t = 3 the sign changes. Integrate |v|. The triangles have areas 18 m and 50 m. Add both magnitudes to get 68 m.",
+      "m"
+    ],
+    "diagnostic": {
+      "value": 32.0,
+      "de": "Betrag erst am Ende? Wie verändert der Rückweg die zurückgelegte Strecke?",
+      "en": "Absolute value only at the end? What does the return add to distance?"
+    }
+  },
+  {
+    "id": "paper-35-1-2",
+    "catalogue": 35,
+    "kind": "open",
+    "form": 1,
+    "draw": 2,
+    "params": [
+      15,
+      3,
+      12
+    ],
+    "places": 0,
+    "key": 111.0,
+    "de": [
+      "Hin und zurück",
+      "Ein Wagen fährt auf einer Geraden mit v(t) = 15 − 3t in m/s für 0 ≤ t ≤ 12. Wie viele Meter legt er insgesamt zurück? Begründe, wie du den Richtungswechsel berücksichtigst.",
+      "Bei t = 5 wechselt v das Vorzeichen. Integriere |v|. Die beiden Dreiecke ergeben 37,5 m und 73,5 m. Addiere die Beträge zu 111 m.",
+      "m"
+    ],
+    "en": [
+      "There and back",
+      "A trolley moves on a straight line with velocity v(t) = 15 − 3t in m/s for 0 ≤ t ≤ 12. Find the total distance travelled. Explain the change of direction.",
+      "At t = 5 the sign changes. Integrate |v|. The triangles have areas 37.5 m and 73.5 m. Add both magnitudes to get 111 m.",
+      "m"
+    ],
+    "diagnostic": {
+      "value": 36.0,
+      "de": "Betrag erst am Ende? Wie verändert der Rückweg die zurückgelegte Strecke?",
+      "en": "Absolute value only at the end? What does the return add to distance?"
+    }
+  },
+  {
+    "id": "paper-35-1-3",
+    "catalogue": 35,
+    "kind": "open",
+    "form": 1,
+    "draw": 3,
+    "params": [
+      18,
+      3,
+      10
+    ],
+    "places": 0,
+    "key": 78.0,
+    "de": [
+      "Hin und zurück",
+      "Ein Wagen fährt auf einer Geraden mit v(t) = 18 − 3t in m/s für 0 ≤ t ≤ 10. Wie viele Meter legt er insgesamt zurück? Begründe, wie du den Richtungswechsel berücksichtigst.",
+      "Bei t = 6 wechselt v das Vorzeichen. Integriere |v|. Die beiden Dreiecke ergeben 54 m und 24 m. Addiere die Beträge zu 78 m.",
+      "m"
+    ],
+    "en": [
+      "There and back",
+      "A trolley moves on a straight line with velocity v(t) = 18 − 3t in m/s for 0 ≤ t ≤ 10. Find the total distance travelled. Explain the change of direction.",
+      "At t = 6 the sign changes. Integrate |v|. The triangles have areas 54 m and 24 m. Add both magnitudes to get 78 m.",
+      "m"
+    ],
+    "diagnostic": {
+      "value": 30.0,
+      "de": "Betrag erst am Ende? Wie verändert der Rückweg die zurückgelegte Strecke?",
+      "en": "Absolute value only at the end? What does the return add to distance?"
+    }
+  },
+  {
+    "id": "paper-40-0-0",
+    "catalogue": 40,
+    "kind": "open",
+    "form": 0,
+    "draw": 0,
+    "params": [
+      12,
+      10
+    ],
+    "places": 2,
+    "key": 71.76,
+    "de": [
+      "Eine Rücksendung",
+      "Jede der 12 Bestellungen eines Tages wird unabhängig mit 10 % Wahrscheinlichkeit retourniert. Mit welcher Wahrscheinlichkeit in Prozent gibt es mindestens eine Retoure? Runde auf zwei Dezimalstellen.",
+      "Das Gegenereignis ist keine Retoure. Alle 12 bleiben mit Wahrscheinlichkeit 0,9^12 beim Käufer. 100 · (1 − 0,9^12) ergibt gerundet 71,76 %.",
+      "%"
+    ],
+    "en": [
+      "Any returns?",
+      "Each of today's 12 orders has an independent 10% probability of being returned. Find the percentage probability of at least one return. Round to two decimal places.",
+      "The complement is no returns. All 12 stay with the buyers with probability 0.9^12. Take 100 × (1 − 0.9^12) to obtain 71.76%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 37.66,
+      "de": "Genau eine Retoure? Welche weiteren Fälle gehören zu mindestens einer?",
+      "en": "Exactly one return? Which other counts are included in at least one?"
+    }
+  },
+  {
+    "id": "paper-40-0-1",
+    "catalogue": 40,
+    "kind": "open",
+    "form": 0,
+    "draw": 1,
+    "params": [
+      15,
+      8
+    ],
+    "places": 2,
+    "key": 71.37,
+    "de": [
+      "Eine Rücksendung",
+      "Jede der 15 Bestellungen eines Tages wird unabhängig mit 8 % Wahrscheinlichkeit retourniert. Mit welcher Wahrscheinlichkeit in Prozent gibt es mindestens eine Retoure? Runde auf zwei Dezimalstellen.",
+      "Das Gegenereignis ist keine Retoure. Alle 15 bleiben mit Wahrscheinlichkeit 0,92^15 beim Käufer. 100 · (1 − 0,92^15) ergibt gerundet 71,37 %.",
+      "%"
+    ],
+    "en": [
+      "Any returns?",
+      "Each of today's 15 orders has an independent 8% probability of being returned. Find the percentage probability of at least one return. Round to two decimal places.",
+      "The complement is no returns. All 15 stay with the buyers with probability 0.92^15. Take 100 × (1 − 0.92^15) to obtain 71.37%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 37.34,
+      "de": "Genau eine Retoure? Welche weiteren Fälle gehören zu mindestens einer?",
+      "en": "Exactly one return? Which other counts are included in at least one?"
+    }
+  },
+  {
+    "id": "paper-40-0-2",
+    "catalogue": 40,
+    "kind": "open",
+    "form": 0,
+    "draw": 2,
+    "params": [
+      18,
+      12
+    ],
+    "places": 2,
+    "key": 89.98,
+    "de": [
+      "Eine Rücksendung",
+      "Jede der 18 Bestellungen eines Tages wird unabhängig mit 12 % Wahrscheinlichkeit retourniert. Mit welcher Wahrscheinlichkeit in Prozent gibt es mindestens eine Retoure? Runde auf zwei Dezimalstellen.",
+      "Das Gegenereignis ist keine Retoure. Alle 18 bleiben mit Wahrscheinlichkeit 0,88^18 beim Käufer. 100 · (1 − 0,88^18) ergibt gerundet 89,98 %.",
+      "%"
+    ],
+    "en": [
+      "Any returns?",
+      "Each of today's 18 orders has an independent 12% probability of being returned. Find the percentage probability of at least one return. Round to two decimal places.",
+      "The complement is no returns. All 18 stay with the buyers with probability 0.88^18. Take 100 × (1 − 0.88^18) to obtain 89.98%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 24.58,
+      "de": "Genau eine Retoure? Welche weiteren Fälle gehören zu mindestens einer?",
+      "en": "Exactly one return? Which other counts are included in at least one?"
+    }
+  },
+  {
+    "id": "paper-40-0-3",
+    "catalogue": 40,
+    "kind": "open",
+    "form": 0,
+    "draw": 3,
+    "params": [
+      21,
+      9
+    ],
+    "places": 2,
+    "key": 86.2,
+    "de": [
+      "Eine Rücksendung",
+      "Jede der 21 Bestellungen eines Tages wird unabhängig mit 9 % Wahrscheinlichkeit retourniert. Mit welcher Wahrscheinlichkeit in Prozent gibt es mindestens eine Retoure? Runde auf zwei Dezimalstellen.",
+      "Das Gegenereignis ist keine Retoure. Alle 21 bleiben mit Wahrscheinlichkeit 0,91^21 beim Käufer. 100 · (1 − 0,91^21) ergibt gerundet 86,2 %.",
+      "%"
+    ],
+    "en": [
+      "Any returns?",
+      "Each of today's 21 orders has an independent 9% probability of being returned. Find the percentage probability of at least one return. Round to two decimal places.",
+      "The complement is no returns. All 21 stay with the buyers with probability 0.91^21. Take 100 × (1 − 0.91^21) to obtain 86.2%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 28.66,
+      "de": "Genau eine Retoure? Welche weiteren Fälle gehören zu mindestens einer?",
+      "en": "Exactly one return? Which other counts are included in at least one?"
+    }
+  },
+  {
+    "id": "paper-40-1-0",
+    "catalogue": 40,
+    "kind": "open",
+    "form": 1,
+    "draw": 0,
+    "params": [
+      12,
+      10
+    ],
+    "places": 2,
+    "key": 11.09,
+    "de": [
+      "Zwei freie Plätze",
+      "Für 12 Geräte stehen zwei Reparaturplätze bereit. Jedes Gerät braucht unabhängig mit 10 % Wahrscheinlichkeit einen Platz. Wie wahrscheinlich ist es in Prozent, dass die Plätze nicht reichen? Runde auf zwei Dezimalstellen.",
+      "X zählt die Reparaturen und ist binomialverteilt mit n = 12, p = 0,1. Genau zwei passen noch. Verwende am Gerät die kumulierte Wahrscheinlichkeit bis 2. 100 · (1 − P(X ≤ 2)) ≈ 11,09 %.",
+      "%"
+    ],
+    "en": [
+      "Two service slots",
+      "Two repair slots are available for 12 machines. Each machine independently needs one slot with probability 10%. What is the percentage probability that capacity is insufficient? Round to two decimal places.",
+      "Let X count repairs. Use a binomial model with n = 12, p = 0.1. Exactly two fit. Use the cumulative probability through 2. Then 100 × (1 − P(X ≤ 2)) ≈ 11.09%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 34.1,
+      "de": "Ab zwei gezählt? Reichen zwei Plätze bei genau zwei Reparaturen?",
+      "en": "Counted two or more? Do exactly two repairs fit?"
+    }
+  },
+  {
+    "id": "paper-40-1-1",
+    "catalogue": 40,
+    "kind": "open",
+    "form": 1,
+    "draw": 1,
+    "params": [
+      15,
+      8
+    ],
+    "places": 2,
+    "key": 11.3,
+    "de": [
+      "Zwei freie Plätze",
+      "Für 15 Geräte stehen zwei Reparaturplätze bereit. Jedes Gerät braucht unabhängig mit 8 % Wahrscheinlichkeit einen Platz. Wie wahrscheinlich ist es in Prozent, dass die Plätze nicht reichen? Runde auf zwei Dezimalstellen.",
+      "X zählt die Reparaturen und ist binomialverteilt mit n = 15, p = 0,08. Genau zwei passen noch. Verwende am Gerät die kumulierte Wahrscheinlichkeit bis 2. 100 · (1 − P(X ≤ 2)) ≈ 11,3 %.",
+      "%"
+    ],
+    "en": [
+      "Two service slots",
+      "Two repair slots are available for 15 machines. Each machine independently needs one slot with probability 8%. What is the percentage probability that capacity is insufficient? Round to two decimal places.",
+      "Let X count repairs. Use a binomial model with n = 15, p = 0.08. Exactly two fit. Use the cumulative probability through 2. Then 100 × (1 − P(X ≤ 2)) ≈ 11.3%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 34.03,
+      "de": "Ab zwei gezählt? Reichen zwei Plätze bei genau zwei Reparaturen?",
+      "en": "Counted two or more? Do exactly two repairs fit?"
+    }
+  },
+  {
+    "id": "paper-40-1-2",
+    "catalogue": 40,
+    "kind": "open",
+    "form": 1,
+    "draw": 2,
+    "params": [
+      18,
+      12
+    ],
+    "places": 2,
+    "key": 36.9,
+    "de": [
+      "Zwei freie Plätze",
+      "Für 18 Geräte stehen zwei Reparaturplätze bereit. Jedes Gerät braucht unabhängig mit 12 % Wahrscheinlichkeit einen Platz. Wie wahrscheinlich ist es in Prozent, dass die Plätze nicht reichen? Runde auf zwei Dezimalstellen.",
+      "X zählt die Reparaturen und ist binomialverteilt mit n = 18, p = 0,12. Genau zwei passen noch. Verwende am Gerät die kumulierte Wahrscheinlichkeit bis 2. 100 · (1 − P(X ≤ 2)) ≈ 36,9 %.",
+      "%"
+    ],
+    "en": [
+      "Two service slots",
+      "Two repair slots are available for 18 machines. Each machine independently needs one slot with probability 12%. What is the percentage probability that capacity is insufficient? Round to two decimal places.",
+      "Let X count repairs. Use a binomial model with n = 18, p = 0.12. Exactly two fit. Use the cumulative probability through 2. Then 100 × (1 − P(X ≤ 2)) ≈ 36.9%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 65.4,
+      "de": "Ab zwei gezählt? Reichen zwei Plätze bei genau zwei Reparaturen?",
+      "en": "Counted two or more? Do exactly two repairs fit?"
+    }
+  },
+  {
+    "id": "paper-40-1-3",
+    "catalogue": 40,
+    "kind": "open",
+    "form": 1,
+    "draw": 3,
+    "params": [
+      21,
+      9
+    ],
+    "places": 2,
+    "key": 29.19,
+    "de": [
+      "Zwei freie Plätze",
+      "Für 21 Geräte stehen zwei Reparaturplätze bereit. Jedes Gerät braucht unabhängig mit 9 % Wahrscheinlichkeit einen Platz. Wie wahrscheinlich ist es in Prozent, dass die Plätze nicht reichen? Runde auf zwei Dezimalstellen.",
+      "X zählt die Reparaturen und ist binomialverteilt mit n = 21, p = 0,09. Genau zwei passen noch. Verwende am Gerät die kumulierte Wahrscheinlichkeit bis 2. 100 · (1 − P(X ≤ 2)) ≈ 29,19 %.",
+      "%"
+    ],
+    "en": [
+      "Two service slots",
+      "Two repair slots are available for 21 machines. Each machine independently needs one slot with probability 9%. What is the percentage probability that capacity is insufficient? Round to two decimal places.",
+      "Let X count repairs. Use a binomial model with n = 21, p = 0.09. Exactly two fit. Use the cumulative probability through 2. Then 100 × (1 − P(X ≤ 2)) ≈ 29.19%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 57.54,
+      "de": "Ab zwei gezählt? Reichen zwei Plätze bei genau zwei Reparaturen?",
+      "en": "Counted two or more? Do exactly two repairs fit?"
+    }
+  },
+  {
+    "id": "paper-41-0-0",
+    "catalogue": 41,
+    "kind": "open",
+    "form": 0,
+    "draw": 0,
+    "params": [
+      510,
+      8,
+      498
+    ],
+    "places": 2,
+    "key": 6.68,
+    "de": [
+      "Abfüllung",
+      "Die Füllmenge X ist normalverteilt mit Mittelwert 510 ml und Standardabweichung 8 ml. Wie viel Prozent der Flaschen enthalten weniger als 498 ml? Runde auf zwei Dezimalstellen.",
+      "Berechne die linke Fläche bis 498. Standardisiere mit z = (498 − 510) / 8. Die Verteilungsfunktion der Standardnormalverteilung liefert 100 · Φ(z) ≈ 6,68 %.",
+      "%"
+    ],
+    "en": [
+      "Bottle filling",
+      "Fill volumes are normal with mean 510 mL and standard deviation 8 mL. What percentage of bottles contain less than 498 mL? Round to two decimal places.",
+      "Find the area to the left of 498. Standardise with z = (498 − 510) / 8. The standard normal cumulative function gives 100 × Φ(z) ≈ 6.68%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 93.32,
+      "de": "Rechte Fläche genommen? Markiere zuerst den Bereich unterhalb der Grenze.",
+      "en": "Used the right tail? Mark the area below the boundary first."
+    }
+  },
+  {
+    "id": "paper-41-0-1",
+    "catalogue": 41,
+    "kind": "open",
+    "form": 0,
+    "draw": 1,
+    "params": [
+      430,
+      10,
+      417
+    ],
+    "places": 2,
+    "key": 9.68,
+    "de": [
+      "Abfüllung",
+      "Die Füllmenge X ist normalverteilt mit Mittelwert 430 ml und Standardabweichung 10 ml. Wie viel Prozent der Flaschen enthalten weniger als 417 ml? Runde auf zwei Dezimalstellen.",
+      "Berechne die linke Fläche bis 417. Standardisiere mit z = (417 − 430) / 10. Die Verteilungsfunktion der Standardnormalverteilung liefert 100 · Φ(z) ≈ 9,68 %.",
+      "%"
+    ],
+    "en": [
+      "Bottle filling",
+      "Fill volumes are normal with mean 430 mL and standard deviation 10 mL. What percentage of bottles contain less than 417 mL? Round to two decimal places.",
+      "Find the area to the left of 417. Standardise with z = (417 − 430) / 10. The standard normal cumulative function gives 100 × Φ(z) ≈ 9.68%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 90.32,
+      "de": "Rechte Fläche genommen? Markiere zuerst den Bereich unterhalb der Grenze.",
+      "en": "Used the right tail? Mark the area below the boundary first."
+    }
+  },
+  {
+    "id": "paper-41-0-2",
+    "catalogue": 41,
+    "kind": "open",
+    "form": 0,
+    "draw": 2,
+    "params": [
+      805,
+      15,
+      788
+    ],
+    "places": 2,
+    "key": 12.85,
+    "de": [
+      "Abfüllung",
+      "Die Füllmenge X ist normalverteilt mit Mittelwert 805 ml und Standardabweichung 15 ml. Wie viel Prozent der Flaschen enthalten weniger als 788 ml? Runde auf zwei Dezimalstellen.",
+      "Berechne die linke Fläche bis 788. Standardisiere mit z = (788 − 805) / 15. Die Verteilungsfunktion der Standardnormalverteilung liefert 100 · Φ(z) ≈ 12,85 %.",
+      "%"
+    ],
+    "en": [
+      "Bottle filling",
+      "Fill volumes are normal with mean 805 mL and standard deviation 15 mL. What percentage of bottles contain less than 788 mL? Round to two decimal places.",
+      "Find the area to the left of 788. Standardise with z = (788 − 805) / 15. The standard normal cumulative function gives 100 × Φ(z) ≈ 12.85%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 87.15,
+      "de": "Rechte Fläche genommen? Markiere zuerst den Bereich unterhalb der Grenze.",
+      "en": "Used the right tail? Mark the area below the boundary first."
+    }
+  },
+  {
+    "id": "paper-41-0-3",
+    "catalogue": 41,
+    "kind": "open",
+    "form": 0,
+    "draw": 3,
+    "params": [
+      355,
+      12,
+      345
+    ],
+    "places": 2,
+    "key": 20.23,
+    "de": [
+      "Abfüllung",
+      "Die Füllmenge X ist normalverteilt mit Mittelwert 355 ml und Standardabweichung 12 ml. Wie viel Prozent der Flaschen enthalten weniger als 345 ml? Runde auf zwei Dezimalstellen.",
+      "Berechne die linke Fläche bis 345. Standardisiere mit z = (345 − 355) / 12. Die Verteilungsfunktion der Standardnormalverteilung liefert 100 · Φ(z) ≈ 20,23 %.",
+      "%"
+    ],
+    "en": [
+      "Bottle filling",
+      "Fill volumes are normal with mean 355 mL and standard deviation 12 mL. What percentage of bottles contain less than 345 mL? Round to two decimal places.",
+      "Find the area to the left of 345. Standardise with z = (345 − 355) / 12. The standard normal cumulative function gives 100 × Φ(z) ≈ 20.23%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 79.77,
+      "de": "Rechte Fläche genommen? Markiere zuerst den Bereich unterhalb der Grenze.",
+      "en": "Used the right tail? Mark the area below the boundary first."
+    }
+  },
+  {
+    "id": "paper-41-1-0",
+    "catalogue": 41,
+    "kind": "open",
+    "form": 1,
+    "draw": 0,
+    "params": [
+      510,
+      8,
+      5
+    ],
+    "places": 1,
+    "key": 523.2,
+    "de": [
+      "Warteschwelle",
+      "Die Dauer eines Arbeitsgangs ist normalverteilt mit Mittelwert 510 s und Standardabweichung 8 s. Welche Zeitgrenze wird nur in 5 % der Fälle überschritten? Runde auf eine Dezimalstelle.",
+      "Unter der Grenze liegen 95 %. Verwende die inverse Normalverteilung mit der linken Fläche 0,95, μ = 510, σ = 8. Die Grenze 523,2 s liegt über dem Mittelwert.",
+      "s"
+    ],
+    "en": [
+      "Time threshold",
+      "Process times are normal with mean 510 s and standard deviation 8 s. Find the time exceeded in only 5% of cases. Round to one decimal place.",
+      "The area below the boundary is 95%. Use the inverse normal function with left area 0.95, μ = 510, σ = 8. The boundary of 523.2 s is above the mean.",
+      "s"
+    ],
+    "diagnostic": {
+      "value": 496.8,
+      "de": "Untere Grenze gewählt? Auf welcher Seite soll der kleine Anteil liegen?",
+      "en": "Found the lower limit? Which side holds the smaller tail?"
+    }
+  },
+  {
+    "id": "paper-41-1-1",
+    "catalogue": 41,
+    "kind": "open",
+    "form": 1,
+    "draw": 1,
+    "params": [
+      430,
+      10,
+      8
+    ],
+    "places": 1,
+    "key": 444.1,
+    "de": [
+      "Warteschwelle",
+      "Die Dauer eines Arbeitsgangs ist normalverteilt mit Mittelwert 430 s und Standardabweichung 10 s. Welche Zeitgrenze wird nur in 8 % der Fälle überschritten? Runde auf eine Dezimalstelle.",
+      "Unter der Grenze liegen 92 %. Verwende die inverse Normalverteilung mit der linken Fläche 0,92, μ = 430, σ = 10. Die Grenze 444,1 s liegt über dem Mittelwert.",
+      "s"
+    ],
+    "en": [
+      "Time threshold",
+      "Process times are normal with mean 430 s and standard deviation 10 s. Find the time exceeded in only 8% of cases. Round to one decimal place.",
+      "The area below the boundary is 92%. Use the inverse normal function with left area 0.92, μ = 430, σ = 10. The boundary of 444.1 s is above the mean.",
+      "s"
+    ],
+    "diagnostic": {
+      "value": 415.9,
+      "de": "Untere Grenze gewählt? Auf welcher Seite soll der kleine Anteil liegen?",
+      "en": "Found the lower limit? Which side holds the smaller tail?"
+    }
+  },
+  {
+    "id": "paper-41-1-2",
+    "catalogue": 41,
+    "kind": "open",
+    "form": 1,
+    "draw": 2,
+    "params": [
+      805,
+      15,
+      10
+    ],
+    "places": 1,
+    "key": 824.2,
+    "de": [
+      "Warteschwelle",
+      "Die Dauer eines Arbeitsgangs ist normalverteilt mit Mittelwert 805 s und Standardabweichung 15 s. Welche Zeitgrenze wird nur in 10 % der Fälle überschritten? Runde auf eine Dezimalstelle.",
+      "Unter der Grenze liegen 90 %. Verwende die inverse Normalverteilung mit der linken Fläche 0,9, μ = 805, σ = 15. Die Grenze 824,2 s liegt über dem Mittelwert.",
+      "s"
+    ],
+    "en": [
+      "Time threshold",
+      "Process times are normal with mean 805 s and standard deviation 15 s. Find the time exceeded in only 10% of cases. Round to one decimal place.",
+      "The area below the boundary is 90%. Use the inverse normal function with left area 0.9, μ = 805, σ = 15. The boundary of 824.2 s is above the mean.",
+      "s"
+    ],
+    "diagnostic": {
+      "value": 785.8,
+      "de": "Untere Grenze gewählt? Auf welcher Seite soll der kleine Anteil liegen?",
+      "en": "Found the lower limit? Which side holds the smaller tail?"
+    }
+  },
+  {
+    "id": "paper-41-1-3",
+    "catalogue": 41,
+    "kind": "open",
+    "form": 1,
+    "draw": 3,
+    "params": [
+      355,
+      12,
+      15
+    ],
+    "places": 1,
+    "key": 367.4,
+    "de": [
+      "Warteschwelle",
+      "Die Dauer eines Arbeitsgangs ist normalverteilt mit Mittelwert 355 s und Standardabweichung 12 s. Welche Zeitgrenze wird nur in 15 % der Fälle überschritten? Runde auf eine Dezimalstelle.",
+      "Unter der Grenze liegen 85 %. Verwende die inverse Normalverteilung mit der linken Fläche 0,85, μ = 355, σ = 12. Die Grenze 367,4 s liegt über dem Mittelwert.",
+      "s"
+    ],
+    "en": [
+      "Time threshold",
+      "Process times are normal with mean 355 s and standard deviation 12 s. Find the time exceeded in only 15% of cases. Round to one decimal place.",
+      "The area below the boundary is 85%. Use the inverse normal function with left area 0.85, μ = 355, σ = 12. The boundary of 367.4 s is above the mean.",
+      "s"
+    ],
+    "diagnostic": {
+      "value": 342.6,
+      "de": "Untere Grenze gewählt? Auf welcher Seite soll der kleine Anteil liegen?",
+      "en": "Found the lower limit? Which side holds the smaller tail?"
+    }
+  },
+  {
+    "id": "paper-42-0-0",
+    "catalogue": 42,
+    "kind": "short",
+    "diagram": true,
+    "form": 0,
+    "draw": 0,
+    "params": [
+      "AB",
+      "C",
+      "",
+      "ABC"
+    ],
+    "key": [
+      3,
+      4,
+      8,
+      7
+    ],
+    "diagnostic": {},
+    "de": [
+      "Kurslisten",
+      "Trage vier Personen ein. Alle besuchten Kurse sind angegeben.\nP    A + B\nQ    C\nR    kein Kurs\nS    A + B + C",
+      "Ein Kurs bedeutet genau einen Kreis. Zwei Kurse treffen sich außerhalb des dritten. Alle drei führen in die Mitte. Wer keinen Kurs besucht, bleibt außerhalb der Kreise.",
+      "Felder"
+    ],
+    "en": [
+      "Course lists",
+      "Place four people. All courses attended are listed.\nP    A + B\nQ    C\nR    no course\nS    A + B + C",
+      "One course means only that circle. Two courses meet outside the third. All three meet in the centre. Anyone taking no course goes outside the circles.",
+      "Regions"
+    ]
+  },
+  {
+    "id": "paper-42-0-1",
+    "catalogue": 42,
+    "kind": "short",
+    "diagram": true,
+    "form": 0,
+    "draw": 1,
+    "params": [
+      "AC",
+      "B",
+      "BC",
+      "A"
+    ],
+    "key": [
+      5,
+      2,
+      6,
+      1
+    ],
+    "diagnostic": {},
+    "de": [
+      "Kurslisten",
+      "Trage vier Personen ein. Alle besuchten Kurse sind angegeben.\nP    A + C\nQ    B\nR    B + C\nS    A",
+      "Ein Kurs bedeutet genau einen Kreis. Zwei Kurse treffen sich außerhalb des dritten. Alle drei führen in die Mitte. Wer keinen Kurs besucht, bleibt außerhalb der Kreise.",
+      "Felder"
+    ],
+    "en": [
+      "Course lists",
+      "Place four people. All courses attended are listed.\nP    A + C\nQ    B\nR    B + C\nS    A",
+      "One course means only that circle. Two courses meet outside the third. All three meet in the centre. Anyone taking no course goes outside the circles.",
+      "Regions"
+    ]
+  },
+  {
+    "id": "paper-42-0-2",
+    "catalogue": 42,
+    "kind": "short",
+    "diagram": true,
+    "form": 0,
+    "draw": 2,
+    "params": [
+      "B",
+      "ABC",
+      "A",
+      "BC"
+    ],
+    "key": [
+      2,
+      7,
+      1,
+      6
+    ],
+    "diagnostic": {},
+    "de": [
+      "Kurslisten",
+      "Trage vier Personen ein. Alle besuchten Kurse sind angegeben.\nP    B\nQ    A + B + C\nR    A\nS    B + C",
+      "Ein Kurs bedeutet genau einen Kreis. Zwei Kurse treffen sich außerhalb des dritten. Alle drei führen in die Mitte. Wer keinen Kurs besucht, bleibt außerhalb der Kreise.",
+      "Felder"
+    ],
+    "en": [
+      "Course lists",
+      "Place four people. All courses attended are listed.\nP    B\nQ    A + B + C\nR    A\nS    B + C",
+      "One course means only that circle. Two courses meet outside the third. All three meet in the centre. Anyone taking no course goes outside the circles.",
+      "Regions"
+    ]
+  },
+  {
+    "id": "paper-42-0-3",
+    "catalogue": 42,
+    "kind": "short",
+    "diagram": true,
+    "form": 0,
+    "draw": 3,
+    "params": [
+      "",
+      "AC",
+      "AB",
+      "C"
+    ],
+    "key": [
+      8,
+      5,
+      3,
+      4
+    ],
+    "diagnostic": {},
+    "de": [
+      "Kurslisten",
+      "Trage vier Personen ein. Alle besuchten Kurse sind angegeben.\nP    kein Kurs\nQ    A + C\nR    A + B\nS    C",
+      "Ein Kurs bedeutet genau einen Kreis. Zwei Kurse treffen sich außerhalb des dritten. Alle drei führen in die Mitte. Wer keinen Kurs besucht, bleibt außerhalb der Kreise.",
+      "Felder"
+    ],
+    "en": [
+      "Course lists",
+      "Place four people. All courses attended are listed.\nP    no course\nQ    A + C\nR    A + B\nS    C",
+      "One course means only that circle. Two courses meet outside the third. All three meet in the centre. Anyone taking no course goes outside the circles.",
+      "Regions"
+    ]
+  },
+  {
+    "id": "paper-42-1-0",
+    "catalogue": 42,
+    "kind": "plot",
+    "diagram": true,
+    "form": 1,
+    "draw": 0,
+    "params": [
+      "(A ∪ B) ∖ C"
+    ],
+    "key": [
+      1,
+      2,
+      3
+    ],
+    "diagnostic": {},
+    "de": [
+      "Wer ist eingeladen?",
+      "U enthält alle Personen. A, B und C sind Kursgruppen. Markiere alle Bereiche dieser Menge.\n\n(A ∪ B) ∖ C",
+      "A oder B reicht. Auch A und B zusammen zählen. Streiche danach alle Felder in C.",
+      "Felder"
+    ],
+    "en": [
+      "Who is invited?",
+      "U contains everyone. A, B and C are course groups. Shade every region in this set.\n\n(A ∪ B) ∖ C",
+      "A or B is enough. Include their overlap. Then remove every region in C.",
+      "Regions"
+    ]
+  },
+  {
+    "id": "paper-42-1-1",
+    "catalogue": 42,
+    "kind": "plot",
+    "diagram": true,
+    "form": 1,
+    "draw": 1,
+    "params": [
+      "C ∩ (A ∪ B)"
+    ],
+    "key": [
+      5,
+      6,
+      7
+    ],
+    "diagnostic": {},
+    "de": [
+      "Wer ist eingeladen?",
+      "U enthält alle Personen. A, B und C sind Kursgruppen. Markiere alle Bereiche dieser Menge.\n\nC ∩ (A ∪ B)",
+      "Beginne in C. Behalte nur die Teile, die auch in A oder B liegen. Die Mitte gehört dazu.",
+      "Felder"
+    ],
+    "en": [
+      "Who is invited?",
+      "U contains everyone. A, B and C are course groups. Shade every region in this set.\n\nC ∩ (A ∪ B)",
+      "Start in C. Keep the parts also in A or B, including the centre.",
+      "Regions"
+    ]
+  },
+  {
+    "id": "paper-42-1-2",
+    "catalogue": 42,
+    "kind": "plot",
+    "diagram": true,
+    "form": 1,
+    "draw": 2,
+    "params": [
+      "(A ∩ C) ∪ (B ∖ A)"
+    ],
+    "key": [
+      2,
+      5,
+      6,
+      7
+    ],
+    "diagnostic": {},
+    "de": [
+      "Wer ist eingeladen?",
+      "U enthält alle Personen. A, B und C sind Kursgruppen. Markiere alle Bereiche dieser Menge.\n\n(A ∩ C) ∪ (B ∖ A)",
+      "Markiere die Schnittmenge von A und C mit der Mitte. Ergänze alle Teile von B außerhalb von A.",
+      "Felder"
+    ],
+    "en": [
+      "Who is invited?",
+      "U contains everyone. A, B and C are course groups. Shade every region in this set.\n\n(A ∩ C) ∪ (B ∖ A)",
+      "Take the overlap of A and C, including the centre. Add every part of B outside A.",
+      "Regions"
+    ]
+  },
+  {
+    "id": "paper-42-1-3",
+    "catalogue": 42,
+    "kind": "plot",
+    "diagram": true,
+    "form": 1,
+    "draw": 3,
+    "params": [
+      "U ∖ (B ∪ C)"
+    ],
+    "key": [
+      1,
+      8
+    ],
+    "diagnostic": {},
+    "de": [
+      "Wer ist eingeladen?",
+      "U enthält alle Personen. A, B und C sind Kursgruppen. Markiere alle Bereiche dieser Menge.\n\nU ∖ (B ∪ C)",
+      "Entferne B und C vollständig. Es bleiben der Teil nur in A und die Fläche außerhalb aller drei Kreise.",
+      "Felder"
+    ],
+    "en": [
+      "Who is invited?",
+      "U contains everyone. A, B and C are course groups. Shade every region in this set.\n\nU ∖ (B ∪ C)",
+      "Remove all of B and C. Keep the A-only region and the area outside all three circles.",
+      "Regions"
+    ]
+  },
+  {
+    "id": "paper-43-0-0",
+    "catalogue": 43,
+    "kind": "open",
+    "form": 0,
+    "draw": 0,
+    "params": [
+      7,
+      5,
+      -2,
+      7
+    ],
+    "places": 1,
+    "key": 13.0,
+    "de": [
+      "Am Startpunkt",
+      "Zwei Verschiebungen in der Ebene lauten (7 | 5) m und (−2 | 7) m. Bestimme den direkten Abstand zwischen Start und Ziel in Metern. Runde auf eine Dezimalstelle.",
+      "Addiere zuerst die Vektoren zu (5 | 12). Der Betrag des Summenvektors ist √((5)² + (12)²) ≈ 13 m. Die Weglänge wäre eine andere Größe.",
+      "m"
+    ],
+    "en": [
+      "Direct distance",
+      "Two successive displacements in a plane are (7, 5) m and (−2, 7) m. How far is the end point from the starting point in a straight line? Round to one decimal place.",
+      "Add the vectors to obtain (5, 12). Its magnitude is √((5)² + (12)²) ≈ 13 m. Distance travelled is a different quantity.",
+      "m"
+    ],
+    "diagnostic": {
+      "value": 15.9,
+      "de": "Teilstrecken addiert? Zeichne den direkten Pfeil vom Start zum Ziel.",
+      "en": "Added segment lengths? Draw the direct arrow from start to finish."
+    }
+  },
+  {
+    "id": "paper-43-0-1",
+    "catalogue": 43,
+    "kind": "open",
+    "form": 0,
+    "draw": 1,
+    "params": [
+      9,
+      4,
+      4,
+      -9
+    ],
+    "places": 1,
+    "key": 13.9,
+    "de": [
+      "Am Startpunkt",
+      "Zwei Verschiebungen in der Ebene lauten (9 | 4) m und (4 | −9) m. Bestimme den direkten Abstand zwischen Start und Ziel in Metern. Runde auf eine Dezimalstelle.",
+      "Addiere zuerst die Vektoren zu (13 | −5). Der Betrag des Summenvektors ist √((13)² + (−5)²) ≈ 13,9 m. Die Weglänge wäre eine andere Größe.",
+      "m"
+    ],
+    "en": [
+      "Direct distance",
+      "Two successive displacements in a plane are (9, 4) m and (4, −9) m. How far is the end point from the starting point in a straight line? Round to one decimal place.",
+      "Add the vectors to obtain (13, −5). Its magnitude is √((13)² + (−5)²) ≈ 13.9 m. Distance travelled is a different quantity.",
+      "m"
+    ],
+    "diagnostic": {
+      "value": 19.7,
+      "de": "Teilstrecken addiert? Zeichne den direkten Pfeil vom Start zum Ziel.",
+      "en": "Added segment lengths? Draw the direct arrow from start to finish."
+    }
+  },
+  {
+    "id": "paper-43-0-2",
+    "catalogue": 43,
+    "kind": "open",
+    "form": 0,
+    "draw": 2,
+    "params": [
+      11,
+      2,
+      6,
+      -10
+    ],
+    "places": 1,
+    "key": 18.8,
+    "de": [
+      "Am Startpunkt",
+      "Zwei Verschiebungen in der Ebene lauten (11 | 2) m und (6 | −10) m. Bestimme den direkten Abstand zwischen Start und Ziel in Metern. Runde auf eine Dezimalstelle.",
+      "Addiere zuerst die Vektoren zu (17 | −8). Der Betrag des Summenvektors ist √((17)² + (−8)²) ≈ 18,8 m. Die Weglänge wäre eine andere Größe.",
+      "m"
+    ],
+    "en": [
+      "Direct distance",
+      "Two successive displacements in a plane are (11, 2) m and (6, −10) m. How far is the end point from the starting point in a straight line? Round to one decimal place.",
+      "Add the vectors to obtain (17, −8). Its magnitude is √((17)² + (−8)²) ≈ 18.8 m. Distance travelled is a different quantity.",
+      "m"
+    ],
+    "diagnostic": {
+      "value": 22.8,
+      "de": "Teilstrecken addiert? Zeichne den direkten Pfeil vom Start zum Ziel.",
+      "en": "Added segment lengths? Draw the direct arrow from start to finish."
+    }
+  },
+  {
+    "id": "paper-43-0-3",
+    "catalogue": 43,
+    "kind": "open",
+    "form": 0,
+    "draw": 3,
+    "params": [
+      7,
+      7,
+      -12,
+      8
+    ],
+    "places": 1,
+    "key": 15.8,
+    "de": [
+      "Am Startpunkt",
+      "Zwei Verschiebungen in der Ebene lauten (7 | 7) m und (−12 | 8) m. Bestimme den direkten Abstand zwischen Start und Ziel in Metern. Runde auf eine Dezimalstelle.",
+      "Addiere zuerst die Vektoren zu (−5 | 15). Der Betrag des Summenvektors ist √((−5)² + (15)²) ≈ 15,8 m. Die Weglänge wäre eine andere Größe.",
+      "m"
+    ],
+    "en": [
+      "Direct distance",
+      "Two successive displacements in a plane are (7, 7) m and (−12, 8) m. How far is the end point from the starting point in a straight line? Round to one decimal place.",
+      "Add the vectors to obtain (−5, 15). Its magnitude is √((−5)² + (15)²) ≈ 15.8 m. Distance travelled is a different quantity.",
+      "m"
+    ],
+    "diagnostic": {
+      "value": 24.3,
+      "de": "Teilstrecken addiert? Zeichne den direkten Pfeil vom Start zum Ziel.",
+      "en": "Added segment lengths? Draw the direct arrow from start to finish."
+    }
+  },
+  {
+    "id": "paper-43-1-0",
+    "catalogue": 43,
+    "kind": "open",
+    "form": 1,
+    "draw": 0,
+    "params": [
+      120,
+      60,
+      1.5
+    ],
+    "places": 2,
+    "key": 2.5,
+    "de": [
+      "Quer zum Strom",
+      "Ein Boot soll in 60 s genau 120 m nach Norden fahren. Das Wasser strömt mit 1,5 m/s nach Osten. Welche konstante Geschwindigkeit als Betrag relativ zum Wasser braucht das Boot? Runde auf zwei Dezimalstellen.",
+      "Über Grund braucht es (0 | 2) m/s. Ziehe die Strömung ab. Der Bootsvektor relativ zum Wasser ist (−1,5 | 2). Sein Betrag ist rund 2,5 m/s.",
+      "m/s"
+    ],
+    "en": [
+      "Across the current",
+      "A boat must travel exactly 120 m due north in 60 s. Water flows east at 1.5 m/s. What constant speed relative to the water is required? Round to two decimal places.",
+      "The required ground velocity is (0, 2) m/s. Subtract the current. The boat's velocity relative to the water is (−1.5, 2). Its magnitude is about 2.5 m/s.",
+      "m/s"
+    ],
+    "diagnostic": {
+      "value": 2.0,
+      "de": "Nur nach Norden gerechnet? Welche Komponente gleicht die Strömung aus?",
+      "en": "Only allowed for northward speed? Which component cancels the current?"
+    }
+  },
+  {
+    "id": "paper-43-1-1",
+    "catalogue": 43,
+    "kind": "open",
+    "form": 1,
+    "draw": 1,
+    "params": [
+      180,
+      90,
+      1.2
+    ],
+    "places": 2,
+    "key": 2.33,
+    "de": [
+      "Quer zum Strom",
+      "Ein Boot soll in 90 s genau 180 m nach Norden fahren. Das Wasser strömt mit 1,2 m/s nach Osten. Welche konstante Geschwindigkeit als Betrag relativ zum Wasser braucht das Boot? Runde auf zwei Dezimalstellen.",
+      "Über Grund braucht es (0 | 2) m/s. Ziehe die Strömung ab. Der Bootsvektor relativ zum Wasser ist (−1,2 | 2). Sein Betrag ist rund 2,33 m/s.",
+      "m/s"
+    ],
+    "en": [
+      "Across the current",
+      "A boat must travel exactly 180 m due north in 90 s. Water flows east at 1.2 m/s. What constant speed relative to the water is required? Round to two decimal places.",
+      "The required ground velocity is (0, 2) m/s. Subtract the current. The boat's velocity relative to the water is (−1.2, 2). Its magnitude is about 2.33 m/s.",
+      "m/s"
+    ],
+    "diagnostic": {
+      "value": 2.0,
+      "de": "Nur nach Norden gerechnet? Welche Komponente gleicht die Strömung aus?",
+      "en": "Only allowed for northward speed? Which component cancels the current?"
+    }
+  },
+  {
+    "id": "paper-43-1-2",
+    "catalogue": 43,
+    "kind": "open",
+    "form": 1,
+    "draw": 2,
+    "params": [
+      210,
+      70,
+      1.4
+    ],
+    "places": 2,
+    "key": 3.31,
+    "de": [
+      "Quer zum Strom",
+      "Ein Boot soll in 70 s genau 210 m nach Norden fahren. Das Wasser strömt mit 1,4 m/s nach Osten. Welche konstante Geschwindigkeit als Betrag relativ zum Wasser braucht das Boot? Runde auf zwei Dezimalstellen.",
+      "Über Grund braucht es (0 | 3) m/s. Ziehe die Strömung ab. Der Bootsvektor relativ zum Wasser ist (−1,4 | 3). Sein Betrag ist rund 3,31 m/s.",
+      "m/s"
+    ],
+    "en": [
+      "Across the current",
+      "A boat must travel exactly 210 m due north in 70 s. Water flows east at 1.4 m/s. What constant speed relative to the water is required? Round to two decimal places.",
+      "The required ground velocity is (0, 3) m/s. Subtract the current. The boat's velocity relative to the water is (−1.4, 3). Its magnitude is about 3.31 m/s.",
+      "m/s"
+    ],
+    "diagnostic": {
+      "value": 3.0,
+      "de": "Nur nach Norden gerechnet? Welche Komponente gleicht die Strömung aus?",
+      "en": "Only allowed for northward speed? Which component cancels the current?"
+    }
+  },
+  {
+    "id": "paper-43-1-3",
+    "catalogue": 43,
+    "kind": "open",
+    "form": 1,
+    "draw": 3,
+    "params": [
+      100,
+      40,
+      1.1
+    ],
+    "places": 2,
+    "key": 2.73,
+    "de": [
+      "Quer zum Strom",
+      "Ein Boot soll in 40 s genau 100 m nach Norden fahren. Das Wasser strömt mit 1,1 m/s nach Osten. Welche konstante Geschwindigkeit als Betrag relativ zum Wasser braucht das Boot? Runde auf zwei Dezimalstellen.",
+      "Über Grund braucht es (0 | 2,5) m/s. Ziehe die Strömung ab. Der Bootsvektor relativ zum Wasser ist (−1,1 | 2,5). Sein Betrag ist rund 2,73 m/s.",
+      "m/s"
+    ],
+    "en": [
+      "Across the current",
+      "A boat must travel exactly 100 m due north in 40 s. Water flows east at 1.1 m/s. What constant speed relative to the water is required? Round to two decimal places.",
+      "The required ground velocity is (0, 2.5) m/s. Subtract the current. The boat's velocity relative to the water is (−1.1, 2.5). Its magnitude is about 2.73 m/s.",
+      "m/s"
+    ],
+    "diagnostic": {
+      "value": 2.5,
+      "de": "Nur nach Norden gerechnet? Welche Komponente gleicht die Strömung aus?",
+      "en": "Only allowed for northward speed? Which component cancels the current?"
+    }
+  },
+  {
+    "id": "paper-46-0-0",
+    "catalogue": 46,
+    "kind": "open",
+    "form": 0,
+    "draw": 0,
+    "params": [
+      18,
+      3,
+      14
+    ],
+    "places": 0,
+    "key": 525.0,
+    "de": [
+      "Alle Reihen",
+      "In der ersten Sitzreihe sind 18 Plätze. Jede weitere Reihe hat 3 Plätze mehr als die vorige. Wie viele Plätze haben die ersten 14 Reihen zusammen?",
+      "Zwischen Reihe 1 und 14 liegen 13 Zuwächse. Die letzte Reihe hat 57 Plätze. Multipliziere den Mittelwert aus erster und letzter Reihe mit 14. Das ergibt 525 Plätze.",
+      "Plätze"
+    ],
+    "en": [
+      "All rows",
+      "The first row has 18 seats. Each further row has 3 more than the previous one. How many seats are in the first 14 rows together?",
+      "From row 1 to row 14 there are 13 increases. The last row has 57 seats. Multiply the mean of the first and last counts by 14 for 525 seats.",
+      "seats"
+    ],
+    "diagnostic": {
+      "value": 57,
+      "de": "Nur das letzte Glied? Gesucht ist die Summe. Welche Glieder fehlen noch?",
+      "en": "Only the last term? Which terms must you include in the sum?"
+    }
+  },
+  {
+    "id": "paper-46-0-1",
+    "catalogue": 46,
+    "kind": "open",
+    "form": 0,
+    "draw": 1,
+    "params": [
+      16,
+      2,
+      17
+    ],
+    "places": 0,
+    "key": 544.0,
+    "de": [
+      "Alle Reihen",
+      "In der ersten Sitzreihe sind 16 Plätze. Jede weitere Reihe hat 2 Plätze mehr als die vorige. Wie viele Plätze haben die ersten 17 Reihen zusammen?",
+      "Zwischen Reihe 1 und 17 liegen 16 Zuwächse. Die letzte Reihe hat 48 Plätze. Multipliziere den Mittelwert aus erster und letzter Reihe mit 17. Das ergibt 544 Plätze.",
+      "Plätze"
+    ],
+    "en": [
+      "All rows",
+      "The first row has 16 seats. Each further row has 2 more than the previous one. How many seats are in the first 17 rows together?",
+      "From row 1 to row 17 there are 16 increases. The last row has 48 seats. Multiply the mean of the first and last counts by 17 for 544 seats.",
+      "seats"
+    ],
+    "diagnostic": {
+      "value": 48,
+      "de": "Nur das letzte Glied? Gesucht ist die Summe. Welche Glieder fehlen noch?",
+      "en": "Only the last term? Which terms must you include in the sum?"
+    }
+  },
+  {
+    "id": "paper-46-0-2",
+    "catalogue": 46,
+    "kind": "open",
+    "form": 0,
+    "draw": 2,
+    "params": [
+      24,
+      4,
+      13
+    ],
+    "places": 0,
+    "key": 624.0,
+    "de": [
+      "Alle Reihen",
+      "In der ersten Sitzreihe sind 24 Plätze. Jede weitere Reihe hat 4 Plätze mehr als die vorige. Wie viele Plätze haben die ersten 13 Reihen zusammen?",
+      "Zwischen Reihe 1 und 13 liegen 12 Zuwächse. Die letzte Reihe hat 72 Plätze. Multipliziere den Mittelwert aus erster und letzter Reihe mit 13. Das ergibt 624 Plätze.",
+      "Plätze"
+    ],
+    "en": [
+      "All rows",
+      "The first row has 24 seats. Each further row has 4 more than the previous one. How many seats are in the first 13 rows together?",
+      "From row 1 to row 13 there are 12 increases. The last row has 72 seats. Multiply the mean of the first and last counts by 13 for 624 seats.",
+      "seats"
+    ],
+    "diagnostic": {
+      "value": 72,
+      "de": "Nur das letzte Glied? Gesucht ist die Summe. Welche Glieder fehlen noch?",
+      "en": "Only the last term? Which terms must you include in the sum?"
+    }
+  },
+  {
+    "id": "paper-46-0-3",
+    "catalogue": 46,
+    "kind": "open",
+    "form": 0,
+    "draw": 3,
+    "params": [
+      22,
+      3,
+      12
+    ],
+    "places": 0,
+    "key": 462.0,
+    "de": [
+      "Alle Reihen",
+      "In der ersten Sitzreihe sind 22 Plätze. Jede weitere Reihe hat 3 Plätze mehr als die vorige. Wie viele Plätze haben die ersten 12 Reihen zusammen?",
+      "Zwischen Reihe 1 und 12 liegen 11 Zuwächse. Die letzte Reihe hat 55 Plätze. Multipliziere den Mittelwert aus erster und letzter Reihe mit 12. Das ergibt 462 Plätze.",
+      "Plätze"
+    ],
+    "en": [
+      "All rows",
+      "The first row has 22 seats. Each further row has 3 more than the previous one. How many seats are in the first 12 rows together?",
+      "From row 1 to row 12 there are 11 increases. The last row has 55 seats. Multiply the mean of the first and last counts by 12 for 462 seats.",
+      "seats"
+    ],
+    "diagnostic": {
+      "value": 55,
+      "de": "Nur das letzte Glied? Gesucht ist die Summe. Welche Glieder fehlen noch?",
+      "en": "Only the last term? Which terms must you include in the sum?"
+    }
+  },
+  {
+    "id": "paper-46-1-0",
+    "catalogue": 46,
+    "kind": "open",
+    "form": 1,
+    "draw": 0,
+    "params": [
+      120,
+      6,
+      8
+    ],
+    "places": 2,
+    "key": 1187.7,
+    "de": [
+      "Wartungsvertrag",
+      "Die erste Jahresgebühr beträgt 120 €. Jede weitere ist um 6 % höher als im Vorjahr. Wie viel wird für die ersten 8 Jahre insgesamt gezahlt? Erst am Ende runden. Runde auf zwei Dezimalstellen.",
+      "Summiere die Gebühren von 120 bis 120 · 1,06^7. Die geometrische Summe ist 120 · (1,06^8 − 1) / 0,06 ≈ 1187,7 €. Das letzte Glied allein wäre zu wenig.",
+      "€"
+    ],
+    "en": [
+      "Service contract",
+      "The first annual fee is €120. Each later fee is 6% above the previous one. Find the total paid for the first 8 years. Round only at the end. Round to two decimal places.",
+      "Sum the fees from 120 to 120 × 1.06^7. The geometric sum is 120 × (1.06^8 − 1) / 0.06 ≈ €1187.7. The last term alone omits the earlier payments.",
+      "€"
+    ],
+    "diagnostic": {
+      "value": 180.44,
+      "de": "Nur das letzte Glied? Gesucht ist die Summe. Welche Glieder fehlen noch?",
+      "en": "Only the last term? Which terms must you include in the sum?"
+    }
+  },
+  {
+    "id": "paper-46-1-1",
+    "catalogue": 46,
+    "kind": "open",
+    "form": 1,
+    "draw": 1,
+    "params": [
+      180,
+      5,
+      10
+    ],
+    "places": 2,
+    "key": 2264.02,
+    "de": [
+      "Wartungsvertrag",
+      "Die erste Jahresgebühr beträgt 180 €. Jede weitere ist um 5 % höher als im Vorjahr. Wie viel wird für die ersten 10 Jahre insgesamt gezahlt? Erst am Ende runden. Runde auf zwei Dezimalstellen.",
+      "Summiere die Gebühren von 180 bis 180 · 1,05^9. Die geometrische Summe ist 180 · (1,05^10 − 1) / 0,05 ≈ 2264,02 €. Das letzte Glied allein wäre zu wenig.",
+      "€"
+    ],
+    "en": [
+      "Service contract",
+      "The first annual fee is €180. Each later fee is 5% above the previous one. Find the total paid for the first 10 years. Round only at the end. Round to two decimal places.",
+      "Sum the fees from 180 to 180 × 1.05^9. The geometric sum is 180 × (1.05^10 − 1) / 0.05 ≈ €2264.02. The last term alone omits the earlier payments.",
+      "€"
+    ],
+    "diagnostic": {
+      "value": 279.24,
+      "de": "Nur das letzte Glied? Gesucht ist die Summe. Welche Glieder fehlen noch?",
+      "en": "Only the last term? Which terms must you include in the sum?"
+    }
+  },
+  {
+    "id": "paper-46-1-2",
+    "catalogue": 46,
+    "kind": "open",
+    "form": 1,
+    "draw": 2,
+    "params": [
+      240,
+      4,
+      7
+    ],
+    "places": 2,
+    "key": 1895.59,
+    "de": [
+      "Wartungsvertrag",
+      "Die erste Jahresgebühr beträgt 240 €. Jede weitere ist um 4 % höher als im Vorjahr. Wie viel wird für die ersten 7 Jahre insgesamt gezahlt? Erst am Ende runden. Runde auf zwei Dezimalstellen.",
+      "Summiere die Gebühren von 240 bis 240 · 1,04^6. Die geometrische Summe ist 240 · (1,04^7 − 1) / 0,04 ≈ 1895,59 €. Das letzte Glied allein wäre zu wenig.",
+      "€"
+    ],
+    "en": [
+      "Service contract",
+      "The first annual fee is €240. Each later fee is 4% above the previous one. Find the total paid for the first 7 years. Round only at the end. Round to two decimal places.",
+      "Sum the fees from 240 to 240 × 1.04^6. The geometric sum is 240 × (1.04^7 − 1) / 0.04 ≈ €1895.59. The last term alone omits the earlier payments.",
+      "€"
+    ],
+    "diagnostic": {
+      "value": 303.68,
+      "de": "Nur das letzte Glied? Gesucht ist die Summe. Welche Glieder fehlen noch?",
+      "en": "Only the last term? Which terms must you include in the sum?"
+    }
+  },
+  {
+    "id": "paper-46-1-3",
+    "catalogue": 46,
+    "kind": "open",
+    "form": 1,
+    "draw": 3,
+    "params": [
+      210,
+      7,
+      9
+    ],
+    "places": 2,
+    "key": 2515.38,
+    "de": [
+      "Wartungsvertrag",
+      "Die erste Jahresgebühr beträgt 210 €. Jede weitere ist um 7 % höher als im Vorjahr. Wie viel wird für die ersten 9 Jahre insgesamt gezahlt? Erst am Ende runden. Runde auf zwei Dezimalstellen.",
+      "Summiere die Gebühren von 210 bis 210 · 1,07^8. Die geometrische Summe ist 210 · (1,07^9 − 1) / 0,07 ≈ 2515,38 €. Das letzte Glied allein wäre zu wenig.",
+      "€"
+    ],
+    "en": [
+      "Service contract",
+      "The first annual fee is €210. Each later fee is 7% above the previous one. Find the total paid for the first 9 years. Round only at the end. Round to two decimal places.",
+      "Sum the fees from 210 to 210 × 1.07^8. The geometric sum is 210 × (1.07^9 − 1) / 0.07 ≈ €2515.38. The last term alone omits the earlier payments.",
+      "€"
+    ],
+    "diagnostic": {
+      "value": 360.82,
+      "de": "Nur das letzte Glied? Gesucht ist die Summe. Welche Glieder fehlen noch?",
+      "en": "Only the last term? Which terms must you include in the sum?"
+    }
+  },
+  {
+    "id": "paper-50-0-0",
+    "catalogue": 50,
+    "kind": "open",
+    "form": 0,
+    "draw": 0,
+    "params": [
+      8,
+      30,
+      25,
+      12
+    ],
+    "places": 2,
+    "key": 5.6,
+    "de": [
+      "Gutschriften",
+      "Ein Auftrag führt mit 25 % Wahrscheinlichkeit zu 8 € und mit 12 % zu 30 € Gutschrift. Sonst gibt es keine. Die Fälle schließen einander aus. Berechne die mittlere Gutschrift je Auftrag auf lange Sicht. Runde auf zwei Dezimalstellen.",
+      "Gewichte jeden Betrag mit seiner Wahrscheinlichkeit. Auch die 63 % ohne Gutschrift gehören dazu. E(X) = 0 + 8 · 0,25 + 30 · 0,12 = 5,6 €. Das ist ein Mittelwert über viele Aufträge.",
+      "€"
+    ],
+    "en": [
+      "Customer credit",
+      "An order earns €8 in credit with probability 25% or €30 with probability 12%, and otherwise nothing. Outcomes are mutually exclusive. Find the long-run mean credit per order. Round to two decimal places.",
+      "Weight each amount by its probability, including the 63% without credit. E(X) = 0 + 8 × 0.25 + 30 × 0.12 = €5.6. This is an average over many orders.",
+      "€"
+    ],
+    "diagnostic": {
+      "value": 15.14,
+      "de": "Nur Gutschriften gezählt? Gehören Aufträge ohne Gutschrift zum Mittelwert?",
+      "en": "Only counted credits? Do orders without credit belong in the mean?"
+    }
+  },
+  {
+    "id": "paper-50-0-1",
+    "catalogue": 50,
+    "kind": "open",
+    "form": 0,
+    "draw": 1,
+    "params": [
+      12,
+      42,
+      30,
+      14
+    ],
+    "places": 2,
+    "key": 9.48,
+    "de": [
+      "Gutschriften",
+      "Ein Auftrag führt mit 30 % Wahrscheinlichkeit zu 12 € und mit 14 % zu 42 € Gutschrift. Sonst gibt es keine. Die Fälle schließen einander aus. Berechne die mittlere Gutschrift je Auftrag auf lange Sicht. Runde auf zwei Dezimalstellen.",
+      "Gewichte jeden Betrag mit seiner Wahrscheinlichkeit. Auch die 56 % ohne Gutschrift gehören dazu. E(X) = 0 + 12 · 0,3 + 42 · 0,14 = 9,48 €. Das ist ein Mittelwert über viele Aufträge.",
+      "€"
+    ],
+    "en": [
+      "Customer credit",
+      "An order earns €12 in credit with probability 30% or €42 with probability 14%, and otherwise nothing. Outcomes are mutually exclusive. Find the long-run mean credit per order. Round to two decimal places.",
+      "Weight each amount by its probability, including the 56% without credit. E(X) = 0 + 12 × 0.3 + 42 × 0.14 = €9.48. This is an average over many orders.",
+      "€"
+    ],
+    "diagnostic": {
+      "value": 21.55,
+      "de": "Nur Gutschriften gezählt? Gehören Aufträge ohne Gutschrift zum Mittelwert?",
+      "en": "Only counted credits? Do orders without credit belong in the mean?"
+    }
+  },
+  {
+    "id": "paper-50-0-2",
+    "catalogue": 50,
+    "kind": "open",
+    "form": 0,
+    "draw": 2,
+    "params": [
+      6,
+      25,
+      28,
+      8
+    ],
+    "places": 2,
+    "key": 3.68,
+    "de": [
+      "Gutschriften",
+      "Ein Auftrag führt mit 28 % Wahrscheinlichkeit zu 6 € und mit 8 % zu 25 € Gutschrift. Sonst gibt es keine. Die Fälle schließen einander aus. Berechne die mittlere Gutschrift je Auftrag auf lange Sicht. Runde auf zwei Dezimalstellen.",
+      "Gewichte jeden Betrag mit seiner Wahrscheinlichkeit. Auch die 64 % ohne Gutschrift gehören dazu. E(X) = 0 + 6 · 0,28 + 25 · 0,08 = 3,68 €. Das ist ein Mittelwert über viele Aufträge.",
+      "€"
+    ],
+    "en": [
+      "Customer credit",
+      "An order earns €6 in credit with probability 28% or €25 with probability 8%, and otherwise nothing. Outcomes are mutually exclusive. Find the long-run mean credit per order. Round to two decimal places.",
+      "Weight each amount by its probability, including the 64% without credit. E(X) = 0 + 6 × 0.28 + 25 × 0.08 = €3.68. This is an average over many orders.",
+      "€"
+    ],
+    "diagnostic": {
+      "value": 10.22,
+      "de": "Nur Gutschriften gezählt? Gehören Aufträge ohne Gutschrift zum Mittelwert?",
+      "en": "Only counted credits? Do orders without credit belong in the mean?"
+    }
+  },
+  {
+    "id": "paper-50-0-3",
+    "catalogue": 50,
+    "kind": "open",
+    "form": 0,
+    "draw": 3,
+    "params": [
+      10,
+      32,
+      16,
+      19
+    ],
+    "places": 2,
+    "key": 7.68,
+    "de": [
+      "Gutschriften",
+      "Ein Auftrag führt mit 16 % Wahrscheinlichkeit zu 10 € und mit 19 % zu 32 € Gutschrift. Sonst gibt es keine. Die Fälle schließen einander aus. Berechne die mittlere Gutschrift je Auftrag auf lange Sicht. Runde auf zwei Dezimalstellen.",
+      "Gewichte jeden Betrag mit seiner Wahrscheinlichkeit. Auch die 65 % ohne Gutschrift gehören dazu. E(X) = 0 + 10 · 0,16 + 32 · 0,19 = 7,68 €. Das ist ein Mittelwert über viele Aufträge.",
+      "€"
+    ],
+    "en": [
+      "Customer credit",
+      "An order earns €10 in credit with probability 16% or €32 with probability 19%, and otherwise nothing. Outcomes are mutually exclusive. Find the long-run mean credit per order. Round to two decimal places.",
+      "Weight each amount by its probability, including the 65% without credit. E(X) = 0 + 10 × 0.16 + 32 × 0.19 = €7.68. This is an average over many orders.",
+      "€"
+    ],
+    "diagnostic": {
+      "value": 21.94,
+      "de": "Nur Gutschriften gezählt? Gehören Aufträge ohne Gutschrift zum Mittelwert?",
+      "en": "Only counted credits? Do orders without credit belong in the mean?"
+    }
+  },
+  {
+    "id": "paper-50-1-0",
+    "catalogue": 50,
+    "kind": "open",
+    "form": 1,
+    "draw": 0,
+    "params": [
+      5,
+      20,
+      24,
+      4.6
+    ],
+    "places": 0,
+    "key": 17,
+    "de": [
+      "Die fehlende Quote",
+      "Die einzige Erstattung pro Buchung beträgt 0 €, 5 € oder 20 €. In 24 % der Fälle sind es 5 €. Der Erwartungswert beträgt 4,6 €. Wie hoch ist der Anteil der Fälle mit 20 € in Prozent?",
+      "Der Beitrag der kleinen Erstattung ist 1,2 €. Setze für die gesuchte Wahrscheinlichkeit q an. 1,2 + 20q = 4,6. Nach q auflösen und mit 100 multiplizieren ergibt 17 %.",
+      "%"
+    ],
+    "en": [
+      "The missing share",
+      "Each booking receives exactly one refund of €0, €5 or €20. In 24% of cases it is €5. The mean refund is €4.6. What percentage of bookings receive €20?",
+      "The smaller refund contributes €1.2 to the mean. Let q be the probability of the larger one. Solve 1.2 + 20q = 4.6. Multiply q by 100 for 17%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 0.17,
+      "de": "Wahrscheinlichkeit als Dezimalzahl? In welcher Einheit soll die Antwort stehen?",
+      "en": "Decimal probability? What unit does the question require?"
+    }
+  },
+  {
+    "id": "paper-50-1-1",
+    "catalogue": 50,
+    "kind": "open",
+    "form": 1,
+    "draw": 1,
+    "params": [
+      7,
+      25,
+      20,
+      4.65
+    ],
+    "places": 0,
+    "key": 13,
+    "de": [
+      "Die fehlende Quote",
+      "Die einzige Erstattung pro Buchung beträgt 0 €, 7 € oder 25 €. In 20 % der Fälle sind es 7 €. Der Erwartungswert beträgt 4,65 €. Wie hoch ist der Anteil der Fälle mit 25 € in Prozent?",
+      "Der Beitrag der kleinen Erstattung ist 1,4 €. Setze für die gesuchte Wahrscheinlichkeit q an. 1,4 + 25q = 4,65. Nach q auflösen und mit 100 multiplizieren ergibt 13 %.",
+      "%"
+    ],
+    "en": [
+      "The missing share",
+      "Each booking receives exactly one refund of €0, €7 or €25. In 20% of cases it is €7. The mean refund is €4.65. What percentage of bookings receive €25?",
+      "The smaller refund contributes €1.4 to the mean. Let q be the probability of the larger one. Solve 1.4 + 25q = 4.65. Multiply q by 100 for 13%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 0.13,
+      "de": "Wahrscheinlichkeit als Dezimalzahl? In welcher Einheit soll die Antwort stehen?",
+      "en": "Decimal probability? What unit does the question require?"
+    }
+  },
+  {
+    "id": "paper-50-1-2",
+    "catalogue": 50,
+    "kind": "open",
+    "form": 1,
+    "draw": 2,
+    "params": [
+      9,
+      45,
+      40,
+      6.75
+    ],
+    "places": 0,
+    "key": 7,
+    "de": [
+      "Die fehlende Quote",
+      "Die einzige Erstattung pro Buchung beträgt 0 €, 9 € oder 45 €. In 40 % der Fälle sind es 9 €. Der Erwartungswert beträgt 6,75 €. Wie hoch ist der Anteil der Fälle mit 45 € in Prozent?",
+      "Der Beitrag der kleinen Erstattung ist 3,6 €. Setze für die gesuchte Wahrscheinlichkeit q an. 3,6 + 45q = 6,75. Nach q auflösen und mit 100 multiplizieren ergibt 7 %.",
+      "%"
+    ],
+    "en": [
+      "The missing share",
+      "Each booking receives exactly one refund of €0, €9 or €45. In 40% of cases it is €9. The mean refund is €6.75. What percentage of bookings receive €45?",
+      "The smaller refund contributes €3.6 to the mean. Let q be the probability of the larger one. Solve 3.6 + 45q = 6.75. Multiply q by 100 for 7%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 0.07,
+      "de": "Wahrscheinlichkeit als Dezimalzahl? In welcher Einheit soll die Antwort stehen?",
+      "en": "Decimal probability? What unit does the question require?"
+    }
+  },
+  {
+    "id": "paper-50-1-3",
+    "catalogue": 50,
+    "kind": "open",
+    "form": 1,
+    "draw": 3,
+    "params": [
+      4,
+      18,
+      35,
+      4.1
+    ],
+    "places": 0,
+    "key": 15,
+    "de": [
+      "Die fehlende Quote",
+      "Die einzige Erstattung pro Buchung beträgt 0 €, 4 € oder 18 €. In 35 % der Fälle sind es 4 €. Der Erwartungswert beträgt 4,1 €. Wie hoch ist der Anteil der Fälle mit 18 € in Prozent?",
+      "Der Beitrag der kleinen Erstattung ist 1,4 €. Setze für die gesuchte Wahrscheinlichkeit q an. 1,4 + 18q = 4,1. Nach q auflösen und mit 100 multiplizieren ergibt 15 %.",
+      "%"
+    ],
+    "en": [
+      "The missing share",
+      "Each booking receives exactly one refund of €0, €4 or €18. In 35% of cases it is €4. The mean refund is €4.1. What percentage of bookings receive €18?",
+      "The smaller refund contributes €1.4 to the mean. Let q be the probability of the larger one. Solve 1.4 + 18q = 4.1. Multiply q by 100 for 15%.",
+      "%"
+    ],
+    "diagnostic": {
+      "value": 0.15,
+      "de": "Wahrscheinlichkeit als Dezimalzahl? In welcher Einheit soll die Antwort stehen?",
+      "en": "Decimal probability? What unit does the question require?"
+    }
+  },
+  {
+    "id": "model-13-0-0",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 0,
+    "draw": 0,
+    "params": [
+      375,
+      25,
+      15
+    ],
+    "key": [
+      [
+        1,
+        1,
+        1,
+        375
+      ],
+      [
+        4,
+        -5,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        -1,
+        15
+      ]
+    ],
+    "track": "model",
+    "variables": "xyz",
+    "de": [
+      "Die drei Angebote",
+      "Drei Module kosten zusammen 375 €. Modul X kostet 25 % mehr als Y. Modul Y kostet 15 € mehr als Z. Stelle für die Preise x, y, z die drei Gleichungen auf.",
+      "Die Summe ist bekannt. Preis y liefert den Grundwert. Zu y kommen 25 % von y hinzu. Beim letzten Vergleich ist y um 15 € größer als z. Die drei Gleichungen reichen aus.",
+      [
+        "Gesamtkosten",
+        "Bezugsgröße der Prozente",
+        "Preisunterschied"
+      ],
+      [
+        "x + y + z = 375",
+        "x = 1,25y",
+        "y = z + 15"
+      ]
+    ],
+    "en": [
+      "Three quotes",
+      "Three modules cost €375 together. X costs 25% more than Y. Y costs €15 more than Z. Write three equations for the prices x, y, z.",
+      "The total gives one constraint. Use y as the base and add 25% of y. The last comparison says y exceeds z by €15. The three equations are sufficient.",
+      [
+        "Total cost",
+        "Base of the percentage",
+        "Price difference"
+      ],
+      [
+        "x + y + z = 375",
+        "x = 1.25y",
+        "y = z + 15"
+      ]
+    ],
+    "diagnostic": {}
+  },
+  {
+    "id": "model-13-0-1",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 0,
+    "draw": 1,
+    "params": [
+      476,
+      15,
+      28
+    ],
+    "key": [
+      [
+        1,
+        1,
+        1,
+        476
+      ],
+      [
+        20,
+        -23,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        -1,
+        28
+      ]
+    ],
+    "track": "model",
+    "variables": "xyz",
+    "de": [
+      "Die drei Angebote",
+      "Drei Module kosten zusammen 476 €. Modul X kostet 15 % mehr als Y. Modul Y kostet 28 € mehr als Z. Stelle für die Preise x, y, z die drei Gleichungen auf.",
+      "Die Summe ist bekannt. Preis y liefert den Grundwert. Zu y kommen 15 % von y hinzu. Beim letzten Vergleich ist y um 28 € größer als z. Die drei Gleichungen reichen aus.",
+      [
+        "Gesamtkosten",
+        "Bezugsgröße der Prozente",
+        "Preisunterschied"
+      ],
+      [
+        "x + y + z = 476",
+        "x = 1,15y",
+        "y = z + 28"
+      ]
+    ],
+    "en": [
+      "Three quotes",
+      "Three modules cost €476 together. X costs 15% more than Y. Y costs €28 more than Z. Write three equations for the prices x, y, z.",
+      "The total gives one constraint. Use y as the base and add 15% of y. The last comparison says y exceeds z by €28. The three equations are sufficient.",
+      [
+        "Total cost",
+        "Base of the percentage",
+        "Price difference"
+      ],
+      [
+        "x + y + z = 476",
+        "x = 1.15y",
+        "y = z + 28"
+      ]
+    ],
+    "diagnostic": {}
+  },
+  {
+    "id": "model-13-0-2",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 0,
+    "draw": 2,
+    "params": [
+      284,
+      40,
+      22
+    ],
+    "key": [
+      [
+        1,
+        1,
+        1,
+        284
+      ],
+      [
+        5,
+        -7,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        -1,
+        22
+      ]
+    ],
+    "track": "model",
+    "variables": "xyz",
+    "de": [
+      "Die drei Angebote",
+      "Drei Module kosten zusammen 284 €. Modul X kostet 40 % mehr als Y. Modul Y kostet 22 € mehr als Z. Stelle für die Preise x, y, z die drei Gleichungen auf.",
+      "Die Summe ist bekannt. Preis y liefert den Grundwert. Zu y kommen 40 % von y hinzu. Beim letzten Vergleich ist y um 22 € größer als z. Die drei Gleichungen reichen aus.",
+      [
+        "Gesamtkosten",
+        "Bezugsgröße der Prozente",
+        "Preisunterschied"
+      ],
+      [
+        "x + y + z = 284",
+        "x = 1,4y",
+        "y = z + 22"
+      ]
+    ],
+    "en": [
+      "Three quotes",
+      "Three modules cost €284 together. X costs 40% more than Y. Y costs €22 more than Z. Write three equations for the prices x, y, z.",
+      "The total gives one constraint. Use y as the base and add 40% of y. The last comparison says y exceeds z by €22. The three equations are sufficient.",
+      [
+        "Total cost",
+        "Base of the percentage",
+        "Price difference"
+      ],
+      [
+        "x + y + z = 284",
+        "x = 1.4y",
+        "y = z + 22"
+      ]
+    ],
+    "diagnostic": {}
+  },
+  {
+    "id": "model-13-0-3",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 0,
+    "draw": 3,
+    "params": [
+      745,
+      12,
+      35
+    ],
+    "key": [
+      [
+        1,
+        1,
+        1,
+        745
+      ],
+      [
+        25,
+        -28,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        -1,
+        35
+      ]
+    ],
+    "track": "model",
+    "variables": "xyz",
+    "de": [
+      "Die drei Angebote",
+      "Drei Module kosten zusammen 745 €. Modul X kostet 12 % mehr als Y. Modul Y kostet 35 € mehr als Z. Stelle für die Preise x, y, z die drei Gleichungen auf.",
+      "Die Summe ist bekannt. Preis y liefert den Grundwert. Zu y kommen 12 % von y hinzu. Beim letzten Vergleich ist y um 35 € größer als z. Die drei Gleichungen reichen aus.",
+      [
+        "Gesamtkosten",
+        "Bezugsgröße der Prozente",
+        "Preisunterschied"
+      ],
+      [
+        "x + y + z = 745",
+        "x = 1,12y",
+        "y = z + 35"
+      ]
+    ],
+    "en": [
+      "Three quotes",
+      "Three modules cost €745 together. X costs 12% more than Y. Y costs €35 more than Z. Write three equations for the prices x, y, z.",
+      "The total gives one constraint. Use y as the base and add 12% of y. The last comparison says y exceeds z by €35. The three equations are sufficient.",
+      [
+        "Total cost",
+        "Base of the percentage",
+        "Price difference"
+      ],
+      [
+        "x + y + z = 745",
+        "x = 1.12y",
+        "y = z + 35"
+      ]
+    ],
+    "diagnostic": {}
+  },
+  {
+    "id": "model-13-1-0",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 1,
+    "draw": 0,
+    "params": [
+      2,
+      9,
+      5,
+      0
+    ],
+    "key": [
+      [
+        4,
+        2,
+        1,
+        9
+      ],
+      [
+        25,
+        5,
+        1,
+        0
+      ],
+      [
+        4,
+        1,
+        0,
+        0
+      ]
+    ],
+    "track": "model",
+    "variables": "abc",
+    "de": [
+      "Das Profil",
+      "Ein Bogen hat das Profil f(t) = at² + bt + c. Der Scheitel ist S = (2 | 9). Auch P = (5 | 0) liegt am Bogen. Stelle drei lineare Gleichungen für a, b, c auf.",
+      "Setze die beiden Punkte in f ein. Am Scheitel ist die Tangente waagrecht. Daher gilt f′(2) = 0. Die Ableitung 2at + b liefert die dritte Bedingung.",
+      [
+        "Höhe am Scheitel",
+        "Zweiter Punkt",
+        "Steigung am Scheitel"
+      ],
+      [
+        "4a + 2b + c = 9",
+        "25a + 5b + c = 0",
+        "4a + b = 0"
+      ]
+    ],
+    "en": [
+      "Arch profile",
+      "An arch has profile f(t) = at² + bt + c. Its vertex is S = (2, 9). P = (5, 0) also lies on the arch. Write three linear equations for a, b, c.",
+      "Substitute both points into f. The tangent at the vertex is horizontal, so f′(2) = 0. The derivative 2at + b supplies the third condition.",
+      [
+        "Height at the vertex",
+        "Second point",
+        "Slope at the vertex"
+      ],
+      [
+        "4a + 2b + c = 9",
+        "25a + 5b + c = 0",
+        "4a + b = 0"
+      ]
+    ],
+    "diagnostic": {}
+  },
+  {
+    "id": "model-13-1-1",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 1,
+    "draw": 1,
+    "params": [
+      3,
+      21,
+      1,
+      13
+    ],
+    "key": [
+      [
+        9,
+        3,
+        1,
+        21
+      ],
+      [
+        1,
+        1,
+        1,
+        13
+      ],
+      [
+        6,
+        1,
+        0,
+        0
+      ]
+    ],
+    "track": "model",
+    "variables": "abc",
+    "de": [
+      "Das Profil",
+      "Ein Bogen hat das Profil f(t) = at² + bt + c. Der Scheitel ist S = (3 | 21). Auch P = (1 | 13) liegt am Bogen. Stelle drei lineare Gleichungen für a, b, c auf.",
+      "Setze die beiden Punkte in f ein. Am Scheitel ist die Tangente waagrecht. Daher gilt f′(3) = 0. Die Ableitung 2at + b liefert die dritte Bedingung.",
+      [
+        "Höhe am Scheitel",
+        "Zweiter Punkt",
+        "Steigung am Scheitel"
+      ],
+      [
+        "9a + 3b + c = 21",
+        "a + b + c = 13",
+        "6a + b = 0"
+      ]
+    ],
+    "en": [
+      "Arch profile",
+      "An arch has profile f(t) = at² + bt + c. Its vertex is S = (3, 21). P = (1, 13) also lies on the arch. Write three linear equations for a, b, c.",
+      "Substitute both points into f. The tangent at the vertex is horizontal, so f′(3) = 0. The derivative 2at + b supplies the third condition.",
+      [
+        "Height at the vertex",
+        "Second point",
+        "Slope at the vertex"
+      ],
+      [
+        "9a + 3b + c = 21",
+        "a + b + c = 13",
+        "6a + b = 0"
+      ]
+    ],
+    "diagnostic": {}
+  },
+  {
+    "id": "model-13-1-2",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 1,
+    "draw": 2,
+    "params": [
+      4,
+      18,
+      6,
+      6
+    ],
+    "key": [
+      [
+        16,
+        4,
+        1,
+        18
+      ],
+      [
+        36,
+        6,
+        1,
+        6
+      ],
+      [
+        8,
+        1,
+        0,
+        0
+      ]
+    ],
+    "track": "model",
+    "variables": "abc",
+    "de": [
+      "Das Profil",
+      "Ein Bogen hat das Profil f(t) = at² + bt + c. Der Scheitel ist S = (4 | 18). Auch P = (6 | 6) liegt am Bogen. Stelle drei lineare Gleichungen für a, b, c auf.",
+      "Setze die beiden Punkte in f ein. Am Scheitel ist die Tangente waagrecht. Daher gilt f′(4) = 0. Die Ableitung 2at + b liefert die dritte Bedingung.",
+      [
+        "Höhe am Scheitel",
+        "Zweiter Punkt",
+        "Steigung am Scheitel"
+      ],
+      [
+        "16a + 4b + c = 18",
+        "36a + 6b + c = 6",
+        "8a + b = 0"
+      ]
+    ],
+    "en": [
+      "Arch profile",
+      "An arch has profile f(t) = at² + bt + c. Its vertex is S = (4, 18). P = (6, 6) also lies on the arch. Write three linear equations for a, b, c.",
+      "Substitute both points into f. The tangent at the vertex is horizontal, so f′(4) = 0. The derivative 2at + b supplies the third condition.",
+      [
+        "Height at the vertex",
+        "Second point",
+        "Slope at the vertex"
+      ],
+      [
+        "16a + 4b + c = 18",
+        "36a + 6b + c = 6",
+        "8a + b = 0"
+      ]
+    ],
+    "diagnostic": {}
+  },
+  {
+    "id": "model-13-1-3",
+    "catalogue": 13,
+    "kind": "open",
+    "form": 1,
+    "draw": 3,
+    "params": [
+      5,
+      30,
+      2,
+      12
+    ],
+    "key": [
+      [
+        25,
+        5,
+        1,
+        30
+      ],
+      [
+        4,
+        2,
+        1,
+        12
+      ],
+      [
+        10,
+        1,
+        0,
+        0
+      ]
+    ],
+    "track": "model",
+    "variables": "abc",
+    "de": [
+      "Das Profil",
+      "Ein Bogen hat das Profil f(t) = at² + bt + c. Der Scheitel ist S = (5 | 30). Auch P = (2 | 12) liegt am Bogen. Stelle drei lineare Gleichungen für a, b, c auf.",
+      "Setze die beiden Punkte in f ein. Am Scheitel ist die Tangente waagrecht. Daher gilt f′(5) = 0. Die Ableitung 2at + b liefert die dritte Bedingung.",
+      [
+        "Höhe am Scheitel",
+        "Zweiter Punkt",
+        "Steigung am Scheitel"
+      ],
+      [
+        "25a + 5b + c = 30",
+        "4a + 2b + c = 12",
+        "10a + b = 0"
+      ]
+    ],
+    "en": [
+      "Arch profile",
+      "An arch has profile f(t) = at² + bt + c. Its vertex is S = (5, 30). P = (2, 12) also lies on the arch. Write three linear equations for a, b, c.",
+      "Substitute both points into f. The tangent at the vertex is horizontal, so f′(5) = 0. The derivative 2at + b supplies the third condition.",
+      [
+        "Height at the vertex",
+        "Second point",
+        "Slope at the vertex"
+      ],
+      [
+        "25a + 5b + c = 30",
+        "4a + 2b + c = 12",
+        "10a + b = 0"
+      ]
+    ],
+    "diagnostic": {}
+  }
+]

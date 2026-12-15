@@ -1,0 +1,422 @@
+[
+	{
+		"id": "print",
+		"topic": "terms",
+		"title": ["Zwei Auflagen", "Two print runs"],
+		"source": ["Kopierwerk   /   Preisliste", "Print shop   /   Price list"],
+		"brief": ["Du holst 80 Schwarz-Weiß-Seiten auf Standardpapier ab. Welche zwei Preiszeilen brauchst du für den Vergleich?", "You’ll collect 80 black and white pages on plain paper. Which two price lines do you need to compare?"],
+		"lines": [
+			["Solo · 5 Cent je Schwarz-Weiß-Seite. Keine Grundgebühr.", "Solo · 5 cents per black and white page. No setup fee."],
+			["Paket · 3 € je Auftrag für bis zu 100 Schwarz-Weiß-Seiten.", "Pack · €3 per order for up to 100 black and white pages."],
+			["Farbseiten · bei beiden Tarifen 15 Cent pro Seite.", "Colour pages · 15 cents per page on either plan."],
+			["Schweres Papier · Aufpreis von 2 Cent pro Seite.", "Heavy paper · surcharge of 2 cents per page."],
+			["Lieferung ab 200 Seiten ohne Aufpreis.", "Free delivery for orders of 200 pages or more."]
+		],
+		"prompt": ["Planänderung. Du holst zwei getrennte Aufträge mit je 40 Seiten ab. Welche Rechnung ist günstiger?", "Plans change. You collect two separate orders of 40 pages each. Which costs less?"],
+		"options": [
+			["Solo für beide Aufträge. Zusammen kosten sie 4 €.", "Use Solo for both orders. They cost €4 in total."],
+			["Ein Paket für 3 €. Die 80 Seiten passen hinein.", "Use one €3 Pack. All 80 pages fit within the limit."],
+			["Ein Paket und einmal Solo. So reichen insgesamt 5 €.", "Mix one Pack with one Solo order for €5 in total."]
+		],
+		"why": ["80 × 5 Cent ergeben 4 €. Zwei getrennte Pakete kosten 6 €. Bei nur einem Auftrag mit 80 Seiten hätte das Paket gewonnen.", "80 × 5 cents is €4. Two separate Packs cost €6. A single order of 80 would have favoured the Pack."],
+		"traps": [
+			["Die Obergrenze gilt pro Auftrag. Freie Seiten lassen sich nicht auf den zweiten übertragen.", "The allowance applies per order. Spare pages cannot carry over to the next one."],
+			["5 € stimmt für den Mix. Vergleiche ihn noch mit zwei Mal 2 €.", "€5 is right for the mix. Compare it with two lots of €2."]
+		],
+		"trial": ["Such dir einen öffentlichen Aushang mit Preisen. Lies vor dem Rechnen die Bedingungen. Kaufe nichts.", "Pick a public price list. Check the terms before doing any sums. No purchase needed."],
+		"measure": ["Wie viele dieser drei Angaben findest du eindeutig? Einheit, Grundpreis, Zuschläge.", "How many of these three details are explicit? Unit, base price, surcharges."],
+		"reflect": ["Welche fehlende Angabe könnte deine Wahl drehen? Prüfe sie beim nächsten Vergleich zuerst.", "Which missing detail could reverse your choice? Check that first next time."]
+	},
+	{
+		"id": "ceramics",
+		"topic": "terms",
+		"title": ["Platztausch", "Seat swap"],
+		"source": ["Keramikkurs   /   Teilnahmebedingungen", "Ceramics workshop   /   Attendance terms"],
+		"brief": ["Du möchtest den Kursplatz weitergeben. Welche zwei Regeln bestimmen, bis wann und wie das geht?", "You want to pass your place to a friend. Which two rules set the deadline and method?"],
+		"lines": [
+			["Namenswechsel bis 24 Stunden vor Beginn möglich.", "Name changes are allowed until 24 hours before the start."],
+			["Für einen Namenswechsel zählt der Eingang im Kursportal.", "Name changes take effect when received in the course portal."],
+			["Kursabsagen nehmen wir telefonisch bis 48 Stunden vorher an.", "We take cancellations by phone up to 48 hours beforehand."],
+			["Termine können bis Montag am Schalter umgebucht werden.", "Date changes are available at the desk until Monday."],
+			["Für neue Anmeldungen schließt das Portal zwei Tage vorher.", "New registrations close in the portal two days beforehand."]
+		],
+		"prompt": ["Kursbeginn ist Samstag um 14 Uhr. Welche Übergabe erfüllt die beiden Bedingungen?", "The workshop starts on Saturday at 14:00. Which handover meets both conditions?"],
+		"options": [
+			["Freitag um 13 Uhr geht der neue Name im Portal ein.", "The new name reaches the portal at 13:00 on Friday."],
+			["Donnerstag um 13 Uhr nenne ich den Namen am Telefon.", "I phone in the new name at 13:00 on Thursday."],
+			["Freitag um 15 Uhr geht der neue Name im Portal ein.", "The new name reaches the portal at 15:00 on Friday."]
+		],
+		"why": ["Die Grenze liegt am Freitag um 14 Uhr. Freitag 13 Uhr lässt 25 Stunden und nutzt den vorgesehenen Kanal.", "The deadline is Friday at 14:00. Friday at 13:00 leaves 25 hours and uses the required channel."],
+		"traps": [
+			["Der frühe Anruf passt zur Absage. Für den Wechsel braucht es einen Eingang im Portal.", "An early call works for cancellation. A name change needs to reach the portal."],
+			["Der Kanal passt. Um 15 Uhr bleiben bis zum Beginn nur noch 23 Stunden.", "The channel works. At 15:00 there are only 23 hours left."]
+		],
+		"trial": ["Lies die öffentliche Ankündigung einer Veranstaltung. Such die Regeln zur Anmeldung. Buche nichts.", "Read a public event listing. Look for its sign-up rules. No booking needed."],
+		"measure": ["Wie viele Punkte sind klar geregelt? Frist, Anmeldeweg, Möglichkeit einer Änderung.", "How many points are explicit? Deadline, sign-up method, whether you can make a change."],
+		"reflect": ["Bei welcher Handlung würdest du nachfragen? Formuliere dafür eine konkrete Frage im Kopf.", "Which action would need clarification? Form a precise question in your head."]
+	},
+	{
+		"id": "room",
+		"topic": "terms",
+		"title": ["Proberaum", "Rehearsal room"],
+		"source": ["Tonraum   /   Buchungsblatt", "Studio   /   Booking sheet"],
+		"brief": ["Du brauchst 70 Minuten Probezeit. Welche zwei Regeln verraten, wie viel Raumzeit du reservieren musst?", "You need 70 minutes of rehearsal. Which two rules determine how much studio time to reserve?"],
+		"lines": [
+			["Raumzeit gibt es in ganzen 30-Minuten-Blöcken.", "Studio time is reserved in whole 30-minute blocks."],
+			["Die letzten 15 Minuten deiner Buchung sind fürs Aufräumen reserviert.", "The final 15 minutes of your booking are set aside for cleanup."],
+			["Die Tür zum Foyer öffnet zehn Minuten vor der Buchung.", "The lobby opens ten minutes before the booking."],
+			["Ein Schließfach steht bis eine Stunde nach der Probe bereit.", "A locker is available for an hour after rehearsal."],
+			["Instrumente können ab 60 Minuten Leihdauer reserviert werden.", "Instrument rentals have a minimum duration of 60 minutes."]
+		],
+		"prompt": ["Jetzt dauert die Probe 80 Minuten. Was ist die kürzeste passende Buchung?", "Rehearsal will now last 80 minutes. What is the shortest suitable booking?"],
+		"options": [
+			["Vier Blöcke reichen. Es bleiben 25 Minuten Puffer.", "Four blocks work. There are 25 minutes to spare."],
+			["Drei Blöcke reichen. Es bleiben zehn Minuten Puffer.", "Three blocks work. There are ten minutes to spare."],
+			["Buche genau 95 Minuten. So gibt es keinen Leerlauf.", "Book exactly 95 minutes. That leaves no idle time."]
+		],
+		"why": ["80 + 15 ergeben 95 Minuten. Drei Blöcke bieten nur 90 Minuten. Erst vier Blöcke decken alles ab.", "80 + 15 is 95 minutes. Three blocks give just 90 minutes. Four are needed to cover everything."],
+		"traps": [
+			["Die zehn freien Minuten reichen nicht für die 15 Minuten zum Aufräumen.", "The ten spare minutes fall short of the 15 needed for cleanup."],
+			["95 Minuten ist der Bedarf. Buchbar ist erst die nächste halbe Stunde.", "95 minutes is the time needed. Round up to the next bookable half hour."]
+		],
+		"trial": ["Beobachte eine eigene kurze Lernrunde. Nutze eine Uhr und achte darauf, wofür du neben dem Lernen Zeit brauchst.", "Observe a short study session. Use a clock to see what takes time alongside the work."],
+		"measure": ["Was dauert jeweils mindestens eine Minute? Aufbau, Unterbrechungen insgesamt, Aufräumen. Zähle die Bereiche.", "Which take at least one minute each? Setup, all interruptions together, cleanup. Count the categories."],
+		"reflect": ["Welchen Zeitblock planst du beim nächsten Mal ausdrücklich ein?", "Which part will you put in the plan explicitly next time?"]
+	},
+	{
+		"id": "bike",
+		"topic": "claims",
+		"title": ["Der Radweg", "Cycle survey"],
+		"source": ["Campusblatt   /   Umfrageprotokoll", "Campus news   /   Survey notes"],
+		"brief": ["Eine KI schreibt „80 % am Campus fahren Rad“. Welche zwei Zeilen zeigen, wer befragt wurde und was geantwortet wurde?", "An AI writes “80% of people on campus cycle.” Which two lines show who took part and what they reported?"],
+		"lines": [
+			["20 Freiwillige am Radständer beantworteten die Frage.", "20 volunteers by the bike racks answered the question."],
+			["16 Befragte gaben an, heute mit dem Rad gekommen zu sein.", "16 respondents said they cycled in today."],
+			["Das Campusblatt erscheint in einer Auflage von 600 Stück.", "The campus paper has a print run of 600 copies."],
+			["Der Campus hat seit Mai 40 überdachte Radstellplätze.", "The campus has had 40 covered bike spaces since May."],
+			["Der Fragebogen enthielt auch eine Frage zum Busfahrplan.", "The survey also included a question about bus times."]
+		],
+		"prompt": ["Welche Zeile kann die Redaktion aus diesen Daten übernehmen?", "Which sentence can the editor publish based on this evidence?"],
+		"options": [
+			["16 von 20 Freiwilligen am Radständer kamen heute per Rad.", "16 of 20 volunteers by the bike racks cycled in today."],
+			["Heute kamen etwa vier von fünf Leuten am Campus mit dem Rad.", "About four in five people on campus cycled in today."],
+			["80 % der befragten Personen fahren regelmäßig mit dem Rad.", "80% of respondents regularly travel by bicycle."]
+		],
+		"why": ["16 von 20 sind 80 %. Die Gruppe am Radständer ist gezielt ausgewählt. Die Frage bezog sich auf einen Tag.", "16 of 20 is 80%. Sampling by the racks selects a particular group. The question covered a single day."],
+		"traps": [
+			["Am Radständer triffst du wahrscheinlich mehr Radfahrende als am gesamten Campus.", "You would expect more cyclists by the bike racks than across campus as a whole."],
+			["Ein einziger Weg heute belegt noch keine regelmäßige Gewohnheit.", "One trip today cannot establish a recurring habit."]
+		],
+		"trial": ["Such eine Prozentangabe in einem frei zugänglichen Artikel oder Sachbuch. Geh bis zur genannten Quelle zurück.", "Find a percentage in a public article or reference book. Trace it back to the cited source."],
+		"measure": ["Wie viele Angaben kannst du dort prüfen? Größe der Gruppe, Auswahl der Gruppe, Zeitraum.", "How many details can you verify there? Group size, sampling method, time period."],
+		"reflect": ["Wie eng müsstest du die Aussage formulieren, damit die Quelle sie trägt?", "How narrowly would you need to phrase the claim for the source to support it?"]
+	},
+	{
+		"id": "library",
+		"topic": "claims",
+		"title": ["Offen am Mittwoch?", "Open on Wednesday?"],
+		"source": ["Bibliothek Nord   /   Aushänge", "North Library   /   Notices"],
+		"brief": ["Der Chatbot empfiehlt Mittwoch, 12. Mai, um 18 Uhr. Welche Regel und welche Ausnahme gelten für den Lesesaal?", "A chatbot suggests Wednesday 12 May at 18:00. Which regular hours and exception apply to the reading room?"],
+		"lines": [
+			["Wochenplan · Lesesaal mittwochs von 10 bis 20 Uhr.", "Weekly timetable · Reading room open Wednesdays 10:00–20:00."],
+			["Hausinfo · Am 12. Mai schließt der Lesesaal wegen Umbau um 16 Uhr.", "Building notice · The reading room closes at 16:00 on 12 May for repairs."],
+			["Rückgabekasten · rund um die Uhr zugänglich.", "Returns box · accessible at all hours."],
+			["Infotheke · bis Ende Mai mittwochs nur bis 17 Uhr.", "Help desk · closes at 17:00 on Wednesdays through May."],
+			["Zweigstelle Süd · Lesesaal am 12. Mai bis 19 Uhr geöffnet.", "South branch · reading room open until 19:00 on 12 May."]
+		],
+		"prompt": ["Du willst im Lesesaal Nord eine volle Stunde arbeiten. Welcher Vorschlag passt am 12. Mai?", "You want a full hour in the North reading room on 12 May. Which suggestion works?"],
+		"options": [
+			["Von 14:30 bis 15:30 Uhr ist der Lesesaal Nord offen.", "The North reading room is open from 14:30 to 15:30."],
+			["Von 15:30 bis 16:30 Uhr passt es vor Thekenschluss.", "15:30 to 16:30 works before the help desk closes."],
+			["Von 18 bis 19 Uhr klappt es laut Mittwochsplan.", "18:00 to 19:00 works under the Wednesday timetable."]
+		],
+		"why": ["Die Sondermeldung nennt genau Datum, Ort und Raum. Bis 16 Uhr muss die gesamte Stunde vorbei sein.", "The exception specifies the exact date, branch and room. The full hour has to end by 16:00."],
+		"traps": [
+			["Theke und Lesesaal haben an diesem Tag unterschiedliche Schlusszeiten.", "The desk and reading room close at different times that day."],
+			["Der Wochenplan liefert den Normalfall. Der Umbau verkürzt diesen Mittwoch.", "The timetable gives typical hours. Repairs shorten this Wednesday."]
+		],
+		"trial": ["Vergleiche bei einem öffentlichen Ort einen Eintrag in einer Übersicht mit einem aktuellen Aushang des Orts. Bleib zu Hause.", "Compare a public venue’s directory listing with a current notice from the venue. No trip needed."],
+		"measure": ["Wie viele Details stimmen nachweislich überein? Standort, Wochentag, Schließzeit an diesem Tag.", "How many details demonstrably agree? Location, day of the week, closing time on that day."],
+		"reflect": ["Welche Angabe würdest du vor einem Besuch noch bei der Stelle selbst prüfen?", "Which detail would you still check with the venue before going?"]
+	},
+	{
+		"id": "focus",
+		"topic": "claims",
+		"title": ["Musik beim Lernen", "Study music"],
+		"source": ["Lernclub   /   Probelauf", "Study club   /   Trial log"],
+		"brief": ["„Mit Musik lösen wir mehr Aufgaben.“ Welche zwei Versuchszeilen zeigen, was sich neben der Musik geändert hat?", "“We solve more problems with music.” Which two trial records reveal what changed alongside the music?"],
+		"lines": [
+			["Montag · ohne Musik, neue Aufgaben, im Mittel 6 richtig.", "Monday · silence, unfamiliar problems, average 6 correct."],
+			["Dienstag · mit Musik, dieselben Aufgaben erneut, im Mittel 8 richtig.", "Tuesday · music, same problems repeated, average 8 correct."],
+			["An beiden Tagen waren dieselben zwölf Mitglieder dabei.", "The same twelve members attended on both days."],
+			["Das Zeitlimit lag an beiden Tagen bei zehn Minuten.", "The time limit was ten minutes on both days."],
+			["Der Club trifft sich seit einem Jahr im selben Raum.", "The club has used the same room for a year."]
+		],
+		"prompt": ["Wie prüfst du den Musikeffekt erneut und verringerst den Einfluss der Reihenfolge?", "How could you retest the music effect while reducing the impact of order?"],
+		"options": [
+			["Zwei ähnliche Aufgabensätze. Eine Hälfte beginnt mit Musik, die andere ohne. Danach wechseln.", "Use two comparable sets. Half start with music and half without. Then swap conditions."],
+			["Größere Gruppe, gleiches Vorgehen. Alle lösen zuerst ohne und dann mit Musik dieselben Aufgaben.", "Recruit a larger group. Everyone repeats the same problems in silence and then with music."],
+			["Alle üben erst ohne Musik. Am nächsten Tag gibt es mit Musik einen neuen Aufgabensatz.", "Everyone practises in silence first. Next day use a new set with music."]
+		],
+		"why": ["Die zweite Runde brachte zwei Treffer mehr. Übung und Musik änderten sich gemeinsam. Ein Wechsel in beide Richtungen hilft, sie zu trennen.", "The second round averaged two more correct. Practice and music changed together. Testing both orders helps separate them."],
+		"traps": [
+			["Mehr Teilnehmende beseitigen den festen Zusammenhang zwischen Wiederholung und Musik nicht.", "More participants still leave music tied to repetition."],
+			["Neue Aufgaben helfen gegen Wiedererkennen. Musik fällt aber weiterhin immer auf den zweiten Tag.", "Fresh items help with recognition. Music still always comes on the second day."]
+		],
+		"trial": ["Plane auf Papier zwei harmlose Kurztests zu einer Lerngewohnheit, etwa mit und ohne Musik. Prüfe deinen Plan vor dem Start.", "Sketch two short, low-stakes trials of a study habit, such as music versus quiet. Check your design before starting."],
+		"measure": ["Wie viele Merkmale hältst du gleich? Dauer, Schwierigkeitsgrad, Art der Auswertung.", "How many features will stay the same? Duration, difficulty, scoring method."],
+		"reflect": ["Was könnte den Unterschied sonst erklären? Dreh beim nächsten Durchgang die Reihenfolge um.", "What else could account for a difference? Reverse the order next time."]
+	},
+	{
+		"id": "podcast",
+		"topic": "planning",
+		"title": ["Der Podcast", "Episode launch"],
+		"source": ["Audioteam   /   Ablaufplan", "Audio team   /   Production board"],
+		"brief": ["Der Schnitt ist um 16 Uhr fertig. Welche zwei Aufgaben liegen zwingend zwischen Schnitt und Freigabe der Tondatei?", "Editing ends at 16:00. Which two tasks have to happen between editing and approval of the audio file?"],
+		"lines": [
+			["Export · beginnt nach dem Schnitt und dauert 12 Minuten.", "Export · starts after editing and takes 12 minutes."],
+			["Freigabe · nach dem Export acht Minuten Probehören, dann sofort freigeben.", "Approval · listen for eight minutes after export, then approve immediately."],
+			["Titelbild · läuft separat und muss erst vor Veröffentlichung fertig sein.", "Cover art · runs separately and is due before publication."],
+			["Beschreibung · kann parallel zum Export geschrieben werden.", "Description · can be written while the file exports."],
+			["Archivkopie · fünf Minuten direkt nach Freigabe.", "Archive copy · five minutes immediately after approval."]
+		],
+		"prompt": ["Der Export dauert sechs Minuten länger. Was gibst du als früheste Freigabezeit an?", "Export takes six minutes longer. What is the earliest possible approval time?"],
+		"options": [
+			["16:26 Uhr, sobald die exportierte Datei geprüft ist.", "16:26, once the exported file has been checked."],
+			["16:18 Uhr, wenn die Hörprobe parallel zum Export läuft.", "16:18, if the listening check overlaps with export."],
+			["16:31 Uhr, sobald auch die Archivkopie fertig ist.", "16:31, once the archive copy is also ready."]
+		],
+		"why": ["Export und Hörprobe bilden eine Kette. 12 + 6 + 8 ergeben 26 Minuten nach 16 Uhr.", "Export and listening form a sequence. 12 + 6 + 8 gives 26 minutes after 16:00."],
+		"traps": [
+			["Erst die fertige Datei lässt sich in diesem Ablauf prüfen.", "This workflow requires the finished file before the listening check."],
+			["Die Kopie hängt von der Freigabe ab. Die Freigabe braucht die Kopie noch nicht.", "Archiving depends on approval. Approval can happen before archiving."]
+		],
+		"trial": ["Schreib für eine kleine eigene Aufgabe drei Schritte auf. Setze vor jeden Schritt eine Bedingung, die davor erfüllt sein muss.", "Write three steps for a small personal task. List one prerequisite for each step."],
+		"measure": ["Bei wie vielen Schritten ist die Bedingung schon vor dem ersten Schritt erfüllt?", "For how many steps is the prerequisite met before the first step starts?"],
+		"reflect": ["Was hätte parallel laufen können? Wo hätte frühes Starten nur Wartezeit erzeugt?", "Which steps could run in parallel? Where would starting early just create a wait?"]
+	},
+	{
+		"id": "exhibition",
+		"topic": "planning",
+		"title": ["Aufbauzeit", "Setup window"],
+		"source": ["Fotoabend   /   Hallenplan", "Photo night   /   Hall schedule"],
+		"brief": ["Du willst vor Einlass alle Fotos aufhängen. Welche beiden Zeilen geben Anfang und Ende der verfügbaren Zeit an?", "You want to hang all the photos before doors open. Which two lines bound the available setup window?"],
+		"lines": [
+			["Zugang zum Saal für den Aufbau ab 17:20 Uhr.", "Setup crew can enter the hall from 17:20."],
+			["Der Saal muss zum Einlass um 18 Uhr fertig sein.", "Hall must be ready when doors open at 18:00."],
+			["Die Einführungsrede beginnt um 18:15 Uhr.", "Welcome speech starts at 18:15."],
+			["Der Vorplatz ist ab 16:45 Uhr zugänglich.", "The courtyard is accessible from 16:45."],
+			["Das Büfett öffnet nach der Rede um 18:30 Uhr.", "Buffet opens after the speech at 18:30."]
+		],
+		"prompt": ["Ein Team braucht vier Minuten je Foto. Fünf Minuten bleiben als Reserve. Wie viele Fotos passen maximal?", "One team needs four minutes per photo. Keep five minutes in reserve. What is the maximum whole number of photos?"],
+		"options": [
+			["Acht Fotos, dann bleiben acht Minuten bis zum Einlass.", "Eight photos, leaving eight minutes until doors open."],
+			["Neun Fotos, dann bleiben vier Minuten bis zum Einlass.", "Nine photos, leaving four minutes until doors open."],
+			["Zwölf Fotos, dann bleiben sieben Minuten bis zur Rede.", "Twelve photos, leaving seven minutes before the speech."]
+		],
+		"why": ["Das Fenster umfasst 40 Minuten. Abzüglich fünf Minuten Reserve bleiben 35. 35 ÷ 4 ergibt acht ganze Fotos.", "The window lasts 40 minutes. Five stay in reserve, leaving 35 to use. 35 ÷ 4 fits eight complete photos."],
+		"traps": [
+			["Mit neun Bildern verfehlst du die gewünschte Reserve um eine Minute.", "With nine photos you fall one minute short of the required reserve."],
+			["Der Saal muss schon zum Einlass fertig sein. Bis zur Rede zu rechnen verschiebt die Frist.", "The hall has to be ready when doors open. Using the speech as the deadline moves the goal."]
+		],
+		"trial": ["Plane eine freie Viertelstunde mit drei kleinen Aufräumschritten. Lass drei Minuten Reserve und stoppe nach zwölf Minuten.", "Plan three tiny tidying tasks in a free quarter-hour. Keep three minutes in reserve and stop after twelve minutes."],
+		"measure": ["Wie viele der drei Schritte sind nach zwölf Minuten ganz fertig?", "How many of the three tasks are completely finished after twelve minutes?"],
+		"reflect": ["Welche Aufgabe war schwer zu schätzen? Teile sie vor dem nächsten Versuch in kleinere Schritte.", "Which task was difficult to estimate? Split it into smaller steps next time."]
+	},
+	{
+		"id": "review",
+		"topic": "planning",
+		"title": ["Letzte Korrektur", "Final proof"],
+		"source": ["Schülerzeitung   /   Redaktionschat", "Student paper   /   Editorial chat"],
+		"brief": ["Ein Plakat braucht vor dem Druck ein OK. Welche zwei Nachrichten brauchst du, um den spätesten Beginn der Prüfung zu bestimmen?", "A poster needs sign-off before printing. Which two messages determine the latest start of the review?"],
+		"lines": [
+			["Druckerei · „Das freigegebene PDF muss bis 15 Uhr hier sein.“", "Printer · “We need the approved PDF by 15:00.”"],
+			["Redaktion · „Korrektur und Versand dauern zusammen 35 Minuten.“", "Editor · “Review and delivery together take 35 minutes.”"],
+			["Grafik · „Die endgültigen Fotos sind seit gestern da.“", "Designer · “The final photos arrived yesterday.”"],
+			["Botenservice · „Wir holen die fertigen Plakate um 17 Uhr ab.“", "Courier · “We collect the finished posters at 17:00.”"],
+			["Verteiler · „Die digitale Ausgabe erscheint am Freitag.“", "Distribution · “The digital edition goes live on Friday.”"]
+		],
+		"prompt": ["Für eine mögliche Rückfrage kommen zehn Minuten Reserve dazu. Wann darf die Prüfung spätestens starten?", "Allow ten extra minutes for a possible query. When is the latest review can start?"],
+		"options": [
+			["14:15 Uhr. So sind 45 Minuten bis zur Abgabe frei.", "14:15. That leaves 45 minutes until delivery."],
+			["14:25 Uhr. Versand ist in den 35 Minuten schon enthalten.", "14:25. The 35 minutes already include delivery."],
+			["14:05 Uhr. So sind 55 Minuten bis zur Abgabe frei.", "14:05. That leaves 55 minutes until delivery."]
+		],
+		"why": ["Rechne vom festen Ende zurück. 35 Minuten einschließlich Versand plus zehn Minuten für Rückfragen ergeben 45 Minuten.", "Work back from the deadline. The 35 minutes include delivery. Add ten minutes for queries to get 45."],
+		"traps": [
+			["Der Versand ist berücksichtigt. Für Rückfragen bleibt in deiner Rechnung keine Zeit.", "Delivery is included. Your calculation leaves no room for questions."],
+			["Ein früherer Start wäre möglich. Du hast zehn Minuten mehr als verlangt eingeplant.", "An earlier start would work. You have added ten more minutes than requested."]
+		],
+		"trial": ["Wähle für eine kurze Lerneinheit eine Endzeit. Setze auf Papier drei Zwischenziele und arbeite vom Ende zurück. Dann probiere es aus.", "Choose a finish time for a short study session. Plan three checkpoints on paper, working backwards. Then try the plan."],
+		"measure": ["Wie viele der drei Zwischenziele erreichst du bis zur jeweils geplanten Uhrzeit?", "How many of the three checkpoints do you reach by their planned times?"],
+		"reflect": ["Wo trat die erste Verzögerung auf? Schätze diesen Schritt beim nächsten Plan einzeln.", "Where did the first delay occur? Estimate that step separately next time."]
+	},
+	{
+		"id": "handover",
+		"topic": "message",
+		"title": ["Schichtwechsel", "Shift change"],
+		"source": ["Vereinsfest   /   Übergabebuch", "Club festival   /   Handover log"],
+		"brief": ["Du schreibst eine Übergabe zu den Schildern. Welche zwei Einträge legen die offene Aufgabe und die zuständige Person fest?", "You are writing a handover about the signs. Which two entries tell you the outstanding task and its owner?"],
+		"lines": [
+			["Material · Zwei Wegweiser müssen bis 11 Uhr an Tor B stehen.", "Supplies · Two direction signs must be at Gate B by 11:00."],
+			["Dienstplan · Jo übernimmt heute alle Wegweiser.", "Roster · Jo is in charge of all direction signs today."],
+			["Material · Die Preisschilder liegen schon am Verkaufsstand.", "Supplies · The price cards are already at the stall."],
+			["Dienstplan · Ali übernimmt die Eingangskontrolle an Tor B.", "Roster · Ali is running entry checks at Gate B."],
+			["Rückblick · Gestern hat Mira die Wegweiser aufgestellt.", "Recap · Mira put up the direction signs yesterday."]
+		],
+		"prompt": ["Die Leitung möchte eine Bestätigung, sobald alles steht. Welche Nachricht enthält Auftrag, Frist und Rückmeldung?", "The organiser wants confirmation once setup is complete. Which message covers the task, deadline and follow-up?"],
+		"options": [
+			["Jo, stell bis 11 Uhr zwei Wegweiser an Tor B auf. Gib danach kurz Bescheid.", "Jo, put two direction signs at Gate B by 11:00. Let us know once they’re up."],
+			["Ali, stell bis 11 Uhr zwei Wegweiser an Tor B auf. Melde dich danach kurz.", "Ali, put two direction signs at Gate B by 11:00. Send a quick update afterwards."],
+			["Jo, bestätige bis 11 Uhr den Auftrag. Stell dann beide Wegweiser an Tor B auf.", "Jo, confirm the request by 11:00. Then set up both direction signs at Gate B."]
+		],
+		"why": ["Jo ist für die Wegweiser eingeteilt. Bis 11 Uhr zählt der Aufbau. Die Bestätigung folgt danach.", "Jo owns the signs. Setup is due by 11:00. Confirmation comes after it is done."],
+		"traps": [
+			["Am richtigen Ort arbeitet auch Ali. Der Dienstplan weist die Wegweiser aber Jo zu.", "Ali works at that gate too. The rota assigns the signs to Jo."],
+			["Deine Frist bezieht sich auf den Erhalt der Aufgabe. Die Leitung braucht die Rückmeldung erst nach dem Aufbau.", "Your deadline applies to acknowledging the request. The organiser wants confirmation after setup."]
+		],
+		"trial": ["Schreib dir auf Papier eine kurze Übergabe für morgen. Lege sie weg und prüfe sie am nächsten Tag. Verschicke nichts.", "Write yourself a short handover on paper for tomorrow. Put it aside and check it the next day. No need to send it."],
+		"measure": ["Wie viele Punkte kannst du direkt erkennen? Handlung, Frist, Zeichen für die Erledigung.", "How many details are clear at a glance? Action, deadline, sign of completion."],
+		"reflect": ["Welches Wort musste man erraten? Ersetze einen unklaren Ausdruck durch etwas Beobachtbares.", "Which word needed guesswork? Replace one vague phrase with something observable."]
+	},
+	{
+		"id": "status",
+		"topic": "message",
+		"title": ["Was ist sicher?", "What’s certain?"],
+		"source": ["Werkstatt   /   Statusmeldungen", "Workshop   /   Status updates"],
+		"brief": ["Ein Gast fragt nach dem Ersatzraum. Welche zwei Meldungen zeigen den bestätigten Stand und den nächsten zugesagten Prüftermin?", "A visitor asks about a replacement room. Which two notices show what is confirmed and the next promised check?"],
+		"lines": [
+			["Hausverwaltung · „Raum 2 bleibt heute geschlossen.“", "Facilities · “Room 2 is closed today.”"],
+			["Teamleitung · „Ersatz offen. Ich prüfe um 13 Uhr erneut und melde mich dann.“", "Team lead · “Replacement pending. I’ll check again at 13:00 and update you then.”"],
+			["Teilnehmerchat · „Raum 4 war doch gestern frei?“", "Participant chat · “Wasn’t Room 4 free yesterday?”"],
+			["Kalender · Der alte Termin steht noch in Raum 2.", "Calendar · The old slot is still listed in Room 2."],
+			["Café · Das Tagesmenü ist ab 12 Uhr erhältlich.", "Café · Lunch is available from noon."]
+		],
+		"prompt": ["Es ist 12:45 Uhr. Was kannst du dem Gast zuverlässig mitteilen?", "It is now 12:45. What can you reliably tell the visitor?"],
+		"options": [
+			["Raum 2 ist zu. Ein Ersatz ist offen. Um 13 Uhr gibt das Team ein Update.", "Room 2 is closed. No replacement is confirmed. The team will update us at 13:00."],
+			["Raum 2 ist zu. Um 13 Uhr teilt das Team mit, in welchem Raum es weitergeht.", "Room 2 is closed. At 13:00 the team will tell us which room we will use."],
+			["Raum 4 ist für uns vorgesehen. Um 13 Uhr soll die Bestätigung eintreffen.", "Room 4 is earmarked for us. Confirmation is expected at 13:00."]
+		],
+		"why": ["Ein neuer Stand ist zugesagt. Ob dann ein Raum feststeht, bleibt offen. Trenne Zeitpunkt und Ergebnis der Prüfung.", "An update is promised. A room may still be unavailable then. Separate the time of the check from its outcome."],
+		"traps": [
+			["Die Leitung verspricht eine neue Meldung. Auch „noch kein Raum“ wäre eine mögliche Meldung.", "The lead promised news. “Still no room” could also be the update."],
+			["Eine Frage über gestern ist keine Reservierungsbestätigung für heute.", "A question about yesterday does not establish a booking today."]
+		],
+		"trial": ["Formuliere auf Papier einen Zwischenstand zu einem Hobbyprojekt. Lies ihn später so, als kämst du neu dazu.", "Draft a progress update on paper for a hobby project. Read it later as if you were joining for the first time."],
+		"measure": ["Was ist ausdrücklich erkennbar? Gesicherter Stand, offene Frage, Zeitpunkt des nächsten Updates. Zähle die Punkte.", "What is explicit? Confirmed status, open question, time of the next update. Count the points."],
+		"reflect": ["Welcher Satz klingt zu sicher? Mach deutlich, was noch geprüft werden muss.", "Which sentence sounds too certain? Make clear what still needs checking."]
+	},
+	{
+		"id": "revision",
+		"topic": "message",
+		"title": ["Klare Kritik", "Clear feedback"],
+		"source": ["Fotogruppe   /   Rückmeldungen", "Photo club   /   Feedback"],
+		"brief": ["Du willst die Bildauswahl besprechen. Welche zwei Einträge belegen, was vereinbart und was tatsächlich geliefert wurde?", "You want to discuss a set of photos. Which two entries establish what was agreed and what was delivered?"],
+		"lines": [
+			["Auftrag · Für die Startseite bitte genau vier Bilder im Querformat.", "Brief · Please provide exactly four landscape photos for the homepage."],
+			["Eingang · Ordner enthält zwei Querformate und zwei Hochformate.", "Delivery · Folder has two landscape and two portrait shots."],
+			["Chat · „Die Person nimmt sich sicher zu wenig Zeit.“", "Chat · “They probably spend too little time on this.”"],
+			["Archiv · Für die letzte Ausgabe waren Hochformate gefragt.", "Archive · The last issue called for portrait shots."],
+			["Gestaltung · Blaue Hintergründe passen gut zum Logo.", "Design · Blue backgrounds work well with the logo."]
+		],
+		"prompt": ["Welche Rückmeldung nennt die belegte Lücke und bittet um die kleinste nötige Änderung?", "Which message describes the documented gap and requests the smallest necessary change?"],
+		"options": [
+			["Zwei Bilder sind hochkant. Kannst du diese beiden durch Querformate ersetzen?", "Two photos are portrait. Could you replace those two with landscape shots?"],
+			["Die Auswahl ist zu klein. Kannst du zwei weitere Bilder im Querformat ergänzen?", "There aren’t enough photos. Could you add two more landscape shots?"],
+			["Du hast die Vorgabe übersehen. Kannst du vier neue Querformate schicken?", "You missed the brief. Could you send four new landscape shots?"]
+		],
+		"why": ["Die Anzahl stimmt bereits. Zwei Formate passen nicht. Die Bitte lässt die zwei passenden Bilder unverändert.", "The count is already right. Two orientations are wrong. The request keeps the two suitable photos."],
+		"traps": [
+			["Vier Bilder liegen vor. Mehr Bilder im Ordner würden die vereinbarte Auswahl unnötig vergrößern.", "Four images arrived. Adding more would grow the agreed set unnecessarily."],
+			["Der Grund für die Abweichung ist unbekannt. Die beiden passenden Bilder kannst du behalten.", "The cause of the mismatch is unknown. The two suitable shots are worth keeping."]
+		],
+		"trial": ["Nimm eine eigene alte Übung. Schreibe einen Satz dazu, was du gezielt verbessern würdest. Behalte ihn für dich.", "Take an old exercise of your own. Write one sentence about a specific improvement. Keep it private."],
+		"measure": ["Wie viele Punkte deckt der Satz ab? Konkrete Stelle, gewünschtes Ergebnis, kleiner nächster Schritt.", "How many things does the sentence cover? Specific spot, desired result, small next step."],
+		"reflect": ["Könntest du allein nach diesem Satz anfangen? Ersetze ein Urteil durch eine genaue Beobachtung.", "Could you start from that sentence alone? Replace one judgement with a specific observation."]
+	},
+	{
+		"id": "queue",
+		"topic": "tradeoffs",
+		"title": ["Die Warteschlange", "Queue choice"],
+		"source": ["Spieleabend   /   Modellzeiten", "Game night   /   Model times"],
+		"brief": ["Zwei Stationen haben unterschiedliche Wartezeiten. Welche zwei Angaben brauchst du, um die mittlere Wartezeit zu vergleichen?", "Two stations have different queues. Which two entries do you need to compare their mean waiting times?"],
+		"lines": [
+			["Blau · bei jeder Runde genau sechs Minuten Wartezeit.", "Blue · exactly six minutes of waiting every round."],
+			["Grün · in drei von vier Fällen zwei Minuten, sonst 14 Minuten Wartezeit.", "Green · two minutes in three out of four cases, 14 minutes otherwise."],
+			["Blau · die eigentliche Spielrunde dauert fünf Minuten.", "Blue · the game itself lasts five minutes."],
+			["Grün · für jede Runde treten zwei Teams an.", "Green · two teams take part in each round."],
+			["Beide Stationen haben heute bis 21 Uhr geöffnet.", "Both stations are open until 21:00 today."]
+		],
+		"prompt": ["Du willst im Modell sicher höchstens acht Minuten warten. Welche Wahl passt und was kostet sie im Mittel?", "In this model your wait must never exceed eight minutes. Which choice fits, and what does it cost on average?"],
+		"options": [
+			["Blau. Im Schnitt warte ich eine Minute länger als bei Grün.", "Blue. I wait one minute longer on average than at Green."],
+			["Grün. Die durchschnittlichen fünf Minuten liegen unter acht.", "Green. Its five-minute average is below the limit of eight."],
+			["Blau. Im Schnitt warte ich zwei Minuten weniger als bei Grün.", "Blue. I wait two minutes less on average than at Green."]
+		],
+		"why": ["Grün hat im Mittel (2 + 2 + 2 + 14) ÷ 4 = 5 Minuten. Die 14 Minuten sprengen die Grenze. Blau bleibt bei sechs.", "Green averages (2 + 2 + 2 + 14) ÷ 4 = 5 minutes. Its 14-minute wait exceeds the cap. Blue stays at six."],
+		"traps": [
+			["Ein guter Mittelwert allein garantiert keine Obergrenze für einen einzelnen Besuch.", "A good average cannot guarantee a maximum for any single visit."],
+			["Zwei und 14 sind unterschiedlich häufig. Gleiche Gewichte würden fälschlich acht Minuten ergeben.", "Two and 14 do not occur equally often. Equal weights would incorrectly give eight minutes."]
+		],
+		"trial": ["Wähle für eine kleine Alltagstätigkeit wie Tischdecken eine Zeitgrenze. Miss die Dauer bei drei Gelegenheiten ohne Eile.", "Set a time limit for a routine task such as laying the table. Time it on three occasions without rushing."],
+		"measure": ["Bei wie vielen der drei Durchgänge bleibst du innerhalb deiner Grenze?", "In how many of the three attempts do you stay within the limit?"],
+		"reflect": ["Wäre der Mittelwert als Zusage zu knapp? Auch drei Treffer beweisen noch keine sichere Obergrenze.", "Would the average be too tight as a promise? Even three hits do not establish a guaranteed limit."]
+	},
+	{
+		"id": "picnic",
+		"topic": "tradeoffs",
+		"title": ["Plan bei Regen", "Rain plan"],
+		"source": ["Lesefest   /   Szenarien", "Reading festival   /   Scenarios"],
+		"brief": ["Der Club will selbst bei Regen möglichst viele Lesungen retten. Welche zwei Zeilen zeigen die Ergebnisse beider Pläne?", "The club wants to keep as many readings as possible even if it rains. Which two lines show outcomes for both plans?"],
+		"lines": [
+			["Park · bei Sonne sechs Lesungen, bei Regen zwei.", "Park · six readings in sunshine, two in rain."],
+			["Halle · bei Sonne vier Lesungen, bei Regen vier.", "Hall · four readings in sunshine, four in rain."],
+			["Im Park stehen 80 Plätze zur Verfügung.", "The park has 80 seats."],
+			["Im Vorjahr waren drei der vier Festtage trocken.", "Three of last year’s four festival days were dry."],
+			["Die Halle liegt fünf Minuten vom Bahnhof entfernt.", "The hall is five minutes from the station."]
+		],
+		"prompt": ["Das Ziel wechselt. Jetzt zählt der höchste Mittelwert bei 75 % Sonne und 25 % Regen laut Modell. Welcher Plan gewinnt?", "The goal changes. Now maximise the average assuming 75% sunshine and 25% rain. Which plan wins?"],
+		"options": [
+			["Park mit fünf Lesungen im Mittel. Die Halle bleibt bei vier.", "Park with five readings on average. The hall stays at four."],
+			["Halle mit vier Lesungen. Sie garantiert das höhere Minimum.", "Hall with four readings. It guarantees the higher minimum."],
+			["Beide mit vier Lesungen. Sonne und Regen gleichen sich aus.", "Both with four readings. Sun and rain balance each other out."]
+		],
+		"why": ["Für den Park zählen drei sonnige und ein nasser Tag je vier Modelltage. (6 + 6 + 6 + 2) ÷ 4 = 5. Die Halle hält vier auch bei Regen.", "For the park, count three sunny and one rainy day out of four. (6 + 6 + 6 + 2) ÷ 4 = 5. The hall still delivers four in rain."],
+		"traps": [
+			["Die Halle gewinnt beim schlechtesten Fall. Gefragt ist jetzt der gewichtete Mittelwert.", "The hall wins in the worst case. The new goal asks for the weighted mean."],
+			["Das würde bei gleichen Wahrscheinlichkeiten stimmen. Sonne hat hier dreifaches Gewicht.", "That would work for equal probabilities. Here sunshine carries three times the weight."]
+		],
+		"trial": ["Plane eine freie halbe Stunde mit drei kleinen Vorhaben. Überlege dir vorab, welche auch in nur 15 Minuten zusammen möglich sind. Probiere diese Kurzfassung.", "Plan three small activities for a free half-hour. Decide which could fit together into just 15 minutes. Try that short version."],
+		"measure": ["Wie viele der drei Vorhaben passen tatsächlich zusammen in die 15 Minuten?", "How many of the three activities actually fit together into 15 minutes?"],
+		"reflect": ["Welches Ziel möchtest du bei Zeitmangel unbedingt behalten? Plane dieses zuerst ein.", "Which goal would you keep if time ran short? Schedule it first."]
+	},
+	{
+		"id": "reversible",
+		"topic": "tradeoffs",
+		"title": ["Erst ausprobieren", "Try it first"],
+		"source": ["Bastelclub   /   Materialzettel", "Craft club   /   Supply note"],
+		"brief": ["Es gibt eine unbekannte Falttechnik. Welche zwei Angaben bestimmen den Papierverlust bei einem Fehlversuch je Verfahren?", "A folding technique is unfamiliar. Which two lines set how much paper each method loses on a failed attempt?"],
+		"lines": [
+			["Stapel · bei falscher Falte sind alle acht Blätter unbrauchbar.", "Batch · one wrong fold ruins all eight sheets."],
+			["Probe · bei einem Fehler geht ein Blatt verloren. Bei Erfolg zählt das Blatt mit.", "Pilot · a failed test costs one sheet. A successful one counts towards the eight."],
+			["Der Stapel spart bei Erfolg zwei Minuten gegenüber der Probe.", "A successful batch saves two minutes compared with a pilot."],
+			["Die Schablone kann mehrfach verwendet werden.", "The template can be reused."],
+			["Bunte und weiße Blätter haben dasselbe Format.", "Coloured and white sheets are the same size."]
+		],
+		"prompt": ["Du hast neun Blätter. Nach genau einem Fehlversuch gelingt alles. Welcher Start ermöglicht acht fertige Blätter?", "You have nine sheets. After exactly one failed attempt, everything succeeds. Which start still allows eight finished sheets?"],
+		"options": [
+			["Erst ein Testblatt. Bei einem Fehler bleiben acht übrig.", "Try one sheet first. One failure leaves eight sheets."],
+			["Erst den Stapel. Das neunte Blatt ersetzt den Fehlversuch.", "Start with the batch. The ninth sheet replaces the failure."],
+			["Beide sind zu knapp. Für die zweite Probe fehlt ein Blatt.", "Neither works. There isn’t enough paper for another test."]
+		],
+		"why": ["Ein misslungener Test kostet ein Blatt. Die nächste gelungene Probe gehört schon zur Serie. So reichen die übrigen acht.", "A failed pilot costs one sheet. The next successful test counts towards the batch. The eight remaining sheets are enough."],
+		"traps": [
+			["Eine falsche Falte im Stapel beschädigt alle acht Blätter gleichzeitig.", "A wrong fold in the batch ruins all eight sheets together."],
+			["Ein gelungener Versuch zählt mit. Du musst kein weiteres Blatt dafür abziehen.", "A successful test counts. You do not need to subtract another sheet."]
+		],
+		"trial": ["Teste ein neues Lernkartenformat mit drei selbst erfundenen Beispielen auf Schmierpapier. Verdecke die Antworten und probiere jede Karte aus.", "Try a new flashcard format with three examples you invent on scrap paper. Cover the answers and test each card."],
+		"measure": ["Wie viele der drei Karten lassen sich ohne Umformulierung eindeutig beantworten?", "How many of the three cards have one clear answer without rewording?"],
+		"reflect": ["Was würdest du vor einer ganzen Serie noch ändern? Überarbeite zuerst eine einzelne Karte.", "What would you adjust before making a full set? Revise a single card first."]
+	}
+]

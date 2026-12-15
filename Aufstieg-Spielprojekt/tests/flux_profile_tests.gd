@@ -46,8 +46,10 @@ func _initialize():
 	check(book.total()==18 and book.unlocked==5,"Alle Freischaltungen")
 	book.show_echo=false
 	book.set_user("Gina")
+	book.remember_opening({"moves":"ljbxx","foe":"x","sky":4})
 	var copy=Book.new()
 	copy.setup(prefix,true)
+	check(copy.openings==book.openings,"Endlos merkt sich den Start nach Neustart")
 	check(copy.user=="GINA" and copy.total()==18 and not copy.show_echo,"Werte nach Neustart")
 	check(copy.boards[0][0].trace=="winner","Rekord nach Neustart")
 	copy.set_user("AKTUELL")

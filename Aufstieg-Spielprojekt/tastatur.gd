@@ -87,7 +87,7 @@ func controls():
 	rows=[]
 	append_controls(g.stage)
 	if g.screen=="home":
-		for key in ["language","quick","sound","options"]:
+		for key in ["landscape","season","route","language","quick","sound","options"]:
 			var b=g.hooks.get(key)
 			if b in rows:
 				rows.erase(b)
@@ -223,6 +223,8 @@ func activate(button):
 				return
 
 func playing_with_arrows(code):
+	if g.screen=="flight" and g.activities.flight.menu=="relay":
+		return g.activities.flight.relay.state=="review" and code in [KEY_LEFT,KEY_RIGHT]
 	if g.screen in ["sprint","chase"] and not g.runner.paused:
 		return g.runner.phase in ["ready","run","choice","launch","finish"]
 	if g.screen=="market" and g.activities.market.selected<0:

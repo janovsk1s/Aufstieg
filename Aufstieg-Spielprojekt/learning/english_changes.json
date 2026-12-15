@@ -1,0 +1,62 @@
+[
+  {
+    "id": "talk-1",
+    "prompt": "The coach company will run a November service only if six hotels share the cost. Ask for one missing detail and negotiate a trial.",
+    "check": "Did the speaker check a condition of the offer and propose how the hotels could share the risk?",
+    "skill": "E.3.5"
+  },
+  {
+    "id": "talk-2",
+    "prompt": "Tomorrow only one cargo bike is available. The first café needs its order before eight. Agree on a fallback with the driver.",
+    "check": "Did the speaker address the deadline and agree on a backup without treating a single trial as a guarantee?",
+    "skill": "E.3.4"
+  },
+  {
+    "id": "talk-3",
+    "prompt": "I manage the budget. I want to drop calls because they brought the fewest first orders. Challenge me politely and suggest a fair comparison.",
+    "check": "Did the speaker disagree politely and ask for evidence beyond the number of first orders?",
+    "skill": "E.3.3"
+  },
+  {
+    "id": "talk-4",
+    "prompt": "I care for a relative at night and won't give my name online. What is one way I can still take part? Ask me whether it would work.",
+    "check": "Did the speaker address both the time and privacy constraints and check the resident’s response?",
+    "skill": "E.3.4"
+  },
+  {
+    "id": "talk-5",
+    "prompt": "Supplier B now offers anonymous staff interviews. The buyer wants to cancel B today. Respond to the buyer and agree on a next step.",
+    "check": "Did the speaker distinguish reported overtime from actual conditions and propose a way to check the offer?",
+    "skill": "E.3.2"
+  },
+  {
+    "id": "talk-6",
+    "prompt": "I handle bookings. I don't want shares, but I want authority to approve small repairs. Negotiate a limit and a way to review it.",
+    "check": "Did the speaker respond to the employee’s actual request and negotiate both a limit and a review?",
+    "skill": "E.3.5"
+  },
+  {
+    "id": "talk-7",
+    "prompt": "My Friday shift is fixed and my internet connection is unreliable. Ask what I can change, then suggest an alternative I could try.",
+    "check": "Did the speaker clarify one constraint and adapt the advice instead of just repeating the highest completion rate?",
+    "skill": "E.3.8"
+  },
+  {
+    "id": "talk-8",
+    "prompt": "The volunteer says our headline has damaged their reputation. Respond to the complaint and agree on one correction you can make today.",
+    "check": "Did the speaker acknowledge the complaint, distinguish the clip from the claim and offer a concrete remedy?",
+    "skill": "E.3.7"
+  },
+  {
+    "id": "talk-9",
+    "prompt": "I returned my cup at another branch, but the station still counts it as missing. Resolve my complaint and suggest a check on the figures.",
+    "check": "Did the speaker address the customer first and explain why a branch total might mislead?",
+    "skill": "E.3.7"
+  },
+  {
+    "id": "talk-10",
+    "prompt": "I am interviewing for the help desk. I did badly on the mock call because I was nervous. Ask how I would handle a customer and build a second question on my reply.",
+    "check": "Did the speaker ask two relevant interview questions, including one that followed up on an answer?",
+    "skill": "E.3.10"
+  }
+]

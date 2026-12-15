@@ -1,0 +1,405 @@
+{
+  "ac/29/0": [
+    "ac/29/0",
+    "mission/ma10/guide"
+  ],
+  "ac/44/2": [
+    "ac/44/2",
+    "mission/ma19/review"
+  ],
+  "ac/44/4": [
+    "ac/44/4",
+    "mission/ma19/alt"
+  ],
+  "ac/65/0": [
+    "ac/65/0",
+    "gate/de10.0"
+  ],
+  "ac/7/1": [
+    "ac/7/1",
+    "gate/ma29.1"
+  ],
+  "gate/bw1.3": [
+    "gate/bw1.3",
+    "practice/bw-90/0"
+  ],
+  "gate/bw11.3": [
+    "gate/bw11.3",
+    "practice/bw-86/0"
+  ],
+  "gate/bw12.3": [
+    "gate/bw12.3",
+    "practice/bw-92/0"
+  ],
+  "gate/bw15.3": [
+    "gate/bw15.3",
+    "practice/bw-79/0"
+  ],
+  "gate/bw16.3": [
+    "gate/bw16.3",
+    "practice/bw-80/0"
+  ],
+  "gate/bw17.3": [
+    "gate/bw17.3",
+    "practice/bw-82/0"
+  ],
+  "gate/bw17.4": [
+    "gate/bw17.4",
+    "practice/bw-83/0"
+  ],
+  "gate/bw18.3": [
+    "gate/bw18.3",
+    "practice/bw-81/0"
+  ],
+  "gate/bw2.3": [
+    "gate/bw2.3",
+    "practice/bw-88/0"
+  ],
+  "gate/bw3.3": [
+    "gate/bw3.3",
+    "practice/bw-91/0"
+  ],
+  "gate/bw4.3": [
+    "gate/bw4.3",
+    "practice/bw-89/0"
+  ],
+  "gate/bw5.3": [
+    "gate/bw5.3",
+    "practice/bw-87/0"
+  ],
+  "gate/bw6.3": [
+    "gate/bw6.3",
+    "practice/bw-84/0"
+  ],
+  "gate/bw8.3": [
+    "gate/bw8.3",
+    "practice/bw-85/0"
+  ],
+  "gate/de0.3": [
+    "gate/de0.3",
+    "practice/de-59/0"
+  ],
+  "gate/de1.3": [
+    "gate/de1.3",
+    "practice/de-54/0"
+  ],
+  "gate/de1.4": [
+    "gate/de1.4",
+    "practice/de-63/0"
+  ],
+  "gate/de10.3": [
+    "gate/de10.3",
+    "practice/de-65/0"
+  ],
+  "gate/de11.3": [
+    "gate/de11.3",
+    "practice/de-51/0"
+  ],
+  "gate/de2.3": [
+    "gate/de2.3",
+    "practice/de-56/0"
+  ],
+  "gate/de2.4": [
+    "gate/de2.4",
+    "practice/de-58/0"
+  ],
+  "gate/de3.3": [
+    "gate/de3.3",
+    "practice/de-57/0"
+  ],
+  "gate/de4.3": [
+    "gate/de4.3",
+    "practice/de-53/0"
+  ],
+  "gate/de4.4": [
+    "gate/de4.4",
+    "practice/de-61/0"
+  ],
+  "gate/de5.3": [
+    "gate/de5.3",
+    "practice/de-62/0"
+  ],
+  "gate/de6.3": [
+    "gate/de6.3",
+    "practice/de-52/0"
+  ],
+  "gate/de6.4": [
+    "gate/de6.4",
+    "practice/de-60/0"
+  ],
+  "gate/de7.3": [
+    "gate/de7.3",
+    "practice/de-64/0"
+  ],
+  "gate/de8.3": [
+    "gate/de8.3",
+    "practice/de-66/0"
+  ],
+  "gate/de9.3": [
+    "gate/de9.3",
+    "practice/de-55/0"
+  ],
+  "gate/en0.3": [
+    "gate/en0.3",
+    "practice/en-72/0"
+  ],
+  "gate/en1.3": [
+    "gate/en1.3",
+    "practice/en-67/0"
+  ],
+  "gate/en10.3": [
+    "gate/en10.3",
+    "practice/en-77/0"
+  ],
+  "gate/en11.3": [
+    "gate/en11.3",
+    "practice/en-78/0"
+  ],
+  "gate/en2.3": [
+    "gate/en2.3",
+    "practice/en-68/0"
+  ],
+  "gate/en3.3": [
+    "gate/en3.3",
+    "practice/en-69/0"
+  ],
+  "gate/en4.3": [
+    "gate/en4.3",
+    "practice/en-70/0"
+  ],
+  "gate/en5.3": [
+    "gate/en5.3",
+    "practice/en-71/0"
+  ],
+  "gate/en6.3": [
+    "gate/en6.3",
+    "practice/en-73/0"
+  ],
+  "gate/en7.3": [
+    "gate/en7.3",
+    "practice/en-74/0"
+  ],
+  "gate/en8.3": [
+    "gate/en8.3",
+    "practice/en-75/0"
+  ],
+  "gate/en9.3": [
+    "gate/en9.3",
+    "practice/en-76/0"
+  ],
+  "gate/ma0.3": [
+    "gate/ma0.3",
+    "practice/ma-9/0"
+  ],
+  "gate/ma0.4": [
+    "gate/ma0.4",
+    "practice/ma-18/0"
+  ],
+  "gate/ma0.5": [
+    "gate/ma0.5",
+    "practice/ma-19/0"
+  ],
+  "gate/ma0.6": [
+    "gate/ma0.6",
+    "practice/ma-25/0"
+  ],
+  "gate/ma0.7": [
+    "gate/ma0.7",
+    "practice/ma-26/0"
+  ],
+  "gate/ma1.3": [
+    "gate/ma1.3",
+    "practice/ma-1/0"
+  ],
+  "gate/ma1.4": [
+    "gate/ma1.4",
+    "practice/ma-2/0"
+  ],
+  "gate/ma10.3": [
+    "gate/ma10.3",
+    "practice/ma-29/0"
+  ],
+  "gate/ma11.3": [
+    "gate/ma11.3",
+    "practice/ma-21/0"
+  ],
+  "gate/ma11.4": [
+    "gate/ma11.4",
+    "practice/ma-30/0"
+  ],
+  "gate/ma11.5": [
+    "gate/ma11.5",
+    "practice/ma-31/0"
+  ],
+  "gate/ma12.3": [
+    "gate/ma12.3",
+    "practice/ma-32/0"
+  ],
+  "gate/ma12.4": [
+    "gate/ma12.4",
+    "practice/ma-33/0"
+  ],
+  "gate/ma12.5": [
+    "gate/ma12.5",
+    "practice/ma-34/0"
+  ],
+  "gate/ma12.6": [
+    "gate/ma12.6",
+    "practice/ma-35/0"
+  ],
+  "gate/ma13.3": [
+    "gate/ma13.3",
+    "practice/ma-36/0"
+  ],
+  "gate/ma13.4": [
+    "gate/ma13.4",
+    "practice/ma-37/0"
+  ],
+  "gate/ma14.3": [
+    "gate/ma14.3",
+    "practice/ma-38/0"
+  ],
+  "gate/ma14.4": [
+    "gate/ma14.4",
+    "practice/ma-39/0"
+  ],
+  "gate/ma15.3": [
+    "gate/ma15.3",
+    "practice/ma-40/0"
+  ],
+  "gate/ma16.3": [
+    "gate/ma16.3",
+    "practice/ma-41/0"
+  ],
+  "gate/ma17.3": [
+    "gate/ma17.3",
+    "practice/ma-42/0"
+  ],
+  "gate/ma18.3": [
+    "gate/ma18.3",
+    "practice/ma-43/0"
+  ],
+  "gate/ma19.3": [
+    "gate/ma19.3",
+    "practice/ma-44/0"
+  ],
+  "gate/ma2.3": [
+    "gate/ma2.3",
+    "practice/ma-4/0"
+  ],
+  "gate/ma20.3": [
+    "gate/ma20.3",
+    "practice/ma-45/0"
+  ],
+  "gate/ma21.3": [
+    "gate/ma21.3",
+    "practice/ma-46/0"
+  ],
+  "gate/ma22.3": [
+    "gate/ma22.3",
+    "practice/ma-8/0"
+  ],
+  "gate/ma23.3": [
+    "gate/ma23.3",
+    "practice/ma-48/0"
+  ],
+  "gate/ma24.3": [
+    "gate/ma24.3",
+    "practice/ma-49/0"
+  ],
+  "gate/ma25.3": [
+    "gate/ma25.3",
+    "practice/ma-50/0"
+  ],
+  "gate/ma26.3": [
+    "gate/ma26.3",
+    "practice/ma-0/0"
+  ],
+  "gate/ma27.3": [
+    "gate/ma27.3",
+    "practice/ma-3/0"
+  ],
+  "gate/ma28.3": [
+    "gate/ma28.3",
+    "practice/ma-5/0"
+  ],
+  "gate/ma3.3": [
+    "gate/ma3.3",
+    "practice/ma-12/0"
+  ],
+  "gate/ma30.3": [
+    "gate/ma30.3",
+    "practice/ma-13/0"
+  ],
+  "gate/ma31.3": [
+    "gate/ma31.3",
+    "practice/ma-16/0"
+  ],
+  "gate/ma32.3": [
+    "gate/ma32.3",
+    "practice/ma-20/0"
+  ],
+  "gate/ma33.3": [
+    "gate/ma33.3",
+    "practice/ma-28/0"
+  ],
+  "gate/ma4.3": [
+    "gate/ma4.3",
+    "practice/ma-10/0"
+  ],
+  "gate/ma4.4": [
+    "gate/ma4.4",
+    "practice/ma-11/0"
+  ],
+  "gate/ma5.3": [
+    "gate/ma5.3",
+    "practice/ma-6/0"
+  ],
+  "gate/ma5.4": [
+    "gate/ma5.4",
+    "practice/ma-14/0"
+  ],
+  "gate/ma6.3": [
+    "gate/ma6.3",
+    "practice/ma-17/0"
+  ],
+  "gate/ma7.3": [
+    "gate/ma7.3",
+    "practice/ma-22/0"
+  ],
+  "gate/ma7.4": [
+    "gate/ma7.4",
+    "practice/ma-23/0"
+  ],
+  "gate/ma8.3": [
+    "gate/ma8.3",
+    "practice/ma-15/0"
+  ],
+  "gate/ma9.3": [
+    "gate/ma9.3",
+    "practice/ma-27/0"
+  ],
+  "mission/bw8/intro": [
+    "mission/bw8/intro",
+    "gate/bw8.0"
+  ],
+  "mission/ma18/intro": [
+    "mission/ma18/intro",
+    "gate/ma18.0"
+  ],
+  "mission/ma22/intro": [
+    "mission/ma22/intro",
+    "gate/ma22.4",
+    "practice/ma-47/0"
+  ],
+  "mission/ma29/guide": [
+    "mission/ma29/guide",
+    "gate/ma29.3",
+    "practice/ma-7/0"
+  ],
+  "mission/ma5/transfer": [
+    "mission/ma5/transfer",
+    "gate/ma5.5",
+    "practice/ma-24/0"
+  ]
+}

@@ -273,6 +273,7 @@ func input(e):
 
 func pause():
 	if paused or item.is_empty():return
+	if "answer_log" in g:g.answer_log.hold()
 	paused=true
 	old_focus=g.get_viewport().gui_get_focus_owner()
 	if is_instance_valid(old_focus):old_focus.release_focus()
@@ -319,6 +320,7 @@ func pause():
 	g.save_game()
 
 func close_pause(restore):
+	if "answer_log" in g:g.answer_log.resume()
 	paused=false
 	if is_instance_valid(modal):
 		modal.hide()

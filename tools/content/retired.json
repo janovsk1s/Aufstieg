@@ -1,0 +1,126 @@
+{
+  "ac/16/0": {
+    "disabled": true,
+    "why": "EN solution turned the interval from 0 to 5 into [0.5].",
+    "previous": {
+      "de": [
+        "Wie viele verschiedene Lösungen hat (x − 2)(x + 1) = 0 in [0,5]?",
+        "1",
+        "x = −1, 2 → 2 ∈ [0,5], −1 ∉ [0,5]"
+      ],
+      "en": [
+        "How many distinct solutions of (x − 2)(x + 1) = 0 lie in [0,5]?",
+        "1",
+        "x = −1, 2 → 2 ∈ [0.5], −1 ∉ [0.5]"
+      ]
+    }
+  },
+  "ac/24/4": {
+    "disabled": true,
+    "why": "EN solution turned the interval from −5 to 0 into [−5.0].",
+    "previous": {
+      "de": [
+        "Welche Nullstelle hat x² − 9 im zulässigen Bereich [−5,0]?",
+        "-3",
+        "x = ±3 → −3 ∈ [−5,0]"
+      ],
+      "en": [
+        "Which zero of x² − 9 lies in the allowed range [−5,0]?",
+        "-3",
+        "x = ±3 → −3 ∈ [−5.0]"
+      ]
+    }
+  },
+  "ac/40/3": {
+    "disabled": true,
+    "why": "EN solution turned the binomial coefficient into C(5.2).",
+    "previous": {
+      "de": [
+        "Fünf unabhängige faire Münzwürfe. Genau zweimal Kopf in Prozent?",
+        "31.25",
+        "C(5,2) × 0,5² × 0,5³ = 10/32 = 31,25 %"
+      ],
+      "en": [
+        "Five independent fair coin tosses. Percentage chance of exactly two heads?",
+        "31.25",
+        "C(5.2) × 0.5² × 0.5³ = 10/32 = 31.25 %"
+      ]
+    }
+  },
+  "ac/0/0": {
+    "disabled": true,
+    "why": "German question needs consecutive integers to make the lower bound unique.",
+    "previous": {
+      "de": [
+        "Zwischen welchen ganzen Zahlen liegt √20? Gib die kleinere ein.",
+        "4",
+        "4² = 16 < 20 < 25 = 5² → 4 < √20 < 5"
+      ],
+      "en": [
+        "Which two consecutive integers bracket √20? Enter the smaller.",
+        "4",
+        "4² = 16 < 20 < 25 = 5² → 4 < √20 < 5"
+      ]
+    }
+  },
+  "ac/m9/3": {
+    "disabled": true,
+    "why": "German question omits a vertical mast and an anchor level with its foot.",
+    "previous": {
+      "de": [
+        "Ein Seil spannt sich geradlinig 17 m bis zur 8 m hohen Mastspitze. Waagrechter Abstand zum Mast in m?",
+        "15",
+        "√(17² − 8²) = √225 = 15 m"
+      ],
+      "en": [
+        "A taut 17 m rope runs from level ground to the top of an 8 m vertical mast. Horizontal distance in m?",
+        "15",
+        "√(17² − 8²) = √225 = 15 m"
+      ]
+    }
+  },
+  "ac/55/0": {
+    "disabled": true,
+    "why": "Empfangen also begins with E and fits.",
+    "previous": {
+      "native": [
+        "Ersetze das umgangssprachliche „kriegen“ durch ein neutrales Verb mit E. „Wann … wir die Bestätigung?“",
+        "erhalten",
+        "„Erhalten“ bewahrt die Bedeutung und passt zu einer formellen Anfrage."
+      ]
+    }
+  },
+  "ac/67/3": {
+    "disabled": true,
+    "why": "Off-peak can also describe quiet periods.",
+    "previous": {
+      "native": [
+        "“The town wants tourists in quieter months.” Complete “off-…” with one word.",
+        "season",
+        "Off-season promotion can spread demand. It may still require an extra transport service, so compare costs and benefits."
+      ]
+    }
+  },
+  "ac/73/3": {
+    "disabled": true,
+    "why": "For me is a possible reading. Specify the requested form.",
+    "previous": {
+      "native": [
+        "“What matters most … me is flexibility.” Complete the phrase.",
+        "to",
+        "“Matters to me” introduces a personal priority. Link it to one practical effect on your day."
+      ]
+    }
+  },
+  "ac/78/1": {
+    "disabled": true,
+    "why": "Perspective also starts with p and is plausible.",
+    "previous": {
+      "native": [
+        "“I see your …, but the cost still matters.” Use a noun beginning with p for the other speaker’s argument.",
+        "point",
+        "Acknowledge the objection, then explain which part of your view it changes or leaves intact."
+      ]
+    }
+  }
+}

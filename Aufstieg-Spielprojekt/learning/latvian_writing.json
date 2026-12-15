@@ -1,0 +1,142 @@
+[
+  {
+    "id": "choice01",
+    "title": "Latviešu valoda Vīnē",
+    "min": 150,
+    "source": "Biedrība var atbalstīt vienu projektu. A — sešas klātienes darbnīcas 14 cilvēkiem. Redaktore katram izlasa divus tekstus. B — desmit tiešsaistes tikšanās 60 cilvēkiem. Dalībnieki labo cits cita darbus, bet redaktore vada tikai ievadnodarbību.",
+    "task": "Raksti biedrības valdei. Salīdzini pieejamību un iespēju uzlabot rakstīto. Iesaki vienu projektu, atzīsti tā trūkumu un piedāvā pārbaudāmu uzlabojumu.",
+    "before": "Pirmais variants noteikti ir labāks, jo tajā ir redaktore.",
+    "after": "Ja mērķis ir pamanīt atkārtotas stila kļūdas, es dotu priekšroku klātienes grupai. Redaktore varētu salīdzināt divus viena autora darbus. Toties maiņu darbiniekiem vajadzētu piedāvāt elastīgu tikšanās laiku.",
+    "focus": "Vai izvēli pamatoji ar konkrētu mērķi? Paskaidro, ko otrs projekts dotu cilvēkam, kurš netiek uz klātienes nodarbībām.",
+    "skills": [
+      "conditional",
+      "relative"
+    ]
+  },
+  {
+    "id": "choice02",
+    "title": "Bibliotēka pēc darba",
+    "min": 150,
+    "source": "A — bibliotēka divus vakarus nedēļā strādātu līdz plkst. 22.00. Pērn vēlo laiku izmēģināja vienu nedēļu pirms eksāmeniem. B — četrās apkaimēs ierīkotu grāmatu saņemšanas skapjus. Skapjos var saņemt iepriekš pasūtīto, bet tur nevar mācīties.",
+    "task": "Uzraksti pašvaldībai argumentētu izvērtējumu. Nošķir divas lietotāju vajadzības, novērtē izmēģinājuma pierādījumu un iesaki pārbaudi pēc mēneša.",
+    "before": "Eksāmenu laikā bibliotēka bija vajadzīga, tātad tā būs vajadzīga vienmēr.",
+    "after": "Pirms eksāmeniem interese varēja būt neparasti liela. Lai novērtētu pastāvīgo pieprasījumu, es salīdzinātu apmeklējumu divās parastās nedēļās ar apmeklējumu sesijas laikā.",
+    "focus": "Vai izsecināji ko vairāk, nekā avots ļauj? Nošķir grāmatu pieejamību no klusuma darbam.",
+    "skills": [
+      "boundary",
+      "prepositions"
+    ]
+  },
+  {
+    "id": "choice03",
+    "title": "Pirmā nedēļa darbā",
+    "min": 150,
+    "source": "Uzņēmumā ik mēnesi darbu sāk astoņi cilvēki. A — katram piešķir pieredzējušu kolēģi uz divām stundām pirmajā dienā. B — izveido astoņas īsas videopamācības un ceturtdienās rīko kopīgu jautājumu stundu. Trīs maiņas strādā dažādos laikos.",
+    "task": "Raksti personāla vadītājai. Izvērtē, cik ātri jaunie darbinieki saņems atbildi un kāds būs kolēģu noslogojums. Ieteikumu aizstāvi ar piemēru un nosauc vienu risku.",
+    "before": "Video ir izdevīgi visiem, un darbinieki neko neaizmirsīs.",
+    "after": "Videopamācību var noskatīties atkārtoti arī nakts maiņā. Tomēr darbiniekam, kurš otrdien pamana neatbilstību, līdz ceturtdienai var būt vajadzīgs cits atbalsts.",
+    "focus": "Vai piemērs parāda sekas vienai konkrētai maiņai? Atrodi pārāk plašu vispārinājumu un precizē to.",
+    "skills": [
+      "inside",
+      "definite"
+    ]
+  },
+  {
+    "id": "choice04",
+    "title": "Vilciens vai autobuss?",
+    "min": 150,
+    "source": "Pašvaldība vērtē divus vakara reisus. A — vilciens bez pārsēšanās, 52 minūtes, pēdējais reiss plkst. 20.10. B — autobuss ar pārsēšanos, 68 minūtes, pēdējais reiss plkst. 22.30. No 90 aptaujātajiem 38 strādā vismaz līdz plkst. 21.00. Aptauja notika autoostā.",
+    "task": "Sagatavo transporta komisijai ieteikumu. Salīdzini ceļā pavadīto laiku un reisu pieejamību. Apsver aptaujas ierobežojumu un nosauc datus, kas varētu mainīt tavu izvēli.",
+    "before": "Visi vēlas autobusu, jo tas kursē vēlāk.",
+    "after": "Vēlais reiss būtu noderīgs vismaz daļai vakara maiņas darbinieku. Taču autoostā aptaujāto pasažieru viedoklis var neatspoguļot to cilvēku vajadzības, kuri parasti brauc ar vilcienu.",
+    "focus": "Vai skaidri nošķīri aptaujāto grupu no visiem iedzīvotājiem? Saglabā vienu skaitli, kas tieši pamato tavu lēmumu.",
+    "skills": [
+      "relative",
+      "stance"
+    ]
+  },
+  {
+    "id": "choice05",
+    "title": "Pilsētas ziemas vakari",
+    "min": 150,
+    "source": "A — vienā sestdienā notiktu brīvdabas koncerts ar 400 vietām. Lietus gadījumā pasākumu atceltu. B — visu decembri darbdienu vakaros notiktu četras darbnīcas, katrā būtu vieta 28 cilvēkiem. Atkārtoti piedalīties drīkst. Abu projektu izmaksas ir vienādas.",
+    "task": "Uzraksti vērtējumu kultūras centra žūrijai. Izvēlies, vai svarīgāka ir sasniedzamība vai regulāra līdzdalība. Salīdzini riskus, atbildi uz iespējamu iebildumu un pamato gala izvēli.",
+    "before": "Darbnīcās būs 112 dažādi apmeklētāji.",
+    "after": "Četrās darbnīcās kopā ir 112 vietas, tomēr viens cilvēks drīkst apmeklēt vairākas nodarbības. Ja vēlamies piesaistīt jaunus dalībniekus, jāuzskaita arī pirmreizējie apmeklējumi.",
+    "focus": "Vai ietilpību nejauci ar faktisko apmeklējumu? Atrodi vietu, kur pretargumentu var papildināt ar konkrētu risinājumu.",
+    "skills": [
+      "debitive",
+      "paired"
+    ]
+  },
+  {
+    "id": "forum01",
+    "title": "Dzimtā valoda ikdienā",
+    "min": 200,
+    "source": "Foruma dalībniece Elza raksta: «Jau desmit gadus dzīvoju ārpus Latvijas. Ar ģimeni runāju latviski katru dienu. Ja varu visu izstāstīt, kāpēc man vēl būtu jātrenējas rakstīt? Draugi tāpat saprot, ko domāju.»",
+    "task": "Uzraksti komentāru Elzai. Atstāsti viņas argumentu godīgi, nošķir sarunu no rakstīta teksta un izmanto divas atšķirīgas dzīves situācijas. Noslēgumā piedāvā vienu izpildāmu ieradumu.",
+    "before": "Tu kļūdies, jo latviski jāraksta pareizi.",
+    "after": "Elza, piekrītu, ka sarunā ar māsu nav jārunā kā iesniegumā. Tomēr neskaidru teikumu pie vakariņu galda var precizēt uzreiz. Iesnieguma lasītājam šādas iespējas var arī nebūt.",
+    "focus": "Vai Elza atpazītu savu viedokli? Pārbaudi, vai abi piemēri dara atšķirīgu darbu un ieteikums ir pietiekami konkrēts.",
+    "skills": [
+      "address",
+      "inside"
+    ]
+  },
+  {
+    "id": "forum02",
+    "title": "Kas izlabo tekstu?",
+    "min": 200,
+    "source": "Foruma dalībnieks Artūrs raksta: «Pirms sūtu e-pastu, lieku mākslīgajam intelektam izlabot gramatiku. Kopš tā laika neviens nav sūdzējies. Tāpēc vairs netērēju laiku, pārlasot labojumus.»",
+    "task": "Atbildi forumā. Apsver ieguvumu un kļūdaina labojuma sekas. Parādi vienu piemēru, kur šķietami nevainīgs labojums maina nozīmi. Apraksti, kā pārbaudīsi nākamo tekstu.",
+    "before": "Mākslīgais intelekts bieži kļūdās, tāpēc tas nekam neder.",
+    "after": "Apgalvojumi «mēs varētu piegādāt piektdien» un «mēs piegādāsim piektdien» ir gramatiski pareizi. Tikai otrajā gadījumā lasītājs saņem nepārprotamu solījumu. Šādu izvēli gribu paturēt savā ziņā.",
+    "focus": "Vai tavs piemērs tiešām maina nozīmi? Nošķir kļūdu labojumus no stila izvēles un norādi, kurš uzņemas atbildību.",
+    "skills": [
+      "conditional",
+      "adverb"
+    ]
+  },
+  {
+    "id": "forum03",
+    "title": "Mācīties vilcienā",
+    "min": 200,
+    "source": "Forums. Reinis raksta: «Ceļā uz darbu man ir tikai divdesmit minūtes. Ja nevaru pabeigt veselu nodaļu, nav vērts atvērt grāmatu. Brīvdienās vienā piegājienā iemācos daudz vairāk.»",
+    "task": "Atbildi Reinim. Salīdzini divus mācību mērķus, no kuriem vienam vajag ilgāku nepārtrauktu laiku. Apsver nogurumu un iesaki vienu nedēļu ilgu izmēģinājumu ar pārbaudāmu rezultātu.",
+    "before": "Katrs var mācīties jebkurā vietā, ja vien pietiekami grib.",
+    "after": "Divdesmit minūtēs es neuzrakstītu labu eseju. Taču pa ceļam varu bez pierakstiem uzmest argumentu plānu un vakarā pārbaudīt, kur pietrūka pierādījumu.",
+    "focus": "Vai paredzēji brīdi, kad jānovērtē izmēģinājums? Paskaidro, ko rezultāts vēl nepierādītu.",
+    "skills": [
+      "formation",
+      "participle"
+    ]
+  },
+  {
+    "id": "forum04",
+    "title": "Ātra atbilde",
+    "min": 200,
+    "source": "Darba grupas forumā Dāvis raksta: «Ja kolēģis neatbild uz ziņu piecu minūšu laikā, rodas iespaids, ka viņš nestrādā. Mums vajadzētu vienoties, ka ikviens atbild uzreiz, arī tad, ja var tikai apstiprināt saņemšanu.»",
+    "task": "Atsaucies uz Dāvja bažām. Salīdzini steidzamu un nesteidzamu ziņu, izskaidro abpusējas izmaksas un formulē divus noteikumus, kurus grupa varētu izmēģināt. Iekļauj izņēmumu.",
+    "before": "Dāvis vēlas visus kontrolēt, tāpēc viņa priekšlikums jānoraida.",
+    "after": "No tavas ziņas saprotu, ka tev traucē neziņa. Vienotos par saņemšanas apstiprinājumu tad, ja no atbildes ir atkarīgs nākamais darba posms. Pārējos jautājumus apkopotu līdz maiņas beigām.",
+    "focus": "Vai piedēvēji autoram neizteiktu nodomu? Pārbaudi, vai lasītājs pēc taviem noteikumiem var atpazīt steidzamu ziņu.",
+    "skills": [
+      "reported",
+      "boundary"
+    ]
+  },
+  {
+    "id": "forum05",
+    "title": "Valoda divās pilsētās",
+    "min": 200,
+    "source": "Diskusijā par dzīvi Rīgā un Vīnē Nora raksta: «Ģimenes sarakstē mēs latviešu teikumos bieži ieliekam pa vācu vārdam. Man šķiet, ka tā zūd spēja precīzi izteikties latviski. Mājās esmu nolēmusi citvalodu vārdus nelietot vispār.»",
+    "task": "Iesaisties diskusijā. Atzīsti Noras bažas, iztirzā divas atšķirīgas auditorijas un piedāvā konkrētu piemēru, kā kādu jēdzienu paskaidrot latviski. Pamato sava priekšlikuma robežas.",
+    "before": "Tā visi runā, tur neko nevar darīt.",
+    "after": "Ģimenē mums pietiek nosaukt vietējās iestādes nosaukumu vāciski. Kad rakstu vecmāmiņai Latvijā, pievienoju īsu skaidrojumu latviski, piemēram, «iestāde, kurā reģistrē dzīvesvietu».",
+    "focus": "Vai tavu skaidrojumu saprastu lasītājs, kas nepazīst Austriju? Izvērtē, vai katrai auditorijai vajadzīgs viens un tas pats valodas stils.",
+    "skills": [
+      "proof",
+      "relative"
+    ]
+  }
+]

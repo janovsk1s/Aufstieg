@@ -1,0 +1,517 @@
+[
+  {
+    "id": "ds_parallel",
+    "title": "Paarige Bindewörter und paralleler Satzbau",
+    "rule": "Beide Teile eines Paares stehen vor Ausdrücken mit gleicher Aufgabe im Satz. Bei Wortgruppen mit „sowohl … als auch“, „weder … noch“ und „entweder … oder“ entfällt das Komma. Vor „sondern“ steht eines.",
+    "model": "Der Betrieb zahlt nicht nur den Kursbeitrag, sondern auch die Prüfungsgebühr.",
+    "cases": [
+      {
+        "cue": "Ersetze „und“ durch „sowohl … als auch“. Setze beide Teile direkt vor die Artikel. Lass den übrigen Wortlaut stehen.",
+        "source": "Das Stipendium deckt die Kurskosten und die Fahrtkosten.",
+        "answers": [
+          "Das Stipendium deckt sowohl die Kurskosten als auch die Fahrtkosten."
+        ],
+        "why": "Beide Gruppen antworten auf „Was deckt das Stipendium?“. „Sowohl“ steht vor „die Kurskosten“, „als auch“ vor „die Fahrtkosten“."
+      },
+      {
+        "cue": "Beginne mit „Die Betriebsrätin sprach“. Verbinde die beiden Gruppen mit „nicht nur …, sondern auch“. Behalte beide „mit“.",
+        "source": "Die Betriebsrätin sprach mit den Lehrlingen und mit den Ausbilderinnen.",
+        "answers": [
+          "Die Betriebsrätin sprach nicht nur mit den Lehrlingen, sondern auch mit den Ausbilderinnen."
+        ],
+        "why": "Das Paar verbindet zwei vollständige Gruppen mit „mit“. Das Komma vor „sondern“ gehört auch dann dazu, wenn beide Gruppen dasselbe Verb haben."
+      },
+      {
+        "cue": "Ersetze „keine … und keine …“ durch „weder … noch“ mit zwei unbestimmten Artikeln. Lass den Satzanfang stehen.",
+        "source": "Die Auskunft enthält keine Frist und keine Begründung.",
+        "answers": [
+          "Die Auskunft enthält weder eine Frist noch eine Begründung."
+        ],
+        "why": "„Weder … noch“ verneint bereits beide Angaben. Vor „Frist“ und „Begründung“ steht deshalb jeweils der unbestimmte Artikel „eine“."
+      },
+      {
+        "cue": "Setze „entweder“ unmittelbar nach „die Belege“. Behalte „oder“ und alle anderen Wörter in ihrer Reihenfolge.",
+        "source": "Wir können die Belege im Original abgeben oder digital übermitteln.",
+        "answers": [
+          "Wir können die Belege entweder im Original abgeben oder digital übermitteln."
+        ],
+        "why": "„Die Belege“ gehört zu beiden Möglichkeiten. Erst danach beginnt die Wahl zwischen „im Original abgeben“ und „digital übermitteln“."
+      },
+      {
+        "cue": "Beginne mit „Die Prüferin hat“. Ersetze „und“ durch „nicht nur …, sondern auch“ vor den beiden Objekten. Sonst nichts ändern.",
+        "source": "Die Prüferin hat die Unterlagen gesichtet und einen Widerspruch entdeckt.",
+        "answers": [
+          "Die Prüferin hat nicht nur die Unterlagen gesichtet, sondern auch einen Widerspruch entdeckt."
+        ],
+        "why": "Die parallelen Gruppen umfassen jeweils Objekt und Partizip. Das gemeinsame „hat“ steht vor dem Paar und gilt für „gesichtet“ und „entdeckt“."
+      },
+      {
+        "cue": "Beginne mit „Die Stadt gewährt den Betrieben“. Nutze „weder … noch“ mit zwei unbestimmten Artikeln. Reihenfolge beibehalten.",
+        "source": "Die Stadt gewährt den Betrieben keinen Zuschuss und kein Darlehen.",
+        "answers": [
+          "Die Stadt gewährt den Betrieben weder einen Zuschuss noch ein Darlehen."
+        ],
+        "why": "Die Verneinung steckt im Paar. Der Zuschuss und das Darlehen sind Akkusativobjekte. Beim männlichen Nomen heißt es „einen Zuschuss“, beim sächlichen „ein Darlehen“."
+      },
+      {
+        "cue": "Beginne mit „Der Beirat hat sowohl“. Ersetze „und“ durch „als auch“. Behalte den übrigen Wortlaut bei.",
+        "source": "Der Beirat hat dem Entwurf zugestimmt und auf einer schriftlichen Begründung bestanden.",
+        "answers": [
+          "Der Beirat hat sowohl dem Entwurf zugestimmt als auch auf einer schriftlichen Begründung bestanden."
+        ],
+        "why": "Das Paar verbindet zwei Verbgruppen. „Zustimmen“ behält sein Dativobjekt und „bestehen“ seine Ergänzung mit „auf“. Beide Gruppen teilen sich das Hilfsverb „hat“."
+      }
+    ]
+  },
+  {
+    "id": "ds_konzessiv",
+    "title": "Einräumung und Verbstellung",
+    "rule": "„Obwohl“ und „obgleich“ leiten Nebensätze mit dem gebeugten Verb am Ende ein. Steht der Nebensatz vorn, folgt nach dem Komma das Verb des Hauptsatzes. Auch auf „trotzdem“ oder „dennoch“ ganz vorn folgt das gebeugte Verb.",
+    "model": "Obwohl der Entwurf noch Lücken hatte, gab die Redaktion ihn frei.",
+    "cases": [
+      {
+        "cue": "Beginne mit „Obwohl die Frist“. Streiche „dennoch“ und behalte den übrigen Wortlaut bei.",
+        "source": "Die Frist war knapp, dennoch legte die Redaktion den Entwurf vor.",
+        "answers": [
+          "Obwohl die Frist knapp war, legte die Redaktion den Entwurf vor."
+        ],
+        "why": "„War“ schließt den Nebensatz. Dieser besetzt die erste Stelle des Gesamtsatzes, daher folgt „legte“ vor „die Redaktion“. „Vor“ bleibt am Schluss."
+      },
+      {
+        "cue": "Beginne mit „Die Strompreise“. Ersetze „obwohl“ durch „trotzdem“ direkt nach dem Komma. Ein Satz, sonst gleiche Wörter.",
+        "source": "Obwohl die Strompreise gesunken sind, bleibt die Rechnung hoch.",
+        "answers": [
+          "Die Strompreise sind gesunken, trotzdem bleibt die Rechnung hoch."
+        ],
+        "why": "Im ersten Hauptsatz steht „sind“ vor „gesunken“. Im zweiten besetzt „trotzdem“ die erste Stelle. Deshalb folgt „bleibt“ vor „die Rechnung“."
+      },
+      {
+        "cue": "Stelle den Nebensatz voran und beginne mit „Obgleich die Finanzierung“. Lass alle übrigen Wörter stehen.",
+        "source": "Der Ausschuss stimmte zu, obwohl die Finanzierung offen war.",
+        "answers": [
+          "Obgleich die Finanzierung offen war, stimmte der Ausschuss zu."
+        ],
+        "why": "Nach dem vorangestellten Nebensatz folgt der gebeugte Teil von „zustimmen“. „Stimmte“ und „zu“ schließen das Subjekt ein."
+      },
+      {
+        "cue": "Beginne mit „Die Bahnstrecke“. Setze „dennoch“ statt „obwohl“ direkt nach dem Komma. Behalte „Graz pünktlich“ bei.",
+        "source": "Obwohl die Bahnstrecke gesperrt war, hat die Delegation Graz pünktlich erreicht.",
+        "answers": [
+          "Die Bahnstrecke war gesperrt, dennoch hat die Delegation Graz pünktlich erreicht."
+        ],
+        "why": "„Dennoch“ kündigt das unerwartete Ergebnis an. Im Perfekt folgt das Hilfsverb „hat“ direkt danach. Das Partizip „erreicht“ bleibt am Ende."
+      },
+      {
+        "cue": "Beginne mit „Noch zwei Belege“. Setze „gleichwohl“ statt „obwohl“ direkt nach dem Komma. Ein Satz, sonst gleiche Wörter.",
+        "source": "Die Rückzahlung wurde freigegeben, obwohl noch zwei Belege fehlten.",
+        "answers": [
+          "Noch zwei Belege fehlten, gleichwohl wurde die Rückzahlung freigegeben."
+        ],
+        "why": "Die fehlenden Belege stehen jetzt im ersten Hauptsatz. Nach „gleichwohl“ folgt das gebeugte Passivhilfsverb „wurde“. „Freigegeben“ schließt den Satz."
+      },
+      {
+        "cue": "Stelle den Nebensatz voran. Beginne mit „Obgleich alle Unterlagen“ und verwende alle übrigen Wörter unverändert.",
+        "source": "Die Sitzung musste verschoben werden, obwohl alle Unterlagen vorlagen.",
+        "answers": [
+          "Obgleich alle Unterlagen vorlagen, musste die Sitzung verschoben werden."
+        ],
+        "why": "„Vorlagen“ beendet den Nebensatz. Im Hauptsatz tritt nur das gebeugte Modalverb „musste“ vor „die Sitzung“. „Verschoben werden“ bleibt als Gruppe am Ende."
+      },
+      {
+        "cue": "Beginne mit „Die Besucherin“. Ersetze „trotzdem“ durch „obwohl“ und stelle den Einwand ans Ende. Behalte die sonstigen Wörter.",
+        "source": "Die Wegbeschreibung war lückenhaft, trotzdem fand die Besucherin den Eingang.",
+        "answers": [
+          "Die Besucherin fand den Eingang, obwohl die Wegbeschreibung lückenhaft war."
+        ],
+        "why": "Die Besucherin ist nun das erste Satzglied, direkt danach folgt „fand“. Den unerwarteten Umstand nennt der „obwohl“-Satz. Dort steht „war“ am Schluss."
+      }
+    ]
+  },
+  {
+    "id": "ds_tempus",
+    "title": "Zeitfolge im Satzgefüge",
+    "rule": "Kläre zuerst, welches Ereignis früher endete. Vor einem vergangenen Bezugspunkt zeigt das Plusquamperfekt den Rückblick. Bei einem Hauptsatz im Präsens kann das Perfekt die Vorzeitigkeit anzeigen. „Während“ kann Gleichzeitigkeit ausdrücken.",
+    "model": "Nachdem die Bank den Eingang bestätigt hatte, verschickte der Händler die Ware.",
+    "cases": [
+      {
+        "cue": "Beginne mit „Nachdem die Kassierin“. Setze „zusperren“ ins Plusquamperfekt. Streiche „danach“, sonst gleiche Wörter.",
+        "source": "Die Kassierin sperrte die Kassa zu, danach schrieb sie den Tagesbericht.",
+        "answers": [
+          "Nachdem die Kassierin die Kassa zugesperrt hatte, schrieb sie den Tagesbericht."
+        ],
+        "why": "Die Kassa war vor dem Schreiben schon zugesperrt. Aus „sperrte … zu“ wird im Nebensatz „zugesperrt hatte“. Der spätere Bericht bleibt im Präteritum."
+      },
+      {
+        "cue": "Beginne mit „Als ich die Haltestelle“. Ersetze „erst danach“ durch „bereits“ nach „der Bus“. Abfahrt im Plusquamperfekt.",
+        "source": "Der Bus fuhr ab, erst danach erreichte ich die Haltestelle.",
+        "answers": [
+          "Als ich die Haltestelle erreichte, war der Bus bereits abgefahren."
+        ],
+        "why": "Der Zeitpunkt meiner Ankunft steht nun am Anfang. Die Abfahrt lag davor. „Abfahren“ bildet das Plusquamperfekt hier mit „sein“, daher „war … abgefahren“."
+      },
+      {
+        "cue": "Beginne mit „Erst nachdem die Technikerin“. Verwende das Perfekt für die Prüfung. Streiche „danach“, sonst gleiche Wörter.",
+        "source": "Die Technikerin prüft das Gerät, erst danach gibt sie es frei.",
+        "answers": [
+          "Erst nachdem die Technikerin das Gerät geprüft hat, gibt sie es frei."
+        ],
+        "why": "Die abgeschlossene Prüfung ist Voraussetzung für die Freigabe. „Geprüft hat“ markiert den früheren Schritt. „Gibt … frei“ bleibt im Präsens."
+      },
+      {
+        "cue": "Beginne mit „Während die Juristin“. Streiche „gleichzeitig“ und behalte beide Verben im Präteritum. Sonst nichts ändern.",
+        "source": "Die Juristin las den Vertrag, gleichzeitig prüfte der Buchhalter die Beträge.",
+        "answers": [
+          "Während die Juristin den Vertrag las, prüfte der Buchhalter die Beträge."
+        ],
+        "why": "Die Prüfung lief parallel zur Lektüre. Mit „während“ am Anfang steht „las“ am Ende des Nebensatzes und „prüfte“ direkt nach dem Komma."
+      },
+      {
+        "cue": "Beginne mit „Nachdem die Unterlagen“. Setze das Passiv ins Plusquamperfekt. Streiche „danach“, sonst gleiche Wörter.",
+        "source": "Die Unterlagen wurden digitalisiert, danach entsorgte der Verein die Papierkopien.",
+        "answers": [
+          "Nachdem die Unterlagen digitalisiert worden waren, entsorgte der Verein die Papierkopien."
+        ],
+        "why": "Die Digitalisierung war abgeschlossen. Im Vorgangspassiv folgt auf „digitalisiert“ die Form „worden“. Das Hilfsverb „waren“ richtet sich nach dem Plural „Unterlagen“."
+      },
+      {
+        "cue": "Beginne mit „Bevor die Leiterin den Vertrag“. Streiche „erst danach“. Nutze im Hauptsatz „sie“ und „ihn“. Bleibe im Präteritum.",
+        "source": "Die Leiterin ließ den Vertrag prüfen, erst danach unterschrieb sie ihn.",
+        "answers": [
+          "Bevor die Leiterin den Vertrag unterschrieb, ließ sie ihn prüfen."
+        ],
+        "why": "„Bevor“ nennt hier die spätere Unterschrift zuerst. Das Prüfen fand früher statt. Das Bindewort macht die Reihenfolge deutlich, obwohl beide Teilsätze im Präteritum stehen."
+      },
+      {
+        "cue": "Beginne mit „Sobald die erste Lieferung“. Setze „eintreffen“ ins Plusquamperfekt. Streiche „unmittelbar danach“. Sonst wie zuvor.",
+        "source": "Die erste Lieferung traf ein, unmittelbar danach setzten wir die Produktion fort.",
+        "answers": [
+          "Sobald die erste Lieferung eingetroffen war, setzten wir die Produktion fort."
+        ],
+        "why": "„Sobald“ markiert den unmittelbaren Anschluss. „Eingetroffen war“ nennt die abgeschlossene Ankunft. Das trennbare Verb „fortsetzen“ bleibt im Hauptsatz geteilt."
+      }
+    ]
+  },
+  {
+    "id": "ds_partizip",
+    "title": "Partizipialattribut und Relativsatz",
+    "rule": "Löse das Attribut direkt nach dem Bezugswort als Relativsatz auf. Prüfe, wer handelt und wen die Handlung betrifft. Umgekehrt steht das erweiterte Partizip vor dem Nomen und bekommt dort eine Adjektivendung.",
+    "model": "Die im Jänner beschlossene Regel gilt ab Mai. Die Regel, die im Jänner beschlossen wurde, gilt ab Mai.",
+    "cases": [
+      {
+        "cue": "Beginne mit „Wir prüfen die Rechnungen“. Löse das Attribut als Relativsatz im Perfekt mit „die“ oder „welche“ auf.",
+        "source": "Wir prüfen die gestern eingelangten Rechnungen.",
+        "answers": [
+          "Wir prüfen die Rechnungen, die gestern eingelangt sind.",
+          "Wir prüfen die Rechnungen, welche gestern eingelangt sind."
+        ],
+        "why": "Die Rechnungen selbst sind eingelangt. Das Partizip drückt hier einen abgeschlossenen Vorgang aus. Im Perfekt steht „sind“ ganz am Schluss."
+      },
+      {
+        "cue": "Beginne mit „Die Kurse“ und setze direkt danach einen Relativsatz mit „die“ im Präsens des Vorgangspassivs. Alle Angaben bleiben.",
+        "source": "Die von der Gemeinde finanzierten Kurse beginnen im Jänner.",
+        "answers": [
+          "Die Kurse, die von der Gemeinde finanziert werden, beginnen im Jänner."
+        ],
+        "why": "Die Gemeinde finanziert die Kurse. Im Passiv bleiben die Kurse Subjekt und die Gemeinde steht nach „von“. Zwei Kommas schließen den Relativsatz ein."
+      },
+      {
+        "cue": "Beginne mit „Die am Projekt“. Ersetze nur den Relativsatz durch ein Attribut mit Partizip I vor „Nachbarinnen“.",
+        "source": "Die Nachbarinnen, die am Projekt mitarbeiten, erhalten einen Schlüssel.",
+        "answers": [
+          "Die am Projekt mitarbeitenden Nachbarinnen erhalten einen Schlüssel."
+        ],
+        "why": "Die Nachbarinnen arbeiten selbst mit. Das Partizip I lautet „mitarbeitend“. Nach dem bestimmten Artikel verlangt der Plural die Endung „-en“."
+      },
+      {
+        "cue": "Beginne mit „Der Ausschuss berät über den“. Ersetze den Relativsatz durch ein Partizip II. Behalte die Reihenfolge der Angaben.",
+        "source": "Der Ausschuss berät über den Plan, der im Juni vom Architekten überarbeitet wurde.",
+        "answers": [
+          "Der Ausschuss berät über den im Juni vom Architekten überarbeiteten Plan."
+        ],
+        "why": "Der Plan wurde überarbeitet. Vor „Plan“ erhält das Partizip II nach „den“ die Endung „-en“. Zeit und Urheber bleiben vor dem Partizip."
+      },
+      {
+        "cue": "Beginne mit „Wir berichten über den Entwurf“. Forme das Attribut in einen aktiven Relativsatz mit „den die Jury“ im Perfekt um.",
+        "source": "Wir berichten über den von der Jury einstimmig empfohlenen Entwurf.",
+        "answers": [
+          "Wir berichten über den Entwurf, den die Jury einstimmig empfohlen hat."
+        ],
+        "why": "Im Aktiv handelt die Jury. Der Entwurf wird zum Objekt von „empfehlen“. Das Relativpronomen steht daher im Akkusativ „den“, die Verbgruppe lautet „empfohlen hat“."
+      },
+      {
+        "cue": "Beginne mit „Wir arbeiten mit einem“. Ersetze den Relativsatz durch ein Partizip II. Reihenfolge der Angaben beibehalten.",
+        "source": "Wir arbeiten mit einem Programm, das vom Rechenzentrum laufend aktualisiert wird.",
+        "answers": [
+          "Wir arbeiten mit einem vom Rechenzentrum laufend aktualisierten Programm."
+        ],
+        "why": "Das Programm wird aktualisiert. „Mit einem“ verlangt den Dativ, das Partizip bekommt die Endung „-en“. „Laufend“ bleibt unmittelbar davor."
+      },
+      {
+        "cue": "Beginne mit „Die Fahrgäste“ und füge direkt danach „die vor dem Gemeindeamt …“ im Präteritum ein. Behalte alle Angaben bei.",
+        "source": "Die vor dem Gemeindeamt auf den Bus wartenden Fahrgäste suchten Schutz vor dem Regen.",
+        "answers": [
+          "Die Fahrgäste, die vor dem Gemeindeamt auf den Bus warteten, suchten Schutz vor dem Regen."
+        ],
+        "why": "Die Fahrgäste warten selbst. In der Erzählung liegt das Warten zeitlich beim Suchen, daher passt „warteten“. Der Relativsatz endet vor „suchten“."
+      }
+    ]
+  },
+  {
+    "id": "ds_nominal",
+    "title": "Nominalstil und Verbalstil",
+    "rule": "Prüfe beim Umformen, wer handelt, was betroffen ist und ob es um Grund, Zeit, Bedingung oder Einräumung geht. Beim Wechsel zum Nomen können das Objekt als Genitivattribut und die handelnde Person als Gruppe mit „durch“ erscheinen.",
+    "model": "Wegen der Sperre des Tunnels fahren wir einen Umweg. Weil der Tunnel gesperrt ist, fahren wir einen Umweg.",
+    "cases": [
+      {
+        "cue": "Ersetze nur die Angabe mit „wegen“ durch einen Nebensatz ab „Weil die Heizung“. Verwende „ausfallen“ im Präteritum.",
+        "source": "Wegen des Ausfalls der Heizung blieb die Bibliothek geschlossen.",
+        "answers": [
+          "Weil die Heizung ausfiel, blieb die Bibliothek geschlossen."
+        ],
+        "why": "„Der Heizung“ hängt als Genitiv von „Ausfall“ ab. Im Nebensatz wird die Heizung zum Subjekt. Das trennbare Verb steht am Ende als „ausfiel“."
+      },
+      {
+        "cue": "Ersetze den Nebensatz durch „Trotz des Rückgangs …“ mit einem weiteren Genitiv. Lass den Hauptsatz unverändert.",
+        "source": "Obwohl die Nachfrage sank, hielt die Bäckerei die Preise stabil.",
+        "answers": [
+          "Trotz des Rückgangs der Nachfrage hielt die Bäckerei die Preise stabil."
+        ],
+        "why": "„Trotz“ erhält die Einräumung. „Der Nachfrage“ benennt, was zurückging. Nach der vorangestellten Wortgruppe steht hier kein Komma."
+      },
+      {
+        "cue": "Beginne mit „Nachdem die Behörde“. Nutze „prüfen“ im Plusquamperfekt Aktiv. Der Teil ab „erhielt“ bleibt gleich.",
+        "source": "Nach der Prüfung der Unterlagen durch die Behörde erhielt Lea den Bescheid.",
+        "answers": [
+          "Nachdem die Behörde die Unterlagen geprüft hatte, erhielt Lea den Bescheid."
+        ],
+        "why": "Die Gruppe mit „durch“ nennt die Prüfende. Die Behörde wird zum Subjekt, „die Unterlagen“ zum Akkusativobjekt. „Geprüft hatte“ zeigt die frühere Handlung."
+      },
+      {
+        "cue": "Beginne mit „Wegen der Verschiebung“. Nenne zuerst den Termin im Genitiv, dann den Lieferanten mit „durch“. Hauptsatz beibehalten.",
+        "source": "Weil der Lieferant den Termin verschob, änderten wir den Dienstplan.",
+        "answers": [
+          "Wegen der Verschiebung des Termins durch den Lieferanten änderten wir den Dienstplan.",
+          "Wegen der Verschiebung des Termines durch den Lieferanten änderten wir den Dienstplan."
+        ],
+        "why": "Der verschobene Termin steht im Genitiv. Nach „durch“ steht „den Lieferanten“ im Akkusativ. So bleibt er als Verursacher erkennbar."
+      },
+      {
+        "cue": "Ersetze die Angabe mit „bei“ durch „Wenn der Auftragnehmer …“. Verwende „überschreiten“ im Präsens Aktiv. Hauptsatz beibehalten.",
+        "source": "Bei einer Überschreitung der vereinbarten Frist durch den Auftragnehmer informiert die Bauleitung die Gemeinde.",
+        "answers": [
+          "Wenn der Auftragnehmer die vereinbarte Frist überschreitet, informiert die Bauleitung die Gemeinde."
+        ],
+        "why": "Die Angabe nennt eine Bedingung. Im Nebensatz ist der Auftragnehmer das Subjekt. Die Frist wechselt vom Genitivattribut zum Akkusativobjekt „die vereinbarte Frist“."
+      },
+      {
+        "cue": "Beginne mit „Nach der Ablehnung“. Nenne den Antrag im Genitiv und den Gemeinderat mit „durch“. Lass den Hauptsatz stehen.",
+        "source": "Nachdem der Gemeinderat den Antrag abgelehnt hatte, zog der Verein die Pläne zurück.",
+        "answers": [
+          "Nach der Ablehnung des Antrags durch den Gemeinderat zog der Verein die Pläne zurück.",
+          "Nach der Ablehnung des Antrages durch den Gemeinderat zog der Verein die Pläne zurück."
+        ],
+        "why": "Die Ablehnung betrifft den Antrag. Der Gemeinderat hat abgelehnt und bleibt mit „durch“ ausdrücklich genannt. Auf die Zeitangabe folgt direkt „zog“."
+      },
+      {
+        "cue": "Beginne mit „Obwohl ich“. Verwende „sich anmelden“ im Plusquamperfekt mit „rechtzeitig“ nach dem Pronomen „mich“. Rest wie zuvor.",
+        "source": "Trotz der rechtzeitigen Anmeldung erhielt ich keinen Kursplatz.",
+        "answers": [
+          "Obwohl ich mich rechtzeitig angemeldet hatte, erhielt ich keinen Kursplatz."
+        ],
+        "why": "„Trotz“ wird zu „obwohl“. Das Adjektiv aus „der rechtzeitigen Anmeldung“ beschreibt nun als „rechtzeitig“ die Handlung. „Ich“ verlangt das Reflexivpronomen „mich“."
+      }
+    ]
+  },
+  {
+    "id": "ds_zweck",
+    "title": "Ziele mit „um … zu“ und „damit“",
+    "rule": "Wenn dieselbe Person handelt und das Ziel verfolgt, ist oft „um … zu“ möglich. Mit „damit“ kannst du ein eigenes Subjekt nennen. Hier steht vor der nachgestellten Zweckangabe ein Komma. Steht sie vorn, folgt das Komma danach.",
+    "model": "Ich teile den Plan, damit alle den Treffpunkt finden.",
+    "cases": [
+      {
+        "cue": "Lass den Hauptsatz stehen. Ersetze „damit ich …“ durch „um … zu“. Behalte das Modalverb „können“ und alle Angaben.",
+        "source": "Ich notiere die Zählerstände, damit ich den Verbrauch vergleichen kann.",
+        "answers": [
+          "Ich notiere die Zählerstände, um den Verbrauch vergleichen zu können."
+        ],
+        "why": "Ich notiere und möchte vergleichen. „Ich“ muss also kein zweites Mal erscheinen. Das „zu“ gehört vor das Modalverb in „vergleichen zu können“."
+      },
+      {
+        "cue": "Beginne mit „Die Leiterin schickt den Link“. Ersetze den Grund durch einen „damit“-Satz. Ab „alle Lehrlinge“ wie zuvor.",
+        "source": "Die Leiterin schickt den Link, weil sie möchte, dass alle Lehrlinge am Kurs teilnehmen können.",
+        "answers": [
+          "Die Leiterin schickt den Link, damit alle Lehrlinge am Kurs teilnehmen können."
+        ],
+        "why": "Die Leiterin schickt den Link. Die Lehrlinge sollen teilnehmen können. „Damit“ lässt Platz für „alle Lehrlinge“ als eigenes Subjekt des Zwecksatzes."
+      },
+      {
+        "cue": "Beginne mit „Um den ersten Bus“. Verwende den Infinitiv mit „zu“. Übernimm die übrigen Wörter des Hauptsatzes.",
+        "source": "Lea stellt einen Wecker, damit sie den ersten Bus nicht versäumt.",
+        "answers": [
+          "Um den ersten Bus nicht zu versäumen, stellt Lea einen Wecker."
+        ],
+        "why": "Lea stellt den Wecker für sich selbst. „Nicht“ bleibt vor „zu versäumen“. Nach der vorangestellten Gruppe folgt „stellt“ vor dem Subjekt „Lea“."
+      },
+      {
+        "cue": "Lass den Hauptsatz stehen. Formuliere den Zweck mit „damit er … kann“. Behalte „ein Lastenrad“ und „anschaffen“.",
+        "source": "Der Verein sammelt Spenden, um ein Lastenrad anzuschaffen.",
+        "answers": [
+          "Der Verein sammelt Spenden, damit er ein Lastenrad anschaffen kann."
+        ],
+        "why": "Auch bei demselben Handelnden ist „damit“ möglich. „Er“ verweist auf den Verein, vor „kann“ steht der reine Infinitiv „anschaffen“."
+      },
+      {
+        "cue": "Beginne mit „Damit Berufstätige“. Übernimm alle Wörter ab „Berufstätige“ in derselben Reihenfolge. Stelle den Hauptsatz nach.",
+        "source": "Die Werkstatt verlängert die Öffnungszeiten, weil sie möchte, dass Berufstätige ihre Räder auch abends abholen können.",
+        "answers": [
+          "Damit Berufstätige ihre Räder auch abends abholen können, verlängert die Werkstatt die Öffnungszeiten."
+        ],
+        "why": "Die Berufstätigen holen ab, die Werkstatt verlängert. Der Zwecksatz nennt ein eigenes Subjekt. Direkt nach dem Komma steht das gebeugte Verb „verlängert“."
+      },
+      {
+        "cue": "Beginne mit „Ich gehe“. Stelle den Zweck mit „um … zu“ ans Ende. Behalte „können“ und die Reihenfolge aller Angaben bei.",
+        "source": "Damit ich das Paket vor Dienstbeginn aufgeben kann, gehe ich früher zur Post.",
+        "answers": [
+          "Ich gehe früher zur Post, um das Paket vor Dienstbeginn aufgeben zu können."
+        ],
+        "why": "Wer zur Post geht, möchte das Paket aufgeben. Das Modalverb „können“ trägt das „zu“, sodass der Infinitiv „aufgeben“ unverändert bleibt."
+      },
+      {
+        "cue": "Lass den Hauptsatz stehen. Formuliere den Zweck mit „damit alle Bewerberinnen … vornehmen können“. Behalte „eine Korrektur“.",
+        "source": "Die Leiterin verlängert die Frist, um allen Bewerberinnen eine Korrektur zu ermöglichen.",
+        "answers": [
+          "Die Leiterin verlängert die Frist, damit alle Bewerberinnen eine Korrektur vornehmen können."
+        ],
+        "why": "Im Ausgangssatz ermöglicht die Leiterin etwas. Im „damit“-Satz handeln die Bewerberinnen selbst. Aus dem Dativ „allen Bewerberinnen“ wird das Subjekt „alle Bewerberinnen“."
+      }
+    ]
+  },
+  {
+    "id": "ds_infinitiv",
+    "title": "Kommas bei erweiterten Infinitivgruppen",
+    "rule": "Nach § 73 des Regelwerks 2024 grenzt du erweiterte Infinitivgruppen mit Satzwert durch Kommas ab. Ein Einschub braucht zwei. Bei einem mehrteiligen Prädikat wie „scheint zu fehlen“ steht vor dem Infinitiv kein Komma.",
+    "model": "Die Kundin hat angekündigt, die Ware noch heute abzuholen.",
+    "cases": [
+      {
+        "cue": "Beginne mit „Der Verein“. Ergänze nur das notwendige Komma. Alle Wörter bleiben an ihrem Platz.",
+        "source": "Der Verein hat beschlossen den Beitrag für Lehrlinge zu senken.",
+        "answers": [
+          "Der Verein hat beschlossen, den Beitrag für Lehrlinge zu senken."
+        ],
+        "why": "„Den Beitrag für Lehrlinge“ gehört zu „senken“. Die ganze Gruppe nennt den Inhalt des Beschlusses und beginnt deshalb bereits vor „den Beitrag“."
+      },
+      {
+        "cue": "Beginne mit „Die Bitte“. Grenze die eingeschobene Infinitivgruppe durch Kommas ab. Verändere sonst nichts.",
+        "source": "Die Bitte den Betrag in zwei Raten zu zahlen blieb unbeantwortet.",
+        "answers": [
+          "Die Bitte, den Betrag in zwei Raten zu zahlen, blieb unbeantwortet."
+        ],
+        "why": "Lies den Kern „Die Bitte blieb unbeantwortet“. Dazwischen beschreibt die Infinitivgruppe die Bitte. Nach „zahlen“ brauchst du das schließende Komma."
+      },
+      {
+        "cue": "Beginne mit „Ohne“. Ergänze nur das notwendige Komma und behalte die Wortfolge bei.",
+        "source": "Ohne das Original vorzuzeigen erhielt der Kunde eine Ersatzkarte.",
+        "answers": [
+          "Ohne das Original vorzuzeigen, erhielt der Kunde eine Ersatzkarte."
+        ],
+        "why": "Die Gruppe beginnt mit „ohne“ und endet mit „vorzuzeigen“. „Zu“ steckt zwischen „vor“ und „zeigen“. Danach beginnt mit „erhielt“ der Hauptsatz."
+      },
+      {
+        "cue": "Beginne mit „Die Mitarbeiterin“. Ergänze nur das notwendige Komma. Der Freitag ist der geplante Abschlusstermin.",
+        "source": "Die Mitarbeiterin hofft die Abrechnung bis Freitag abschließen zu können.",
+        "answers": [
+          "Die Mitarbeiterin hofft, die Abrechnung bis Freitag abschließen zu können."
+        ],
+        "why": "Die Gruppe ab „die Abrechnung“ nennt den Inhalt der Hoffnung. „Abschließen zu können“ bildet ihren gemeinsamen verbalen Abschluss und bleibt zusammen."
+      },
+      {
+        "cue": "Grenze die eingeschobene Infinitivgruppe als Nebensatz mit zwei Kommas ab. „Legte“ gehört wie „versprach“ zum Hauptsatz.",
+        "source": "Er versprach den Antrag noch heute zu prüfen und legte den Akt auf seinen Schreibtisch.",
+        "answers": [
+          "Er versprach, den Antrag noch heute zu prüfen, und legte den Akt auf seinen Schreibtisch."
+        ],
+        "why": "Zum Versprechen gehört die Prüfung des Antrags. Vor „und“ schließt das zweite Komma die Infinitivgruppe. „Legte“ ist wie „versprach“ ein gebeugtes Verb des Hauptsatzes."
+      },
+      {
+        "cue": "Beginne mit „Der Lehrling“. Nur seine Betreuerin soll lesen. Setze ausschließlich das nötige Komma.",
+        "source": "Der Lehrling bat seine Betreuerin das Protokoll vor der Abgabe zu lesen.",
+        "answers": [
+          "Der Lehrling bat seine Betreuerin, das Protokoll vor der Abgabe zu lesen."
+        ],
+        "why": "„Seine Betreuerin“ nennt die angesprochene Person und gehört zu „bat“. Erst „das Protokoll“ ist eine Ergänzung zu „lesen“. Die Grenze liegt zwischen den beiden Objekten."
+      },
+      {
+        "cue": "Beginne mit „Die Vorsitzende“. Der Beschluss fiel in der Sitzung, die Mitteilung folgt später. Setze nur das passende Komma.",
+        "source": "Die Vorsitzende beschloss nach der Sitzung die Mitglieder zu informieren.",
+        "answers": [
+          "Die Vorsitzende beschloss, nach der Sitzung die Mitglieder zu informieren."
+        ],
+        "why": "„Nach der Sitzung“ gehört zum Informieren und steht deshalb hinter dem Komma. Ein Komma erst nach „Sitzung“ würde den Beschluss selbst auf später datieren."
+      }
+    ]
+  },
+  {
+    "id": "ds_einschub",
+    "title": "Eingeschobene Sätze und Appositionen",
+    "rule": "Ein eingeschobener Satz hat hier eine eigene Verbform. Eine lockere Apposition benennt dasselbe wie die Wortgruppe davor und hat hier kein Verb. Setze links und rechts vom Einschub je ein Komma. Lies den Satz auch ohne Einschub.",
+    "model": "Das Lager, ein ehemaliger Bahnhof, liegt am Fluss. Das Lager, das wir besichtigt haben, liegt am Fluss.",
+    "cases": [
+      {
+        "cue": "Beginne mit „Der Bus“. Setze nur die Kommas für den eingeschobenen Relativsatz. Die Wortfolge bleibt gleich.",
+        "source": "Der Bus der zum Bahnhof fährt hält vor dem Bezirksamt.",
+        "answers": [
+          "Der Bus, der zum Bahnhof fährt, hält vor dem Bezirksamt."
+        ],
+        "why": "„Fährt“ gehört in den Relativsatz, „hält“ in den Hauptsatz. Die beiden Verbformen treffen direkt am schließenden Komma aufeinander."
+      },
+      {
+        "cue": "Beginne mit „Frau Novak“. Kennzeichne „unsere neue Kursleiterin“ als erklärende Apposition. Ergänze nur Kommas.",
+        "source": "Frau Novak unsere neue Kursleiterin hat die Termine bestätigt.",
+        "answers": [
+          "Frau Novak, unsere neue Kursleiterin, hat die Termine bestätigt."
+        ],
+        "why": "Frau Novak und die neue Kursleiterin sind dieselbe Person. Die zweite Benennung hat kein eigenes Verb. Das schließende Komma steht vor „hat“."
+      },
+      {
+        "cue": "Beginne mit „Der Empfang“. Grenze den eingeschobenen Begleitsatz durch Kommas ab. Ändere keine Wörter.",
+        "source": "Der Empfang so erklärte die Leiterin bleibe bis Mittag besetzt.",
+        "answers": [
+          "Der Empfang, so erklärte die Leiterin, bleibe bis Mittag besetzt."
+        ],
+        "why": "„So erklärte die Leiterin“ nennt die Quelle und enthält das eigene Verb „erklärte“. Ohne den Einschub lautet die Aussage „Der Empfang bleibe bis Mittag besetzt“."
+      },
+      {
+        "cue": "Beginne mit „Wir übergaben“. Setze nur die Kommas für die zusätzliche Amtsbezeichnung von Herrn Berger.",
+        "source": "Wir übergaben Herrn Berger dem Leiter des Bauamts die Pläne.",
+        "answers": [
+          "Wir übergaben Herrn Berger, dem Leiter des Bauamts, die Pläne."
+        ],
+        "why": "„Herrn Berger“ und „dem Leiter des Bauamts“ nennen denselben Empfänger im Dativ. Das zweite Komma trennt die Apposition vom Objekt „die Pläne“."
+      },
+      {
+        "cue": "Beginne mit „Frau Moser“. Setze nur die Kommas für eine erklärende Apposition und einen Relativsatz. Die Wörter bleiben stehen.",
+        "source": "Frau Moser die Leiterin des Archivs öffnete den Schrank der bisher versperrt war und zeigte uns die Akten.",
+        "answers": [
+          "Frau Moser, die Leiterin des Archivs, öffnete den Schrank, der bisher versperrt war, und zeigte uns die Akten."
+        ],
+        "why": "Die Amtsbezeichnung erläutert die Person. „Der bisher versperrt war“ beschreibt den Schrank und hat ein eigenes Verb. Vor „und“ muss der Relativsatz geschlossen werden."
+      },
+      {
+        "cue": "Beginne mit „Dem Antrag“. Setze nur die erforderlichen Kommas um den Relativsatz. Ändere keine Wörter.",
+        "source": "Dem Antrag den die Firma im Jänner gestellt hatte fehlte eine Beilage.",
+        "answers": [
+          "Dem Antrag, den die Firma im Jänner gestellt hatte, fehlte eine Beilage."
+        ],
+        "why": "Der Hauptsatz heißt „Dem Antrag fehlte eine Beilage“. Der Relativsatz beginnt mit dem Akkusativobjekt „den“ und endet mit „hatte“. An beiden Grenzen steht ein Komma."
+      },
+      {
+        "cue": "Beginne mit „Wir betraten“. Kennzeichne „eine umgebaute Fabrik“ als lockere Apposition. Verändere nur die Kommasetzung.",
+        "source": "Wir betraten das Kulturhaus eine umgebaute Fabrik und sahen uns die Ausstellung an.",
+        "answers": [
+          "Wir betraten das Kulturhaus, eine umgebaute Fabrik, und sahen uns die Ausstellung an."
+        ],
+        "why": "„Eine umgebaute Fabrik“ benennt das Kulturhaus ein zweites Mal. Das schließende Komma steht auch vor „und“. Danach folgt mit „sahen“ die zweite Handlung."
+      }
+    ]
+  }
+]

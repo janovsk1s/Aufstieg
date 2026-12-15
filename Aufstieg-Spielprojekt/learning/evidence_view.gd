@@ -127,8 +127,9 @@ func flights():
 	for i in rows.size():
 		var e=rows[rows.size()-i-1]
 		var route=g.loc(Flight.TRACKS[int(e.track)])+"   /   "+g.loc(Flight.LEVELS[int(e.level)])
-		var mode=g.loc(Flight.MODES[int(e.timer)])
-		if int(e.timer)==1:mode+="   ·   ×"+g.decimal("%.2f"%e.get("factor",1.))
+		var mode=g.loc(Flight.MODES[Flight.clock_mode(e)])
+		if e.has("adaptive") and Flight.can_adapt(e):mode+="   ·   Auto" if e.adaptive else ("   ·   Fixed" if g.english else "   ·   Fest")
+		elif int(e.timer)==1:mode+="   ·   ×"+g.decimal("%.2f"%e.get("factor",1.))
 		line(list,i,e.day,route,mode,"%d/%d    ·    "%[e.correct,e.get("n",10)]+time(e.median),filter_flights.bind(Flight.record_key(e)))
 
 func signals():

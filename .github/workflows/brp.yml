@@ -1,0 +1,21 @@
+name: BRP content and evidence checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate active material and build the coverage map
+        run: python3 -B -m tools.content.validate --out "$RUNNER_TEMP/flux-coverage"
+      - name: Check frozen audit, score keys and evidence replays
+        run: |
+          python3 -B -m tools.content.validate --audit-baseline
+          python3 -B -m tools.duplicates
+          python3 -B -m tools.open_items.audit
+          python3 -B -m tools.calibration.bench
+          python3 -B -m tools.performance.contract
+          python3 -B -m unittest discover -s tools

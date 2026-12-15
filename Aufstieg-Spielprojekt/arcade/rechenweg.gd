@@ -115,10 +115,15 @@ static func steps(row,lang=Language.new()):
 			return [[lang.text("Die Ableitung gibt die Steigung an"),lang.text("Aus x² wird 2x, aus x wird 1. Die Zahlen vor den Potenzen bleiben als Faktoren erhalten.")],["f′(x) = "+n(a*2)+"x"+Math.term(b),lang.text("Leite beide Terme getrennt ab. Setze erst danach den Wert für x ein.")],["f′("+n(c)+") = "+n(a*2)+" × ("+n(c)+")"+Math.term(b)+" = "+result,lang.text("Diese Zahl ist die Steigung der Tangente an der Stelle x = ")+n(c)+"."]]
 	return []
 
+static func lesson_for(row):
+	if int(row.type)==7:return "19" if slope(row) else "29"
+	return ["m1","m2","m3","4","m4","9","m6"][clampi(int(row.type),0,6)]
+
 static func show(g,row,back,next,label,apply):
 	var p=g.box(104,62,1392,776,Color("11141dfc"),g.CLEAR,0)
 	g.box(0,0,9,776,g.SUN,g.CLEAR,0,p)
 	g.tag(g.loc("Rechenweg     /     ")+g.loc(Math.TRACKS[int(row.type)]),48,28,817,p,g.SUN)
+	g.btn("Academy    /    L    ›",1038,14,304,52,g.academy.flight_lesson.bind(g,lesson_for(row)),"ghost",21,p,"why_lesson")
 	g.txt(prompt(row,g.lang)+"     /     "+formula(row,g.lang),46,68,1304,92,47,g.PAPER,"title",p)
 	g.line(48,173,1296,p)
 	var panel=g.box(47,207,538,422,Color("202834"),g.CLEAR,0,p)

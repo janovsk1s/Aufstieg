@@ -2,7 +2,7 @@ extends Node3D
 ## Shared lighting rig for the four games. A matte at the horizon backs
 ## the modeled flight target, news press, radio and market stall.
 const GEO=preload("res://sprint/geo.gd")
-const MAT=preload("res://sprint/keramik.gdshader")
+const Finish=preload("res://art/surface/finish.gd")
 const FONT=preload("res://art/fonts/BarlowCondensed-BlackItalic.ttf")
 const INK=Color("111622")
 const GUNMETAL=Color("334159")
@@ -26,8 +26,8 @@ var backdrop_mat:StandardMaterial3D
 
 func setup(game):
 	g=game
-	solid=ShaderMaterial.new()
-	solid.shader=MAT
+	solid=Finish.enamel()
+	solid.set_shader_parameter("equipment",1.)
 	solid.set_shader_parameter("grit",1.3)
 	solid.set_shader_parameter("fill",.092)
 	neon=StandardMaterial3D.new()

@@ -1,0 +1,743 @@
+[
+  {
+    "id": "track_harbour1",
+    "leg": 0,
+    "risk": 0,
+    "pool": 0,
+    "domain": "de",
+    "title": "Pläne im Hafen",
+    "reports": [
+      {
+        "line": "{name} fehlen die Abfahrtszeiten.",
+        "item": "Fahrpläne",
+        "question": "Wer braucht die Fahrpläne?",
+        "reason": "{name} kann die Abfahrten nicht aushängen. Die Fahrpläne enthalten genau diese Zeiten."
+      },
+      {
+        "line": "{name} sucht den Weg zu jedem Steg.",
+        "item": "Lagepläne",
+        "question": "Wer braucht die Lagepläne?",
+        "reason": "{name} braucht die räumliche Zuordnung der Stege. Dafür sind die Lagepläne gedacht."
+      },
+      {
+        "line": "{name} plant die Schichten am Kai.",
+        "item": "Dienstpläne",
+        "question": "Wer braucht die Dienstpläne?",
+        "reason": "Für die Einteilung der Schichten braucht {name} die Dienstpläne des Hafenteams."
+      }
+    ],
+    "hint": "Unterscheide Abfahrten, Orientierung und Einsatzzeiten des Personals.",
+    "prompt": "{name} meldet vom Kai: „Die {item} sind eingetroffen.“ Berichte ohne „dass“ in indirekter Rede. „{name} meldet, die {item} ___.“",
+    "ask": "Setze „eintreffen“ ins Perfekt des Konjunktivs I. Nur die zwei fehlenden Wörter, klein.",
+    "answers": [
+      "seien eingetroffen"
+    ],
+    "tip": "Mehrere Pläne sind das Subjekt. Das Verb der Ankunft bildet das Perfekt mit „sein“.",
+    "why": "Im Plural ist „seien“ als Konjunktiv I eindeutig. Zusammen mit „eingetroffen“ meldet die Form „seien eingetroffen“ eine frühere Ankunft aus fremder Quelle.",
+    "payoff": "{name} hängt die {item} am Kai aus. Der Hafen hat wieder einen Überblick."
+  },
+  {
+    "id": "track_harbour2",
+    "leg": 0,
+    "risk": 0,
+    "pool": 1,
+    "domain": "de",
+    "title": "Wechsel am See",
+    "reports": [
+      {
+        "line": "{name} wechselt vom Café zum Kiosk.",
+        "item": "den Kiosk",
+        "question": "Wer nimmt das Paket am Kiosk an?",
+        "reason": "{name} übernimmt den Kiosk. Das Café war der bisherige Arbeitsort."
+      },
+      {
+        "line": "{name} verlässt den Kiosk fürs Bootshaus.",
+        "item": "das Bootshaus",
+        "question": "Wer nimmt das Paket im Bootshaus an?",
+        "reason": "Der Kiosk war der frühere Platz. {name} hat den Dienst im Bootshaus übernommen."
+      },
+      {
+        "line": "{name} geht vom Bootshaus ins Café.",
+        "item": "das Café",
+        "question": "Wer nimmt das Paket im Café an?",
+        "reason": "Der Wechsel führt ins Café. Dort nimmt {name} jetzt die Lieferung an."
+      }
+    ],
+    "hint": "Folge dem Wechsel. Entscheidend ist der neue Dienstort.",
+    "prompt": "Am Hafen hat {name} gerade den Dienst für {item} übernommen. Das Paket trägt die Unterschrift ___, die heute dort angefangen hat.",
+    "ask": "Ergänze die Genitivform von „diejenige“. Nur das Wort, kleingeschrieben.",
+    "answers": [
+      "derjenigen"
+    ],
+    "tip": "Zu wem gehört die Unterschrift? Gesucht ist ein weibliches Demonstrativpronomen im Singular.",
+    "why": "Die Unterschrift gehört einer Frau. Der Genitiv zu „diejenige“ lautet „derjenigen“. Im folgenden Relativsatz ist „die“ das Subjekt von „angefangen hat“.",
+    "payoff": "{name} quittiert das Paket für {item}. Die alte Zuordnung ist gestrichen."
+  },
+  {
+    "id": "track_harbour3",
+    "leg": 0,
+    "risk": 1,
+    "pool": 0,
+    "domain": "de",
+    "title": "Tausch im Schneefall",
+    "reports": [
+      {
+        "line": "{name} bietet Wolle an und sucht Wachs.",
+        "item": "Wachs",
+        "question": "Wer erwartet die Kerzenmasse?",
+        "reason": "{name} hat Wolle angeboten und Wachs erbeten. Wachs ist das Material für Kerzen."
+      },
+      {
+        "line": "{name} tauscht Garn gegen Wolle.",
+        "item": "Wolle",
+        "question": "Wer erwartet Material zum Filzen?",
+        "reason": "{name} gibt Garn ab und bekommt Wolle. Die Wolle ist für die Filzarbeit bestimmt."
+      },
+      {
+        "line": "{name} liefert Wachs und sucht Garn.",
+        "item": "Garn",
+        "question": "Wer erwartet den Nähfaden?",
+        "reason": "{name} bietet Wachs an und sucht Garn. Mit Garn ist hier der Faden zum Nähen gemeint."
+      }
+    ],
+    "hint": "Trenne, was jemand abgibt, von dem, was im Tausch zurückkommen soll.",
+    "prompt": "{name} erwartet im Hafen {item}. Die Post meldet: „Die Sendung wurde gestern verpackt.“ Gib das im Passiv wieder. „Die Sendung sei schon gestern ___.“",
+    "ask": "Bilde das Perfekt des Vorgangspassivs mit „verpacken“. Zwei Wörter, klein.",
+    "answers": [
+      "verpackt worden"
+    ],
+    "tip": "„Sei“ steht schon im Satz. Jetzt fehlen das Partizip und die besondere Form von „werden“ im Vorgangspassiv.",
+    "why": "„Die Sendung sei verpackt worden“ gibt den früheren Vorgang wieder. „Geworden“ gehört zum Vollverb „werden“, etwa in „es ist kalt geworden“.",
+    "payoff": "{name} meldet den Tausch als erledigt. Das nächste Paket kann an Bord."
+  },
+  {
+    "id": "track_harbour4",
+    "leg": 0,
+    "risk": 1,
+    "pool": 1,
+    "domain": "de",
+    "title": "Neue Drucksachen",
+    "reports": [
+      {
+        "line": "{name} hat Marken, aber keine Umschläge.",
+        "item": "Umschläge",
+        "question": "Wer wartet auf die Briefhüllen?",
+        "reason": "{name} fehlen Umschläge. Briefhüllen sind dasselbe. Die Marken sind schon da."
+      },
+      {
+        "line": "{name} bekam Karten statt Marken.",
+        "item": "Briefmarken",
+        "question": "Wer wartet noch aufs Porto?",
+        "reason": "{name} erhielt irrtümlich Karten. Zum Frankieren fehlen weiterhin die Briefmarken."
+      },
+      {
+        "line": "{name} bekam Umschläge statt Karten.",
+        "item": "Grußkarten",
+        "question": "Wer wartet auf die gedruckten Grüße?",
+        "reason": "{name} hat zwar die Hüllen, vermisst aber die eigentlichen Grußkarten."
+      }
+    ],
+    "hint": "Bei „statt“ steht die gewünschte Ware an einer anderen Stelle als die gelieferte.",
+    "prompt": "{name} reklamiert fehlende {item} am Kai. „Die Poststelle prüft den Verbleib der gestern ___ {item}.“",
+    "ask": "Setze „bestellen“ als gebeugtes Partizip II ein. Nur ein Wort, kleingeschrieben.",
+    "answers": [
+      "bestellten"
+    ],
+    "tip": "Die Frage lautet „Wessen Verbleib?“. Hinter „der“ folgt ein Attribut im Genitiv Plural.",
+    "why": "Aus „bestellen“ entsteht „bestellt“. Nach dem bestimmten Artikel „der“ braucht das Partizip im Genitiv Plural die schwache Endung -en. So ergibt sich „bestellten“.",
+    "payoff": "{name} bestätigt die Nachlieferung. Die Briefe reisen mit deinem nächsten Flug."
+  },
+  {
+    "id": "track_cable1",
+    "leg": 1,
+    "risk": 0,
+    "pool": 0,
+    "domain": "en",
+    "title": "A fading sign",
+    "reports": [
+      {
+        "line": "{name} posts the first and last departures.",
+        "item": "departure board",
+        "question": "Who needs a board showing times?",
+        "reason": "{name} displays the first and last rides. Those are timetable entries."
+      },
+      {
+        "line": "{name} lists what each pass costs.",
+        "item": "fare board",
+        "question": "Who needs a board showing fares?",
+        "reason": "{name} lists the price of each pass. A fare is the price of a ride."
+      },
+      {
+        "line": "{name} marks the stops on a map.",
+        "item": "route board",
+        "question": "Who needs a board showing the route?",
+        "reason": "{name} marks the stops. The route board shows where the service goes."
+      }
+    ],
+    "hint": "Match the board to the information visitors will read on it.",
+    "prompt": "{name} needs a new {item} at the cable car station. Tell the painter which sign to collect. “It’s the sign ___ lettering has faded.”",
+    "ask": "Use a single lower-case relative word to show that the letters belong to the sign.",
+    "answers": [
+      "whose"
+    ],
+    "tip": "Link the lettering to the sign. The same possessive relative word can refer to a thing or a person.",
+    "why": "“Whose lettering” identifies a feature of the sign. “Who’s” would mean “who is” or “who has”. Here the following noun calls for a possessive form.",
+    "payoff": "{name} puts the new {item} on display at the cable car station."
+  },
+  {
+    "id": "track_cable2",
+    "leg": 1,
+    "risk": 0,
+    "pool": 1,
+    "domain": "en",
+    "title": "The lost bag",
+    "reports": [
+      {
+        "line": "{name} left a folder of sheet music.",
+        "item": "choir folder",
+        "question": "Who needs the choir’s music back?",
+        "reason": "The sheet music belongs to the singers’ set. {name} is waiting for the choir folder."
+      },
+      {
+        "line": "{name} left a bag of sketchbooks.",
+        "item": "drawing bag",
+        "question": "Who needs the drawing supplies?",
+        "reason": "Sketchbooks hold drawings. {name} left them at the station and needs the drawing bag."
+      },
+      {
+        "line": "{name} lost a case of camera lenses.",
+        "item": "lens case",
+        "question": "Who wants the photography kit?",
+        "reason": "The camera lenses identify the photographer’s case. {name} is missing that case."
+      }
+    ],
+    "hint": "Identify the activity from the contents of the missing bag or case.",
+    "prompt": "The cable car clerk has located the {item} for {name}. Report the result without naming the finder. “Good news. Your {item} ___.”",
+    "ask": "Use FIND in the present perfect passive. Enter just three lower-case words.",
+    "answers": [
+      "has been found"
+    ],
+    "tip": "The subject is a single item. Use the perfect of BE followed by the irregular past participle of FIND.",
+    "why": "“Has been found” reports a completed search with a result that matters now. The item is the subject of the passive. Naming the finder is optional.",
+    "payoff": "{name} collects the {item}. One more tag comes off the lost-property board."
+  },
+  {
+    "id": "track_cable3",
+    "leg": 1,
+    "risk": 1,
+    "pool": 0,
+    "domain": "en",
+    "title": "Change of platform",
+    "reports": [
+      {
+        "line": "{name} gave up the pier for the summit.",
+        "item": "the summit",
+        "question": "Who takes deliveries at the top now?",
+        "reason": "{name} gave up the pier. The summit is the new post at the top."
+      },
+      {
+        "line": "{name} moved from the café to the pier.",
+        "item": "the pier",
+        "question": "Who takes deliveries by the boats now?",
+        "reason": "{name} moved from the café to the pier. The boats meet the cable car team there."
+      },
+      {
+        "line": "{name} left the summit to run the café.",
+        "item": "the café",
+        "question": "Who takes the café delivery now?",
+        "reason": "{name} left the summit and now runs the café. The new post determines the delivery."
+      }
+    ],
+    "hint": "Listen for the post each person has taken up, especially after “gave up” or “left”.",
+    "prompt": "{name} now handles parcels at {item}. Check that the clerk knows where to send this one. “Could you confirm ___?” The direct question was “Where does it go?”",
+    "ask": "Turn the direct question into an indirect one. Type three lower-case words.",
+    "answers": [
+      "where it goes"
+    ],
+    "tip": "Keep the question word. Use statement order and let the main verb carry the third-person ending.",
+    "why": "“Where it goes” follows “Could you confirm”. The direct question uses “does” before the subject. In the embedded question the -s moves to “goes”.",
+    "payoff": "{name} confirms the new post. The cable car parcel has a destination."
+  },
+  {
+    "id": "track_cable4",
+    "leg": 1,
+    "risk": 1,
+    "pool": 1,
+    "domain": "en",
+    "title": "The revised order",
+    "reports": [
+      {
+        "line": "{name} kept the mugs and returned the tins.",
+        "item": "tins",
+        "question": "Who needs new biscuit containers?",
+        "reason": "{name} sent back the tins. The mugs were kept, so the containers need replacing."
+      },
+      {
+        "line": "{name} kept the tins and sent back the mats.",
+        "item": "mats",
+        "question": "Who needs replacement floor coverings?",
+        "reason": "{name} sent back the mats, which cover the floor. The tins are already in place."
+      },
+      {
+        "line": "{name} kept the mats but rejected the mugs.",
+        "item": "mugs",
+        "question": "Who needs replacement drinking cups?",
+        "reason": "{name} kept the mats and rejected the mugs. Those are the cups to replace."
+      }
+    ],
+    "hint": "Each person kept one item. The replacement is for the other item.",
+    "prompt": "At the cable car café, {name} needs replacement {item}. Ask the supplier to take them on the next flight. “Would you mind ___ the replacements with the pilot?”",
+    "ask": "Use LEAVE in the form required after “mind”. Enter one lower-case word.",
+    "answers": [
+      "leaving"
+    ],
+    "tip": "After “would you mind”, the requested action takes the same verb form as in “mind waiting”.",
+    "why": "“Would you mind leaving …?” is a polite request. The verb following “mind” takes the -ing form. The final e in “leave” drops before -ing.",
+    "payoff": "{name} hears the supplier agree. The new {item} join your cargo."
+  },
+  {
+    "id": "track_clinic1",
+    "leg": 2,
+    "risk": 0,
+    "pool": 0,
+    "domain": "de",
+    "title": "Lesestoff am See",
+    "reports": [
+      {
+        "line": "{name} organisiert das Vorlesen für Kinder.",
+        "item": "Bilderbücher",
+        "question": "Wer braucht die Bilderbücher?",
+        "reason": "{name} betreut die Vorleserunde für Kinder. Die Bilderbücher sind für diese Runde bestimmt."
+      },
+      {
+        "line": "{name} betreut die Rätselecke für Gäste.",
+        "item": "Knobelhefte",
+        "question": "Wer braucht die Knobelhefte?",
+        "reason": "{name} organisiert die Rätselecke. In den Knobelheften finden die Gäste neue Aufgaben."
+      },
+      {
+        "line": "{name} zeigt Ansichten des alten Hafens.",
+        "item": "Fotoalben",
+        "question": "Wer braucht die historischen Fotoalben?",
+        "reason": "{name} zeigt alte Hafenansichten. Die historischen Fotoalben enthalten diese Bilder."
+      }
+    ],
+    "hint": "Ordne dem geplanten Angebot in der Klinik das passende Lesematerial zu.",
+    "prompt": "Im Klinikfoyer öffnet {name} das neue Paket. „Die {item}, mit ___ wir heute arbeiten, sind vollständig.“",
+    "ask": "Setze die passende Form des Relativpronomens „die“ ein. Nur ein Wort, klein.",
+    "answers": [
+      "denen"
+    ],
+    "tip": "Das Subjekt des Hauptsatzes steht im Plural. Im Relativsatz bestimmt die Präposition den Fall.",
+    "why": "Die Gruppe „mit den Unterlagen“ steht im Dativ. Das Bezugswort ist im Plural, daher lautet die Form „denen“. Das zweite Komma schließt den Relativsatz.",
+    "payoff": "{name} übernimmt die {item}. Die Leseecke der Klinik öffnet wieder."
+  },
+  {
+    "id": "track_clinic2",
+    "leg": 2,
+    "risk": 0,
+    "pool": 1,
+    "domain": "de",
+    "title": "Hinter dem Vorhang",
+    "reports": [
+      {
+        "line": "{name} spricht die Rollen im Hörspiel.",
+        "item": "Mikrofon",
+        "question": "Wer wartet auf das Mikrofon?",
+        "reason": "{name} spricht für das Hörspiel. Das Mikrofon wird für die Aufnahme der Stimmen gebraucht."
+      },
+      {
+        "line": "{name} spielt die Stücke auf dem Klavier.",
+        "item": "Notenheft",
+        "question": "Wer wartet auf die gedruckte Musik?",
+        "reason": "Das Notenheft ist für den Klavierpart gedacht. Den spielt {name}."
+      },
+      {
+        "line": "{name} malt den Hintergrund fürs Stück.",
+        "item": "Pinselset",
+        "question": "Wer wartet auf die Malutensilien?",
+        "reason": "{name} gestaltet das Bühnenbild mit Farbe. Dafür ist das Pinselset bestimmt."
+      }
+    ],
+    "hint": "Welche Aufgabe im Kulturprogramm des Klinikfoyers passt zum Material?",
+    "prompt": "{name} erwartet im Klinikfoyer ein {item}. „Das für die Abendvorstellung ___ Paket liegt am Empfang.“ Die Sendung ist für diese Vorstellung bestimmt.",
+    "ask": "Setze „vorsehen“ als Partizip II mit passender Endung ein. Nur ein Wort, klein.",
+    "answers": [
+      "vorgesehene"
+    ],
+    "tip": "Beziehe das Attribut auf „das Paket“. Das trennbare Verb hat im Partizip ein eingeschobenes „ge“.",
+    "why": "Aus „vorsehen“ wird „vorgesehen“. Hinter dem bestimmten Artikel „das“ erhält das Attribut im Nominativ Singular die schwache Endung -e. Es heißt „das vorgesehene Paket“.",
+    "payoff": "{name} nimmt das {item} entgegen. Die Vorstellung im Foyer kann beginnen."
+  },
+  {
+    "id": "track_clinic3",
+    "leg": 2,
+    "risk": 1,
+    "pool": 0,
+    "domain": "de",
+    "title": "Die zweite Bestellung",
+    "reports": [
+      {
+        "line": "{name} stornierte Tee, ließ Saft auf der Liste.",
+        "item": "Saft",
+        "question": "Wer erwartet noch Fruchtsaft?",
+        "reason": "{name} stornierte nur den Tee. Die Bestellung für den Saft bleibt bestehen."
+      },
+      {
+        "line": "{name} strich Kaffee zugunsten von Tee.",
+        "item": "Tee",
+        "question": "Wer bekommt den bestellten Kräutertee?",
+        "reason": "„Zugunsten von Tee“ heißt hier, dass der Kaffee entfällt. {name} erwartet den Tee."
+      },
+      {
+        "line": "{name} wechselte von Saft zu Kaffee.",
+        "item": "Kaffee",
+        "question": "Wer braucht die Kaffeebohnen?",
+        "reason": "{name} ersetzte den Saft durch Kaffee. Die Bohnen gehen an diesen neuen Auftrag."
+      }
+    ],
+    "hint": "Die Kaffeestube hat Bestellungen geändert. Gesucht ist die Ware, die bestellt bleibt.",
+    "prompt": "{name} wartet in der Kaffeestube der Klinik auf {item}. Die Lieferung kam später, weil die Liste fehlte. „___ der fehlenden Liste verzögerte sich die Ankunft.“",
+    "ask": "Setze die kausale Präposition mit „Grund“ ein. Beide Schreibweisen am Satzanfang gelten.",
+    "answers": [
+      "Aufgrund",
+      "Auf Grund"
+    ],
+    "tip": "Die Präposition drückt einen Grund aus und steht vor dem Genitiv. Getrennt geschrieben bleibt der zweite Teil ein Nomen.",
+    "why": "„Aufgrund der fehlenden Liste“ und „Auf Grund der fehlenden Liste“ sind möglich. In der getrennten Schreibung behält „Grund“ als Nomen den Großbuchstaben.",
+    "payoff": "{name} nimmt die Lieferung in Empfang. In der Kaffeestube sind wieder Gäste."
+  },
+  {
+    "id": "track_clinic4",
+    "leg": 2,
+    "risk": 1,
+    "pool": 1,
+    "domain": "de",
+    "title": "Vor dem Winterabend",
+    "reports": [
+      {
+        "line": "{name} druckt Namen für die Tische.",
+        "item": "Tischkarten",
+        "question": "Wer braucht Karten für die Sitzordnung?",
+        "reason": "Die Sitzordnung verlangt Namen an den Tischen. Dafür besorgt {name} die Tischkarten."
+      },
+      {
+        "line": "{name} druckt Titel und Startzeiten der Lieder.",
+        "item": "Programme",
+        "question": "Wer braucht die Ablaufpläne?",
+        "reason": "{name} ordnet die Liedtitel ihren Anfangszeiten zu. Diese Abfolge gehört ins Programm."
+      },
+      {
+        "line": "{name} druckt Grüße für die Briefpost.",
+        "item": "Postkarten",
+        "question": "Wer braucht frankierte Karten?",
+        "reason": "Nur {name} plant einen Versand per Post. Die Frankierung ist für die Grußkarten gedacht."
+      }
+    ],
+    "hint": "Alle drei drucken etwas. Achte auf den späteren Zweck des Drucks.",
+    "prompt": "Im Klinikfoyer fehlen {name} die {item}. Das Papier kam zu spät. „Mit rechtzeitiger Lieferung hätten wir die {item} schon gestern ___.“",
+    "ask": "Verwende „drucken“ und das Modalverb der Möglichkeit. Nur die zwei fehlenden Wörter.",
+    "answers": [
+      "drucken können"
+    ],
+    "tip": "Im Rückblick steht bei einem Modalverb mit weiterem Infinitiv oft der Ersatzinfinitiv. Das Hilfsverb ist schon vorhanden.",
+    "why": "„Hätten … drucken können“ beschreibt eine Möglichkeit in der Vergangenheit, die ungenutzt blieb. Bei „können“ mit einem weiteren Infinitiv steht hier die Grundform.",
+    "payoff": "{name} erhält die {item} noch vor Beginn des Winterabends."
+  },
+  {
+    "id": "track_lodge1",
+    "leg": 3,
+    "risk": 0,
+    "pool": 0,
+    "domain": "de",
+    "title": "Die Hütte erwacht",
+    "reports": [
+      {
+        "line": "{name} bereitet die Gästebetten vor.",
+        "item": "Kissenbezüge",
+        "question": "Wer bestellt frische Kissenbezüge?",
+        "reason": "{name} richtet die Betten her. Die Bezüge sind für die Kopfkissen der Gäste."
+      },
+      {
+        "line": "{name} deckt die lange Tafel im Saal.",
+        "item": "Stoffservietten",
+        "question": "Wer erwartet die Stoffservietten?",
+        "reason": "Zum Gedeck gehören Servietten. {name} betreut die Tafel im Speisesaal."
+      },
+      {
+        "line": "{name} hängt Stoff vor die Fenster.",
+        "item": "Vorhänge",
+        "question": "Wer braucht die neuen Vorhänge?",
+        "reason": "{name} kümmert sich um den Sichtschutz an den Fenstern. Dazu dienen die Vorhänge."
+      }
+    ],
+    "hint": "Alle drei Lieferungen enthalten Stoff. Wo wird er jeweils verwendet?",
+    "prompt": "Auf der Berghütte fragt {name}: „Wann kommen die {item} an?“ Gib die Frage indirekt mit einer erkennbaren Ersatzform wieder. „{name} fragt, wann die {item} ___.“",
+    "ask": "Nutze für „ankommen“ den Konjunktiv II ohne „würden“. Eine Verbform, klein.",
+    "answers": [
+      "ankämen"
+    ],
+    "tip": "Aus dem Präteritum „kamen“ entsteht mit Umlaut die Ersatzform. Im Nebensatz bleibt die Vorsilbe am Verb.",
+    "why": "„Ankommen“ wäre im Plural dieselbe Form wie im Indikativ. „Ankämen“ kennzeichnet die indirekte Frage eindeutig. Der vorangestellte Hauptsatz ist eine Aussage, daher steht am Ende ein Punkt.",
+    "payoff": "{name} bekommt die {item}. In der Hütte werden die ersten Gäste begrüßt."
+  },
+  {
+    "id": "track_lodge2",
+    "leg": 3,
+    "risk": 0,
+    "pool": 1,
+    "domain": "de",
+    "title": "Noch eine Rückfrage",
+    "reports": [
+      {
+        "line": "{name} serviert Eis in essbaren Hüllen.",
+        "item": "Waffeln",
+        "question": "Wer erwartet die Eiswaffeln?",
+        "reason": "{name} braucht essbare Hüllen für die Eiskugeln. Dafür sind die Waffeln bestimmt."
+      },
+      {
+        "line": "{name} füllt den Brotkorb am Morgen.",
+        "item": "Semmeln",
+        "question": "Wer wartet auf die Semmeln?",
+        "reason": "Der Brotkorb steht beim Frühstück. {name} nimmt daher die frischen Semmeln an."
+      },
+      {
+        "line": "{name} verziert die Torte mit Obst.",
+        "item": "Beeren",
+        "question": "Wer erwartet die tiefgekühlten Früchte?",
+        "reason": "{name} braucht Obst zum Verzieren der Torte. Die Beeren passen zu dieser Bestellung."
+      }
+    ],
+    "hint": "Vergleiche, wofür die Küche die jeweilige Lieferung verwenden möchte.",
+    "prompt": "{name} erwartet in der Berghütte {item}. „Wir haben uns ___ verlassen, dass die Lieferung noch vor der Eröffnung eintrifft.“",
+    "ask": "Setze das passende Pronominaladverb mit „da“ ein. Ein Wort, kleingeschrieben.",
+    "answers": [
+      "darauf"
+    ],
+    "tip": "Ergänze die Wendung „sich verlassen … etwas“. Vor einem Vokal tritt bei der da-Form ein r dazwischen.",
+    "why": "Man verlässt sich auf etwas. „Darauf“ nimmt den Inhalt des folgenden dass-Satzes vorweg. Das Komma trennt die beiden Teilsätze.",
+    "payoff": "{name} bestätigt die {item}. Die Küche der Hütte öffnet wieder."
+  },
+  {
+    "id": "track_lodge3",
+    "leg": 3,
+    "risk": 1,
+    "pool": 0,
+    "domain": "lv",
+    "title": "Vakars kalnos",
+    "reports": [
+      {
+        "line": "{name} rīko šaha vakaru.",
+        "item": "šaha figūras",
+        "question": "Kam vajag karaļus un torņus?",
+        "reason": "{name} rīko šaha vakaru. Karalis un tornis ir šaha figūras."
+      },
+      {
+        "line": "{name} gatavo leļļu izrādi.",
+        "item": "lelles",
+        "question": "Kam vajag izrādes tēlus?",
+        "reason": "{name} gatavo leļļu izrādi. Tās tēlus atveidos lelles."
+      },
+      {
+        "line": "{name} rotā egli vestibilā.",
+        "item": "eglīšu rotājumus",
+        "question": "Kam vajag stikla bumbas eglei?",
+        "reason": "Stikla bumbas ir eglīšu rotājumi. {name} rotā egli viesnīcas vestibilā."
+      }
+    ],
+    "hint": "Padomā, kā katru priekšmetu izmantos viesnīcas vakara pasākumā.",
+    "prompt": "Kalnu viesnīcā {name} gaida {item}. Uz iepakojuma rakstīts, ka kaste nosūtīta vakar. «Vakar ___ kastes numurs sakrīt ar ierakstu žurnālā.»",
+    "ask": "No «nosūtīt» veido ciešamās kārtas pagātnes divdabi ar noteikto galotni. Mazie burti.",
+    "answers": [
+      "nosūtītās"
+    ],
+    "tip": "Numurs pieder vienai konkrētai kastei. Atrodi vārda «kastes» locījumu un saskaņo ar to divdabi.",
+    "why": "Numurs pieder vienai kastei, tāpēc vārds «kastes» ir vienskaitļa ģenitīvā. «Nosūtītā kaste» kļūst par «nosūtītās kastes numurs».",
+    "payoff": "{name} saņem {item}. Vakara pasākums kalnu viesnīcā var sākties."
+  },
+  {
+    "id": "track_lodge4",
+    "leg": 3,
+    "risk": 1,
+    "pool": 1,
+    "domain": "lv",
+    "title": "Jauna pavadzīme",
+    "reports": [
+      {
+        "line": "{name} atsakās no krūzēm un lūdz šķīvjus.",
+        "item": "šķīvjus",
+        "question": "Kam tagad vajag traukus kūkai?",
+        "reason": "{name} vēlas šķīvjus kūkas pasniegšanai. No krūzēm pasūtījumā atteicās."
+      },
+      {
+        "line": "{name} maina šķīvjus pret karotēm.",
+        "item": "karotes",
+        "question": "Kam tagad vajag galda piederumus zupai?",
+        "reason": "{name} atdod šķīvjus un to vietā gaida karotes. Ar tām ēd zupu."
+      },
+      {
+        "line": "{name} krūzes pasūta karošu vietā.",
+        "item": "krūzes",
+        "question": "Kam tagad vajag traukus tējai?",
+        "reason": "Karošu vietā {name} ir pasūtījusi krūzes. No tām viesi dzers tēju."
+      }
+    ],
+    "hint": "Viesnīca mainīja pasūtījumu. Atšķir pašreizējo izvēli no tā, kas atdots.",
+    "prompt": "{name} kalnu viesnīcā gaida {item}. Pārstāsti ostas ziņu par rītdienu. «Dispečere saka, ka sūtījums ___ rīt no rīta.»",
+    "ask": "No «pienākt» veido atstāstījuma izteiksmes vienkāršo nākotni. Viens vārds ar mazo burtu.",
+    "answers": [
+      "pienākšot"
+    ],
+    "tip": "Sūtījums vēl ir ceļā. Salīdzini nākotnes formu «es pienākšu» ar atstāstījuma izteiksmes izskaņu.",
+    "why": "«Pienākšot» atstāsta ziņu par nākotni. «Pienākot» būtu tagadne. Norāde uz dispečeri ļauj atšķirt saņemtu ziņu no paša novērojuma.",
+    "payoff": "{name} apstiprina jauno piegādes laiku. Krava iekļauta rītdienas reisā."
+  },
+  {
+    "id": "track_observatory1",
+    "leg": 4,
+    "risk": 0,
+    "pool": 0,
+    "domain": "de",
+    "title": "Aus der Sternwarte",
+    "reports": [
+      {
+        "line": "{name} braucht Bilder ohne Beschriftung.",
+        "item": "Rohbilder",
+        "question": "Wer erwartet die unbeschrifteten Abzüge?",
+        "reason": "{name} möchte Bilder ohne Text. Genau diese Abzüge liegen als Rohbilder vor."
+      },
+      {
+        "line": "{name} sucht nur die Texte zu den Fotos.",
+        "item": "Bildlegenden",
+        "question": "Wer braucht nur die Bildunterschriften?",
+        "reason": "{name} fehlt der Text zu den Fotos. „Bildlegenden“ bezeichnet hier die zugehörigen Unterschriften."
+      },
+      {
+        "line": "{name} zeigt Fotos samt Erläuterungen.",
+        "item": "Bildtafeln",
+        "question": "Wer braucht Bild und Text zusammen?",
+        "reason": "{name} stellt beides gemeinsam aus. Die Bildtafeln enthalten sowohl Fotos als auch Erläuterungen."
+      }
+    ],
+    "hint": "Unterscheide die Bestandteile der Ausstellung von der fertigen Kombination.",
+    "prompt": "{name} ordnet die {item} in der Sternwarte. „Die Unterlagen, ___ Vollständigkeit noch zu prüfen ist, liegen im Archiv.“",
+    "ask": "Ergänze das Relativpronomen im Genitiv. Nur die fehlende Form, klein.",
+    "answers": [
+      "deren"
+    ],
+    "tip": "Geprüft wird die Vollständigkeit der Unterlagen. Beachte die Zahl des Bezugswortes vor dem Komma.",
+    "why": "Der Genitiv Plural „deren“ bezieht sich auf „Unterlagen“. Im Relativsatz bestimmt das Subjekt „Vollständigkeit“ im Singular die Form „ist“.",
+    "payoff": "{name} ordnet die {item} dem richtigen Teil der Ausstellung zu."
+  },
+  {
+    "id": "track_observatory2",
+    "leg": 4,
+    "risk": 0,
+    "pool": 1,
+    "domain": "de",
+    "title": "Die Nachtredaktion",
+    "reports": [
+      {
+        "line": "{name} spricht den Rundgang ein.",
+        "item": "Sprechtext",
+        "question": "Wer erwartet das Manuskript fürs Mikro?",
+        "reason": "{name} ist die Stimme des Rundgangs und braucht dafür den Text zum Einsprechen."
+      },
+      {
+        "line": "{name} zeichnet Wege durch die Kuppel.",
+        "item": "Grundriss",
+        "question": "Wer braucht den Plan des Gebäudes?",
+        "reason": "{name} zeichnet die Wege ein. Der Grundriss zeigt die Räume, durch die der Weg führt."
+      },
+      {
+        "line": "{name} listet die Ausgaben des Abends auf.",
+        "item": "Kostenbeleg",
+        "question": "Wer wartet auf die Rechnung?",
+        "reason": "{name} erfasst die Ausgaben der Veranstaltung. Die Rechnung ist dafür der fehlende Beleg."
+      }
+    ],
+    "hint": "Eine Führung braucht eine Stimme, einen Weg und eine Abrechnung. Was ist hier gefragt?",
+    "prompt": "{name} hätte den {item} in der Sternwarte fast übersehen. „Wenn ich den Umschlag nicht ___, wäre er im Postfach geblieben.“ Tatsächlich lag er unter einer Zeitung.",
+    "ask": "Ergänze „finden“ im Konjunktiv II der Vergangenheit. Nur die zwei fehlenden Wörter.",
+    "answers": [
+      "gefunden hätte"
+    ],
+    "tip": "Im vorangestellten wenn-Satz steht beim einfachen Perfekt das Hilfsverb hinter dem Partizip.",
+    "why": "Die Form „gefunden hätte“ bezeichnet im verneinten Bedingungssatz einen nur vorgestellten Verlauf. Tatsächlich wurde der Umschlag gefunden.",
+    "payoff": "{name} legt den {item} bereit. Die Kuppel ist wieder hell."
+  },
+  {
+    "id": "track_observatory3",
+    "leg": 4,
+    "risk": 1,
+    "pool": 0,
+    "domain": "en",
+    "title": "Versions in the snow",
+    "reports": [
+      {
+        "line": "{name} wants the draft before any edits.",
+        "item": "first draft",
+        "question": "Who needs the original wording?",
+        "reason": "{name} needs the untouched draft, the text as it first appeared."
+      },
+      {
+        "line": "{name} wants the edits highlighted.",
+        "item": "marked copy",
+        "question": "Who needs to see each change?",
+        "reason": "The marked copy shows what was altered. {name} has asked for visible edits."
+      },
+      {
+        "line": "{name} wants the final text with no marks.",
+        "item": "clean copy",
+        "question": "Who needs a print-ready version?",
+        "reason": "{name} wants the approved wording with no editing marks. That is the clean copy."
+      }
+    ],
+    "hint": "Distinguish the original, the record of edits and the finished version.",
+    "prompt": "{name} is waiting at the observatory for the {item}. Reassure the editor that it left before the radio link failed. “The copy ___ before the link failed.”",
+    "ask": "Use SEND in the past perfect passive. Enter just three lower-case words.",
+    "answers": [
+      "had been sent"
+    ],
+    "tip": "The sending happened before a second past event. Make the copy the subject and keep the sender out of the sentence.",
+    "why": "“Had been sent” puts dispatch before the loss of contact. The passive focuses on the copy. The statement says when it left, without claiming it has arrived.",
+    "payoff": "{name} checks the incoming bag. The {item} is inside."
+  },
+  {
+    "id": "track_observatory4",
+    "leg": 4,
+    "risk": 1,
+    "pool": 1,
+    "domain": "en",
+    "title": "Last call at the dome",
+    "reports": [
+      {
+        "line": "{name} can use a scan until morning.",
+        "item": "digital copy",
+        "question": "Who wants the temporary electronic file?",
+        "reason": "{name} can work from a scan for now. It is the temporary digital copy."
+      },
+      {
+        "line": "{name} needs an original signature.",
+        "item": "signed original",
+        "question": "Whose copy must carry real ink?",
+        "reason": "{name} needs the physical signature. A scan would show the signature but would not bear the ink."
+      },
+      {
+        "line": "{name} wants paper with no signature yet.",
+        "item": "blank form",
+        "question": "Who needs a form to sign later?",
+        "reason": "{name} wants an unsigned paper form to complete later. The signed original would not serve that purpose."
+      }
+    ],
+    "hint": "Check both the medium and whether a signature must already be on the page.",
+    "prompt": "At the observatory, {name} requests the {item}. Correct a misunderstanding politely. “I’d rather you ___ the title as it is.”",
+    "ask": "Use KEEP in the simple past after “I’d rather you”. Type one lower-case word.",
+    "answers": [
+      "kept"
+    ],
+    "tip": "The preference concerns what another person should do now. After “I’d rather you”, use a past form.",
+    "why": "“I’d rather you kept” expresses a present preference about someone else’s action. The past form softens the request. The speaker wants the title to stay unchanged.",
+    "payoff": "{name} checks the {item} against the log. The entry is complete."
+  }
+]

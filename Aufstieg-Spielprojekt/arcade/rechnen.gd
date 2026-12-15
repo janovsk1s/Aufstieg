@@ -1,17 +1,21 @@
 extends RefCounted
 
+const Trace=preload("res://learning/answer_journal.gd")
+
 ## Independent arithmetic engine for Ringflug. No recognition shortcuts.
 ## Input, drawing and the flight path are handled by rennen.gd and flug.gd.
 const TRACKS=["Mix","Plus & Minus","Mal & Geteilt","Prozente","Brüche","Gleichungen","Terme","Steigungen"]
 const LEVELS=["Basis","Aufbau","Profi"]
-const MODES=["Ohne Uhr","Rennen","Limit","60 s"]
+const MODES=["Ohne Uhr","Rennen","Limit","60 s","Rush"]
 const MINUTE=3
+const RUSH=4
 const SHARE=6.0
 const COUNT=10
 const BASE=[0.0,6.0,6.0,8.0,8.0,9.0,10.0,10.0]
+const Pace=preload("res://arcade/pace.gd")
 const Review=preload("res://learning/review.gd")
 const GAPS=Review.GAPS
-const SETTINGS={"track":0,"level":0,"timer":1,"warm":true,"keys":false,"focus":false}
+const SETTINGS={"track":0,"level":0,"timer":1,"rush":false,"warm":true,"keys":false,"focus":false,"adaptive":true}
 var rng:=RandomNumberGenerator.new()
 var g
 var profile={}
@@ -23,7 +27,7 @@ func setup(game):
 	rng.randomize()
 	if not g.s.has("ringflug"):g.s.ringflug={}
 	profile=g.s.ringflug
-	profile.merge({"config":{},"best":{},"factor":{},"skills":{},"rounds":0,"recent":[],"history":[],"last":{},"current":{},"last_series":{}})
+	profile.merge({"config":{},"best":{},"pace":{},"skills":{},"rounds":0,"recent":[],"history":[],"last":{},"current":{},"last_series":{}})
 	profile.config.merge(SETTINGS)
 	for k in ["track","level","timer"]:profile.config[k]=int(profile.config[k])
 	race=profile.current
@@ -40,17 +44,44 @@ static func number(n):
 static func term(n):
 	return (" − " if n<0 else " + ")+number(abs(n))
 
+# Persist Rush as a variant of Limit so older installs can still display
+# this profile. Give it a distinct leaderboard and comparison history.
+static func clock_mode(config):
+	return RUSH if int(config.timer)==2 and config.get("rush",false) else int(config.timer)
+
+static func set_mode(config,index:int):
+	config.timer=2 if index==RUSH else index
+	config.rush=index==RUSH
+
+static func can_adapt(config):
+	return clock_mode(config) in [1,RUSH]
+
+static func pace_key(config):
+	# Individual and mixed tracks share evidence for the same operation,
+	# but a faster mode or a different difficulty starts independently.
+	return str(int(config.level))+"-"+str(clock_mode(config))
+
 static func record_key(config):
-	return str(int(config.track))+"-"+str(int(config.level))+"-"+str(int(config.timer))
+	var key=str(int(config.track))+"-"+pace_key(config)
+	if can_adapt(config) and config.has("adaptive"):
+		key+="-auto" if config.adaptive else "-fixed"
+	return key
+
+static func target(config):
+	return 9 if clock_mode(config)==RUSH else 8
 
 static func skill_key(subject:int,level:int):
 	return str(subject)+"-"+str(level)
 
 func prepare(config):
 	race={"track":config.track,"level":config.level,"timer":config.timer,"log":[],"warm":0,
+		"rush":clock_mode(config)==RUSH,"adaptive":can_adapt(config) and config.get("adaptive",false),
 		"streak":0,"chain":0,"score":0,"age":0.0,"phase":"count","phase_time":0.0,
-		"factor":float(profile.factor.get(record_key(config),1.0)) if config.timer==1 else (0.66 if config.timer==2 else 1.0),
+		"factor":.66 if config.timer==2 else 1.,
 		"retry":[],"warm_log":[],"was_warm":false,"bank":0.0,"used":0.0}
+	# The active clock lives with the race. Saves and prefix rollback then
+	# capture it atomically, including a change on the tenth answer.
+	if race.adaptive:race.pace=profile.pace.get(pace_key(config),{}).duplicate(true)
 	profile.current=race
 	round_best=false
 
@@ -58,8 +89,9 @@ func start(no_intro=false,infinite=false):
 	var config=profile.config
 	prepare(config)
 	if infinite:
-		race.series={"n":0,"hits":0,"blocks":0,"seconds":0.,"right_seconds":0.,"timeouts":0,"shown":0,"tail":[]}
-	if config.timer!=0 and config.warm and not no_intro:race.warm=2
+		race.series={"n":0,"hits":0,"blocks":0,"seconds":0.,"right_seconds":0.,"timeouts":0,"shown":0,"tail":[],
+			"first_n":0,"first_correct":0}
+	if config.timer!=0 and config.warm and not no_intro and not race.rush:race.warm=2
 	deal()
 	if race.warm>0:race.phase="solve"
 	g.save_game()
@@ -92,6 +124,9 @@ static func method_id(type:int,level:int,variant:int):
 	if type in [3,4] and level<2 or type in [5,6] and level==0:return "0"
 	return str(variant)
 
+static func operation(q,level:int):
+	return str(int(q.type))+"."+method_id(int(q.type),level,int(q.numbers[3]))
+
 func request():
 	if race.has("practice"):return profile.last.log[int(race.practice.front())]
 	var total=race.series.n if race.has("series") else race.log.size()
@@ -108,7 +143,8 @@ func request():
 		if candidate.is_empty() or (method.trouble and not candidate.trouble) or (method.trouble==candidate.trouble and int(method.due)<int(candidate.due)):
 			candidate=method
 	if not candidate.is_empty():
-		return {"type":type,"variant":candidate.variant,"form":candidate.form}
+		return {"type":type,"variant":candidate.variant,"form":candidate.form,
+			"retry":candidate.trouble and int(candidate.get("review_day",-1))==g.stamp}
 	return {"type":type}
 
 func mixed_type():
@@ -137,21 +173,55 @@ func deal():
 	var original=request()
 	var type=int(original.type)
 	var task
-	for attempt in 48:
+	var rush=clock_mode(race)==RUSH
+	var last=race.get("q",{})
+	var fallback={}
+	for attempt in (96 if rush else 48):
 		task=make_problem(type,race.level,int(original.get("variant",-1)))
-		if task.form==original.get("form","") or task.form==race.get("q",{}).get("form",""):continue
-		if not task.form in profile.recent or attempt>=36:break
+		if task.form==original.get("form","") or task.form==last.get("form",""):continue
+		if rush:
+			if not demanding(task) or task.value==last.get("value"):continue
+			# Some topics have fewer than 48 harder forms. Reuse the
+			# least recent suitable one before falling back to an easy item.
+			if fallback.is_empty() or profile.recent.find(task.form)<profile.recent.find(fallback.form):fallback=task
+			if task.form in profile.recent:continue
+		if task.form not in profile.recent or attempt>=36:break
+	if not fallback.is_empty():task=fallback
 	profile.recent.append(task.form)
 	if profile.recent.size()>48:profile.recent.pop_front()
 	race.q=task
+	race.first=not (original.has("after") or original.get("retry",false))
 	race.age=0.
 	race.draft=""
-	race.limit=time_budget(type,race.level,race.factor) if race.timer>0 and race.warm<=0 else 0.
+	race.step=Pace.level(race.pace,operation(task,race.level)) if race.get("adaptive",false) else 0
+	race.limit=time_budget(type,race.level,race.factor*Pace.scale(race.step)) if race.timer>0 and race.warm<=0 else 0.
+	if rush:race.limit=rush_budget(type,race.level,race.step)
 	if race.timer==MINUTE and race.warm<=0:race.limit=SHARE+minf(SHARE,float(race.bank))
 	race.phase_time=0.
 
 static func time_budget(typ:int,level:int,factor:float):
 	return roundf(clampf((float(BASE[typ])+float(level)*2.5)*factor,3.,26.)*10.)/10.
+
+static func rush_budget(typ:int,level:int,step:int):
+	var opening=(float(BASE[typ])+float(level)*2.5)*.57
+	return roundf(maxf(2.,opening*Pace.scale(step))*10.)/10.
+
+static func demanding(q):
+	# Select within the player's topic, level and scheduled operation.
+	# Keep the original generators so every question still has a worked
+	# example, a visual explanation and a corresponding everyday problem.
+	var a=int(q.numbers[0])
+	var b=int(q.numbers[1])
+	var c=int(q.numbers[2])
+	match int(q.type):
+		1:return (a%10+b%10>=10) if b>0 else a%10<absi(b)%10
+		2:return a>=[6,7,12][q.level] and b>=[6,6,11][q.level] and a%10!=0 and b%10!=0
+		3:return a not in [5,10,50] and b%100!=0
+		4:return b>=3 and c>=4 and (q.level==0 or a>1 and b!=a*2)
+		5:return a-c>=2 and absi(q.value)>=4 and absi(b)>=3
+		6:return absi(b)>=3 and c>=3 and absi(q.value)>=7
+		7:return absi(b)>=3 and (q.level==0 or absi(c)>=2 and absi(q.value)>=4)
+	return false
 
 func pick(a):
 	return a[rng.randi_range(0,a.size()-1)]
@@ -282,9 +352,29 @@ func skip_warm():
 	set_phase("count")
 	g.save_game()
 
+## A typed integer can be a prefix of a longer answer. Present the next
+## question immediately. A second digit in the same burst can undo that
+## single step, including its review record and the random draw. No full
+## save, history or other lesson data needs to be copied on a keystroke.
+func before_hit():
+	var key=skill_key(race.q.type,race.level)
+	return {"race":race.duplicate(true),"key":key,"method":profile.skills.get(key,{}).duplicate(true),
+		"recent":profile.recent.duplicate(),"rng":rng.state}
+
+func extend_entry(before,seconds:float):
+	if race.has("practice"):profile.last.corrected.pop_back()
+	if before.method.is_empty():profile.skills.erase(before.key)
+	else:profile.skills[before.key]=before.method
+	rng.state=before.rng
+	profile.recent=before.recent
+	race.clear()
+	race.merge(before.race)
+	race.age+=seconds
+	race.phase_time+=seconds
+
 ## Unanswered problems and mistakes are both counted in the denominator
 ## but are reported separately. An empty submission is never an attempt.
-func check(timed_out=false,show=false):
+func check(timed_out=false,show=false,instant=false):
 	if race.is_empty() or race.phase!="solve":return false
 	var q=race.q
 	if not timed_out and not show and not str(race.draft).is_valid_int():return false
@@ -296,7 +386,10 @@ func check(timed_out=false,show=false):
 	var points=1000+bonus if right and not warm and not race.has("practice") else 0
 	var row={"type":q.type,"form":q.form,"value":q.value,"why":q.why,"ask":q.ask,
 		"seconds":race.age,"limit":race.limit,"typed":race.draft,"ok":right,"timeout":timed_out,
+		"first":race.get("first",true),"step":race.get("step",0),
 		"given":show,"points":points,"variant":int(q.numbers[3]),"numbers":q.numbers.duplicate()}
+	Trace.mark(g,Trace.instance_id("generator/ring/"+str(int(q.type)-1),[q.level,q.numbers]),right,race.age,show,
+		{"kind":"timeout" if timed_out else ("reveal" if show else "answer"),"first":row.first,"automatic":instant,"instant_mode":true})
 	race.last=row
 	if race.has("practice"):
 		var idx=int(race.practice.pop_front())
@@ -314,6 +407,10 @@ func check(timed_out=false,show=false):
 		else:race.retry.push_front({"type":q.type,"variant":row.variant,"form":q.form,"after":0})
 	else:
 		race.log.append(row)
+		if race.get("adaptive",false):
+			var op=operation(q,race.level)
+			Pace.record(race.pace,op,right,race.age,race.limit,timed_out,row.first)
+			row.next_step=Pace.level(race.pace,op)
 		if race.timer==MINUTE:
 			# One fresh share per ring. Only a hit can save unused time.
 			# Borrow at most one extra share from earlier hits per ring.
@@ -330,6 +427,9 @@ func check(timed_out=false,show=false):
 			var session=race.series
 			session.n+=1
 			session.hits+=int(right)
+			if row.first and session.has("first_n"):
+				session.first_n+=1
+				session.first_correct+=int(right)
 			session.timeouts+=int(timed_out)
 			session.shown+=int(show)
 			session.seconds+=race.age
@@ -341,7 +441,8 @@ func check(timed_out=false,show=false):
 		mark(row)
 	race.was_warm=warm
 	set_phase("boost" if right else "repair")
-	g.save_game()
+	if instant:g.delay_save()
+	else:g.save_game()
 	return true
 
 func mark(row):
@@ -374,21 +475,20 @@ func mark(row):
 	s.n=int(s.n)+1
 	profile.skills[k]=s
 
-func advance():
+func advance(instant=false):
 	if race.is_empty() or race.phase not in ["boost","repair"]:return
 	if race.has("practice"):
 		if race.practice.is_empty():discard()
 		else:
 			deal()
 			set_phase("solve")
-			g.save_game()
+			if instant:g.delay_save()
+			else:g.save_game()
 		return
 	if race.log.size()>=COUNT:
 		if not race.has("series"):
 			finish()
 			return
-		var block=summarize(race.log)
-		if race.timer==1:race.factor=pace_factor(race.factor,block)
 		race.series.blocks+=1
 		race.log=[]
 		race.bank=0.
@@ -398,7 +498,8 @@ func advance():
 	# solution. This is separate from the measured ten-item log.
 	deal()
 	set_phase("count" if launch else "solve")
-	g.save_game()
+	if instant:g.delay_save()
+	else:g.save_game()
 
 static func median(values):
 	if values.is_empty():return -1.
@@ -411,6 +512,9 @@ static func median(values):
 static func summarize(rows):
 	var right=[]
 	var ratios=[]
+	var factors=[]
+	var first_n=0
+	var first_correct=0
 	var expired=0
 	var shown=0
 	var seconds=0.
@@ -418,6 +522,10 @@ static func summarize(rows):
 	for row in rows:
 		seconds+=row.seconds
 		points+=int(row.points)
+		if row.get("first",false):
+			first_n+=1
+			first_correct+=int(row.ok)
+		factors.append(Pace.scale(int(row.get("step",0))))
 		if row.ok:
 			right.append(row.seconds)
 			if row.limit>0.:ratios.append(row.seconds/row.limit)
@@ -425,17 +533,17 @@ static func summarize(rows):
 		elif row.given:shown+=1
 	return {"correct":right.size(),"misses":rows.size()-right.size()-expired-shown,"timeouts":expired,
 		"shown":shown,"median":median(right),"ratio":median(ratios),"seconds":seconds,"score":points,
+		"first_n":first_n,"first_correct":first_correct,"factor":median(factors),
 		"rate":right.size()*60./maxf(.1,seconds),"n":rows.size()}
 
-static func pace_factor(factor,stats):
-	if stats.correct>=9 and stats.ratio<.75:return maxf(.68,factor-.075)
-	if stats.correct<8 or stats.timeouts>=2:return minf(1.7,factor+.15)
-	return factor
+func save_pace():
+	if race.get("adaptive",false):profile.pace[pace_key(race)]=race.pace
 
 func close_series():
 	if not race.has("series") or race.series.n<=0:return false
 	var summary=race.series.duplicate(true)
-	summary.merge({"track":race.track,"level":race.level,"timer":race.timer,"score":race.score,"chain":race.chain,"day":g.day})
+	summary.merge({"track":race.track,"level":race.level,"timer":race.timer,"rush":clock_mode(race)==RUSH,"score":race.score,"chain":race.chain,"day":g.day})
+	if race.has("adaptive"):summary.adaptive=race.adaptive
 	profile.last_series=summary
 	discard()
 	return true
@@ -448,14 +556,16 @@ func finish():
 	round_best=old.is_empty() or stats.correct>old.correct or (stats.correct==old.correct and stats.median>0. and stats.median<old.median)
 	if stats.correct==0:round_best=false
 	if round_best:profile.best[key]={"correct":stats.correct,"median":stats.median,"day":g.day}
-	# Difficulty of the content stays under player control. The time
-	# allowance in the normal race only shortens after accurate sessions.
-	var new_factor=race.factor
-	if race.timer==1:
-		new_factor=pace_factor(race.factor,stats)
-		profile.factor[key]=new_factor
+	save_pace()
+	if race.has("adaptive"):stats.adaptive=race.adaptive
+	else:
+		# Older logs lack retry markers. Keep their original time factor
+		# and avoid presenting a partial set as first-attempt evidence.
+		stats.factor=race.factor
+		stats.erase("first_n")
+		stats.erase("first_correct")
 	stats.merge({"level":race.level,"track":race.track,"timer":race.timer,"day":g.day,"chain":race.chain,"new":round_best,
-		"factor":race.factor,"next_factor":new_factor,"previous":old,"won":stats.correct>=8})
+		"rush":clock_mode(race)==RUSH,"previous":old,"won":stats.correct>=target(race)})
 	profile.history.append(stats.duplicate(true))
 	if profile.history.size()>80:profile.history.pop_front()
 	stats["corrected"]=[]
@@ -467,6 +577,7 @@ func finish():
 	g.save_game()
 
 func discard():
+	save_pace()
 	race={}
 	profile.current=race
 	g.save_game()

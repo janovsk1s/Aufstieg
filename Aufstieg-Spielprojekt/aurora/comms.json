@@ -1,0 +1,1300 @@
+[
+  {
+    "id": "aur_de_01",
+    "domain": "de",
+    "level": 0,
+    "title": "Stimme vom Nordkai",
+    "prompt": "Nach dem Stromausfall meldet Hafenmeisterin Ida über Funk: „Das Paket für die Sternwarte ist eingelangt.“ Du gibst weiter: „Ida meldet, das Paket für die Sternwarte ___ eingelangt.“",
+    "ask": "Ergänze nur das Hilfsverb im Konjunktiv I, kleingeschrieben.",
+    "kind": "text",
+    "answers": [
+      "sei"
+    ],
+    "hint": "Die Lieferung liegt vor der Meldung. Bilde den Konjunktiv I von „sein“ für ein einzelnes Paket.",
+    "why": "„Einlangen“ bedeutet hier „ankommen“ und bildet das Perfekt mit „sein“. In der indirekten Rede wird aus „das Paket ist eingelangt“ die Form „das Paket sei eingelangt“.",
+    "payoff": "Ida bestätigt den Eingang. Dein nächster Frachtauftrag trägt das Zeichen der Sternwarte."
+  },
+  {
+    "id": "aur_de_02",
+    "domain": "de",
+    "level": 0,
+    "title": "Das Schild an der Talstation",
+    "prompt": "Am See ist das Schild der Seilbahn dunkel. Der Empfang fragt nach dem Fahrzeug, das die Kisten gebracht hat. Ergänze den Hinweis auf den Wagen als eingeschobenen Relativsatz.",
+    "ask": "Beginne mit „Der Wagen“. Schließe mit dem Standort ab.",
+    "kind": "tiles",
+    "answers": [
+      "Der Wagen, der die Kisten gebracht hat, steht am See."
+    ],
+    "hint": "Der Nebensatz benennt den Wagen genauer. Im Perfekt kommt dort das Hilfsverb nach dem Partizip.",
+    "why": "„Der Wagen steht am See“ ist der Hauptsatz. „Der die Kisten gebracht hat“ grenzt den Wagen ein. Vor und nach diesem Relativsatz steht je ein Komma.",
+    "payoff": "Die Talstation erkennt die Lieferung und meldet das Gewicht der Kisten.",
+    "parts": [
+      "Der Wagen,",
+      "der die Kisten",
+      "gebracht hat,",
+      "steht am See."
+    ]
+  },
+  {
+    "id": "aur_en_01",
+    "domain": "en",
+    "level": 0,
+    "title": "A label under the frost",
+    "prompt": "The clinic asks, “Has the case reached the pier?” The radio drops a word. “Could you check ___ the case has reached the pier?”",
+    "ask": "Fill the gap with a single lower-case word introducing a yes-or-no question.",
+    "kind": "text",
+    "answers": [
+      "whether",
+      "if"
+    ],
+    "hint": "You are asking for a check. The answer could be yes or no. The subject stays before the verb.",
+    "why": "“Whether” and “if” both introduce this indirect yes-or-no question. Inside it, “the case has reached” keeps statement order.",
+    "payoff": "The pier clerk finds the clinic label and adds the case to your flight."
+  },
+  {
+    "id": "aur_en_02",
+    "domain": "en",
+    "level": 0,
+    "title": "Voices from the lodge",
+    "prompt": "Guests at the ski lodge can hear your radio again. They ask whether the parcel is for the lodge or for the observatory. Request the name on the label without suggesting either answer.",
+    "ask": "Start with “Could you”. Ask an indirect question about the printed name.",
+    "kind": "tiles",
+    "answers": [
+      "Could you tell me which name is on the label?"
+    ],
+    "hint": "Keep “tell me” together. The person at the lodge needs to read the name, so include the question word.",
+    "why": "“Could you tell me” is the polite request. In “which name is on the label”, the question phrase is the subject. Reading the label gives you the missing destination.",
+    "payoff": "The lodge reads back the observatory’s name. The parcel stays aboard.",
+    "parts": [
+      "Could you",
+      "tell me",
+      "which name",
+      "is on the label?"
+    ]
+  },
+  {
+    "id": "aur_lv_01",
+    "domain": "lv",
+    "level": 0,
+    "title": "Piezīme pie ezera",
+    "prompt": "Pēc elektrības pārrāvuma ostā uz divām kastēm salasāmi tikai numuri. No klīnikas pienāk ziņa. «Tās ir kastes, ___ mēs vakar pieprasījām.»",
+    "ask": "Ieraksti tikai vietniekvārda «kurš» formu ar mazo sākumburtu.",
+    "kind": "text",
+    "answers": [
+      "kuras"
+    ],
+    "hint": "Nosaki vārda «kastes» dzimti un skaitli. Tad atbildi uz jautājumu «Mēs pieprasījām ko?».",
+    "why": "Mēs pieprasījām kastes. Palīgteikumā vietniekvārds ir papildinātājs akuzatīvā. Sieviešu dzimtes daudzskaitlī te raksta «kuras».",
+    "payoff": "Klīnika apstiprina abu kastu numurus. Tagad tavai kravai ir adresāts."
+  },
+  {
+    "id": "aur_lv_02",
+    "domain": "lv",
+    "level": 0,
+    "title": "Pirmais zvans no kalna",
+    "prompt": "Kalnu viesnīcā atkal darbojas radio. Līga ziņo, ka redz ezera ostas gaismas. Sakārto ziņu, vispirms nosaucot vietu, no kuras Līga skatās.",
+    "ask": "Sāc ar «No viesnīcas». Aiz divdabja teiciena nosauc darītāju.",
+    "kind": "tiles",
+    "answers": [
+      "No viesnīcas loga raugoties, Līga redz ostas gaismas."
+    ],
+    "hint": "Visa vārdu grupa līdz komatam pasaka, no kurienes Līga raugās. Tad seko galvenā darbība.",
+    "why": "«No viesnīcas loga raugoties» ir divdabja teiciens. To no pārējā teikuma atdala ar komatu. Gan raugās, gan ostas gaismas redz Līga.",
+    "payoff": "Līga atpazīst ostas gaismas. Tavs lidojums sasaista abus ezera krastus.",
+    "parts": [
+      "No viesnīcas",
+      "loga raugoties,",
+      "Līga redz",
+      "ostas gaismas."
+    ]
+  },
+  {
+    "id": "aur_de_03",
+    "domain": "de",
+    "level": 0,
+    "title": "Das Wappen im Schnee",
+    "prompt": "Zwei Sendungen liegen im Bootshaus. Die Pension funkt: „Uns gehört die Truhe, ___ Deckel ein silbernes Geweih trägt.“ Am zweiten Deckel steht ein Stern.",
+    "ask": "Ergänze das Relativpronomen im Genitiv. Nur ein Wort, kleingeschrieben.",
+    "kind": "text",
+    "answers": [
+      "deren"
+    ],
+    "hint": "Der Deckel gehört zur Truhe. Das Bezugswort des Pronomens ist also „Truhe“.",
+    "why": "Der Deckel der Truhe trägt das Geweih. Das weibliche Bezugswort „Truhe“ verlangt im Genitiv Singular „deren“. „Deckel“ ist das Subjekt im Relativsatz.",
+    "payoff": "Die Truhe mit dem Geweih fliegt zur Pension. Die Sternentruhe wartet am Kai."
+  },
+  {
+    "id": "aur_de_04",
+    "domain": "de",
+    "level": 0,
+    "title": "Zwei Stimmen im Schnee",
+    "prompt": "Die Sternwarte hat den Strom zurück, das Bild vom See fehlt noch. Gib den Gegensatz in einem Satz wieder. Stelle den Erfolg als Einräumung voran.",
+    "ask": "Beginne mit „Obwohl“. Danach soll der Ausfall des Bildes folgen.",
+    "kind": "tiles",
+    "answers": [
+      "Obwohl die Sternwarte wieder Strom hat, fehlt noch das Bild vom See."
+    ],
+    "hint": "Das gebeugte Verb beendet den obwohl-Satz. Gleich hinter dem Komma beginnt der Hauptsatz mit einem Verb.",
+    "why": "„Obwohl“ leitet die Einräumung ein. „Hat“ steht am Ende dieses Nebensatzes. Der Nebensatz nimmt im Gesamtsatz die erste Stelle ein, daher folgt direkt „fehlt“.",
+    "payoff": "Das Team bestätigt den Unterschied. Du erhältst den Auftrag für die Fotoplatten.",
+    "parts": [
+      "Obwohl die Sternwarte",
+      "wieder Strom hat,",
+      "fehlt noch",
+      "das Bild vom See."
+    ]
+  },
+  {
+    "id": "aur_de_05",
+    "domain": "de",
+    "level": 0,
+    "title": "Post aus dem Tal",
+    "prompt": "Ein Funkspruch aus der Klinik bricht ab. „Wir warten ___, dass die Karten aus dem Tal eintreffen.“ Die Poststelle hat sie dem Seeflieger mitgegeben.",
+    "ask": "Bilde aus „da“ und der Präposition zu „warten“ ein Wort. Schreibe es klein.",
+    "kind": "text",
+    "answers": [
+      "darauf"
+    ],
+    "hint": "Man wartet auf etwas. Beginnt die Präposition mit einem Vokal, kommt ein Laut zwischen die beiden Teile.",
+    "why": "„Auf“ beginnt mit einem Vokal, daher verbindet ein r die Teile „da“ und „auf“. „Darauf“ verweist auf den folgenden dass-Satz. Das Komma grenzt den Satz ab.",
+    "payoff": "Die Karten bekommen einen Platz an Bord. Aus der Klinik kommt ein kurzes Dankeschön."
+  },
+  {
+    "id": "aur_de_06",
+    "domain": "de",
+    "level": 0,
+    "title": "Zwei Etiketten, ein Ziel",
+    "prompt": "Am Hafen streiten zwei Stimmen darüber, was an Bord ist. Das Frachtbuch bestätigt Lampen und Akkus. Nenne in einem Satz zuerst die Lampen und dann die Akkus.",
+    "ask": "Beginne mit „Wir haben“. Verwende das Paar „sowohl … als auch“.",
+    "kind": "tiles",
+    "answers": [
+      "Wir haben sowohl die Lampen als auch die Akkus an Bord."
+    ],
+    "hint": "Die beiden Teile des Wortpaares stehen direkt vor den beiden Frachtstücken. Die Ortsangabe schließt den Satz.",
+    "why": "„Sowohl die Lampen“ und „als auch die Akkus“ verbinden zwei Akkusativobjekte. Beide gehören zu „haben“. Zwischen den beiden parallelen Gruppen steht kein Komma.",
+    "payoff": "Die Talstation streicht zwei Rückfragen. Beide Sendungen reisen auf demselben Flug.",
+    "parts": [
+      "Wir haben",
+      "sowohl die Lampen",
+      "als auch die Akkus",
+      "an Bord."
+    ]
+  },
+  {
+    "id": "aur_de_07",
+    "domain": "de",
+    "level": 0,
+    "title": "Ein Brief an die Pilotin",
+    "prompt": "Die Bergstation schickt einen teilweise verwischten Text. „An Bord wartet ein Brief für die Pilotin, ___ wir die erste Lieferung verdanken.“",
+    "ask": "Welche Form von „die“ ergänzt den Relativsatz? Nur das Wort, kleingeschrieben.",
+    "kind": "text",
+    "answers": [
+      "der"
+    ],
+    "hint": "Denke an die Konstruktion „jemandem etwas verdanken“. Die Lieferung und die Pilotin haben verschiedene Rollen.",
+    "why": "Wir verdanken der Pilotin die Lieferung. „Die Lieferung“ ist das Akkusativobjekt. Für die Pilotin steht der Dativ Singular „der“. Die beiden Kommas begrenzen den Relativsatz.",
+    "payoff": "Die Bergstation bestätigt den Namen. Der Brief an die Pilotin kommt in deine Postmappe."
+  },
+  {
+    "id": "aur_de_08",
+    "domain": "de",
+    "level": 0,
+    "title": "Eisblumen am Fenster",
+    "prompt": "In der Hütte zählt Emil die Pakete. Auf der vereisten Scheibe entziffert er beim Zählen einen Namen. Gib beide Vorgänge als gleichzeitig wieder.",
+    "ask": "Beginne mit „Während Emil“. Nenne zuerst das Zählen und zuletzt den Namen.",
+    "kind": "tiles",
+    "answers": [
+      "Während Emil die Pakete zählt, entziffert er einen Namen."
+    ],
+    "hint": "Im ersten Teil steht „zählt“ vor dem Komma. Danach folgt das Verb der zweiten Handlung.",
+    "why": "„Während“ zeigt hier, dass die Handlungen gleichzeitig ablaufen. Nach dem vorangestellten Nebensatz folgt „entziffert“ vor dem Pronomen „er“.",
+    "payoff": "Der Name passt zum Abholschein am See. Deine Fracht landet bei der richtigen Familie.",
+    "parts": [
+      "Während Emil",
+      "die Pakete zählt,",
+      "entziffert er",
+      "einen Namen."
+    ]
+  },
+  {
+    "id": "aur_de_09",
+    "domain": "de",
+    "level": 1,
+    "title": "Das verstummte Glockenspiel",
+    "prompt": "Zwei Wirte sagen über Funk: „Wir wissen, wo das Glockenspiel liegt.“ Du meldest der Seilbahn: „Die Wirte sagen, sie ___, wo das Glockenspiel liegt.“",
+    "ask": "Setze „wissen“ in den Konjunktiv II ohne „würden“. Nur die Verbform, kleingeschrieben.",
+    "kind": "text",
+    "answers": [
+      "wüssten"
+    ],
+    "hint": "„Sie wissen“ sieht in der indirekten Rede aus wie der Indikativ. Gehe von „wussten“ aus und prüfe den Stammvokal.",
+    "why": "Im Plural ist der Konjunktiv I „wissen“ nicht eindeutig erkennbar. Die Ersatzform „wüssten“ markiert die Wiedergabe. Im eingebetteten Fragesatz steht „liegt“ am Ende.",
+    "payoff": "Die Wirte nennen die alte Anlegestelle. Dort wartet die Glockenkiste auf den Flug."
+  },
+  {
+    "id": "aur_de_10",
+    "domain": "de",
+    "level": 1,
+    "title": "Die letzte Kiste",
+    "prompt": "Bei der Klinik warten alle auf den fehlenden Karton. Du hörst: „Der Hafen muss die Frachtliste ergänzen.“ Erkläre das Warten im Passiv, ohne den Handelnden zu nennen.",
+    "ask": "Beginne mit „Wir warten,“. Stelle das Modalverb ans Ende des weil-Satzes.",
+    "kind": "tiles",
+    "answers": [
+      "Wir warten, weil die Frachtliste ergänzt werden muss."
+    ],
+    "hint": "Das Akkusativobjekt der ursprünglichen Meldung wird Subjekt. Zum Partizip kommt der Infinitiv „werden“.",
+    "why": "Aus „der Hafen muss die Frachtliste ergänzen“ wird im Vorgangspassiv „die Frachtliste muss ergänzt werden“. Im weil-Satz steht das gebeugte „muss“ am Schluss.",
+    "payoff": "Die Klinik erkennt den Grund. Der fehlende Karton erscheint auf deiner Ladeliste.",
+    "parts": [
+      "Wir warten,",
+      "weil die Frachtliste",
+      "ergänzt werden",
+      "muss."
+    ]
+  },
+  {
+    "id": "aur_de_11",
+    "domain": "de",
+    "level": 1,
+    "title": "Ein Platz am Panoramafenster",
+    "prompt": "Die Hütte hat wieder Licht. Am Fenster hängt ein halber Satz für die Heimkehrer. „Im Saal gibt es heißen Tee und ___ steirisches Brot.“",
+    "ask": "Schreibe „frisch“ mit der passenden Endung vollständig aus. Nur ein Wort, klein.",
+    "kind": "text",
+    "answers": [
+      "frisches"
+    ],
+    "hint": "Das zweite Objekt heißt „Brot“. Sein Artikel fehlt, das Adjektiv daneben zeigt bereits dieselbe starke Endung.",
+    "why": "„Es gibt“ verlangt den Akkusativ. „Brot“ ist sächlich und steht ohne Artikel. Beide Adjektive tragen hier die starke Endung -es, also „frisches steirisches Brot“.",
+    "payoff": "Die Hütte meldet einen gedeckten Tisch. Die nächste Brotlieferung geht an den See."
+  },
+  {
+    "id": "aur_de_12",
+    "domain": "de",
+    "level": 1,
+    "title": "Der Brief in der Kuppel",
+    "prompt": "Am alten Fernrohr liegt ein Brief. Die Astronomin fand ihn erst nach der Rückkehr des Lichts. Stelle die Rückkehr des Lichts als bereits abgeschlossen dar.",
+    "ask": "Beginne mit „Nachdem“. Verwende zuerst das Plusquamperfekt, dann das Präteritum.",
+    "kind": "tiles",
+    "answers": [
+      "Nachdem das Licht zurückgekehrt war, fand die Astronomin den Brief."
+    ],
+    "hint": "„Zurückkehren“ bildet die zusammengesetzte Vergangenheit mit „sein“. Der Fund folgt zeitlich darauf.",
+    "why": "„Zurückgekehrt war“ rückt das Licht zeitlich vor den Fund. Im Hauptsatz folgt „fand“. Diese Reihenfolge allein sagt noch nichts über die Ursache des Funds.",
+    "payoff": "Die Astronomin liest das Ziel auf dem Umschlag vor. Es ist die Klinik am Westufer.",
+    "parts": [
+      "Nachdem das Licht",
+      "zurückgekehrt war,",
+      "fand die Astronomin",
+      "den Brief."
+    ]
+  },
+  {
+    "id": "aur_de_13",
+    "domain": "de",
+    "level": 1,
+    "title": "Die Liste der Ankommenden",
+    "prompt": "Die Talstation meldet: „Wir ergänzen die Liste um die Namen der heute ___ Gäste.“ Gemeint sind jene Gäste, die heute mit dem Seeflieger angekommen sind.",
+    "ask": "Setze das Partizip II von „ankommen“ als Attribut ein. Nur ein Wort, klein.",
+    "kind": "text",
+    "answers": [
+      "angekommenen"
+    ],
+    "hint": "Erst das Partizip bilden. Dann prüfen, welchen Fall und welche Zahl „der … Gäste“ verlangt.",
+    "why": "„Ankommen“ ergibt das Partizip „angekommen“. Nach dem bestimmten Artikel „der“ im Genitiv Plural bekommt das Attribut die schwache Endung -en. So entsteht „angekommenen“.",
+    "payoff": "Die Namen sind wieder lesbar. Für den Rückflug liegt ein Umschlag am Schalter."
+  },
+  {
+    "id": "aur_de_14",
+    "domain": "de",
+    "level": 1,
+    "title": "Kein Platz für ein Gerücht",
+    "prompt": "Die Hafenchefin hat gehört, dass die Bestellung aufgeteilt wurde. Niemand weiß, wer sie aufgeteilt hat. Melde genau ihre Aussage als abgeschlossenen Vorgang im Passiv.",
+    "ask": "Beginne mit „Die Hafenchefin berichtet,“. Nutze den Konjunktiv I ohne „dass“.",
+    "kind": "tiles",
+    "answers": [
+      "Die Hafenchefin berichtet, die Bestellung sei aufgeteilt worden."
+    ],
+    "hint": "Die Bestellung ist das Subjekt der wiedergegebenen Aussage. Das abgeschlossene Vorgangspassiv endet mit „worden“.",
+    "why": "„Die Bestellung wurde aufgeteilt“ wird in indirekter Rede zu „die Bestellung sei aufgeteilt worden“. Die Quelle ist benannt. Wer die Bestellung geteilt hat, bleibt offen.",
+    "payoff": "Am Kai liegen nun zwei nummerierte Pakete für deinen nächsten Flug.",
+    "parts": [
+      "Die Hafenchefin berichtet,",
+      "die Bestellung",
+      "sei aufgeteilt",
+      "worden."
+    ]
+  },
+  {
+    "id": "aur_de_15",
+    "domain": "de",
+    "level": 1,
+    "title": "Zwei Fenster im Dunkeln",
+    "prompt": "Aus der Sternwarte kommt nur ein Satz: „Die Technikerin fragt, ___ die beiden Fenster der Hütte schon leuchten.“ Ihre ursprüngliche Frage lautete: „Leuchten die beiden Fenster der Hütte schon?“",
+    "ask": "Ergänze das einzelne Bindewort der indirekten Entscheidungsfrage. Schreibe es klein.",
+    "kind": "text",
+    "answers": [
+      "ob"
+    ],
+    "hint": "Die direkte Frage erlaubt ein Ja oder Nein. Der indirekten Frage fehlt ein eigenes Fragewort.",
+    "why": "„Ob“ leitet die indirekte Entscheidungsfrage ein. Das finite Verb „leuchten“ rückt ans Ende. Der ganze Satz berichtet über eine Frage und schließt deshalb mit einem Punkt.",
+    "payoff": "Die Hütte antwortet mit zwei Lichtzeichen. Im Funkbuch ist die Beobachtung bestätigt."
+  },
+  {
+    "id": "aur_de_16",
+    "domain": "de",
+    "level": 1,
+    "title": "Schlüssel im Fundbüro",
+    "prompt": "Die Bergstation liest eine Notiz vor. „Nach der Rückgabe des Schlüssels durch die Wirtin öffnete Emil den Schrank.“ Mache klar, wer zuerst handelte.",
+    "ask": "Beginne mit „Nachdem die Wirtin“. Setze die Rückgabe ins Plusquamperfekt Aktiv.",
+    "kind": "tiles",
+    "answers": [
+      "Nachdem die Wirtin den Schlüssel zurückgegeben hatte, öffnete Emil den Schrank."
+    ],
+    "hint": "Aus „durch die Wirtin“ wird das Subjekt des Nebensatzes. Der Schlüssel wird zum direkten Objekt.",
+    "why": "„Die Wirtin“ ist die Handelnde, „den Schlüssel“ das Akkusativobjekt. „Zurückgegeben hatte“ zeigt die frühere Handlung. Nach dem Komma beginnt der Hauptsatz mit „öffnete“.",
+    "payoff": "Emil findet den vermissten Abholschein. Das Paket darf mit dir ins Tal.",
+    "parts": [
+      "Nachdem die Wirtin",
+      "den Schlüssel",
+      "zurückgegeben hatte,",
+      "öffnete Emil den Schrank."
+    ]
+  },
+  {
+    "id": "aur_de_17",
+    "domain": "de",
+    "level": 2,
+    "title": "Die Alben aus der Klinik",
+    "prompt": "Zwei Familien haben ihre Fotoalben in der Klinik vergessen. „Die Alben gehören ___, die heute mit dem ersten Flug aus dem Tal kamen.“ Im Funkbuch fehlt das Wort vor dem Relativsatz.",
+    "ask": "Beuge „diejenigen“ passend zum Verb „gehören“. Nur die fehlende Form, klein.",
+    "kind": "text",
+    "answers": [
+      "denjenigen"
+    ],
+    "hint": "Wem gehören die Alben? Der erste Teil des Pronomens zeigt den Fall. Im Relativsatz sind dieselben Menschen die Handelnden.",
+    "why": "„Gehören“ verlangt den Dativ. Im Plural entsteht „denjenigen“. Im Relativsatz ist „die“ dagegen Subjekt von „kamen“. Beide Formen meinen dieselbe Gruppe, erfüllen aber unterschiedliche Aufgaben.",
+    "payoff": "Ein Blick auf die Passagierliste klärt die Namen. Die Alben bekommen zwei Umschläge."
+  },
+  {
+    "id": "aur_de_18",
+    "domain": "de",
+    "level": 2,
+    "title": "Der Fahrplan im Dunkeln",
+    "prompt": "Der Schaukasten am Kai blieb dunkel. Niemand konnte den Fahrplan lesen. Formuliere den verpassten Vorteil einer früheren Stromrückkehr als irrealen Rückblick.",
+    "ask": "Beginne mit „Wäre“. Nenne zuerst die Bedingung, dann die entgangene Möglichkeit.",
+    "kind": "tiles",
+    "answers": [
+      "Wäre der Strom früher zurückgekehrt, hätten wir den Fahrplan lesen können."
+    ],
+    "hint": "Ein irrealer Bedingungssatz kann mit dem gebeugten Verb beginnen. Die Folge braucht hier zwei Infinitive.",
+    "why": "„Wäre … zurückgekehrt“ ersetzt einen wenn-Satz im Konjunktiv II der Vergangenheit. In der Folge steht „hätten … lesen können“. Das Modalverb hat hier die Form des Infinitivs.",
+    "payoff": "Am Hafen wird der Fahrplan nachgetragen. Der Nachtflug bekommt ein neues Zeitfenster.",
+    "parts": [
+      "Wäre der Strom",
+      "früher zurückgekehrt,",
+      "hätten wir den Fahrplan",
+      "lesen können."
+    ]
+  },
+  {
+    "id": "aur_de_19",
+    "domain": "de",
+    "level": 2,
+    "title": "Das Foto im Schaufenster",
+    "prompt": "Die Fotografin meldet: „Ich musste die Aufnahme wiederholen.“ Du gibst weiter: „Die Fotografin meldet, sie ___ die Aufnahme wiederholen müssen.“",
+    "ask": "Gib nur das finite Hilfsverb im Konjunktiv I für die abgeschlossene Handlung ein.",
+    "kind": "text",
+    "answers": [
+      "habe"
+    ],
+    "hint": "Die beiden Infinitive stehen schon am Ende. Im Perfekt eines solchen Modalverbgefüges fehlt noch eine Form von „haben“.",
+    "why": "Das Perfekt der indirekten Rede lautet hier „sie habe … wiederholen müssen“. „Müssen“ bleibt beim anderen Infinitiv in der Grundform. Die frühere Handlung wird mit „habe“ markiert.",
+    "payoff": "Das zweite Bild zeigt die wieder erleuchtete Seilbahn. Ein Abzug fliegt zur Sternwarte."
+  },
+  {
+    "id": "aur_de_20",
+    "domain": "de",
+    "level": 2,
+    "title": "Keine voreilige Zusage",
+    "prompt": "Das Berghotel weiß noch nicht, ob die Post heute ankommt. Melde genau diese offene Frage im Passiv mit „können“. Die Ankunft soll eine Möglichkeit bleiben.",
+    "ask": "Beginne mit „Das Hotel fragt,“. Stelle das Modalverb an den Schluss.",
+    "kind": "tiles",
+    "answers": [
+      "Das Hotel fragt, ob die Post heute zugestellt werden kann."
+    ],
+    "hint": "Aus der direkten Frage „Kann die Post heute zugestellt werden?“ wird ein ob-Satz mit dem finiten Verb am Ende.",
+    "why": "Im ob-Satz bilden „zugestellt werden“ den Passivinfinitiv und „kann“ das finite Modalverb. Die Frage lässt eine spätere Zustellung offen. Sie enthält noch keine Zusage.",
+    "payoff": "Die Poststelle nennt das Hotel als mögliches nächstes Ziel. Die Zusage steht noch aus.",
+    "parts": [
+      "Das Hotel fragt,",
+      "ob die Post",
+      "heute zugestellt",
+      "werden kann."
+    ]
+  },
+  {
+    "id": "aur_de_21",
+    "domain": "de",
+    "level": 2,
+    "title": "Der alte Anleger",
+    "prompt": "Die Zeitung braucht ein Foto vom alten Anleger. Die Archivarin funkt: „Das Foto ist trotz ___ Beschriftung eindeutig zuzuordnen.“ Eine Beschriftung gibt es also nicht.",
+    "ask": "Verwende „fehlen“ als Partizip I im Genitiv Singular. Nur die gebeugte Form, klein.",
+    "kind": "text",
+    "answers": [
+      "fehlender"
+    ],
+    "hint": "Bilde aus „fehlen“ erst das Partizip I. Die feminine Gruppe hat hier keinen Artikel, der die Endung trägt.",
+    "why": "Aus „fehlen“ wird „fehlend“. Im verlangten Genitiv Singular Femininum ohne Artikel kommt die starke Endung -er hinzu. Die vollständige Gruppe heißt „trotz fehlender Beschriftung“.",
+    "payoff": "Die Archivarin erkennt den Anleger. Der richtige Abzug kommt in deine Postmappe."
+  },
+  {
+    "id": "aur_de_22",
+    "domain": "de",
+    "level": 2,
+    "title": "Post aus dem Observatorium",
+    "prompt": "In der Kiste liegen zwei Bilder. Nur das Bild mit dem Stern am Rahmen gehört zur Ausstellung. Übermittle das Erkennungszeichen in einem Relativsatz mit Genitiv.",
+    "ask": "Beginne mit „Das Bild,“. Schiebe das Erkennungszeichen vor „gehört“ ein.",
+    "kind": "tiles",
+    "answers": [
+      "Das Bild, dessen Rahmen den Stern trägt, gehört zur Ausstellung."
+    ],
+    "hint": "Der Rahmen gehört zum Bild. Der Hinweis auf sein Zeichen steht als Einschub zwischen zwei Kommas.",
+    "why": "„Dessen“ verweist auf „das Bild“. „Dessen Rahmen“ ist das Subjekt des Relativsatzes, „den Stern“ sein Objekt. Ohne Einschub bleibt der vollständige Satz „Das Bild gehört zur Ausstellung“.",
+    "payoff": "Am Kai findet sich das Bild mit dem Stern. Es fliegt im nächsten Paket mit.",
+    "parts": [
+      "Das Bild,",
+      "dessen Rahmen",
+      "den Stern trägt,",
+      "gehört zur Ausstellung."
+    ]
+  },
+  {
+    "id": "aur_de_23",
+    "domain": "de",
+    "level": 2,
+    "title": "Zwei Stimmen an der Kassa",
+    "prompt": "Die Kassiererinnen der Bergbahn erklären: „Wir nahmen die Briefe vor dem Stromausfall entgegen.“ Du meldest: „Die Kassiererinnen erklären, sie ___ die Briefe vor dem Stromausfall entgegengenommen.“",
+    "ask": "Nutze den Konjunktiv II als Ersatzform der indirekten Rede. Nur das Hilfsverb, klein.",
+    "kind": "text",
+    "answers": [
+      "hätten"
+    ],
+    "hint": "Die Annahme der Briefe liegt zurück. Im Plural würde der Konjunktiv I des Hilfsverbs genauso aussehen wie der Indikativ.",
+    "why": "„Sie haben entgegengenommen“ wäre als Konjunktiv I nicht zu erkennen. „Sie hätten entgegengenommen“ gibt die Aussage der beiden Frauen als vergangene Handlung wieder.",
+    "payoff": "Die Briefnummern stimmen überein. Das Postfach für deinen Rückflug ist vollständig."
+  },
+  {
+    "id": "aur_de_24",
+    "domain": "de",
+    "level": 2,
+    "title": "Die fehlende Zeile",
+    "prompt": "Die Talstation meldet, dass zwei Namen fehlten. Die Liste war zu diesem Zeitpunkt schon abgeschlossen. Gib zuerst den Einwand wieder, dann den damaligen Stand der Liste.",
+    "ask": "Beginne mit „Obgleich“. Verwende für den Abschluss das Plusquamperfekt Passiv.",
+    "kind": "tiles",
+    "answers": [
+      "Obgleich zwei Namen fehlten, war die Liste bereits abgeschlossen worden."
+    ],
+    "hint": "Nach dem Nebensatz folgt ein Hilfsverb von „sein“. Der Abschluss ist ein früherer Vorgang im Passiv.",
+    "why": "„Fehlten“ beendet den eingeräumten Umstand. Das Plusquamperfekt des Vorgangspassivs lautet „war abgeschlossen worden“. Es ordnet den Abschluss zeitlich vor dem Bezugspunkt ein.",
+    "payoff": "Die Talstation meldet beide Namen nach. Die korrigierte Liste geht an Bord.",
+    "parts": [
+      "Obgleich zwei Namen",
+      "fehlten,",
+      "war die Liste bereits",
+      "abgeschlossen worden."
+    ]
+  },
+  {
+    "id": "aur_en_03",
+    "domain": "en",
+    "level": 0,
+    "title": "Two blue cases",
+    "prompt": "A porter says, “The other blue case is still here.” You need the case marked LAKE. Complete a polite request for clarification. “Do you mean the ___ marked LAKE?”",
+    "ask": "Use a single lower-case substitute for “case” after “the”.",
+    "kind": "text",
+    "answers": [
+      "one"
+    ],
+    "hint": "You need a singular substitute for an object already mentioned. Do not repeat the noun or use a plural form.",
+    "why": "“The one marked LAKE” identifies a particular case without repeating “case”. A short pause before “marked LAKE” can make the label easier to catch on a noisy link.",
+    "payoff": "The porter reads back LAKE. The blue case joins your cargo."
+  },
+  {
+    "id": "aur_en_04",
+    "domain": "en",
+    "level": 0,
+    "title": "A voice in the fog",
+    "prompt": "The harbour lost the last part of the call. Ask the observatory to repeat the name of the lake, rather than the whole message.",
+    "ask": "Start with “Would you”. Keep the request polite and end with the place.",
+    "kind": "tiles",
+    "answers": [
+      "Would you mind repeating the name of the lake?"
+    ],
+    "hint": "After “mind”, use the -ing form. Keep the final phrase attached to the noun it describes.",
+    "why": "“Would you mind repeating …?” asks for a small favour. The final words specify what to repeat so the observatory can give a short answer.",
+    "payoff": "The name comes through clearly. The harbour matches your message to the lake.",
+    "parts": [
+      "Would you",
+      "mind repeating",
+      "the name",
+      "of the lake?"
+    ]
+  },
+  {
+    "id": "aur_en_05",
+    "domain": "en",
+    "level": 0,
+    "title": "A parcel without a name",
+    "prompt": "The ski lodge asks why the bakery parcel is still at the pier. The clerk points to a loose label. “We can’t read the address. The label has ___ in the snow.” Say that the label became detached.",
+    "ask": "Complete the phrasal verb with COME and a particle. Enter two lower-case words.",
+    "kind": "text",
+    "answers": [
+      "come off"
+    ],
+    "hint": "The present perfect already has its auxiliary. Choose the particle that suggests separation from a surface.",
+    "why": "“The label has come off” means it is no longer attached. “Come” is also the past participle. A missing label explains why the clerk needs the address again.",
+    "payoff": "The bakery sends the name again. A new label appears on the parcel."
+  },
+  {
+    "id": "aur_en_06",
+    "domain": "en",
+    "level": 0,
+    "title": "The clinic’s return bag",
+    "prompt": "The clinic asks, “Has the bag left the harbour?” The clerk says it is still on the pier. Give a short negative answer, then the current location.",
+    "ask": "Start with “No”. Give a full short answer and finish with the location.",
+    "kind": "tiles",
+    "answers": [
+      "No, it hasn’t. It’s still on the pier."
+    ],
+    "hint": "Echo the auxiliary from “Has the bag left?” in your short answer. Begin the next sentence with its own subject.",
+    "why": "“No, it hasn’t” directly answers the present perfect question. “It’s still on the pier” adds the current location. The clinic gets both status and location in one call.",
+    "payoff": "The clinic adds one final letter to the bag before your next flight.",
+    "parts": [
+      "No,",
+      "it hasn’t.",
+      "It’s still",
+      "on the pier."
+    ]
+  },
+  {
+    "id": "aur_en_07",
+    "domain": "en",
+    "level": 0,
+    "title": "The bell at the top",
+    "prompt": "The cable car clerk reports that the bell fell silent at midnight. “We haven’t heard the bell ___ midnight.” Repeat the starting point accurately.",
+    "ask": "Complete the time phrase with one lower-case preposition starting with s.",
+    "kind": "text",
+    "answers": [
+      "since"
+    ],
+    "hint": "Midnight names a point on the clock. A phrase such as “three hours” would give a duration.",
+    "why": "“Since midnight” sets the start of the period that continues to now. “For” would go with a length of time. The distinction matters when two stations compare their logs.",
+    "payoff": "Both stations agree on the time. The bell is back on the flight log."
+  },
+  {
+    "id": "aur_en_08",
+    "domain": "en",
+    "level": 0,
+    "title": "One more seat",
+    "prompt": "The lodge asks whether a photographer can take the last seat. You can offer it, but before confirming the seat you need her name for the passenger list.",
+    "ask": "Start with “Before I”. Mention confirmation first, then ask for the name.",
+    "kind": "tiles",
+    "answers": [
+      "Before I confirm the seat, could I have her name?"
+    ],
+    "hint": "The first clause names the action still to come. The second asks for the missing detail.",
+    "why": "“Before I confirm the seat” establishes that the booking is still open. “Could I have her name?” asks for the missing detail without implying the seat has already been booked.",
+    "payoff": "The lodge sends the photographer’s name. One more passenger appears on your list.",
+    "parts": [
+      "Before I",
+      "confirm the seat,",
+      "could I have",
+      "her name?"
+    ]
+  },
+  {
+    "id": "aur_en_09",
+    "domain": "en",
+    "level": 1,
+    "title": "A crackle on the line",
+    "prompt": "The observatory says the prints are on their way. You hear “planes” instead of “prints”. Ask for a repeat. “Sorry, the signal broke ___. Was that prints or planes?”",
+    "ask": "Complete the phrasal verb for a signal becoming unclear. Type one lower-case word.",
+    "kind": "text",
+    "answers": [
+      "up"
+    ],
+    "hint": "Think of a voice that is intermittently cut into small pieces by a poor connection.",
+    "why": "“The signal broke up” means you heard fragments of the call. Giving the speaker the two possibilities makes the correction quick. “Broke down” would suggest a failure of the system.",
+    "payoff": "The astronomer spells out PRINTS. The photo envelope gets a slot on your flight."
+  },
+  {
+    "id": "aur_en_10",
+    "domain": "en",
+    "level": 1,
+    "title": "Different kinds of late",
+    "prompt": "The ski lodge needs its order before the evening concert. The harbour can promise a dispatch time but has no arrival estimate. Tell the lodge exactly what is known.",
+    "ask": "Start with “I can”. Say what is confirmed, then contrast it with what is unknown.",
+    "kind": "tiles",
+    "answers": [
+      "I can confirm the departure time, but I can’t give you an arrival time yet."
+    ],
+    "hint": "Keep “confirm” next to the known detail. The second clause needs the contrasting conjunction and a negative verb.",
+    "why": "“Confirm” applies to departure only. “I can’t give you an arrival time yet” leaves the arrival open. A stressed “departure” helps the lodge hear the distinction over the radio.",
+    "payoff": "The lodge changes its notice to show dispatch time. Your call sign stays on the board.",
+    "parts": [
+      "I can confirm",
+      "the departure time,",
+      "but I can’t give you",
+      "an arrival time yet."
+    ]
+  },
+  {
+    "id": "aur_en_11",
+    "domain": "en",
+    "level": 1,
+    "title": "The wrong side of the lake",
+    "prompt": "The clerk now says WEST, although you wrote EAST. You want to acknowledge a possible hearing error without blaming the caller. “I may ___ you earlier. Could you confirm the shore?”",
+    "ask": "Use HAVE and MISHEAR to fill the gap with exactly two lower-case words.",
+    "kind": "text",
+    "answers": [
+      "have misheard"
+    ],
+    "hint": "Use a modal verb followed by the perfect infinitive. The irregular past participle ends like the past form of “hear”.",
+    "why": "“May have misheard” refers to a possible earlier mistake. Saying who may have made it and asking for the location again lets the caller correct the record without an argument.",
+    "payoff": "West shore confirmed. Your route card now points to the right lodge."
+  },
+  {
+    "id": "aur_en_12",
+    "domain": "en",
+    "level": 1,
+    "title": "An offer from the pier",
+    "prompt": "The harbour has room for either a sealed box or two sacks. The clinic needs the box first. Offer a compromise that leaves the sacks for a later trip.",
+    "ask": "Start with “How about”. Offer the box first and use a parallel second action.",
+    "kind": "tiles",
+    "answers": [
+      "How about taking the box now and bringing the sacks on the next flight?"
+    ],
+    "hint": "Both actions are suggestions. After “How about”, give both actions the same -ing form.",
+    "why": "“How about taking … and bringing …?” puts both actions on the table as one proposal. “Now” and “on the next flight” make the order clear enough for the clinic to accept or revise.",
+    "payoff": "The clinic accepts the split. The box is on board and the sacks have a later slot.",
+    "parts": [
+      "How about",
+      "taking the box now",
+      "and bringing the sacks",
+      "on the next flight?"
+    ]
+  },
+  {
+    "id": "aur_en_13",
+    "domain": "en",
+    "level": 1,
+    "title": "A rumour at the ticket desk",
+    "prompt": "The cable car clerk is unsure whether the film crew will arrive tonight. Pass the news on as a possibility. “The film crew ___ arrive tonight, according to the clerk.”",
+    "ask": "Use a single lower-case modal starting with m. Both common forms are accepted.",
+    "kind": "text",
+    "answers": [
+      "may",
+      "might"
+    ],
+    "hint": "The speaker leaves the arrival open. Keep that uncertainty and avoid a verb suggesting a requirement.",
+    "why": "“May” and “might” both express a possibility here. “Will” would make a stronger prediction. The words “according to the clerk” tell listeners where the information came from.",
+    "payoff": "The ticket desk marks the seats as provisional. Your return list remains open."
+  },
+  {
+    "id": "aur_en_14",
+    "domain": "en",
+    "level": 1,
+    "title": "A question for the night shift",
+    "prompt": "A clinic volunteer has taken a parcel from the landing stage. You need to know where it was put. Ask the night shift for its last recorded location.",
+    "ask": "Start with “Do you know”. Use an indirect question in the past passive.",
+    "kind": "tiles",
+    "answers": [
+      "Do you know where the parcel was last seen?"
+    ],
+    "hint": "Inside an indirect question, put the parcel before the auxiliary verb. The passive ends with a past participle.",
+    "why": "“Where was the parcel last seen?” becomes “where the parcel was last seen” after “Do you know”. This asks the shift for information without assuming who moved the parcel.",
+    "payoff": "A volunteer confirms the parcel is in the lobby. The return flight is clear of that job.",
+    "parts": [
+      "Do you know",
+      "where the parcel",
+      "was last",
+      "seen?"
+    ]
+  },
+  {
+    "id": "aur_en_15",
+    "domain": "en",
+    "level": 1,
+    "title": "Before the music starts",
+    "prompt": "The lodge needs the song sheets at or before six. Repeat the deadline in a way that allows an earlier arrival. “You need them ___ six, is that right?”",
+    "ask": "Use a single lower-case preposition starting with b. Six is still on time.",
+    "kind": "text",
+    "answers": [
+      "by"
+    ],
+    "hint": "The question is about the latest acceptable delivery time. It does not describe how long the lodge keeps the sheets.",
+    "why": "“By six” means at or before six. “Until six” would describe a state that continues up to that time. The tag question gives the lodge a chance to correct the deadline.",
+    "payoff": "The lodge confirms the deadline. The music folder moves to the next departure."
+  },
+  {
+    "id": "aur_en_16",
+    "domain": "en",
+    "level": 1,
+    "title": "A little room for doubt",
+    "prompt": "A porter believes the blue bag belongs to the observatory. He has no receipt. Pass on the claim as his view and ask the listener to verify it.",
+    "ask": "Start with “The porter thinks”. Give the destination, then ask for confirmation.",
+    "kind": "tiles",
+    "answers": [
+      "The porter thinks it’s for the observatory. Could you check the receipt?"
+    ],
+    "hint": "Keep the porter as the source of the claim. Start a new sentence for the question about evidence.",
+    "why": "“The porter thinks” marks an interpretation. “Could you check the receipt?” asks for independent confirmation. The two sentences keep the guess and the check separate.",
+    "payoff": "The receipt matches the blue bag. The observatory logs your parcel.",
+    "parts": [
+      "The porter thinks",
+      "it’s for the observatory.",
+      "Could you",
+      "check the receipt?"
+    ]
+  },
+  {
+    "id": "aur_en_17",
+    "domain": "en",
+    "level": 2,
+    "title": "What the lodge actually asked",
+    "prompt": "The lodge needs a replacement crate. You understood a request for an extra one. Show you have corrected that misunderstanding. “So you’d like us to ___ the old crate, not add another one?”",
+    "ask": "Use the verb formed from REPLACEMENT. Type just the base form in lower case.",
+    "kind": "text",
+    "answers": [
+      "replace"
+    ],
+    "hint": "A replacement takes the place of something already there. After “like us to”, the verb is in its plain form.",
+    "why": "“Replace” makes the exchange explicit. “So you’d like us to…” lets you offer your new interpretation for confirmation. The caller can still correct it before the order changes.",
+    "payoff": "The old crate is marked for return. A matching replacement joins your load."
+  },
+  {
+    "id": "aur_en_18",
+    "domain": "en",
+    "level": 2,
+    "title": "If the label had survived",
+    "prompt": "The label came off a box during the blackout. That explains why nobody could identify it earlier. Explain the missed opportunity without blaming the porter.",
+    "ask": "Start with “If the label”. Use a past condition and a possible past result.",
+    "kind": "tiles",
+    "answers": [
+      "If the label had stayed on, we could have identified the box sooner."
+    ],
+    "hint": "The past condition needs “had” and a past participle. The unrealised result starts with “could have”.",
+    "why": "The label came off, so “had stayed on” imagines a different past. “Could have identified” expresses a missed possibility. The sentence leaves the cause of the lost label open.",
+    "payoff": "The pier clerk checks a duplicate list and identifies the box for your return flight.",
+    "parts": [
+      "If the label",
+      "had stayed on,",
+      "we could have",
+      "identified the box sooner."
+    ]
+  },
+  {
+    "id": "aur_en_19",
+    "domain": "en",
+    "level": 2,
+    "title": "Whose notebook was it?",
+    "prompt": "Two technicians called from the summit. You need the one who lost a notebook. “Could I speak to the technician ___ notebook was left at the clinic?”",
+    "ask": "Use one lower-case relative word to show ownership before “notebook”.",
+    "kind": "text",
+    "answers": [
+      "whose"
+    ],
+    "hint": "The notebook belongs to the technician. The missing word stands directly before the item that belongs to them.",
+    "why": "“Whose notebook” links the missing item to its owner. “Who’s” would expand to “who is” or “who has”. Neither fits before the noun here.",
+    "payoff": "The right technician answers. A handwritten note joins the notebook on your flight."
+  },
+  {
+    "id": "aur_en_20",
+    "domain": "en",
+    "level": 2,
+    "title": "The second half of the order",
+    "prompt": "The observatory wants all the prints in one trip. You can take the small prints now and the framed ones later. Recognise its preference before asking it to choose.",
+    "ask": "Start with “I understand”. Acknowledge the request, then ask what should go first.",
+    "kind": "tiles",
+    "answers": [
+      "I understand you’d prefer one delivery. Which prints should go first?"
+    ],
+    "hint": "First show that you heard the other party’s goal. Then use an open question about priorities.",
+    "why": "“You’d prefer one delivery” reports the preference accurately. “Which prints should go first?” invites the listener to set priorities. It does not imply they have agreed to a particular split.",
+    "payoff": "The team chooses the small prints. Their frames will follow on a later trip.",
+    "parts": [
+      "I understand",
+      "you’d prefer one delivery.",
+      "Which prints",
+      "should go first?"
+    ]
+  },
+  {
+    "id": "aur_en_21",
+    "domain": "en",
+    "level": 2,
+    "title": "A free seat if plans change",
+    "prompt": "The harbour has one spare seat. The choir director may take it only if the booking is still open. “We can offer that seat as ___ as nobody else has booked it.”",
+    "ask": "Complete the condition with one lower-case word. Use the fixed phrase beginning “as l…”.",
+    "kind": "text",
+    "answers": [
+      "long"
+    ],
+    "hint": "The phrase has the shape “as … as” and works like “provided that” in this call.",
+    "why": "“As long as” introduces a condition here. The offer depends on the seat remaining available. It says nothing about the duration of the flight.",
+    "payoff": "The booking desk checks the seat before adding the choir director to your return list."
+  },
+  {
+    "id": "aur_en_22",
+    "domain": "en",
+    "level": 2,
+    "title": "Reading back a correction",
+    "prompt": "The cable car operator corrects a number. The camera kit weighs thirteen kilos, not thirty. Acknowledge the correction by stating the right weight, then the rejected one.",
+    "ask": "Start with “Just to check”. Put the correct weight before the contrast.",
+    "kind": "tiles",
+    "answers": [
+      "Just to check, the camera kit weighs thirteen kilos, not thirty."
+    ],
+    "hint": "Keep the subject and verb together. The final contrast gives the other possible reading of the number.",
+    "why": "“Thirteen” and “thirty” can sound alike over a poor link. Naming both values with their roles clear lets the other speaker catch a reversal. The kit’s confirmed weight is thirteen kilos.",
+    "payoff": "The operator reads back thirteen. Your cargo record now matches the camera case.",
+    "parts": [
+      "Just to check,",
+      "the camera kit weighs",
+      "thirteen kilos,",
+      "not thirty."
+    ]
+  },
+  {
+    "id": "aur_en_23",
+    "domain": "en",
+    "level": 2,
+    "title": "When the exhibition opens",
+    "prompt": "You may have to move a gallery delivery to a later day. “If the frames arrive late, could we put the exhibition ___ until Saturday?”",
+    "ask": "Complete the phrasal verb meaning “postpone”. Use one lower-case particle.",
+    "kind": "text",
+    "answers": [
+      "off"
+    ],
+    "hint": "The particle can follow the object in this phrasal verb. The new date is later than the current one.",
+    "why": "“Put the exhibition off” means postpone it. The if-clause keeps the change conditional, and “could we” presents a proposal for the organiser to consider.",
+    "payoff": "The organiser accepts Saturday as a fallback. The frames stay on the flight list."
+  },
+  {
+    "id": "aur_en_24",
+    "domain": "en",
+    "level": 2,
+    "title": "A promise to call back",
+    "prompt": "The clinic asks when the radio logs will be available. The pier clerk still needs to compare two entries. Promise a call after the comparison without inventing a time.",
+    "ask": "Start with “I’ll call”. Use “as soon as” and finish with the completed check.",
+    "kind": "tiles",
+    "answers": [
+      "I’ll call you as soon as the clerk has compared both entries."
+    ],
+    "hint": "The main clause makes the promise. In a future time clause, use a present form to mark completion before the call.",
+    "why": "“I’ll call” expresses the promise. “As soon as the clerk has compared both entries” makes completion the trigger. The present perfect refers to a check that will be finished before the call.",
+    "payoff": "The clinic accepts the callback. Your radio stays free for the next arrival.",
+    "parts": [
+      "I’ll call you",
+      "as soon as",
+      "the clerk has",
+      "compared both entries."
+    ]
+  },
+  {
+    "id": "aur_lv_03",
+    "domain": "lv",
+    "level": 0,
+    "title": "Divi vienādi maisi",
+    "prompt": "Pie piestātnes gaida divi pasta maisi. Pavadzīmē rakstīts tikai viens adresāts. «Šis ir maiss, ___ jānonāk kalnu viesnīcā.»",
+    "ask": "Loki vietniekvārdu «kurš». Ieraksti tikai trūkstošo formu ar mazo sākumburtu.",
+    "kind": "text",
+    "answers": [
+      "kuram"
+    ],
+    "hint": "Pārveido palīgteikumu par atsevišķu teikumu. Kam jānonāk viesnīcā? Maisam.",
+    "why": "Vajadzības izteiksmē šeit lieto datīvu. «Maisam jānonāk viesnīcā» kļūst par «maiss, kuram jānonāk viesnīcā».",
+    "payoff": "Viesnīca apstiprina maisa numuru. Otrais maiss paliek ostā."
+  },
+  {
+    "id": "aur_lv_04",
+    "domain": "lv",
+    "level": 0,
+    "title": "Slēpošanas nūju pāris",
+    "prompt": "Viesnīcas darbinieks ziņo, ka pazudušās slēpošanas nūjas atrastas pie kases. Vispirms nosauc informācijas avotu, tad atstāsti, kur nūjas atrodas.",
+    "ask": "Sāc ar «Pēc viesnīcas». Izmanto atstāstījuma izteiksmi un vietu nosauc beigās.",
+    "kind": "tiles",
+    "answers": [
+      "Pēc viesnīcas darbinieka teiktā, nūjas esot pie kases."
+    ],
+    "hint": "Vārdu grupa pirms komata norāda, no kā saņemta ziņa. Izteicējs ir darbības vārda «būt» atstāstījuma forma.",
+    "why": "«Pēc viesnīcas darbinieka teiktā» nosauc avotu. «Esot» norāda, ka ziņa ir atstāstīta. Vietas norāde «pie kases» palīdz atrast tieši šo pāri.",
+    "payoff": "Pie kases atrodas arī īpašnieka zīmīte. Nūjas ceļos atpakaļ pāri ezeram.",
+    "parts": [
+      "Pēc viesnīcas",
+      "darbinieka teiktā,",
+      "nūjas esot",
+      "pie kases."
+    ]
+  },
+  {
+    "id": "aur_lv_05",
+    "domain": "lv",
+    "level": 0,
+    "title": "Vārds zem sniega",
+    "prompt": "Pie observatorijas durvīm atrodas sniegā ieputināta zīmīte. «Paldies abām ___ par sūtījumu!» Zvaigžņu karti observatorijai atsūtīja divas māsas.",
+    "ask": "Ieraksti vārdu «māsa» atbilstošajā locījumā ar mazo sākumburtu.",
+    "kind": "text",
+    "answers": [
+      "māsām"
+    ],
+    "hint": "Vārds «abām» palīdz noteikt gan skaitli, gan locījumu. Pajautā, kam izsaka pateicību.",
+    "why": "Paldies izsaka kam? Abām māsām. Sieviešu dzimtes daudzskaitļa datīvā vārdam «māsa» ir galotne -ām.",
+    "payoff": "Māsas saņem pateicību pa radio. Viņu karte nonāk observatorijā."
+  },
+  {
+    "id": "aur_lv_06",
+    "domain": "lv",
+    "level": 0,
+    "title": "Kad atgriezās gaisma",
+    "prompt": "Klīnikas vestibilā atkal iedegas gaisma. Pēc tam dežurante izlasa uzrakstu uz aploksnes. Pasaki to vienā teikumā ar laika palīgteikumu.",
+    "ask": "Sāc ar «Kad». Vispirms piemini gaismu, pēc tam dežuranti.",
+    "kind": "tiles",
+    "answers": [
+      "Kad vestibilā iedegās gaisma, dežurante izlasīja uzrakstu uz aploksnes."
+    ],
+    "hint": "Komats atdala palīgteikumu ar vārdu «kad» no virsteikuma, kurā darbojas dežurante.",
+    "why": "Pirmajā daļā gramatiskais centrs ir «gaisma iedegās», otrajā «dežurante izlasīja». Komats aiz «gaisma» iezīmē abu daļu robežu.",
+    "payoff": "Uz aploksnes redzams ostas nosaukums. Atpakaļceļam ir jauns sūtījums.",
+    "parts": [
+      "Kad vestibilā",
+      "iedegās gaisma,",
+      "dežurante izlasīja",
+      "uzrakstu uz aploksnes."
+    ]
+  },
+  {
+    "id": "aur_lv_07",
+    "domain": "lv",
+    "level": 0,
+    "title": "Ziņa no kalna stacijas",
+    "prompt": "Kalna stacijā palikusi nepabeigta ziņa. «Mēs vēl ___ atbildi no ostas.» Darbinieki joprojām gaida, tāpēc pārraidi ziņu tagadnē.",
+    "ask": "Lieto «gaidīt» tagadnes daudzskaitļa pirmajā personā. Viens vārds ar mazo burtu.",
+    "kind": "text",
+    "answers": [
+      "gaidām"
+    ],
+    "hint": "Salīdzini «es gaidu» un «mēs …». Pārbaudi patskaņa garumu galotnē.",
+    "why": "Darbības vārda «gaidīt» tagadnes forma ar «mēs» ir «gaidām». Salīdzini īso patskani formā «mēs vedam» un garo patskani formā «mēs gaidām».",
+    "payoff": "Osta atsaucas. Nākamajā reisā stacija saņems pazudušo vēstuli."
+  },
+  {
+    "id": "aur_lv_08",
+    "domain": "lv",
+    "level": 0,
+    "title": "Pakas pie lodziņa",
+    "prompt": "Ieva pati pārbauda kastes un pamana divas vienādas etiķetes. Sāc ziņu ar darītājas vārdu un ievieto divdabja teicienu tūlīt aiz tā.",
+    "ask": "Sāc ar «Ieva,». Starp abiem komatiem pasaki, ko Ieva darīja.",
+    "kind": "tiles",
+    "answers": [
+      "Ieva, pārbaudīdama kastes, pamanīja divas vienādas etiķetes."
+    ],
+    "hint": "Divdabis ar izskaņu -dama attiecas uz vienu sievieti. Visu divdabja teicienu atdala no abām pusēm.",
+    "why": "Tās pašas darbības var izteikt arī šādi. Ieva pārbaudīja kastes un pamanīja divas vienādas etiķetes. Teiciens «pārbaudīdama kastes» paskaidro, ko Ieva darīja, kad tās pamanīja.",
+    "payoff": "Ieva salīdzina numurus. Viena kaste paredzēta klīnikai, otra viesnīcai.",
+    "parts": [
+      "Ieva,",
+      "pārbaudīdama kastes,",
+      "pamanīja divas",
+      "vienādas etiķetes."
+    ]
+  },
+  {
+    "id": "aur_lv_09",
+    "domain": "lv",
+    "level": 1,
+    "title": "Kas pietrūkst ostā?",
+    "prompt": "Pie ostas lodziņa salīdzina divus reisu sarakstus. «Uz galda ir vakardienas saraksts, bet šodienas ___ vēl nav.» Pārraidi, kura dokumenta trūkst.",
+    "ask": "Ieraksti vārdu «saraksts» pareizajā locījumā ar mazo sākumburtu.",
+    "kind": "text",
+    "answers": [
+      "saraksta"
+    ],
+    "hint": "Otrajā teikuma daļā noliegta dokumenta esamība. Uzdod jautājumu «Kā vēl nav?».",
+    "why": "Pirmajā daļā «ir saraksts» prasa nominatīvu. Noliedzot esamību, lieto ģenitīvu «saraksta nav». Vārds «šodienas» abās konstrukcijās paliktu nemainīgs.",
+    "payoff": "Osta atsūta šodienas sarakstu. Tavs reiss atkal redzams pie lodziņa."
+  },
+  {
+    "id": "aur_lv_10",
+    "domain": "lv",
+    "level": 1,
+    "title": "Izbalējusi adrese",
+    "prompt": "Uz sūtījuma saglabājies kalnu viesnīcas nosaukums. Pārraidi jautājumu par to, vai viesnīca sūtījumu gaida. Iekļauj jautājumu atstāstījumā.",
+    "ask": "Sāc ar «Ostas darbinieks jautā,». Lieto netiešo jautājumu ar «vai» un punktu.",
+    "kind": "tiles",
+    "answers": [
+      "Ostas darbinieks jautā, vai viesnīca vēl gaida šo sūtījumu."
+    ],
+    "hint": "Palīgteikumā vispirms nosauc viesnīcu. Visa ziņa vēsta par darbinieka jautājumu.",
+    "why": "Tiešais jautājums būtu «Vai viesnīca vēl gaida šo sūtījumu?» Netiešo jautājumu ievada «vai». Viss teikums ir stāstījuma teikums, tāpēc beigās liek punktu.",
+    "payoff": "Viesnīca apstiprina pasūtījumu. Uz iepakojuma atjaunota pilna adrese.",
+    "parts": [
+      "Ostas darbinieks jautā,",
+      "vai viesnīca",
+      "vēl gaida",
+      "šo sūtījumu."
+    ]
+  },
+  {
+    "id": "aur_lv_11",
+    "domain": "lv",
+    "level": 1,
+    "title": "Abas pieturas pie ezera",
+    "prompt": "Divas pieturas apkalpo kalnu viesnīcas viesus. No stacijas ziņo, ka uz abām jau aizvestas vēstules. «Tās ir pieturas, uz ___ aizvedām pastu.»",
+    "ask": "Ieraksti tikai vajadzīgo vietniekvārda «kurš» formu ar mazo sākumburtu.",
+    "kind": "text",
+    "answers": [
+      "kurām"
+    ],
+    "hint": "Pārbaudi vārda «pieturas» dzimti un skaitli. Salīdzini «uz pieturu» un «uz pieturām».",
+    "why": "Vārds «pieturas» apzīmē vairākas vietas. Daudzskaitlī pēc prievārda «uz» šeit lieto datīvu. «Uz pieturām» pārtop par «uz kurām».",
+    "payoff": "Abas pieturas apstiprina pasta saņemšanu. Reisa sarakstā pazūd divi jautājumi."
+  },
+  {
+    "id": "aur_lv_12",
+    "domain": "lv",
+    "level": 1,
+    "title": "Patvērums fotogrāfijām",
+    "prompt": "Kastes pārklātas ar sniegu. Fotogrāfijas tajās palikušas sausas. Izsaki pretstatu vienā teikumā ar pieļāvuma palīgteikumu.",
+    "ask": "Sāc ar «Lai gan». Vispirms nosauc apstākli, tad negaidīto iznākumu.",
+    "kind": "tiles",
+    "answers": [
+      "Lai gan kastes klāja sniegs, fotogrāfijas tajās bija sausas."
+    ],
+    "hint": "Saliktais saiklis «lai gan» ievada palīgteikumu. Komats vajadzīgs tikai uz abu teikuma daļu robežas.",
+    "why": "«Lai gan kastes klāja sniegs» nosauc apstākli, kas varēja ietekmēt fotogrāfijas. Virsteikums vēsta par pretēju iznākumu. Saikļa daļas «lai» un «gan» ar komatu neatdala.",
+    "payoff": "Fotogrāfijas nonāk viesnīcas izstādē. Saņēmēji atsūta kopīgu sveicienu.",
+    "parts": [
+      "Lai gan kastes",
+      "klāja sniegs,",
+      "fotogrāfijas tajās",
+      "bija sausas."
+    ]
+  },
+  {
+    "id": "aur_lv_13",
+    "domain": "lv",
+    "level": 1,
+    "title": "Virs ezera parādās zvaigznes",
+    "prompt": "No observatorijas pārraida ziņu par pašreizējo stāvokli. «Pētniece stāsta, ka zvaigznes virs ezera jau ___.» Izmanto darbības vārdu «parādīties».",
+    "ask": "Lieto atstāstījuma izteiksmes vienkāršo tagadni. Vienu vārdu raksti ar mazo burtu.",
+    "kind": "text",
+    "answers": [
+      "parādoties"
+    ],
+    "hint": "Atrodi formu «zvaigznes parādās». Atgriezeniskam darbības vārdam atstāstījumā vajadzīga izskaņa -oties.",
+    "why": "Tagadnē zvaigznes «parādās». Atstāstot pētnieces ziņu, raksta «parādoties». Forma «parādīšoties» pārceltu vēstījumu nākotnē.",
+    "payoff": "Observatorija izvēlas šī vakara attēlu. Tavs reiss nogādās to viesnīcā."
+  },
+  {
+    "id": "aur_lv_14",
+    "domain": "lv",
+    "level": 1,
+    "title": "Divi atradumi pie pacēlāja",
+    "prompt": "Pie pacēlāja atrasta soma un tās īpašnieka piezīme. Apvieno atradumus vienā ziņā. Abiem papildinātājiem jāatbild uz jautājumu «ko?».",
+    "ask": "Sāc ar «Darbiniece atrada». Lieto pāra saikli, vispirms nosauc somu.",
+    "kind": "tiles",
+    "answers": [
+      "Darbiniece atrada ne vien somu, bet arī īpašnieka zīmīti."
+    ],
+    "hint": "Pirmā saikļa daļa ievada somu. Komatu liek pirms otrās daļas, kura ievada zīmīti.",
+    "why": "«Ne vien …, bet arī» saista divus vienlīdzīgus papildinātājus. Gan «somu», gan «zīmīti» lieto akuzatīvā. Komats pirms «bet arī» šeit ir obligāts.",
+    "payoff": "Uz zīmītes ir vārds un adrese. Soma ar tevi ceļos atpakaļ uz ostu.",
+    "parts": [
+      "Darbiniece atrada",
+      "ne vien somu,",
+      "bet arī",
+      "īpašnieka zīmīti."
+    ]
+  },
+  {
+    "id": "aur_lv_15",
+    "domain": "lv",
+    "level": 1,
+    "title": "Paziņojums administratorēm",
+    "prompt": "Klīnikas vestibilā atjauno paziņojumu. «Abām administratorēm ___ divi jauni sūtījumi.» Uzdevums ir tos reģistrēt. Izsaki pienākumu, neizmantojot vārdu «vajag».",
+    "ask": "No «reģistrēt» veido vajadzības izteiksmi. Ieraksti vienu vārdu, sākot ar mazo burtu.",
+    "kind": "text",
+    "answers": [
+      "jāreģistrē"
+    ],
+    "hint": "Lieto vajadzības izteiksmes priedēkli un trešās personas tagadnes formu. Abas daļas raksta kopā.",
+    "why": "«Viņas reģistrē» pārtop par «viņām jāreģistrē». Darītājas nosauktas datīvā. Reģistrējamais ir nominatīvā «divi jauni sūtījumi».",
+    "payoff": "Administratores reģistrē abus sūtījumus. Klīnikas ziņu dēlis atkal darbojas."
+  },
+  {
+    "id": "aur_lv_16",
+    "domain": "lv",
+    "level": 1,
+    "title": "Sūtītāja atgriežas",
+    "prompt": "Marta atgriezās no observatorijas un tikai tad piezvanīja ostai. Izsaki iepriekšējo darbību ar pagātnes divdabi. Sāc ar šo darbību.",
+    "ask": "Sāc ar «Atgriezusies». Pēc komata nosauc Martu un zvana adresātu.",
+    "kind": "tiles",
+    "answers": [
+      "Atgriezusies no observatorijas, Marta piezvanīja ostas darbiniekiem."
+    ],
+    "hint": "Pagātnes divdabis saskan ar Martu. Tam pakārtotie vārdi pasaka, no kurienes viņa atgriezās.",
+    "why": "«Atgriezusies no observatorijas» ir divdabja teiciens. Tas norāda uz agrāk pabeigtu darbību. Gan atgriešanos, gan zvanu var attiecināt uz vienu darītāju — Martu.",
+    "payoff": "Osta saņem Martas apstiprinājumu. Observatorijas atbildes vēstule pievienojas kravai.",
+    "parts": [
+      "Atgriezusies",
+      "no observatorijas,",
+      "Marta piezvanīja",
+      "ostas darbiniekiem."
+    ]
+  },
+  {
+    "id": "aur_lv_17",
+    "domain": "lv",
+    "level": 2,
+    "title": "Zīmogs uz pastkartēm",
+    "prompt": "Ostā runa ir tikai par tām pastkartēm, kuras saņemtas vakar. «Uz galda palikusi daļa vakar ___ pastkaršu.» Viena kartīte aizceļojusi uz klīniku.",
+    "ask": "No «saņemt» veido ciešamās kārtas pagātnes divdabi ar noteikto galotni. Mazie burti.",
+    "kind": "text",
+    "answers": [
+      "saņemto"
+    ],
+    "hint": "Sāc ar «saņemtās pastkartes». Aiz vārda «daļa» pārveido abas formas daudzskaitļa ģenitīvā.",
+    "why": "«Daļa» prasa ģenitīvu. «Saņemtās pastkartes» ģenitīvā ir «saņemto pastkaršu». Noteiktā galotne norāda uz konkrēto, vakar saņemto pastkaršu kopumu.",
+    "payoff": "Pasta darbiniece atdala vakardienas kartītes. Tās pievienotas klīnikas sūtījumam."
+  },
+  {
+    "id": "aur_lv_18",
+    "domain": "lv",
+    "level": 2,
+    "title": "Kurš pamanīja kļūdu?",
+    "prompt": "Dispečere pārlasīja viesnīcas pasūtījumu. Tikmēr kurjers pamanīja kļūdu zīmējumā uz kastes. Saglabā abus darītājus un darbību vienlaicīgumu.",
+    "ask": "Sāc ar «Kamēr dispečere». Virsteikumā nosauc kurjeru un kļūdu.",
+    "kind": "tiles",
+    "answers": [
+      "Kamēr dispečere pārlasīja pasūtījumu, kurjers pamanīja kļūdu zīmējumā."
+    ],
+    "hint": "Darītāji ir divi. Laika palīgteikumā paliek pasūtījuma lasītāja, virsteikumā nosauc kļūdas atradēju.",
+    "why": "Ar «kamēr» nošķir vienlaicīgas darbības un nosauc katras darbības veicēju. Sākums «Pārlasīdams pasūtījumu, kurjers…» abas darbības piedēvētu kurjeram.",
+    "payoff": "Dispečere labo attēlu. Tagad uz kastes ir pareizais viesnīcas ģerbonis.",
+    "parts": [
+      "Kamēr dispečere",
+      "pārlasīja pasūtījumu,",
+      "kurjers pamanīja",
+      "kļūdu zīmējumā."
+    ]
+  },
+  {
+    "id": "aur_lv_19",
+    "domain": "lv",
+    "level": 2,
+    "title": "Svešs vai savs?",
+    "prompt": "Observatorijas vadītāja nodeva kurjerei vadītājas pašas piezīmju grāmatiņu. Atsakies no atkārtojuma. «Vadītāja nodeva kurjerei ___ piezīmju grāmatiņu.»",
+    "ask": "Loki piederības vietniekvārdu «savs». Raksti tikai trūkstošo formu ar mazo burtu.",
+    "kind": "text",
+    "answers": [
+      "savu"
+    ],
+    "hint": "Grāmatiņa pieder teikuma priekšmetā nosauktajai personai. Saskaņo vietniekvārdu ar vārdu «grāmatiņu».",
+    "why": "«Savu» attiecina īpašumu uz darītāju, šajā gadījumā vadītāju. Formu nosaka sieviešu dzimtes vienskaitļa akuzatīvs «grāmatiņu». «Viņas» šeit varētu radīt pārpratumu.",
+    "payoff": "Kurjere atrod īpašnieces iniciāļus. Grāmatiņa lidos uz observatoriju."
+  },
+  {
+    "id": "aur_lv_20",
+    "domain": "lv",
+    "level": 2,
+    "title": "Divas balsis vienā frekvencē",
+    "prompt": "Zane ir viesnīcas pārvaldniece. Pēc elektrības padeves atjaunošanas viņa nolasa saņemto ziņu. Iekļauj amatu kā paskaidrojošu savrupinātu pielikumu.",
+    "ask": "Sāc ar «Zane,». Aiz vārda ievieto amatu, tad nosauc darbību un tās objektu.",
+    "kind": "tiles",
+    "answers": [
+      "Zane, viesnīcas pārvaldniece, nolasīja saņemto ziņu."
+    ],
+    "hint": "Vārds un amats apzīmē vienu un to pašu cilvēku. Starp komatiem ievieto otru nosaukumu.",
+    "why": "«Viesnīcas pārvaldniece» ir savrupināts pielikums. Tas ir tādā pašā locījumā kā «Zane». Izlaižot pielikumu, paliek «Zane nolasīja saņemto ziņu».",
+    "payoff": "Osta atpazīst Zanes balsi un apstiprina viesnīcas sūtījumu.",
+    "parts": [
+      "Zane,",
+      "viesnīcas pārvaldniece,",
+      "nolasīja",
+      "saņemto ziņu."
+    ]
+  },
+  {
+    "id": "aur_lv_21",
+    "domain": "lv",
+    "level": 2,
+    "title": "Rītdienas pasažiere",
+    "prompt": "No klīnikas ziņo par ārstes plānoto ierašanos pie ezera rīt. «Administratore stāsta, ka ārste ___ rīt no rīta.» Saglabā gan nākotnes nozīmi, gan atsauci uz ziņas avotu.",
+    "ask": "«Ierasties» atstāstījuma izteiksmes vienkāršajā nākotnē. Viens vārds ar mazo burtu.",
+    "kind": "text",
+    "answers": [
+      "ieradīšoties"
+    ],
+    "hint": "Salīdzini «es ieradīšos» un «viņa ieradīsies». Atstāstījuma nākotnē saglabā š un atgriezenisko izskaņu.",
+    "why": "«Ieradīšoties» atstāsta nākotnē paredzētu darbību. «Ierodoties» būtu tagadnes forma. Šī ir administratores sniegta ziņa par plānu, tāpēc laiku vēl var precizēt.",
+    "payoff": "Reisu sarakstā ārstes vārds pārcelts uz rītdienas rītu."
+  },
+  {
+    "id": "aur_lv_22",
+    "domain": "lv",
+    "level": 2,
+    "title": "Otrais sūtījums",
+    "prompt": "Pirmo kasti jau saņēmusi klīnika. Par otro vēl jāprecizē adresāts. Atstāsti ostas jautājumu un uzreiz aiz vārda «kaste» ievieto palīgteikumu par tās izcelsmi.",
+    "ask": "Sāc ar «Osta jautā,». Pēc palīgteikuma par izcelsmi nosauc iespējamo adresātu.",
+    "kind": "tiles",
+    "answers": [
+      "Osta jautā, vai kaste, kas atvesta no kalna, paredzēta klīnikai."
+    ],
+    "hint": "«Vai» ievada jautājumu. Palīgteikums ar «kas» paskaidro vārdu «kaste», tāpēc to norobežo no abām pusēm.",
+    "why": "Pamatjautājums ir «Vai kaste paredzēta klīnikai?» Starp «kaste» un «paredzēta» iestarpināts palīgteikums par izcelsmi. Abas tā robežas jāiezīmē ar komatiem.",
+    "payoff": "Klīnika apstiprina arī otro kasti. Kravas sarakstā abi numuri tagad ir blakus.",
+    "parts": [
+      "Osta jautā,",
+      "vai kaste,",
+      "kas atvesta no kalna,",
+      "paredzēta klīnikai."
+    ]
+  },
+  {
+    "id": "aur_lv_23",
+    "domain": "lv",
+    "level": 2,
+    "title": "Abu pētnieču paraksts",
+    "prompt": "Divas pētnieces vēlas apstiprināt ostai ziņas saņemšanu. Atjauno paraksta rindu, ņemot vērā darītāju skaitu un dzimti. «Mēs abas esam ___ ostas ziņu.»",
+    "ask": "No «saņemt» veido darāmās kārtas pagātnes divdabi. Viens vārds ar mazo burtu.",
+    "kind": "text",
+    "answers": [
+      "saņēmušas"
+    ],
+    "hint": "Vārds «abas» izslēdz vīriešu dzimtes formu. Sāc ar «viena pētniece ir saņēmusi» un maini skaitli.",
+    "why": "Viena pētniece ir «saņēmusi», bet divas pētnieces ir «saņēmušas». Divdabi saskaņo ar ziņas saņēmējām. Pats vārds «ziņu» paliek akuzatīvā.",
+    "payoff": "Osta saņem abu pētnieču apstiprinājumu. Atkārtots lidojums vairs nav vajadzīgs."
+  },
+  {
+    "id": "aur_lv_24",
+    "domain": "lv",
+    "level": 2,
+    "title": "Neizskanējusī dziesma",
+    "prompt": "Elektrības pārrāvuma dēļ viesnīcas viesi nedzirdēja pārraidītās dziesmas beigas. Iedomājies citu pagātnes iznākumu un sāc ar nepiepildīto nosacījumu.",
+    "ask": "Sāc ar «Ja pārraide». Abās daļās lieto vēlējuma izteiksmes salikto tagadni.",
+    "kind": "tiles",
+    "answers": [
+      "Ja pārraide nebūtu pārtrūkusi, viesi būtu dzirdējuši dziesmas beigas."
+    ],
+    "hint": "Abās teikuma daļās lieto «būtu» ar pagātnes divdabi. Pirmajā daļā nosacījums ir noliegts.",
+    "why": "«Nebūtu pārtrūkusi» attiecas uz pārraidi, «būtu dzirdējuši» uz viesiem. Šīs formas rāda iedomātu pagātnes norisi. Komats atdala nosacījumu no sekām.",
+    "payoff": "Viesnīca lūdz dziesmu atkārtot. Radio atkal skan pār visu ezeru.",
+    "parts": [
+      "Ja pārraide",
+      "nebūtu pārtrūkusi,",
+      "viesi būtu dzirdējuši",
+      "dziesmas beigas."
+    ]
+  }
+]

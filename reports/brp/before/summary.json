@@ -1,0 +1,78 @@
+{
+  "coverage": {
+    "ma": 14.29,
+    "de": 75.0,
+    "en": 100.0,
+    "bw": 80.0
+  },
+  "roles": {
+    "lesson": 147,
+    "example": 147,
+    "open": 615,
+    "guided": 147,
+    "solo": 147,
+    "7d": 147,
+    "30d": 147,
+    "90d": 147,
+    "item": 1774,
+    "template": 171
+  },
+  "curriculum": {
+    "M": {
+      "mapped practice": 27,
+      "gap": 2
+    },
+    "D": {
+      "gap": 48,
+      "precursor only": 1,
+      "mapped practice": 15
+    },
+    "E": {
+      "gap": 29,
+      "mapped practice": 12,
+      "precursor only": 1
+    },
+    "B": {
+      "gap": 2,
+      "mapped practice": 11
+    }
+  },
+  "exam_components": {
+    "ma.A": [
+      8,
+      48
+    ],
+    "ma.P": [
+      4,
+      36
+    ],
+    "de.written": [
+      12,
+      12
+    ],
+    "de.oral": [
+      1,
+      2
+    ],
+    "en.monologue": [
+      10,
+      10
+    ],
+    "en.interaction": [
+      10,
+      10
+    ],
+    "bw.written": [
+      0,
+      1
+    ],
+    "bw.presentation": [
+      1,
+      1
+    ],
+    "bw.oral": [
+      9,
+      9
+    ]
+  }
+}

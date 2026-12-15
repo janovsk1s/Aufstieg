@@ -1,0 +1,49 @@
+build,case,checks,failed,findings
+before,aurora,4,1,F8 did not pause
+before,aurora_hunt,5,2,F8 did not pause | missing or incorrect game and timer tags
+before,aurora_input,4,2,F8 did not pause | missing or incorrect game and timer tags
+before,blitz,6,1,missing or incorrect game and timer tags
+before,daily,4,2,F8 did not pause | missing or incorrect game and timer tags
+before,decisions,4,2,F8 did not pause | missing or incorrect game and timer tags
+before,dispatch,6,3,F8 did not pause | lost handover draft or focus | missing or incorrect game and timer tags
+before,endless,3,1,F8 did not pause
+before,flux,3,1,F8 did not pause
+before,grammar,6,2,F8 did not pause | missing or incorrect game and timer tags
+before,latvian,5,2,F8 did not pause | missing or incorrect game and timer tags
+before,long_run,3,1,F8 did not pause
+before,market,7,2,missing or incorrect game and timer tags | missing active duration
+before,post,6,1,missing or incorrect game and timer tags
+before,press,5,1,missing or incorrect game and timer tags
+before,radio,7,1,missing or incorrect game and timer tags
+before,relay,5,2,F8 did not pause | missing or incorrect game and timer tags
+before,ring,7,2,F8 did not pause | missing or incorrect game and timer tags
+before,route,6,2,F8 did not pause | missing or incorrect game and timer tags
+before,settings,1,1,no remapping
+before,shop,7,1,missing or incorrect game and timer tags
+before,signals,5,2,F8 did not pause | missing or incorrect game and timer tags
+before,sprint,2,1,F8 did not pause
+before,sprint_gate,7,1,missing or incorrect game and timer tags
+after,aurora,5,0,
+after,aurora_hunt,7,0,
+after,aurora_input,5,0,
+after,blitz,6,0,
+after,daily,5,0,
+after,decisions,5,0,
+after,dispatch,9,0,
+after,endless,6,0,
+after,flux,6,0,
+after,grammar,7,0,
+after,latvian,6,0,
+after,long_run,4,0,
+after,market,8,0,
+after,post,9,0,
+after,press,5,0,
+after,radio,8,0,
+after,relay,6,0,
+after,ring,8,0,
+after,route,7,0,
+after,settings,10,0,
+after,shop,8,0,
+after,signals,8,0,
+after,sprint,3,0,
+after,sprint_gate,11,0,

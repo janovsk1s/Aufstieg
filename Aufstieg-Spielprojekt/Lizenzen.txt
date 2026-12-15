@@ -1,3 +1,27 @@
+Texturen / Textures · Poly Haven · CC0 1.0
+https://polyhaven.com/license
+
+Clean Asphalt · Dimitrios Savva
+https://polyhaven.com/a/clean_asphalt
+Blue Metal Plate · Rob Tuytel
+https://polyhaven.com/a/blue_metal_plate
+Concrete Wall 009 · Charlotte Baglioni
+https://polyhaven.com/a/concrete_wall_009
+Cotton Jersey · colormass & Rico Cilliers
+https://polyhaven.com/a/cotton_jersey
+Leather White · Rob Tuytel
+https://polyhaven.com/a/leather_white
+Jacaranda Tree · Rob Tuytel & Rico Cilliers · Blätter / leaves
+https://polyhaven.com/a/jacaranda_tree
+Fine Grained Wood · Rob Tuytel
+https://polyhaven.com/a/fine_grained_wood
+Cliff Side · James Ray Cock, Jenelle van Heerden & Dario Barresi
+https://polyhaven.com/a/cliff_side
+Rock Face 03 · Dario Barresi & Rico Cilliers
+https://polyhaven.com/a/rock_face_03
+
+Godot Engine
+
 Copyright (c) 2014-present Godot Engine contributors (see AUTHORS.md).
 Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
 

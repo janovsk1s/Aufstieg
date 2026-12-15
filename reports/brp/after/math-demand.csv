@@ -1,0 +1,85 @@
+﻿unit,component,catalogue,format,demand,topic_format,narrow,matched_ids,comment,original_narrow
+2026-05/1/1,A,22,plot,Draw an exponential from doubling data,False,False,,No matching topic and format in the release sample.,False
+2026-05/1/2,A,15,open,Solve a shifted exponential for continuous time,True,False,,Whole-step decay lacks the shifted asymptote and continuous solution.,False
+2026-05/1/3,A,32,pair,Match graphs to derivatives,False,False,,No matching topic and format in the release sample.,False
+2026-05/1/4,A,22,open,Recover an exponential base from two observations,True,False,,In the drills the growth factor is given.,False
+2026-05/1/5,A,22,open,Interpret a growth factor in words,True,False,,Computing a value does not practise interpreting the factor.,False
+2026-05/2/1,A,40,open,Calculate an upper binomial tail with a multi-event cutoff,True,True,paper-drill/paper-40-1-0 paper-drill/paper-40-1-1 paper-drill/paper-40-1-2 paper-drill/paper-40-1-3,The capacity case requires an upper tail beyond one event. The older case asks for a lower tail.,False
+2026-05/2/2,A,40,open,Calculate a binomial expectation,True,False,,A tail probability is different from the expected count.,False
+2026-05/2/3,A,39,short,Complete probabilities on a tree,False,False,,No matching topic and format in the release sample.,False
+2026-05/2/4,A,39,pair,Match two compound events to expressions,False,False,,No matching topic and format in the release sample.,False
+2026-05/3/1,A,35,short,Construct a symbolic area integral between two curves,True,False,,"The rate task asks for a value, not construction of the integral.",False
+2026-05/3/2,A,21,short,Infer coefficient signs from a graph,True,False,,The water arc asks for a vertex time without a diagram.,False
+2026-05/3/3,A,31,open,Find full height from a cubic extremum and a boundary,True,False,,Quadratic optimum with fixed bounds lacks the cubic and vertical separation.,False
+2026-05/3/4,A,4,open,Compare two cylinder volumes as a percentage,True,False,,The percentage drills do not require calculating both volumes.,False
+2026-05/4/1,A,17,open,Infer a flank angle from a change of diameter,True,False,,A missing leg must first be recovered from two widths.,False
+2026-05/4/2,A,3,pick,Estimate volume with suitable units,False,False,,No matching topic and format in the release sample.,False
+2026-05/4/3,A,19,plot,Draw two piecewise distance graphs,True,False,,Plotting one point cannot train two motion graphs.,False
+2026-05/5/1,A,37,open,Compute dispersion from a raw table,False,False,,No matching topic and format in the release sample.,False
+2026-05/5/2,A,37,pick,Judge claims about location and spread including a change to the data,True,True,math/pick-2,"Both require evaluating claims about mean, median and range after changing the data.",True
+2026-05/5/3,A,13,open,Form a three-variable system from totals and relative prices,True,True,paper-drill/model-13-0-0 paper-drill/model-13-0-1 paper-drill/model-13-0-2 paper-drill/model-13-0-3,"The explicit system requires total, relative price and absolute difference as separate constraints.",False
+2026-05/5/4,A,37,gaps,Complete claims about quartiles from plots,False,False,,No matching topic and format in the release sample.,False
+2026-05/6/1,A,19,pick,Identify an incorrect motion statement,False,False,,No matching topic and format in the release sample.,False
+2026-05/6/2,A,35,open,Recover braking distance from a triangular velocity graph,True,False,,An algebraic velocity function is supplied in the drill. The graph must be decoded in the paper.,False
+2026-05/6/3,A,19,short,Give a line equation,False,False,,No matching topic and format in the release sample.,False
+2026-05/6/4,A,10,open,Find brace length in a compound diagram,False,False,,No matching topic and format in the release sample.,False
+2026-05/7/1,P,46,open,State the general arithmetic term,True,False,,A sum is different from a general term.,False
+2026-05/7/2,P,46,open,Recover an arithmetic term index,True,False,,An inverse term index is missing.,False
+2026-05/7/3,P,46,open,Find maximum completed rows by inverting a sum,True,False,,A forward total lacks the inverse step and the final integer decision.,False
+2026-05/7/4,P,42,short,Place four objects by membership in three sets,True,True,paper-drill/paper-42-0-0 paper-drill/paper-42-0-1 paper-drill/paper-42-0-2 paper-drill/paper-42-0-3,Same three-circle placement operation.,False
+2026-05/7/5,P,42,plot,Shade a compound expression on three sets,True,True,paper-drill/paper-42-1-0 paper-drill/paper-42-1-1 paper-drill/paper-42-1-2 paper-drill/paper-42-1-3,Same region selection from a compound set expression.,False
+2026-05/7/6,P,41,open,Find a symmetric central normal interval,True,False,,A one-sided quantile omits splitting a central interval across tails.,False
+2026-05/7/7,P,41,open,Prove equality of two different normal tails,True,False,,A single tail does not prove equivalence.,False
+2026-05/8/1,P,47,open,Find logarithmic model coefficients,False,False,,No matching topic and format in the release sample.,False
+2026-05/8/2,P,4,open,Verify percentage deviation from an external estimate,True,False,,Requires a model prediction before the denominator choice.,False
+2026-05/8/3,P,2,open,Convert intake rates and units to years,False,False,,No matching topic and format in the release sample.,False
+2026-05/8/4,P,42,pair,Match regions to set descriptions,False,False,,No matching topic and format in the release sample.,False
+2026-05/9/1,P,17,open,Recover an angle from a gradient,True,False,,Side and hypotenuse are given in the drill. Converting a slope to an angle requires a different ratio.,False
+2026-05/9/2,P,43,short,Complete signed force coordinates,True,False,,Vector magnitude does not give signed coordinates.,False
+2026-05/9/3,P,43,pick,Identify the invalid vector relation,False,False,,No matching topic and format in the release sample.,False
+2026-05/9/4,P,44,short,Express an unknown side via the sine rule,False,False,,No matching topic and format in the release sample.,False
+2026-05/9/5,P,44,open,Use motion data and sine rule together,False,False,,No matching topic and format in the release sample.,False
+2026-05/9/6,P,49,short,Fit a quadratic regression,False,False,,No matching topic and format in the release sample.,False
+2026-05/9/7,P,14,open,Solve for a crossing time from a fitted quadratic,False,False,,No matching topic and format in the release sample.,False
+2026-09/1/1,A,13,open,Convert point and derivative conditions to a linear system,True,True,paper-drill/model-13-1-0 paper-drill/model-13-1-1 paper-drill/model-13-1-2 paper-drill/model-13-1-3,"Two point equations and the zero-slope equation are required, not just the fitted coefficients.",False
+2026-09/1/2,A,21,open,Justify minimum degree from inflections,True,False,,Locating a minimum is different from defending a degree.,False
+2026-09/1/3,A,21,short,Read a vertical offset,True,False,,Vertex time does not test a vertical offset.,False
+2026-09/1/4,A,35,pick,Identify an invalid area expression,False,False,,No matching topic and format in the release sample.,False
+2026-09/2/1,A,35,open,Recover distance from a piecewise velocity graph,True,False,,The practice velocity is one analytic expression. Reading a graph in pieces is missing.,False
+2026-09/2/2,A,29,plot,Draw a deceleration segment,False,False,,No matching topic and format in the release sample.,False
+2026-09/2/3,A,41,short,Read missing values on a normal distribution plot,False,False,,No matching topic and format in the release sample.,False
+2026-09/2/4,A,41,open,Compute a lower normal tail,True,True,paper-drill/paper-41-0-0 paper-drill/paper-41-0-1 paper-drill/paper-41-0-2 paper-drill/paper-41-0-3,Same lower-tail computation.,False
+2026-09/3/1,A,1,short,Complete a scientific notation exponent,False,False,,No matching topic and format in the release sample.,False
+2026-09/3/2,A,4,open,Find relative increase from two totals,True,True,paper-drill/paper-04-1-0 paper-drill/paper-04-1-1 paper-drill/paper-04-1-2 paper-drill/paper-04-1-3,Both require selecting the comparison base and computing a relative increase.,False
+2026-09/3/3,A,22,pick,Evaluate properties of an exponential,False,False,,No matching topic and format in the release sample.,False
+2026-09/3/4,A,22,gaps,Relate two exponential models at different times,False,False,,No matching topic and format in the release sample.,False
+2026-09/4/1,A,38,open,Calculate a probability from frequency data,False,False,,No matching topic and format in the release sample.,False
+2026-09/4/2,A,40,open,Interpret a binomial complement in words,True,False,,The complement drill asks for a number instead of a contextual interpretation.,False
+2026-09/4/3,A,29,pick,Evaluate growth claims from a graph,False,False,,No matching topic and format in the release sample.,False
+2026-09/4/4,A,29,open,Read a tangent slope,False,False,,No matching topic and format in the release sample.,False
+2026-09/4/5,A,19,open,Build a line from two points,False,False,,No matching topic and format in the release sample.,False
+2026-09/5/1,A,21,short,Read a polynomial intercept,True,False,,A vertex calculation does not test intercept reading.,False
+2026-09/5/2,A,32,pick,Read derivative signs from a diagram,False,False,,No matching topic and format in the release sample.,False
+2026-09/5/3,A,13,open,Form a three-variable system from relationships and totals,True,True,paper-drill/model-13-0-0 paper-drill/model-13-0-1 paper-drill/model-13-0-2 paper-drill/model-13-0-3,Total and direct relationships between three unknowns must each be represented.,False
+2026-09/6/1,A,17,open,Calculate an angle from both legs,True,False,,The inverse-trig drill supplies a hypotenuse. The paper requires the ratio of two legs.,False
+2026-09/6/2,A,17,open,Calculate horizontal displacement from a sloping length,True,False,,The given length in practice is horizontal. The required projection is missing.,False
+2026-09/6/3,A,37,pair,Match summary statistics to expressions,False,False,,No matching topic and format in the release sample.,False
+2026-09/6/4,A,37,short,Complete a box plot from data,False,False,,No matching topic and format in the release sample.,False
+2026-09/7/1,P,43,plot,Draw the start given end and displacement,True,False,,The drill draws the final point. The paper gives the end and asks for the start.,False
+2026-09/7/2,P,43,open,Calculate magnitude of a displacement,True,True,paper-drill/paper-43-0-0 paper-drill/paper-43-0-1 paper-drill/paper-43-0-2 paper-drill/paper-43-0-3,Both require calculating a planar vector magnitude. The exercise adds two vectors first.,False
+2026-09/7/3,P,43,open,Calculate the angle between vectors,True,False,,A length exercise does not require a dot product or angle.,False
+2026-09/7/4,P,43,short,Give vector components symbolically,True,False,,No symbolic component entry.,False
+2026-09/8/1,P,39,short,Complete a probability tree,False,False,,No matching topic and format in the release sample.,False
+2026-09/8/2,P,50,short,Complete a probability mass table from branches,True,False,,Expected value cannot replace constructing a probability distribution.,False
+2026-09/8/3,P,50,open,Compute a discrete expectation from a table,True,True,paper-drill/paper-50-0-0 paper-drill/paper-50-0-1 paper-drill/paper-50-0-2 paper-drill/paper-50-0-3,Both require calculating an expectation once the probabilities are known.,False
+2026-09/8/4,P,42,short,Fill in Venn region counts,True,False,,Object membership does not test deriving missing region counts.,False
+2026-09/8/5,P,42,open,Explain a highlighted region verbally,False,False,,No matching topic and format in the release sample.,False
+2026-09/8/6,P,42,pair,Match persons to expressions,False,False,,No matching topic and format in the release sample.,False
+2026-09/8/7,P,49,short,Fit an exponential by regression,False,False,,No matching topic and format in the release sample.,False
+2026-09/8/8,P,49,gaps,Interpret regression sign and units,False,False,,No matching topic and format in the release sample.,False
+2026-09/9/1,P,2,open,Convert currency and report scaled revenue,False,False,,No matching topic and format in the release sample.,False
+2026-09/9/2,P,46,open,Give a geometric recurrence,True,False,,Computing a sum does not elicit a recurrence.,False
+2026-09/9/3,P,46,open,Find an individual geometric term,True,False,,A geometric sum does not require reporting an individual term.,False
+2026-09/9/4,P,46,pair,Compare two geometric patterns,False,False,,No matching topic and format in the release sample.,False
+2026-09/9/5,P,17,open,Combine two angles in a diagram,True,False,,The individual inverse ratio omits constructing and adding two angles.,False
+2026-09/9/6,P,17,plot,Identify a length from a formula,False,False,,No matching topic and format in the release sample.,False

@@ -49,6 +49,7 @@ func exercise():
 				u.begin(asset.browser_download_url,true)
 				if not u.busy:break
 				var got=await u.request.request_completed
+				if got[1]==302 and u.busy:got=await u.request.request_completed
 				print("TEXT    ",got[1],"   ",got[0],"   ",u.phase,"   ",u.notice)
 				if got[1]==200 and u.phase=="done" and u.verify_file(u.destination,u.latest):response=200
 				break

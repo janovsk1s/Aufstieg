@@ -8,7 +8,11 @@ func begin(t):
 	g=t.game
 	args=OS.get_cmdline_user_args()
 	g.set_process(false)
-	if "--serie" in args:
+	if "--relay" in args:
+		await run_relay("--weiter" in args)
+	elif "--rush" in args:
+		await run_rush("--weiter" in args)
+	elif "--serie" in args:
 		await run_series("--weiter" in args)
 	elif "--warum" in args:
 		await run_explain()
@@ -55,8 +59,124 @@ func input_number(v):
 		if ch=="-":key(KEY_MINUS)
 		else:key(KEY_0+int(ch))
 
+func run_relay(resume):
+	key(KEY_Q)
+	var flight=g.activities.flight
+	var a=flight.relay
+	var engine=a.engine
+	if resume:
+		var saved=engine.run
+		test.verify(saved.hits==7 and saved.draft=="-" and saved.lives==2,"Kette gespeichert")
+		test.pointer("relay")
+		await test.shot("relay-saved")
+		key(KEY_ENTER)
+		key(KEY_BACKSPACE)
+		input_number(saved.q.value)
+		test.verify(saved.hits==8 and engine.stage()==3,"Kette fortgesetzt")
+		step(saved.time+.5)
+		test.verify(saved.lives==1 and saved.phase=="feedback" and saved.timeouts==1,"Reserve erschöpft")
+		key(KEY_ENTER)
+		step(.6)
+		key(KEY_0)
+		key(KEY_ENTER)
+		test.verify(saved.lives==0 and a.state=="feedback","Keine Leben")
+		key(KEY_ENTER)
+		test.verify(a.state=="result" and engine.best(2).hits==8 and engine.profile.last.mistakes.size()==3,"Eigene Rekorde")
+		await test.shot("relay-result")
+		key(KEY_W)
+		key(KEY_RIGHT)
+		test.verify(a.inspect==1 and a.state=="review","Fehlerarchiv")
+		await test.shot("relay-review")
+		key(KEY_ESCAPE)
+		key(KEY_R)
+		test.verify(engine.run.hits==0 and engine.run.level==2,"Noch einmal")
+		step(.81)
+		input_number(engine.run.q.value)
+		key(KEY_ESCAPE)
+		test.ck("finish_series")
+		test.verify(engine.best(2).hits==8 and engine.profile.last.hits==1,"Bestwert bleibt")
+		key(KEY_ESCAPE)
+		key(KEY_ESCAPE)
+		test.verify(flight.menu=="config" and flight.logic.race.draft=="-" and g.theatre.kind=="flug","Alter Ringflug bleibt erhalten")
+		test.ck("start")
+		test.verify(flight.logic.race.draft=="-" and g.theatre.back.visible,"Rückkehr zur Flugansicht")
+		return
+	await test.shot("relay-config")
+	test.ck("start")
+	if flight.logic.race.phase=="count":key(KEY_SPACE)
+	key(KEY_MINUS)
+	key(KEY_ESCAPE)
+	test.ck("exit_run")
+	var original=JSON.stringify(flight.logic.profile)
+	key(KEY_C)
+	test.verify(flight.menu=="relay" and g.theatre.kind=="relay","C öffnet Relay auch mit gespeichertem Flug")
+	key(KEY_A)
+	test.verify(not engine.profile.adaptive,"A für feste Zeit in Relay")
+	test.ck("relay_pace")
+	test.verify(engine.profile.adaptive,"Relay wieder adaptiv")
+	test.ck("relay_level2")
+	engine.rng.seed=123843
+	await test.shot("relay")
+	key(KEY_ENTER)
+	var r=engine.run
+	test.verify(r.lives==3 and r.level==2 and engine.stage()==1,"Start")
+	key(KEY_K)
+	test.ck("digit11")
+	test.ck("digit1")
+	test.verify(r.draft=="8","Ziffernfeld")
+	await test.shot("relay-keys")
+	key(KEY_BACKSPACE)
+	key(KEY_K)
+	key(KEY_F)
+	test.verify(not a.prop.visible and not g.theatre.back.visible,"Fokus")
+	await test.shot("relay-focus")
+	key(KEY_F)
+	test.verify(a.prop.visible and g.theatre.back.visible,"Motiv zurück")
+	var slowest=0
+	for i in 7:
+		step(.81)
+		if i==3:
+			await test.shot("relay-double")
+			test.verify(r.q.steps.size()==2,"Zwei Schritte")
+			var q=r.q
+			input_number(0)
+			key(KEY_ENTER)
+			var saved_time=r.time
+			step(2.)
+			test.verify(r.lives==2 and r.phase=="feedback" and r.time==saved_time,"Nachrechnen pausiert")
+			await test.shot("relay-wrong")
+			key(KEY_ENTER)
+			test.verify(r.q.a==q.a and r.q.steps.size()==2 and r.q!=q,"Andere Aufgabe am gleichen Kettenglied")
+			step(.98)
+		var answer=int(r.q.value)
+		var then=Time.get_ticks_usec()
+		input_number(answer)
+		slowest=maxi(slowest,Time.get_ticks_usec()-then)
+		test.verify(r.hits==i+1 and r.q.a==answer and r.draft=="" and r.age==0.,"Sofort nächste Zahl")
+		if i==1:
+			await test.shot("relay-hit")
+			key(KEY_5)
+			test.verify(r.hits==1 and r.draft==str(answer)+"5","Ziffernfolge zurückgenommen")
+			key(KEY_BACKSPACE)
+			test.verify(r.hits==2 and r.q.a==answer,"Korrektur")
+		await get_tree().process_frame
+	step(.42)
+	key(KEY_KP_SUBTRACT)
+	var age=r.age
+	flight.action("pause")
+	step(3.)
+	test.verify(a.state=="pause" and r.age==age,"Fensterwechsel pausiert")
+	await test.shot("relay-pause")
+	key(KEY_ESCAPE)
+	key(KEY_ESCAPE)
+	test.ck("exit_run")
+	test.verify(flight.menu=="config" and JSON.stringify(flight.logic.profile)==original,"Ringflug unverändert")
+	test.logline("RELAY   sofortige Eingabe bis sichtbarer Formel, max. "+str(slowest)+" µs für 7 Antworten vor Bildausgabe")
+	g.save_game()
+
 func run_flight():
 	await test.shot("home")
+	test.pointer("play_menu")
 	test.pointer("games")
 	await test.shot("hub")
 	test.pointer("flight")
@@ -76,7 +196,7 @@ func run_flight():
 		key(KEY_BACKSPACE)
 		input_number(int(r.q.value))
 		key(KEY_ENTER)
-		test.verify(r.phase=="boost","Nummer")
+		test.verify(r.phase==("count" if j==1 else "solve") and r.last.ok,"Aufwärmen ohne Eingabepause")
 		step(.87)
 	test.verify(r.phase=="count" and r.log.is_empty(),"Start nach Aufwärmen")
 	await test.shot("count")
@@ -120,7 +240,7 @@ func run_flight():
 				await test.shot("high")
 			input_number(int(r.q.value))
 			key(KEY_ENTER)
-			test.verify(r.phase=="boost" and r.last.ok,"Treffer "+str(i))
+			test.verify(r.phase==("boost" if i==9 else "solve") and r.last.ok,"Treffer "+str(i))
 			key(KEY_ENTER)
 			if i==0:
 				step(.48)
@@ -376,6 +496,7 @@ func run_market():
 	test.verify(g.screen=="games","Zurück in der Halle")
 
 func change_games():
+	test.pointer("play_menu")
 	test.pointer("games")
 	for mode in ["blitz","post","science"]:
 		test.pointer(mode)
@@ -387,6 +508,7 @@ func change_games():
 	test.verify(g.screen=="flight","Aus der Werkstatt zum Flug")
 	key(KEY_ESCAPE)
 	test.pointer("back")
+	test.pointer("train_menu")
 	test.pointer("study")
 	for page in ["science","book","plan","exam"]:
 		test.pointer(page)
@@ -396,6 +518,7 @@ func change_games():
 		test.pointer("back")
 		test.verify(g.screen=="study",page+" zur Zentrale")
 	test.pointer("back")
+	test.pointer("play_menu")
 	test.pointer("map")
 	for i in 4:
 		var mode=g.FIELDS[i]
@@ -560,6 +683,97 @@ func run_history():
 	test.check_layout()
 	test.logline("ZEITEN   12 Flüge nach Thema, Modus und Stufe verglichen")
 
+func run_rush(resume):
+	key(KEY_Q)
+	var a=g.activities.flight
+	var m=a.logic
+	var rules=a.Math
+	m.rng.seed=210117
+	if resume:
+		test.verify(rules.clock_mode(m.race)==rules.RUSH and m.race.draft=="-" and m.race.series.n==4,"Gespeicherter Dauerflug")
+		test.ck("start")
+		key(KEY_BACKSPACE)
+		input_number(m.race.q.value)
+		step(.40)
+		key(KEY_ESCAPE)
+		test.ck("finish_series")
+		test.verify(m.profile.last_series.hits==5 and rules.clock_mode(m.profile.last_series)==rules.RUSH,"Rush-Serie wiederaufgenommen")
+		await test.shot("rush-series")
+		return
+	await test.shot("rush-config")
+	test.ck("topic2")
+	test.ck("level1")
+	test.ck("timer4")
+	test.verify(g.hooks.warm.disabled and m.profile.config.warm,"Aufwärmen nur für Rush ausgesetzt")
+	key(KEY_A)
+	test.verify(not m.profile.config.adaptive,"A für feste Zeiten in Rush")
+	test.ck("flight_pace")
+	test.verify(m.profile.config.adaptive,"Rush wieder adaptiv")
+	await test.shot("rush-settings")
+	key(KEY_R)
+	var r=m.race
+	test.verify(rules.clock_mode(r)==rules.RUSH and r.warm==0 and r.phase=="count","R direkt in Rush")
+	step(.95)
+	test.verify(r.phase=="solve" and r.limit==rules.rush_budget(2,1,0),"Start unter einer Sekunde")
+	var initial=r.limit
+	var record=rules.record_key(r)
+	for i in 10:
+		test.verify(r.phase=="solve" and r.q.type==2 and rules.demanding(r.q),"Anspruchsvolle Rechenaufgabe")
+		test.verify(r.limit==rules.rush_budget(2,1,r.step),"Zeitfenster folgt dem geprüften Tempo")
+		if i==6:
+			test.verify(r.limit==initial,"Sechs Treffer allein verkürzen die Zeit nicht")
+			step(r.limit+.04)
+			test.verify(r.phase=="repair" and r.last.timeout,"Zeit aus")
+			await test.shot("rush-miss")
+			key(KEY_W)
+			var age=r.age
+			step(10.)
+			test.verify(a.showing_way and age==r.age,"Rechenweg pausiert")
+			key(KEY_ENTER)
+			test.verify(r.limit>initial and r.streak==0,"Sofort mehr Zeit nach Ablauf")
+			continue
+		step(.92)
+		if i==3:await test.shot("rush")
+		if i==5:
+			step(r.limit-r.age-.36)
+			await test.shot("rush-close")
+		var entered=r.age
+		input_number(r.q.value)
+		test.verify(r.phase==("boost" if i==9 else "solve") and r.last.ok and is_equal_approx(entered,r.last.seconds),"Letzte Ziffer gilt im selben Tastendruck")
+		if i<9:test.verify(r.age==0. and r.draft=="" and a.hud.formula.text==a.Way.formula(r.q,g.lang),"Nächste Formel ohne Tick")
+		step(.115)
+		if i==3:await test.shot("rush-hit")
+		step(.15)
+		await get_tree().process_frame
+	test.verify(a.menu=="end" and m.profile.last.correct==9 and m.profile.last.won and m.profile.best.has(record),"Neun Treffer zum Sieg")
+	await test.shot("rush-result")
+	test.ck("config")
+	test.ck("timer2")
+	test.verify(rules.record_key(m.profile.config)!=record and not g.hooks.warm.disabled,"Getrennte Wertung und Aufwärmen")
+	test.ck("history")
+	test.ck("compare_start")
+	test.verify(rules.clock_mode(m.profile.config)==rules.RUSH,"Aus der Statistik wieder anwählbar")
+	test.ck("timer0")
+	test.ck("history")
+	test.ck("last")
+	key(KEY_R)
+	test.verify(rules.clock_mode(m.race)==rules.RUSH and m.race.phase=="count","R wiederholt die gewertete Runde")
+	key(KEY_ESCAPE)
+	test.ck("exit_run")
+	test.ck("reset")
+	test.ck("confirm")
+	key(KEY_I)
+	key(KEY_SPACE)
+	for i in 4:
+		step(.79)
+		input_number(m.race.q.value)
+		step(.40)
+	key(KEY_MINUS)
+	key(KEY_ESCAPE)
+	test.ck("exit_run")
+	test.verify(m.race.series.n==4 and m.race.draft=="-","Vier Aufgaben und offene Eingabe")
+	g.save_game()
+
 func run_minute(resume):
 	g.go("flight")
 	var a=g.activities.flight
@@ -575,13 +789,9 @@ func run_minute(resume):
 		test.verify(fresh.warm==0 and fresh.limit==6. and fresh.phase=="solve","Minute Start")
 		step(1.75)
 		input_number(int(fresh.q.value))
-		step(.24)
-		test.verify(fresh.phase=="boost","Vollständige Zahl ohne Enter")
+		test.verify(fresh.phase=="solve" and fresh.log.size()==1 and fresh.age==0.,"Vollständige Zahl ohne Enter und ohne Wartezeit")
 		test.verify(is_equal_approx(fresh.bank,4.25),"4,25 s gutgeschrieben")
 		await test.shot("credit")
-		for i in 60:
-			if fresh.phase!="boost":break
-			step(1./60.)
 		test.verify(is_equal_approx(fresh.limit,10.25),"Restzeit verlängert Ring 2")
 		step(3.)
 		await test.shot("minute")
@@ -595,12 +805,9 @@ func run_minute(resume):
 	if r.phase=="solve":
 		test.verify(r.draft=="0","Teilantwort nach Neustart")
 		input_number(int(r.q.value))
-		step(.24)
+		test.verify(r.phase=="solve" and r.draft=="","Weiter im selben Tastenereignis")
 	else:test.verify(r.phase=="boost" and r.last.typed==str(int(r.q.value)),"Alte richtige Eingabe zum gespeicherten Zeitpunkt geprüft")
 	test.verify(r.last.ok and r.log.size()==2 and is_equal_approx(r.last.seconds,3.) and is_equal_approx(r.bank,7.25),"Antwort mit ursprünglicher Zeit genau einmal gewertet")
-	for i in 60:
-		if r.phase!="boost":break
-		step(1./60.)
 	test.verify(is_equal_approx(r.limit,12.),"Höchstens 6 Extra-Sekunden")
 	step(.5)
 	input_number(int(r.q.value)+1)
@@ -639,9 +846,7 @@ func run_horizon():
 	step(1.75)
 	input_number(int(r.q.value))
 	key(KEY_ENTER)
-	for i in 60:
-		if r.phase!="boost":break
-		step(1./60.)
+	step(.3)
 	for i in 900:
 		r.q=m.make_problem(2,0,0)
 		if r.q.form=="3 × 3":break
@@ -649,7 +854,7 @@ func run_horizon():
 	var camera=g.theatre.cam.transform
 	var sky=g.theatre.back.transform
 	var rim=a.target.transform
-	step(3.)
+	step(2.7)
 	test.verify(r.q.form=="3 × 3","Referenzrechnung")
 	test.verify(g.theatre.cam.transform==camera and g.theatre.back.transform==sky and a.target.transform==rim,"Fester Horizont und ruhiges Ziel")
 	test.verify(not a.rival.visible and a.target.visible and g.theatre.back.visible,"Nur eine Öffnung und der Himmel")
@@ -677,15 +882,21 @@ func run_horizon():
 	key(KEY_ESCAPE)
 	key(KEY_BACKSPACE)
 	key(KEY_K)
+	var prior_skills=m.profile.skills.duplicate(true)
+	var prior_log=r.log.duplicate(true)
+	var prior_recent=m.profile.recent.duplicate()
+	var prior_bank=r.bank
+	var prior_rng=m.rng.state
 	test.ck("digit2")
+	test.verify(r.phase=="solve" and r.log.size()==prior_log.size()+1 and r.draft=="" and r.age==0.,"9 sofort gewertet")
 	step(.10)
 	key(KEY_5)
 	step(.3)
 	test.verify(r.phase=="solve" and r.draft=="95","95 zählt nicht als 9")
-	key(KEY_BACKSPACE)
+	test.verify(m.profile.skills==prior_skills and m.profile.recent==prior_recent and r.log==prior_log and r.bank==prior_bank and m.rng.state==prior_rng,"Ziffernfolge ohne falschen Lernerfolg")
 	var last_digit=r.age
-	step(.24)
-	test.verify(r.phase=="boost" and r.last.typed=="9" and r.last.ok and is_equal_approx(r.last.seconds,last_digit),"Korrektur und Zeit ohne Enter")
+	key(KEY_BACKSPACE)
+	test.verify(r.phase=="solve" and r.last.typed=="9" and r.last.ok and is_equal_approx(r.last.seconds,last_digit),"Korrektur und Zeit ohne Enter")
 	step(.85)
 	key(KEY_K)
 	var longest=""
@@ -748,6 +959,10 @@ func run_explain():
 	test.verify(a.Way.steps(legacy)==a.Way.steps(r.last),"Steigungsdreieck für alte Spielstände")
 	await test.shot("warum")
 	var snapshot=JSON.stringify(r)
+	key(KEY_L)
+	test.verify(g.screen=="academy" and g.academy.id=="19","L opens the slope lesson")
+	key(KEY_ESCAPE)
+	test.verify(g.screen=="flight" and a.showing_way and JSON.stringify(r)==snapshot,"same flight after Academy")
 	a.example.random.seed=81231
 	key(KEY_A)
 	var ex=a.example
@@ -787,7 +1002,7 @@ func run_explain():
 	test.verify(r.phase=="solve" and r.draft=="-1","Minus mit Teilantwort")
 	key(KEY_KP_2)
 	step(.24)
-	test.verify(r.phase=="boost" and r.last.typed=="-12" and r.log.size()==2,"Negativer Treffer am Nummernblock")
+	test.verify(r.phase=="solve" and r.last.typed=="-12" and r.log.size()==2,"Negativer Treffer am Nummernblock")
 	step(.9)
 	key(KEY_W)
 	test.verify(a.showing_way and r.last.given and not r.last.ok,"Ungemessener Lösungsweg")
@@ -848,9 +1063,10 @@ func run_series(resume):
 		var saved=m.race
 		test.verify(saved.series.n==23 and saved.series.hits==21 and saved.draft=="-" and saved.timer==3,"Dauerflug gespeichert")
 		key(KEY_BACKSPACE)
-		input_number(saved.q.value)
+		var submitted=int(saved.q.value)
+		input_number(submitted)
 		step(.24)
-		test.verify(saved.phase=="boost" and saved.series.hits==22 and saved.last.typed==str(int(saved.q.value)),"Fortgesetzt mit "+saved.draft+" für "+str(saved.q.value))
+		test.verify(saved.phase=="solve" and saved.series.hits==22 and saved.last.typed==str(submitted),"Fortgesetzt mit "+str(submitted))
 		step(.84)
 		key(KEY_ESCAPE)
 		await test.shot("pause")
@@ -876,12 +1092,12 @@ func run_series(resume):
 			step(.71)
 			input_number(int(fresh.q.value))
 			step(.82)
-		test.verify(fresh.series.n==10 and fresh.log.is_empty() and fresh.factor<1.,"Zeit passt sich nach zehn Treffern an")
+		test.verify(fresh.series.n==10 and fresh.log.is_empty() and fresh.step==0,"Zehn gemischte Aufgaben sind noch keine zehn pro Rechenart")
 		step(fresh.limit-fresh.age-.035)
 		var just_in_time=fresh.age
 		input_number(fresh.q.value)
 		step(.08)
-		test.verify(fresh.phase=="boost" and fresh.last.ok and is_equal_approx(fresh.last.seconds,just_in_time),"Treffer 35 ms vor Ablauf zählt")
+		test.verify(fresh.phase=="solve" and fresh.last.ok and is_equal_approx(fresh.last.seconds,just_in_time),"Treffer 35 ms vor Ablauf zählt")
 		return
 	test.ck("warm")
 	test.ck("timer3")
@@ -905,7 +1121,7 @@ func run_series(resume):
 			step(1.75)
 			input_number(int(r.q.value))
 			step(.24)
-			test.verify(r.phase=="boost","Automatischer Treffer")
+			test.verify(r.phase=="solve" and r.last.ok,"Automatischer Treffer")
 			step(.57)
 		if i in [9,19]:
 			test.verify(r.log.is_empty() and r.bank==0. and r.used==0. and r.series.n==i+1 and r.limit==6.,"Neues Minutenbudget und fortlaufende Wertung")

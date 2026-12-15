@@ -36,6 +36,7 @@ func _initialize():
 	practice_bookmarks()
 	reactions()
 	generator()
+	restarts()
 	for pair in [["−0,5",-.5],["-0.50",-.5],["-0",0.],["0",0.],["02",2.],[".5",.5],["-14", -14]]:
 		check(M.matches_number(pair[0],pair[1]),pair[0])
 	for input in ["","-","−","1,","0.","+","1e0","-0,","INF","nan","00.0.0"]:
@@ -179,12 +180,16 @@ func generator():
 		var foe_id=-1
 		var prev=0.
 		var old_speed=0.
+		var last_crown=0
+		var crown_positions={}
+		var triples=0
 		for w in range(1,1002):
 			var block=stream.build()
 			var pace=Waves.cruise(w,speed)
 			check(pace>old_speed,"Schnellere Welle")
 			old_speed=pace
 			check(block.obstacles.size()==12 and block.foes>=5 and block.foes<=10,"Wellenformat")
+			var boss=[]
 			for i in 12:
 				var o=block.obstacles[i]
 				var ch=block.pattern[i].to_lower()
@@ -193,11 +198,45 @@ func generator():
 				if o.has("enemy"):
 					check(o.serial==foe_id+1,"Seriennummer")
 					foe_id=o.serial
-				if w%3==0 and i>=9:check(o.get("boss",false),"Krone")
+				if o.get("boss",false):boss.append(i)
 				last=ch
 				prev=o.d
 				points+=1
+			if boss:
+				check(boss.size()==3 and boss[2]==boss[0]+2 and w%3!=1,"Dreifachangriff")
+				check(w-last_crown>=2 and w-last_crown<=4,"Abstand der Kronen")
+				last_crown=w
+				crown_positions[boss[0]]=true
+				triples+=1
+			if w%3==0:check(triples==int(w/3),"Eine Krone in drei Wellen")
+		check(crown_positions.size()==9,"Unterschiedliche Angriffspositionen")
 	for z in range(0,460):
 		var inside=T.center(T.LOOP_START+z)
 		var outside=T.center(T.LOOP_END+z)+Vector3.BACK*T.LOOP_SPAN
 		check(inside.distance_to(outside)<.005,"Naht bei "+str(z))
+
+func restarts():
+	var history=[]
+	var seen_starts={}
+	var skins={}
+	var stream=Waves.new()
+	for i in 2000:
+		stream.setup(i%2==1,i+87000,history)
+		var layout=stream.build()
+		var start=stream.opening
+		check(start.moves[0]!="m","Kein Leerlauf am Anfang")
+		for old in history:check(old.moves!=start.moves,"Fünf Manöver aus einem früheren Start")
+		if history:
+			check(start.moves[0]!=history[0].moves[0],"Gleiches Startmanöver")
+			check(start.foe!=history[0].foe,"Gleiche erste Gegnerreaktion")
+			check(start.sky!=history[0].sky,"Gleicher Himmel")
+		seen_starts[layout.pattern]=true
+		skins[start.sky]=true
+		history.push_front(start)
+		if history.size()>Waves.HISTORY:history.pop_back()
+	check(seen_starts.size()>1990 and skins.size()==L.SKY.size(),"Vielfalt bei wiederholtem Start")
+	stream.setup(false,27912)
+	var expected=stream.build()
+	stream.setup(false,27912)
+	check(stream.build()==expected,"Gleiche Eingabe für reproduzierbare Testläufe")
+	print("NEUSTART   ",seen_starts.size()," Muster in 2000 Starts, ",skins.size()," Lichtstimmungen")

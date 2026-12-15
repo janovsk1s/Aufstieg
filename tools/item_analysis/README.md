@@ -1,0 +1,7 @@
+# Item diagnostics
+
+From the repository root run `python -B -m tools.item_analysis`. Add `--all` for every submitted BRP item, `--json` for the underlying measures or `--profile PATH` for an isolated profile. Run tests with `python -m unittest tools.item_analysis.test_analysis`. No dependencies, exports or network.
+
+Difficulty is the percentage missed on first eligible responses per item and day. A fresh generator draw still belongs to the same template for this diagnostic. The report retains help, skip, timeout, reveal and excluded counts. The item/rest value is the Pearson correlation between a binary response and the proportion correct on other same-subject items in the same practice language that day. It excludes the item family and its known equivalent stems. This adapts [item-rest analysis](https://journal.r-project.org/articles/RJ-2018-074/) to one person's repeated days. It cannot estimate how well an item separates candidates. Learning, fatigue, repeated exposure and changing difficulty confound it.
+
+Local triage thresholds are 12 days, four other questions per paired day and three examples of each outcome for the correlation. No variation means no estimate. Flag 90% or more correct, 20% or less correct, an inverse correlation below −0.20 or repeated reveals for human review. Flags never alter any question, schedule or score. An item can be difficult for sound reasons. Confirm against a fresh item and an independently solved key first.

@@ -5,8 +5,9 @@ var theatre
 var activities={}
 
 func setup_games():
+	art.relay=preload("res://art/horizon/fjord.png")
 	for key in STILLS:
-		art[key]=load("res://art/pulse/"+key+".png")
+		art[key]=art.fest if key=="handel" else load("res://art/pulse/"+key+".png")
 	activities.flight=preload("res://arcade/rennen.gd").new()
 	activities.press=preload("res://arcade/druck.gd").new()
 	activities.radio=preload("res://arcade/funk.gd").new()
@@ -18,6 +19,7 @@ func games_view():
 	var b=btn("",49,37,70,62,go.bind("home"),"ghost",20,null,"back")
 	glyph("back",19,15,32,32,GOLD,b)
 	txt(loc("FACHSPIELE"),145,14,866,102,76,PAPER,"race")
+	btn("O    /    AURORA   ›",1029,37,366,69,go.bind("aurora"),"blue",25,null,"aurora")
 	txt(loc("Wähle mit Q, W, E oder R. Mit Tab und den Pfeiltasten erreichst du alle Spiele."),151,115,884,44,23,MUTED,"body")
 	glyph("logo",1463,39,74,74,SUN)
 	var how=[loc("Rechne auf Zeit. Hol dir acht von zehn Ringen vor Fuchs."),loc("Entdecke Fehler im Text und bring die Zeitung in den Druck."),loc("Übernimm den Funk und löse ein Problem auf Englisch."),loc("Drucke Hefte, setze Preise und fülle die Kasse in fünf Tagen.")]
@@ -59,7 +61,7 @@ func games_transition(target):
 	if screen!=target:
 		if target in ["blitz","post","shop","science"]:
 			play_origin=screen if screen in ["games","flight","study","history","timing","later","today"] else "map"
-		if target in ["book","exam"] or (target in PLAN_VIEWS and screen not in PLAN_VIEWS and screen!="praxis"):
+		if target in ["book","exam"] or (target in PLAN_VIEWS and screen not in PLAN_VIEWS and screen not in ["praxis","academy"]):
 			hub_origin=screen if screen in ["home","study","options","today"] else "map"
 		if target in FIELDS and screen not in FIELDS:
 			if screen=="blitz":
@@ -101,6 +103,9 @@ func games_input(e):
 		keys.keyboard=true
 		pf=CODES[GAME_KEYS.find(e.keycode)]
 		quick_practice()
+		return true
+	if screen=="games" and e.keycode==KEY_O:
+		go("aurora")
 		return true
 	if screen in ["games","home"] and e.keycode in GAME_KEYS:
 		go(FIELDS[GAME_KEYS.find(e.keycode)])

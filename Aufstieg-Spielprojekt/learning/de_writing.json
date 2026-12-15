@@ -1,0 +1,106 @@
+[
+  {
+    "id": "de_note",
+    "title": "Protokoll ohne Gerüchte",
+    "skills": [
+      "dp_report",
+      "dp_substitute"
+    ],
+    "source": "Sitzung am Montag. „Ich habe gestern die Übergabe abgesagt“, erklärt die Obfrau. „Wir haben erst am Montag davon erfahren“, berichten zwei Mitglieder. Das Ersatzdatum steht noch aus.",
+    "brief": "Schreibe am selben Montag eine sachliche Protokollnotiz für Abwesende. Ordne jede Aussage ihrer Quelle zu. Gib die frühere Handlung im Konjunktiv I und die Aussage der Mitglieder mit einer eindeutigen Ersatzform wieder. Schließe mit einer offenen Frage.",
+    "example": "Die Obfrau erklärte, sie habe die Übergabe am Sonntag abgesagt. Zwei Mitglieder berichteten, sie hätten erst am Montag davon erfahren. Ein Ersatztermin steht noch aus. Wann findet die Übergabe stattdessen statt?",
+    "look": "Vergleiche „sie habe“ und „sie hätten“. Beim Plural wäre „sie haben“ mit dem Indikativ identisch. Ist in deiner Notiz erkennbar, von wem jede Aussage stammt?",
+    "change": "Die Obfrau bestreitet am Dienstag, die Absage selbst verschickt zu haben. Ergänze das Protokoll, ohne ihr eine falsche Aussage zu unterstellen."
+  },
+  {
+    "id": "de_handover",
+    "title": "Rückblick auf die Übergabe",
+    "skills": [
+      "dp_counterfactual",
+      "dp_passive"
+    ],
+    "source": "Die Schicht wechselte um 18 Uhr. Die neue Liste traf erst um 18.20 Uhr ein. Zwei Lieferungen verzögerten sich. Ob allein die verspätete Liste dafür verantwortlich war, ist ungeklärt.",
+    "brief": "Schreibe der Teamleitung einen Rückblick. Trenne Beobachtung und Vermutung. Nenne in einem irrealen Bedingungssatz der Vergangenheit eine mögliche Alternative. Formuliere für die nächste Schicht eine verbindliche Regel im Passiv mit Modalverb.",
+    "example": "Die Schicht wechselte um 18 Uhr, die Liste kam um 18.20 Uhr. Zwei Lieferungen verzögerten sich. Wäre die Liste früher eingetroffen, hätten sich die Aufträge vielleicht rechtzeitig zuordnen lassen. Künftig muss der aktuelle Stand vor dem Wechsel bestätigt werden.",
+    "look": "Ein möglicher Verlauf ist keine nachgewiesene Ursache. Prüfe „wäre … eingetroffen“ und die Reihenfolge „bestätigt werden“ nach dem Modalverb.",
+    "change": "Die Liste war nachweislich rechtzeitig im System, wurde aber zu spät geöffnet. Passe Bedingungssatz und Regel an, ohne eine Person zu beschuldigen."
+  },
+  {
+    "id": "de_build",
+    "title": "Einwände im Wohnhaus",
+    "skills": [
+      "dp_relative",
+      "dp_prepositions"
+    ],
+    "source": "Die Hausverwaltung plant einen überdachten Fahrradraum. Ein Teil der Mieterschaft befürchtet weniger Platz für Kinderwagen. Zwei Familien mit Kinderwagen wurden zur Sitzung noch nicht eingeladen.",
+    "brief": "Verfasse eine höfliche Nachricht an die Hausverwaltung. Benenne mit einem Genitivrelativsatz, wessen Anliegen noch fehlt. Bitte mit einer passenden Präposition und einem da-Wort um eine konkrete Klärung. Schlage einen nächsten Schritt vor.",
+    "example": "Zwei Familien, deren Platzbedarf für Kinderwagen noch zu klären ist, wurden bisher nicht eingeladen. Wir bitten Sie darum, den Bedarf mit ihnen zu klären. Bitte laden Sie beide zur nächsten Sitzung ein.",
+    "look": "„Deren“ bezieht sich auf die Familien und bezeichnet die Zugehörigkeit. „Darum“ greift „um etwas bitten“ auf. Prüfe außerdem, ob der Vorschlag die Einwände beider Gruppen berücksichtigt.",
+    "change": "Eine Familie kann nicht zur Sitzung kommen. Ergänze eine präzise Alternative und mache deutlich, auf wessen Rückmeldung du wartest."
+  },
+  {
+    "id": "de_inquiry",
+    "title": "Kursangebot verständlich prüfen",
+    "skills": [
+      "dp_endings",
+      "dp_questions"
+    ],
+    "source": "Die Ausschreibung nennt einen berufsbegleitenden Kurs, eine verpflichtende Präsenzphase und zwei digitale Wahlmodule. Fahrtkosten und die Zahl der notwendigen Anreisen fehlen.",
+    "brief": "Schreibe eine formelle Anfrage an die Kursleitung. Nutze eine Nominalgruppe mit mindestens zwei gebeugten Adjektiven. Stelle zwei indirekte Fragen zu den offenen Punkten. Begründe knapp, warum du die Angaben brauchst.",
+    "example": "Vor der Anmeldung zu diesem neuen berufsbegleitenden Kurs möchte ich wissen, wie oft ich anreisen müsste. Könnten Sie mir mitteilen, ob ein Fahrtkostenzuschuss vorgesehen ist? Diese Angaben brauche ich, um meine Dienste und Fahrtkosten zu planen.",
+    "look": "„Zu“ verlangt den Dativ. Nach „diesem“ enden beide Adjektive hier auf -en. In den indirekten Fragen stehen „müsste“ und „ist“ am Ende. Wo braucht der Gesamtsatz ein Fragezeichen?",
+    "change": "Es gibt einen Zuschuss, aber nur für den ersten Präsenztag. Ändere die zweite Frage so, dass sie gezielt nach der Höhe und nicht mehr nach dem Bestehen des Zuschusses fragt."
+  },
+  {
+    "id": "de_arguments",
+    "title": "Öffnungszeiten im Bezirk",
+    "skills": [
+      "ds_parallel",
+      "ds_konzessiv"
+    ],
+    "source": "Eine Bücherei testet einen langen Donnerstag. Bei vier Terminen wurden insgesamt 84 Besuche nach 18 Uhr gezählt. Wie viele unterschiedliche Personen kamen, wurde nicht erhoben. Ein zusätzlicher Dienst kostet 130 € pro Abend.",
+    "brief": "Schreibe einen kurzen Kommentar für das Bezirksblatt. Verknüpfe zwei gleichrangige Argumente mit „sowohl … als auch“. Räume mit „obwohl“ oder „dennoch“ einen Einwand ein und formuliere eine begrenzte Empfehlung.",
+    "example": "Zu bedenken sind sowohl die 84 Besuche nach 18 Uhr als auch die 520 Euro zusätzlichen Dienstkosten. Obwohl das Angebot genutzt wurde, fehlt die Zahl verschiedener Gäste. Ich empfehle vier weitere Abende mit genauerer Erhebung.",
+    "look": "Nach „sowohl“ und „als auch“ stehen hier zwei parallele Gruppen im Nominativ. „Obwohl“ leitet einen Nebensatz ein. Prüfe, ob die Zahlen deine Schlussfolgerung tatsächlich tragen.",
+    "change": "Es stellt sich heraus, dass die 84 Besuche von nur 23 Personen stammen. Überarbeite die Abwägung und verteidige oder ändere deine Empfehlung."
+  },
+  {
+    "id": "de_timeline",
+    "title": "Eine Störung rekonstruieren",
+    "skills": [
+      "ds_tempus",
+      "ds_partizip"
+    ],
+    "source": "Um 8.15 Uhr wurde ein neues Formular veröffentlicht. Um 8.40 Uhr gingen die ersten Beschwerden ein. Um 9.10 Uhr stellte das Team die vorige Fassung wieder her. Eine technische Ursache ist bislang nicht bestätigt.",
+    "brief": "Schreibe einen knappen internen Bericht. Zeige die Vorzeitigkeit mit „nachdem“. Verwende ein erweitertes Partizipialattribut und löse „die ab 8.40 Uhr eingetroffenen Beschwerden“ in einen Relativsatz auf. Behaupte keine Ursache.",
+    "example": "Nachdem das neue Formular um 8.15 Uhr veröffentlicht worden war, gingen Beschwerden ein. Um 9.10 Uhr stellte das Team die zuvor verwendete Fassung wieder her. Ob die Beschwerden, die ab 8.40 Uhr eintrafen, mit dem Formular zusammenhingen, ist ungeklärt.",
+    "look": "Im ersten Satz ist die Veröffentlichung schon abgeschlossen, als Beschwerden eintreffen. Vergleiche „die zuvor verwendete Fassung“ mit einer Auflösung in einen Relativsatz. Hast du Zeitfolge und Ursache getrennt?",
+    "change": "Die Beschwerden betrafen ein anderes Formular. Berichte den zeitlichen Ablauf neu und mache diesen Unterschied ausdrücklich sichtbar."
+  },
+  {
+    "id": "de_public",
+    "title": "Eine Behördenseite umschreiben",
+    "skills": [
+      "ds_nominal",
+      "ds_zweck"
+    ],
+    "source": "Interner Vermerk. „Nach Übermittlung der Unterlagen erfolgt die Prüfung der Vollständigkeit durch das Sekretariat. Die Bekanntgabe fehlender Beilagen dient der Ermöglichung einer raschen Nachreichung.“ Es gibt keine zugesagte Bearbeitungsdauer.",
+    "brief": "Verfasse einen gut verständlichen Webtext an Antragstellende. Verwandle zwei Nominalgruppen in aktive Verben. Erkläre das Ziel einmal mit „damit“ bei wechselndem Subjekt und einmal mit „um … zu“ bei gleichem Handelnden. Mache keine Zeitversprechen.",
+    "example": "Nachdem Sie die Unterlagen übermittelt haben, prüft das Sekretariat, ob etwas fehlt. Es nennt Ihnen die fehlenden Beilagen, damit Sie diese rasch nachreichen können. Prüfen Sie Ihre Unterlagen vorab, um Rückfragen möglichst zu vermeiden.",
+    "look": "Bei „damit“ wechselt das handelnde Subjekt vom Sekretariat zu Ihnen. Prüfen und Vermeiden haben im letzten Satz dasselbe Subjekt. Ist der zusätzliche Rat klar vom vorgeschriebenen Ablauf zu unterscheiden?",
+    "change": "Ein Antrag kann auch persönlich abgegeben werden. Passe den Anfang an beide Wege an und vermeide einen Satz, der fälschlich eine automatische digitale Bestätigung verspricht."
+  },
+  {
+    "id": "de_edit",
+    "title": "Einladung ohne Missverständnisse",
+    "skills": [
+      "ds_infinitiv",
+      "ds_einschub"
+    ],
+    "source": "Der Verein lädt am 21. Jänner um 18 Uhr zum Workshop im Saal B. Die Kursleiterin heißt Eva Kern. Anmeldung per E-Mail bis 15. Jänner. Wer Unterstützung benötigt, kann das bei der Anmeldung vermerken.",
+    "brief": "Schreibe eine Einladung für neue Vereinsmitglieder. Baue einen eingeschobenen Relativsatz oder eine erläuternde Apposition und eine erweiterte Infinitivgruppe mit „um“ ein. Prüfe alle Satzgrenzen. Nenne Tätigkeit, Frist und Ort eindeutig.",
+    "example": "Eva Kern, unsere Kursleiterin, begrüßt Sie am 21. Jänner um 18 Uhr im Saal B. Um am Workshop teilzunehmen, melden Sie sich bitte bis zum 15. Jänner per E-Mail an. Teilen Sie uns dabei gerne mit, welche Unterstützung Sie benötigen.",
+    "look": "Die nachgestellte Erklärung zu Eva Kern ist auf beiden Seiten abgegrenzt. Die mit „um“ eingeleitete Infinitivgruppe endet vor dem Hauptsatz. Lies den Hauptsatz auch ohne Einschub.",
+    "change": "Der Saal ändert sich, der Termin bleibt. Formuliere eine kurze Berichtigung an bereits angemeldete Personen. Sie sollen sich nicht noch einmal anmelden müssen. Neuer Raum ist Saal C."
+  }
+]

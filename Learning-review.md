@@ -1,5 +1,7 @@
 # Can Aufstieg make the hours count?
 
+[FLUX 2.6 · Current practice plan, evidence and limits](FLUX-Lernen.md). This earlier audit covers the versions named below.
+
 **Research and design review for version 2.4.0 · 12 December 2026**
 
 **Use the game to decide what to practise next. Judge progress on work you have never seen.** A better Sprint score is useful when it leads to faster, correct decisions on a new problem. For BRP preparation, the strongest evidence you can collect is a full timed paper, a piece of writing another person has marked, a conversation with unexpected questions or an explanation backed by your own project documents.

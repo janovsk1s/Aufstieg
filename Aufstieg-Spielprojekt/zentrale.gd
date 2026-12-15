@@ -3,10 +3,13 @@ extends "res://laden.gd"
 const Practice=preload("res://sprint/dauerlauf.gd")
 var history_origin="study"
 var studio=preload("res://learning/studio.gd").new()
+var today=preload("res://learning/today.gd").new()
 const LEARN=preload("res://sprint/gedaechtnis.gd")
 const TOWN=preload("res://sprint/stadt.gd")
 const GAMEPLAY=preload("res://sprint/kurs.gd")
+const Terrain=preload("res://sprint/landschaft.gd")
 var memory=LEARN.new()
+var flux=preload("res://flux/spiel.gd").new()
 var city
 var runner
 var review_return="home"
@@ -16,94 +19,129 @@ var log_offset=0
 func load_sprint():
 	memory.setup(self,lang)
 
-func home_view():
+func region_index():
+	return clampi(int(s.get("landscape",2 if season_index()==Seasons.WINTER else 1)),0,Terrain.NAMES.size()-1)
+
+func region_name():
+	return loc(Terrain.NAMES[region_index()])
+
+func region_button(x,y,w,h):
+	var b=btn("B    /    "+region_name().to_upper()+"     ⇄",x,y,w,h,cycle_region,"dark",22,null,"landscape")
+	b.tooltip_text=loc("Landschaft für Sprint und FLUX Run wechseln")
+
+func cycle_region():
+	s.landscape=(region_index()+1)%Terrain.NAMES.size()
+	save_game()
+	play("hoover",-3.,1.16)
+	if screen=="flux":
+		city.landscape.select(city,region_index())
+		flux.world.light(city,flux.index)
+		flux.display()
+		if keys.keyboard and hooks.has("flux_start") and not hooks.flux_start.disabled:keys.select(hooks.flux_start)
+	else:
+		no_anim=true
+		go(screen)
+
+var home_section=""
+
+func home_view(section=""):
+	home_section=section
 	page("home")
+	if season_index()==Seasons.WINTER:back.texture=preload("res://art/horizon/winter.png")
+	Seasons.cover(stage,season_index(),moving)
+	var x=82
 	var p=memory.profile
-	var conf=p.config
 	var continuing=not p.current.is_empty()
-	var track=p.current.subject if continuing else memory.sprint_subject()
-	var home_buttons=[]
-	glyph("logo",69,39,72,72,INK)
-	txt(loc("WIEN"),159,48,141,48,41,INK,"title")
-	box(280 if english else 243,60,3,28,INK,CLEAR,0)
-	txt("2091",297 if english else 260,48,141,48,41,INK,"title")
-	language_button(935,42,193,61)
-	var drill=btn("",1141,42,239,61,quick_practice,"dark",22,null,"quick")
-	var badge=box(13,13,35,35,SUN,CLEAR,3,drill)
-	txt("P",0,-1,35,35,21,INK,"strong",badge,1)
-	txt(loc("Praxisprobe"),62,2,162,55,24,PAPER,"strong",drill)
-	drill.tooltip_text=loc("93 Lernziele   /   Selbst lösen und auf einen neuen Fall anwenden")
-	var snd=btn("",1393,42,63,61,toggle_all_audio,"dark",20,null,"sound")
-	glyph("sound" if sound or show_music else "mute",16,15,32,32,PAPER,snd)
-	var opts=btn("",1466,42,63,61,go.bind("options"),"dark",22,null,"options")
-	glyph("cog",15,14,33,33,PAPER,opts)
+	if section=="":
+		glyph("logo",x,54,60,60,INK)
+		var title=txt("FLUX",x-12,112,565,228,212,INK,"race")
+		title.scale.x=452./face.race.get_string_size("FLUX",HORIZONTAL_ALIGNMENT_LEFT,-1,212).x
+		title.autowrap_mode=TextServer.AUTOWRAP_OFF
+		glyph("rush",x+460,184,80,74,ORANGE,null,4.)
+		var b=btn("",x,360,516,91,go.bind("sprint"),"blank",25,null,"sprint")
+		box(4,5,516,91,INK,CLEAR,0,b)
+		var plate=box(0,0,516,91,SUN,INK,0,b,0,2)
+		glyph("play",25,28,33,33,INK,plate)
+		txt(loc("WEITERLAUFEN") if continuing else loc("SPRINT STARTEN"),78,3,342,82,47,INK,"race",plate)
+		glyph("enter",442,27,42,36,INK,plate)
+		b.mouse_entered.connect(func():plate.position=Vector2(-2,-2);play("hoover",-7))
+		b.mouse_exited.connect(func():plate.position=Vector2.ZERO)
+		var setup=btn("",x,462,516,48,go.bind("setup"),"blank",23,null,"setup")
+		glyph("sliders",3,11,27,26,INK,setup,2.4)
+		var track=p.current.subject if continuing else memory.sprint_subject()
+		var label=memory.subject_label(track)+"   /   "+loc(LEARN.PACE[int(p.config.pace)])
+		if continuing:label+="   /   %d – 5"%p.current.results.size()
+		txt(label,47,0,423,48,23,INK,"strong",setup)
+		glyph("chev",486,14,18,18,INK,setup,2.6)
+		var rows=[["ACADEMY","book","academy",go.bind("academy")],["TRAINING","flag","train_menu",open_section.bind("train")],["PLAY" if english else "SPIELEN","bolt","play_menu",open_section.bind("play")]]
+		for i in rows.size():
+			var r=rows[i]
+			var y=545+i*70
+			box(x,y,516,2,Color("14171c3a"),CLEAR,0)
+			var line_btn=btn("",x,y+3,516,65,r[3],"blank",26,null,r[2])
+			glyph(r[1],3,17,31,31,INK,line_btn,3.)
+			txt(r[0],52,-1,364,65,41,INK,"title",line_btn)
+			glyph("arrow",476,17,31,31,INK,line_btn,3.2)
+			hover_line(line_btn)
+		var agenda=btn("",x,803,327,55,go.bind("today"),"blank",20,null,"today")
+		glyph("time",2,14,27,27,INK,agenda,2.7)
+		txt("Today" if english else "Heute",42,0,250,55,23,INK,"strong",agenda)
+		var controls=btn("",x+334,803,182,55,go.bind("guide"),"blank",21,null,"guide")
+		txt("F1    /    "+("Controls" if english else "Tasten"),0,0,182,55,21,INK,"strong",controls,2)
+	else:
+		var close=btn("",x,48,221,61,open_section.bind(""),"blank",22,null,"drawer_back")
+		glyph("back",1,16,30,30,INK,close,3.)
+		txt("FLUX",51,0,142,61,37,INK,"race",close)
+		var train=section=="train"
+		txt("TRAINING" if train else ("PLAY" if english else "SPIELEN"),x-5,135,511,119,89,INK,"race")
+		box(x,266,77,6,ORANGE,CLEAR,0)
+		var rows=[]
+		if train:
+			rows=[
+				["K",loc("BRP-Training"),"drills"],["P",loc("Praxisprobe"),"quick"],
+				["N","German grammar" if english else "Deutsche Grammatik","grammar"],["C","Latviešu valoda","latvian"],
+				["G","Fieldwork" if english else "Alltagseinsätze","fieldwork"],["A","Personal checks" if english else "Persönliche Checks","checks"],
+				["",loc("Lernzentrale"),"study"]]
+		else:
+			rows=[
+				["O","Aurora","aurora"],["",loc("Fachspiele"),"games"],["I",loc("Dauerlauf"),"training"],
+				["M",loc("Gedächtnis"),"dispatch"],["S",loc("Reaktion"),"signals"],["D",loc("Entscheiden"),"decisions"],
+				["J","Daily route" if english else "Tagesroute","route"],["",loc("Missionen"),"map"]]
+			if flux.g!=null or (not auto and (FileAccess.file_exists(dir+"flux2.json") or FileAccess.file_exists(dir+"flux.json"))):
+				rows.insert(1,["","FLUX Run","flux"])
+		var step=60 if rows.size()>8 else 67
+		for i in rows.size():
+			var r=rows[i]
+			var y=298+i*step
+			var action=quick_practice if r[2]=="quick" else go.bind(r[2])
+			var item=btn("",x,y,514,step-4,action,"blank",23,null,r[2])
+			if r[0]:
+				var cap=box(0,(step-38)/2.,34,34,INK,CLEAR,2,item)
+				txt(r[0],0,-1,34,34,22,PAPER,"strong",cap,1)
+			else:glyph("routes",1,(step-34)/2.,30,30,INK,item,2.6)
+			txt(r[1],56,0,393,step-4,30,INK,"title",item)
+			glyph("chev",486,(step-25)/2.,21,21,INK,item,3.)
+			box(0,step-3,514,1,Color("14171c37"),CLEAR,0,item)
+			hover_line(item)
+	language_button(1215,43,173,56)
+	var snd=btn("",1398,43,58,56,toggle_all_audio,"dark",20,null,"sound")
+	glyph("sound" if sound or show_music else "mute",14,13,30,30,PAPER,snd)
+	var opts=btn("",1466,43,58,56,go.bind("options"),"dark",22,null,"options")
+	glyph("cog",14,13,30,30,PAPER,opts)
 	snd.tooltip_text=loc("Ton umschalten")
 	opts.tooltip_text=loc("Einstellungen")
-	var title=txt("AUFSTIEG",59,127,702,221,183,INK,"race")
-	var measured=face.race.get_string_size("AUFSTIEG",HORIZONTAL_ALIGNMENT_LEFT,-1,183).x
-	title.scale.x=621./measured
-	title.autowrap_mode=TextServer.AUTOWRAP_OFF
-	var subhead=box(73,354,59,7,ORANGE,CLEAR,0)
-	txt(loc("ÜBER DEN DÄCHERN VON WIEN"),147,334,588,46,25,INK,"strong")
-	if moving and not auto:
-		subhead.scale.x=.03
-		subhead.create_tween().tween_property(subhead,"scale:x",1.,.32).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
-	var x=72
-	var hero=btn("",x,425,546,91,go.bind("sprint"),"blank",25,null,"sprint")
-	box(5,6,546,91,INK,CLEAR,0,hero)
-	var plate=box(0,0,546,91,SUN,INK,0,hero,0,2)
-	var call=loc("WEITERLAUFEN") if continuing else loc("SPRINT STARTEN")
-	glyph("play",25,28,33,33,INK,plate)
-	txt(call,78,3,364,82,49,INK,"race",plate)
-	glyph("rush",450,18,65,56,INK,plate)
-	hero.mouse_entered.connect(func():plate.position=Vector2(-2,-2);play("hoover",-7))
-	hero.mouse_exited.connect(func():plate.position=Vector2.ZERO)
-	home_buttons.append(hero)
-
-	var configure=btn("",x,538,552,54,go.bind("setup"),"blank",24,null,"setup")
-	glyph("sliders",3,11,30,30,INK,configure,2.7)
-	var route_text=memory.subject_label(track)+"     /     "+loc(LEARN.PACE[int(conf.pace)])
-	if conf.assist:route_text+=loc("  +  Laufhilfe")
-	txt(route_text,52,1,422,51,25,INK,"strong",configure)
-	glyph("chev",519,14,22,22,INK,configure,3.)
-	home_buttons.append(configure)
-
-	box(x,602,550,2,Color("14171c52"),CLEAR,0)
-	for i in 4:
-		var job=[[loc("Fachspiele"),"games","bolt","Q   W   E   R"],[loc("Stadtplan"),"map","routes",loc("77 Missionen")],[loc("Lernzentrale"),"study","book",loc("Tempo & Treffer")],[loc("Dauerlauf"),"training","rush",loc("I    /    Adaptiv") if p.practice.is_empty() else loc("I    /    Weiter")]][i]
-		var y=605+i*51
-		var b=btn("",x,y,551,50,go.bind(job[1]),"blank",24,null,job[1])
-		if i==0:b.tooltip_text=loc("Q   Kopfrechnen auf Zeit      W   Deutsch      E   Englisch      R   BWRW")
-		glyph(job[2],1,10,30,30,INK,b,2.8)
-		txt(job[0].to_upper(),54,0,265,49,34,INK,"title",b)
-		txt(job[3],294,1,199,49,20,Color("45464b"),"strong",b,2)
-		glyph("arrow",514,11,28,28,INK,b,3.)
-		home_buttons.append(b)
-
-	for i in range(1,home_buttons.size()):
-		var b=home_buttons[i]
-		var bar=box(0,b.size.y-4,0,4,INK,CLEAR,0,b)
-		b.mouse_entered.connect(home_line.bind(bar,b,true))
-		b.mouse_exited.connect(home_line.bind(bar,b,false))
-	var hint=loc("5 Tore    /    5 Aufgaben")
-	if continuing:
-		hint="Checkpoint    /    "+str(p.current.results.size())+loc(" von 5 Toren")
-	elif int(p.runs)>0:hint=loc("Bestwert    /    %05d Pkt.")%int(p.best)
-	var info=btn("",72,814,521,49,go.bind("guide"),"blank",22,null,"guide")
-	var hot=box(0,6,37,37,INK,CLEAR,2,info)
-	txt("F1",0,-1,37,37,19,PAPER,"strong",hot,1)
-	txt(loc("So spielst du"),52,1,159,47,22,INK,"strong",info)
-	txt(hint,216,1,300,47,20,INK,"body",info)
-
-	var checks=praxis.Evidence.due(self).size()
-	var agenda=btn("",1047,762,482,97,go.bind("today"),"dark",22,null,"today")
-	box(0,0,7,97,SUN,CLEAR,0,agenda)
-	txt(loc("T    Heute   ›").to_upper(),24,5,392,46,29,SUN,"strong",agenda)
-	txt(loc("%d spätere Aufgaben fällig")%checks if checks else loc("Üben, prüfen, planen"),24,46,393,40,21,PAPER,"strong",agenda)
-	glyph("arrow",418,31,34,34,SUN,agenda)
-
 	if restored:home_hint=loc("Sicherung geladen. Der letzte Spielstand war nicht lesbar.")
 	show_hint()
+
+func open_section(section):
+	no_anim=true
+	home_view(section)
+	if keys.keyboard:keys.select(hooks[{"train":"drills","play":"aurora","":"sprint"}[section]])
+
+func hover_line(b):
+	var bar=box(0,b.size.y-4,0,4,INK,CLEAR,0,b)
+	b.mouse_entered.connect(home_line.bind(bar,b,true))
+	b.mouse_exited.connect(home_line.bind(bar,b,false))
 
 func home_line(line_node,b,show):
 	if show:play("hoover",-8)
@@ -124,13 +162,30 @@ func quick_practice():
 	if keys.keyboard and hooks.has("praxis0"):keys.select(hooks.praxis0)
 
 func home_key(code):
+	if code==KEY_L and flux.progress!=2:
+		go("academy")
+		return true
+	if code in [KEY_1,KEY_2]:
+		open_section("train" if code==KEY_1 else "play")
+		return true
+	var direct={KEY_O:"aurora",KEY_A:"checks",KEY_G:"fieldwork",KEY_N:"grammar",KEY_J:"route",KEY_C:"latvian",KEY_K:"drills",KEY_M:"dispatch",KEY_D:"decisions",KEY_S:"signals"}
+	if code in direct:
+		go(direct[code])
+		return true
+	if code==KEY_Y:
+		cycle_season()
+		return true
+	if code==KEY_B:
+		cycle_region()
+		return true
 	if code==KEY_I:
 		go("training")
 		return true
 	if code in [KEY_ENTER,KEY_KP_ENTER,KEY_SPACE]:
 		var f=get_viewport().gui_get_focus_owner()
 		if is_instance_valid(f) and f is Button and f.is_visible_in_tree():f.pressed.emit()
-		else:hooks.sprint.pressed.emit()
+		elif hooks.has("sprint"):hooks.sprint.pressed.emit()
+		else:hooks["drills" if home_section=="train" else "aurora"].pressed.emit()
 		return true
 	if code in [KEY_F1,KEY_H]:
 		go("guide")
@@ -177,6 +232,7 @@ func settings_row(label,key,values,labels,y,width,start,disabled=false):
 
 func setup_view():
 	layout_header(loc("DEIN SPRINT"),loc("Fünf Tore auf 1,16 km. Deine Zielzeiten stellst du in der Lernzentrale unter „Tempo & Treffer“ ein."))
+	region_button(1140,39,266,61)
 	var p=memory.profile
 	var c=p.config
 	var running=not p.current.is_empty()
@@ -230,13 +286,22 @@ func reset_route():
 	go("setup")
 
 func guide_view():
-	layout_header(loc("SO SPIELST DU"),loc("Bring die Sendung über fünf Wiener Viertel zur Zielbrücke. Grün lädt deinen Boost."),launch_page)
+	layout_header(loc("SO SPIELST DU"),loc("Bring die Sendung durch fünf Tore ins Ziel. Grün lädt deinen Boost."),launch_page)
 	var keys=[["A   D",loc("Spur wechseln"),loc("Mit A und D oder den Pfeiltasten weichst du den roten Sperren aus.")],
 		[loc("LEER"),loc("Springen"),loc("Spring über orange Hürden. W, Pfeil nach oben oder ein Linksklick gehen auch.")],
 		["SHIFT",loc("Rutschen"),loc("Mit Shift rutschst du unter blauen Balken durch. S, Pfeil nach unten oder Rechtsklick gehen auch.")],
 		[loc("STRG"),"Boost",loc("Sammle sechs grüne Zellen. Mit Strg zündest du den Boost. Sprungfelder heben dich ab.")],
-		["Q W E",loc("Tor wählen"),loc("Q links, W Mitte, E rechts. F hält die Tore verdeckt. Richtig getippte Zahlen zählen sofort.")],
+		["Q W E",loc("Tor wählen"),loc("Q links, W Mitte, E rechts. F hält die Tore verdeckt. Richtige Zahlen zählen nach einer kurzen Tipp-Pause.")],
 		["ESC","Pause",loc("Du kannst jederzeit langsamer werden oder die Laufhilfe einschalten. Eine Kollision beendet keinen Lauf.")]]
+	if bindings.custom:
+		keys[0][0]=bindings.cue("A   D")
+		keys[0][2]=("Change lanes with these keys or the arrows." if english else "Mit diesen Tasten oder den Pfeiltasten wechselst du die Spur.")
+		for i in range(1,4):keys[i][0]=bindings.label(0,i+1)
+		keys[1][2]="Jump over orange obstacles. Up or a left click works too." if english else "Springe über orange Hürden. Pfeil nach oben oder Linksklick geht auch."
+		keys[2][2]="Slide under blue bars. Down or a right click works too." if english else "Rutsche unter blauen Balken durch. Pfeil nach unten oder Rechtsklick geht auch."
+		keys[3][2]="Collect six green cells. Use this key to boost." if english else "Sammle sechs Zellen, dann zünde mit dieser Taste den Boost."
+		keys[4][0]=bindings.labels(1," ")
+		keys[4][2]="Pick left, middle or right in this order. F hides the options." if english else "Wähle in dieser Reihenfolge links, Mitte oder rechts. F hält die Tore verdeckt."
 	for i in 6:
 		var item=keys[i]
 		var b=box(54+i%2*756,204+int(i/2)*164,732,151,Color("1c212bf9"),CLEAR,0)
@@ -244,7 +309,8 @@ func guide_view():
 		txt(item[0],1,0,123,98,38,SUN,"title",k,1)
 		txt(item[1],175,14,541,45,33,PAPER,"title",b)
 		txt(item[2],176,58,521,79,22,MUTED,"body",b)
-	txt(loc("Im Menü wählst du mit Tab oder Pfeiltasten und bestätigst mit Enter. I öffnet den Dauerlauf am Start. F8 pausiert die Frage. Mit G markierst du einen Treffer als geraten."),55,704,912,143,23,PAPER,"body")
+	txt("Tab or arrows to navigate, Enter to confirm. From home, L opens Academy, 1 Training, 2 Play and I Endless. In Sprint, F8 pauses a question and G marks a guess." if english else "Im Menü Tab oder Pfeile, dann Enter. Am Start öffnet L die Academy, 1 Training, 2 Spielen und I den Dauerlauf. Im Sprint pausiert F8 die Frage. G markiert einen geratenen Treffer.",55,704,912,143,23,PAPER,"body")
+	btn("Game keys   ›" if english else "Spieltasten   ›",1041,688,498,61,bindings.open.bind(self),"teal",22,null,"keymap")
 	btn(loc("Anpassen"),1041,765,211,79,go.bind("setup"),"ghost",22,null,"setup")
 	btn(loc("Los   ›"),1269,765,270,79,go.bind("sprint"),"gold",27,null,"sprint")
 
@@ -270,8 +336,9 @@ func study_view():
 		txt(item[1],118,91,542,64,23,MUTED,"body",b)
 		glyph("arrow",662,66,37,37,PAPER,b,3.)
 
-func science_view(advanced=false):
-	layout_header(loc("WIE DU ÜBST"),loc("Diese Studien untersuchen Lernmethoden. Die Wirkung von Aufstieg selbst wurde bisher nicht in einer Studie gemessen."),play_origin)
+func science_view(advanced=false,everyday=false):
+	layout_header(loc("WIE DU ÜBST"),loc("Die Quellen erklären Methoden und Lernziele. Wie gut du mit FLUX lernst, wurde bisher nicht in einer Studie gemessen."),play_origin)
+	btn(loc("‹   Üben und Wiederholen") if everyday else loc("Sprache und Alltag   ›"),994,42,405,62,science_view.bind(false,not everyday),"ghost",22,null,"skill_studies")
 	var principles=[
 		["01",loc("Erst selbst lösen"),loc("Überlege dir vor der Auswahl eine eigene Antwort. Blende die Lösungen mit „Erst selbst lösen“ aus. Zahlen kannst du direkt eintippen."),loc("Yang u. a.  ·  2021"),"https://pubmed.ncbi.nlm.nih.gov/33683913/"],
 		["02",loc("Die Lösung prüfen"),loc("Jedes Tor zeigt dir die Lösung und den Grund. Wenn du geraten hast, markiere die Antwort. Das Thema erhält dann Vorrang."),"Butler & Roediger  ·  2008","https://pubmed.ncbi.nlm.nih.gov/18491500/"],
@@ -287,6 +354,14 @@ func science_view(advanced=false):
 			["10",loc("Ohne Vorlage"),loc("Klappt es auch mit anderen Zahlen, neuen Quellen oder einer unerwarteten Rückfrage? Prüfe deinen Weg mit fremden Aufgaben und lass offene Antworten gegenlesen."),"Pan & Rickard  ·  2018","https://pubmed.ncbi.nlm.nih.gov/29733621/"],
 			["11",loc("Treffer und Tempo"),loc("Unter „Heute“ misst der Signaltest Zeit und Fehler getrennt. Nur richtige erste Eingaben zählen zum Median. Wer mehr Fehler macht, kann dadurch schneller aussehen."),"Heitz  ·  2014","https://pubmed.ncbi.nlm.nih.gov/24966810/"],
 			["12",loc("Übungseffekt"),loc("Du kannst bei demselben Test durch Wiederholung schneller werden. Vergleiche am gleichen Gerät und probiere auch eine andere Aufgabe. Der Test misst diese Tastenwahl."),loc("Scharfen u. a.  ·  2018"),"https://pubmed.ncbi.nlm.nih.gov/31162433/"]]
+	if everyday:
+		principles=[
+			["13",loc("Aufträge behalten"),loc("Merke dir den ersten Auftrag und ändere die Angaben im Kopf. Du rufst sie nach zwei weiteren Aufträgen ab. Das Ergebnis gilt für diese Aufgabe."),"Melby-Lervåg et al.  ·  2016","https://pubmed.ncbi.nlm.nih.gov/27474138/"],
+			["14",loc("Später neu entscheiden"),loc("Rechne erst selbst und triff dann eine Entscheidung. Prüfe dieselbe Regel später mit veränderten Angaben. Ein geübter Fall kann dir bekannt vorkommen."),"IES  ·  2007","https://ies.ed.gov/ncee/wwc/PracticeGuide/1"],
+			["15",loc("Im Alltag nachprüfen"),loc("Schätze etwa deinen Weg zum Bahnsteig. Miss die Zeit beim nächsten Mal und notiere den Unterschied. Passt die Regel auch in dieser Situation?"),"Pan & Rickard  ·  2018","https://pubmed.ncbi.nlm.nih.gov/29733621/"],
+			["16",loc("Einen Satz überarbeiten"),loc("Vergleiche das Beispiel, ändere deinen Text und begründe die Änderung. Diese Methode stammt aus einer Handreichung für die Sekundarstufe."),"IES  ·  2016","https://ies.ed.gov/ncee/wwc/PracticeGuide/22"],
+			["17",loc("Auf Lettisch schreiben"),loc("Begründe eine Wahl in mindestens 150 Wörtern oder schreibe einen Forumsbeitrag mit mindestens 200. Die Vorlagen orientieren sich am C1-Muster."),"VIAA  ·  2026","https://www.viaa.gov.lv/lv/media/27369/download?attachment="],
+			["18",loc("Stil und Genauigkeit"),loc("Lass einen neuen Text gegenlesen. Frage nach Aufbau, Wortwahl und Fehlern. Die Übung mit einzelnen Sätzen kann dein Sprachniveau nicht bestimmen."),"Council of Europe  ·  2020","https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4#page=132"]]
 	for i in principles.size():
 		var v=principles[i]
 		var linebox=box(56,188+i*102,1484,96,Color("1c212b"),CLEAR,2)
@@ -294,8 +369,8 @@ func science_view(advanced=false):
 		txt(v[1],113,1,309,94,31,PAPER,"title",linebox)
 		txt(v[2],430,2,698,92,21,MUTED,"body",linebox)
 		btn(v[3]+"   ↗",1150,14,306,68,link_to.bind(v[4]),"ghost",20,linebox,"research"+str(i))
-	txt(loc("Die Links öffnen die Fachartikel online. Laufpunkte und Schnellantworten ersetzen keine Prüfung und vergeben keine Siegel."),57,805,1038,71,20,PAPER,"strong")
-	btn(loc("‹   Abruf und Übung") if advanced else loc("Mathe und Reaktion   ›"),1123,812,415,64,science_view.bind(not advanced),"teal",22,null,"more_studies")
+	txt(loc("Die Links öffnen die Quellen online. Laufpunkte und Schnellantworten ersetzen keine Prüfung und vergeben keine Siegel."),57,805,1038,71,20,PAPER,"strong")
+	btn(loc("‹   Abruf und Übung") if advanced else loc("Mathe und Reaktion   ›"),1123,812,415,64,science_view.bind(not advanced,false),"teal",22,null,"more_studies")
 
 func history_view():
 	layout_header(loc("TORVERLAUF"),loc("Die letzten 300 Antworten aus Sprint und Dauerlauf. „Später gelöst“ zählt eine sichere Antwort am fälligen Folgetag."),history_origin)

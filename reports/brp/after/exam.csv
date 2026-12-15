@@ -1,0 +1,130 @@
+﻿subject,component,unit,weight,catalogue,format,covered,item_ids,target,weight_pct,gap
+ma,A,2026-05/1/1,0.011904761904761904,22,plot,False,,M.3.3.1,1.1905,missing plot
+ma,A,2026-05/1/2,0.011904761904761904,15,open,True,math/open-3,M.3.3.1,1.1905,
+ma,A,2026-05/1/3,0.011904761904761904,32,pair,False,,M.3.4.5,1.1905,missing pair
+ma,A,2026-05/1/4,0.011904761904761904,22,open,True,paper-drill/paper-22-0-0 paper-drill/paper-22-0-1 paper-drill/paper-22-0-2 paper-drill/paper-22-0-3 paper-drill/paper-22-1-0 paper-drill/paper-22-1-1 paper-drill/paper-22-1-2 paper-drill/paper-22-1-3,M.3.3.1,1.1905,
+ma,A,2026-05/1/5,0.011904761904761904,22,open,True,paper-drill/paper-22-0-0 paper-drill/paper-22-0-1 paper-drill/paper-22-0-2 paper-drill/paper-22-0-3 paper-drill/paper-22-1-0 paper-drill/paper-22-1-1 paper-drill/paper-22-1-2 paper-drill/paper-22-1-3,M.3.3.1,1.1905,
+ma,A,2026-05/2/1,0.011904761904761904,40,open,True,math/open-2 paper-drill/paper-40-0-0 paper-drill/paper-40-0-1 paper-drill/paper-40-0-2 paper-drill/paper-40-0-3 paper-drill/paper-40-1-0 paper-drill/paper-40-1-1 paper-drill/paper-40-1-2 paper-drill/paper-40-1-3,M.3.5.4,1.1905,
+ma,A,2026-05/2/2,0.011904761904761904,40,open,True,math/open-2 paper-drill/paper-40-0-0 paper-drill/paper-40-0-1 paper-drill/paper-40-0-2 paper-drill/paper-40-0-3 paper-drill/paper-40-1-0 paper-drill/paper-40-1-1 paper-drill/paper-40-1-2 paper-drill/paper-40-1-3,M.3.5.4,1.1905,
+ma,A,2026-05/2/3,0.011904761904761904,39,short,False,,M.3.5.3,1.1905,missing short
+ma,A,2026-05/2/4,0.011904761904761904,39,pair,False,,M.3.5.3,1.1905,missing pair
+ma,A,2026-05/3/1,0.011904761904761904,35,short,True,math/short-4,M.3.4.6,1.1905,
+ma,A,2026-05/3/2,0.011904761904761904,21,short,True,paper-drill/paper-21-0-0 paper-drill/paper-21-0-1 paper-drill/paper-21-0-2 paper-drill/paper-21-0-3,M.3.3.3,1.1905,
+ma,A,2026-05/3/3,0.011904761904761904,31,open,True,math/open-5,M.3.4.4,1.1905,
+ma,A,2026-05/3/4,0.011904761904761904,4,open,True,paper-drill/paper-04-0-0 paper-drill/paper-04-0-1 paper-drill/paper-04-0-2 paper-drill/paper-04-0-3 paper-drill/paper-04-1-0 paper-drill/paper-04-1-1 paper-drill/paper-04-1-2 paper-drill/paper-04-1-3,M.3.1.4,1.1905,
+ma,A,2026-05/4/1,0.011904761904761904,17,open,True,paper-drill/paper-17-0-0 paper-drill/paper-17-0-1 paper-drill/paper-17-0-2 paper-drill/paper-17-0-3 paper-drill/paper-17-1-0 paper-drill/paper-17-1-1 paper-drill/paper-17-1-2 paper-drill/paper-17-1-3,M.3.2.4,1.1905,
+ma,A,2026-05/4/2,0.011904761904761904,3,pick,False,,M.3.1.2,1.1905,missing pick
+ma,A,2026-05/4/3,0.011904761904761904,19,plot,True,math/plot-1,M.3.3.2,1.1905,
+ma,A,2026-05/5/1,0.011904761904761904,37,open,False,,M.3.5.1,1.1905,missing open
+ma,A,2026-05/5/2,0.011904761904761904,37,pick,True,math/pick-2,M.3.5.1,1.1905,
+ma,A,2026-05/5/3,0.011904761904761904,13,open,True,paper-drill/paper-13-0-0 paper-drill/paper-13-0-1 paper-drill/paper-13-0-2 paper-drill/paper-13-0-3 paper-drill/paper-13-1-0 paper-drill/paper-13-1-1 paper-drill/paper-13-1-2 paper-drill/paper-13-1-3 paper-drill/model-13-0-0 paper-drill/model-13-0-1 paper-drill/model-13-0-2 paper-drill/model-13-0-3 paper-drill/model-13-1-0 paper-drill/model-13-1-1 paper-drill/model-13-1-2 paper-drill/model-13-1-3,M.3.2.3,1.1905,
+ma,A,2026-05/5/4,0.011904761904761904,37,gaps,False,,M.3.5.1,1.1905,missing gaps
+ma,A,2026-05/6/1,0.011904761904761904,19,pick,False,,M.3.3.2,1.1905,missing pick
+ma,A,2026-05/6/2,0.011904761904761904,35,open,True,paper-drill/paper-35-0-0 paper-drill/paper-35-0-1 paper-drill/paper-35-0-2 paper-drill/paper-35-0-3 paper-drill/paper-35-1-0 paper-drill/paper-35-1-1 paper-drill/paper-35-1-2 paper-drill/paper-35-1-3,M.3.4.6,1.1905,
+ma,A,2026-05/6/3,0.011904761904761904,19,short,False,,M.3.3.2,1.1905,missing short
+ma,A,2026-05/6/4,0.011904761904761904,10,open,False,,M.3.2.4,1.1905,missing open
+ma,P,2026-05/7/1,0.011904761904761904,46,open,True,paper-drill/paper-46-0-0 paper-drill/paper-46-0-1 paper-drill/paper-46-0-2 paper-drill/paper-46-0-3 paper-drill/paper-46-1-0 paper-drill/paper-46-1-1 paper-drill/paper-46-1-2 paper-drill/paper-46-1-3,M.3.4.1,1.1905,
+ma,P,2026-05/7/2,0.011904761904761904,46,open,True,paper-drill/paper-46-0-0 paper-drill/paper-46-0-1 paper-drill/paper-46-0-2 paper-drill/paper-46-0-3 paper-drill/paper-46-1-0 paper-drill/paper-46-1-1 paper-drill/paper-46-1-2 paper-drill/paper-46-1-3,M.3.4.1,1.1905,
+ma,P,2026-05/7/3,0.011904761904761904,46,open,True,paper-drill/paper-46-0-0 paper-drill/paper-46-0-1 paper-drill/paper-46-0-2 paper-drill/paper-46-0-3 paper-drill/paper-46-1-0 paper-drill/paper-46-1-1 paper-drill/paper-46-1-2 paper-drill/paper-46-1-3,M.3.4.1,1.1905,
+ma,P,2026-05/7/4,0.011904761904761904,42,short,True,paper-drill/paper-42-0-0 paper-drill/paper-42-0-1 paper-drill/paper-42-0-2 paper-drill/paper-42-0-3,M.3.1.1,1.1905,
+ma,P,2026-05/7/5,0.011904761904761904,42,plot,True,paper-drill/paper-42-1-0 paper-drill/paper-42-1-1 paper-drill/paper-42-1-2 paper-drill/paper-42-1-3,M.3.1.1,1.1905,
+ma,P,2026-05/7/6,0.011904761904761904,41,open,True,paper-drill/paper-41-0-0 paper-drill/paper-41-0-1 paper-drill/paper-41-0-2 paper-drill/paper-41-0-3 paper-drill/paper-41-1-0 paper-drill/paper-41-1-1 paper-drill/paper-41-1-2 paper-drill/paper-41-1-3,M.3.5.4,1.1905,
+ma,P,2026-05/7/7,0.011904761904761904,41,open,True,paper-drill/paper-41-0-0 paper-drill/paper-41-0-1 paper-drill/paper-41-0-2 paper-drill/paper-41-0-3 paper-drill/paper-41-1-0 paper-drill/paper-41-1-1 paper-drill/paper-41-1-2 paper-drill/paper-41-1-3,M.3.5.4,1.1905,
+ma,P,2026-05/8/1,0.011904761904761904,47,open,False,,M.3.3.4,1.1905,missing open
+ma,P,2026-05/8/2,0.011904761904761904,4,open,True,paper-drill/paper-04-0-0 paper-drill/paper-04-0-1 paper-drill/paper-04-0-2 paper-drill/paper-04-0-3 paper-drill/paper-04-1-0 paper-drill/paper-04-1-1 paper-drill/paper-04-1-2 paper-drill/paper-04-1-3,M.3.1.4,1.1905,
+ma,P,2026-05/8/3,0.011904761904761904,2,open,False,,M.3.1.3,1.1905,missing open
+ma,P,2026-05/8/4,0.011904761904761904,42,pair,False,,M.3.1.1,1.1905,missing pair
+ma,P,2026-05/9/1,0.011904761904761904,17,open,True,paper-drill/paper-17-0-0 paper-drill/paper-17-0-1 paper-drill/paper-17-0-2 paper-drill/paper-17-0-3 paper-drill/paper-17-1-0 paper-drill/paper-17-1-1 paper-drill/paper-17-1-2 paper-drill/paper-17-1-3,M.3.2.4,1.1905,
+ma,P,2026-05/9/2,0.011904761904761904,43,short,True,math/short-3,M.3.2.5,1.1905,
+ma,P,2026-05/9/3,0.011904761904761904,43,pick,False,,M.3.2.5,1.1905,missing pick
+ma,P,2026-05/9/4,0.011904761904761904,44,short,False,,M.3.2.4,1.1905,missing short
+ma,P,2026-05/9/5,0.011904761904761904,44,open,False,,M.3.2.4,1.1905,missing open
+ma,P,2026-05/9/6,0.011904761904761904,49,short,False,,M.3.5.2,1.1905,missing short
+ma,P,2026-05/9/7,0.011904761904761904,14,open,False,,M.3.2.2,1.1905,missing open
+ma,A,2026-09/1/1,0.011904761904761904,13,open,True,paper-drill/paper-13-0-0 paper-drill/paper-13-0-1 paper-drill/paper-13-0-2 paper-drill/paper-13-0-3 paper-drill/paper-13-1-0 paper-drill/paper-13-1-1 paper-drill/paper-13-1-2 paper-drill/paper-13-1-3 paper-drill/model-13-0-0 paper-drill/model-13-0-1 paper-drill/model-13-0-2 paper-drill/model-13-0-3 paper-drill/model-13-1-0 paper-drill/model-13-1-1 paper-drill/model-13-1-2 paper-drill/model-13-1-3,M.3.2.3,1.1905,
+ma,A,2026-09/1/2,0.011904761904761904,21,open,True,paper-drill/paper-21-1-0 paper-drill/paper-21-1-1 paper-drill/paper-21-1-2 paper-drill/paper-21-1-3,M.3.3.3,1.1905,
+ma,A,2026-09/1/3,0.011904761904761904,21,short,True,paper-drill/paper-21-0-0 paper-drill/paper-21-0-1 paper-drill/paper-21-0-2 paper-drill/paper-21-0-3,M.3.3.3,1.1905,
+ma,A,2026-09/1/4,0.011904761904761904,35,pick,False,,M.3.4.6,1.1905,missing pick
+ma,A,2026-09/2/1,0.011904761904761904,35,open,True,paper-drill/paper-35-0-0 paper-drill/paper-35-0-1 paper-drill/paper-35-0-2 paper-drill/paper-35-0-3 paper-drill/paper-35-1-0 paper-drill/paper-35-1-1 paper-drill/paper-35-1-2 paper-drill/paper-35-1-3,M.3.4.6,1.1905,
+ma,A,2026-09/2/2,0.011904761904761904,29,plot,False,,M.3.4.3,1.1905,missing plot
+ma,A,2026-09/2/3,0.011904761904761904,41,short,False,,M.3.5.4,1.1905,missing short
+ma,A,2026-09/2/4,0.011904761904761904,41,open,True,paper-drill/paper-41-0-0 paper-drill/paper-41-0-1 paper-drill/paper-41-0-2 paper-drill/paper-41-0-3 paper-drill/paper-41-1-0 paper-drill/paper-41-1-1 paper-drill/paper-41-1-2 paper-drill/paper-41-1-3,M.3.5.4,1.1905,
+ma,A,2026-09/3/1,0.011904761904761904,1,short,False,,M.3.1.2,1.1905,missing short
+ma,A,2026-09/3/2,0.011904761904761904,4,open,True,paper-drill/paper-04-0-0 paper-drill/paper-04-0-1 paper-drill/paper-04-0-2 paper-drill/paper-04-0-3 paper-drill/paper-04-1-0 paper-drill/paper-04-1-1 paper-drill/paper-04-1-2 paper-drill/paper-04-1-3,M.3.1.4,1.1905,
+ma,A,2026-09/3/3,0.011904761904761904,22,pick,False,,M.3.3.1,1.1905,missing pick
+ma,A,2026-09/3/4,0.011904761904761904,22,gaps,False,,M.3.3.1,1.1905,missing gaps
+ma,A,2026-09/4/1,0.011904761904761904,38,open,False,,M.3.5.3,1.1905,missing open
+ma,A,2026-09/4/2,0.011904761904761904,40,open,True,math/open-2 paper-drill/paper-40-0-0 paper-drill/paper-40-0-1 paper-drill/paper-40-0-2 paper-drill/paper-40-0-3 paper-drill/paper-40-1-0 paper-drill/paper-40-1-1 paper-drill/paper-40-1-2 paper-drill/paper-40-1-3,M.3.5.4,1.1905,
+ma,A,2026-09/4/3,0.011904761904761904,29,pick,False,,M.3.4.3,1.1905,missing pick
+ma,A,2026-09/4/4,0.011904761904761904,29,open,False,,M.3.4.3,1.1905,missing open
+ma,A,2026-09/4/5,0.011904761904761904,19,open,False,,M.3.3.2,1.1905,missing open
+ma,A,2026-09/5/1,0.011904761904761904,21,short,True,paper-drill/paper-21-0-0 paper-drill/paper-21-0-1 paper-drill/paper-21-0-2 paper-drill/paper-21-0-3,M.3.3.3,1.1905,
+ma,A,2026-09/5/2,0.011904761904761904,32,pick,False,,M.3.4.5,1.1905,missing pick
+ma,A,2026-09/5/3,0.011904761904761904,13,open,True,paper-drill/paper-13-0-0 paper-drill/paper-13-0-1 paper-drill/paper-13-0-2 paper-drill/paper-13-0-3 paper-drill/paper-13-1-0 paper-drill/paper-13-1-1 paper-drill/paper-13-1-2 paper-drill/paper-13-1-3 paper-drill/model-13-0-0 paper-drill/model-13-0-1 paper-drill/model-13-0-2 paper-drill/model-13-0-3 paper-drill/model-13-1-0 paper-drill/model-13-1-1 paper-drill/model-13-1-2 paper-drill/model-13-1-3,M.3.2.3,1.1905,
+ma,A,2026-09/6/1,0.011904761904761904,17,open,True,paper-drill/paper-17-0-0 paper-drill/paper-17-0-1 paper-drill/paper-17-0-2 paper-drill/paper-17-0-3 paper-drill/paper-17-1-0 paper-drill/paper-17-1-1 paper-drill/paper-17-1-2 paper-drill/paper-17-1-3,M.3.2.4,1.1905,
+ma,A,2026-09/6/2,0.011904761904761904,17,open,True,paper-drill/paper-17-0-0 paper-drill/paper-17-0-1 paper-drill/paper-17-0-2 paper-drill/paper-17-0-3 paper-drill/paper-17-1-0 paper-drill/paper-17-1-1 paper-drill/paper-17-1-2 paper-drill/paper-17-1-3,M.3.2.4,1.1905,
+ma,A,2026-09/6/3,0.011904761904761904,37,pair,False,,M.3.5.1,1.1905,missing pair
+ma,A,2026-09/6/4,0.011904761904761904,37,short,False,,M.3.5.1,1.1905,missing short
+ma,P,2026-09/7/1,0.011904761904761904,43,plot,True,math/plot-3,M.3.2.5,1.1905,
+ma,P,2026-09/7/2,0.011904761904761904,43,open,True,paper-drill/paper-43-0-0 paper-drill/paper-43-0-1 paper-drill/paper-43-0-2 paper-drill/paper-43-0-3 paper-drill/paper-43-1-0 paper-drill/paper-43-1-1 paper-drill/paper-43-1-2 paper-drill/paper-43-1-3,M.3.2.5,1.1905,
+ma,P,2026-09/7/3,0.011904761904761904,43,open,True,paper-drill/paper-43-0-0 paper-drill/paper-43-0-1 paper-drill/paper-43-0-2 paper-drill/paper-43-0-3 paper-drill/paper-43-1-0 paper-drill/paper-43-1-1 paper-drill/paper-43-1-2 paper-drill/paper-43-1-3,M.3.2.5,1.1905,
+ma,P,2026-09/7/4,0.011904761904761904,43,short,True,math/short-3,M.3.2.5,1.1905,
+ma,P,2026-09/8/1,0.011904761904761904,39,short,False,,M.3.5.3,1.1905,missing short
+ma,P,2026-09/8/2,0.011904761904761904,50,short,True,math/short-5,M.3.5.4,1.1905,
+ma,P,2026-09/8/3,0.011904761904761904,50,open,True,paper-drill/paper-50-0-0 paper-drill/paper-50-0-1 paper-drill/paper-50-0-2 paper-drill/paper-50-0-3 paper-drill/paper-50-1-0 paper-drill/paper-50-1-1 paper-drill/paper-50-1-2 paper-drill/paper-50-1-3,M.3.5.4,1.1905,
+ma,P,2026-09/8/4,0.011904761904761904,42,short,True,paper-drill/paper-42-0-0 paper-drill/paper-42-0-1 paper-drill/paper-42-0-2 paper-drill/paper-42-0-3,M.3.1.1,1.1905,
+ma,P,2026-09/8/5,0.011904761904761904,42,open,False,,M.3.1.1,1.1905,missing open
+ma,P,2026-09/8/6,0.011904761904761904,42,pair,False,,M.3.1.1,1.1905,missing pair
+ma,P,2026-09/8/7,0.011904761904761904,49,short,False,,M.3.5.2,1.1905,missing short
+ma,P,2026-09/8/8,0.011904761904761904,49,gaps,False,,M.3.5.2,1.1905,missing gaps
+ma,P,2026-09/9/1,0.011904761904761904,2,open,False,,M.3.1.3,1.1905,missing open
+ma,P,2026-09/9/2,0.011904761904761904,46,open,True,paper-drill/paper-46-0-0 paper-drill/paper-46-0-1 paper-drill/paper-46-0-2 paper-drill/paper-46-0-3 paper-drill/paper-46-1-0 paper-drill/paper-46-1-1 paper-drill/paper-46-1-2 paper-drill/paper-46-1-3,M.3.4.1,1.1905,
+ma,P,2026-09/9/3,0.011904761904761904,46,open,True,paper-drill/paper-46-0-0 paper-drill/paper-46-0-1 paper-drill/paper-46-0-2 paper-drill/paper-46-0-3 paper-drill/paper-46-1-0 paper-drill/paper-46-1-1 paper-drill/paper-46-1-2 paper-drill/paper-46-1-3,M.3.4.1,1.1905,
+ma,P,2026-09/9/4,0.011904761904761904,46,pair,False,,M.3.4.1,1.1905,missing pair
+ma,P,2026-09/9/5,0.011904761904761904,17,open,True,paper-drill/paper-17-0-0 paper-drill/paper-17-0-1 paper-drill/paper-17-0-2 paper-drill/paper-17-0-3 paper-drill/paper-17-1-0 paper-drill/paper-17-1-1 paper-drill/paper-17-1-2 paper-drill/paper-17-1-3,M.3.2.4,1.1905,
+ma,P,2026-09/9/6,0.011904761904761904,17,plot,False,,M.3.2.4,1.1905,missing plot
+de,written,2026-05/1,0.041666666666666664,62,writing,True,write/de-paket-4/0,D.8.1,4.1667,
+de,written,2026-05/2,0.041666666666666664,58,writing,True,write/de-paket-3/1,D.10.2,4.1667,
+de,written,2026-05/3,0.041666666666666664,61,writing,True,write/de-paket-3/0,D.6.6,4.1667,
+de,written,2026-05/4,0.041666666666666664,59,writing,True,write/de-paket-1/1 write/de-paket-4/1,D.10.2,4.1667,
+de,written,2026-05/5,0.041666666666666664,57,writing,True,write/de-paket-1/0,D.10.1,4.1667,
+de,written,2026-05/6,0.041666666666666664,59,writing,True,write/de-paket-1/1 write/de-paket-4/1,D.10.2,4.1667,
+de,written,2026-09/1,0.041666666666666664,62,writing,True,write/de-paket-4/0,D.8.1,4.1667,
+de,written,2026-09/2,0.041666666666666664,63,writing,True,write/de-paket-2/1,D.12.2,4.1667,
+de,written,2026-09/3,0.041666666666666664,61,writing,True,write/de-paket-3/0,D.6.6,4.1667,
+de,written,2026-09/4,0.041666666666666664,59,writing,True,write/de-paket-1/1 write/de-paket-4/1,D.10.2,4.1667,
+de,written,2026-09/5,0.041666666666666664,57,writing,True,write/de-paket-1/0,D.10.1,4.1667,
+de,written,2026-09/6,0.041666666666666664,63,writing,True,write/de-paket-2/1,D.12.2,4.1667,
+de,oral,new presentation,0.25,66,speaking,True,presentation/de/de-paket-1 presentation/de/de-paket-2 presentation/de/de-paket-3 presentation/de/de-paket-4,D.4.3,25.0,
+de,oral,defend own writing,0.25,66,speaking,True,hall/DM/0/0 hall/DM/0/1 hall/DM/0/2 hall/DM/0/3 hall/DM/1/0 hall/DM/1/1 hall/DM/1/2 hall/DM/1/3 hall/DM/2/0 hall/DM/2/1 hall/DM/2/2 hall/DM/2/3,D.4.3,25.0,
+en,monologue,1,0.05,67,speaking,True,talk/talk-1,E.3.6,5.0,
+en,interaction,1,0.05,67,speaking,True,follow/talk-1/0 follow/talk-1/1 follow/talk-1/2,E.3.6,5.0,
+en,monologue,2,0.05,68,speaking,True,talk/talk-2,E.4.2,5.0,
+en,interaction,2,0.05,68,speaking,True,follow/talk-2/0 follow/talk-2/1 follow/talk-2/2,E.4.2,5.0,
+en,monologue,3,0.05,69,speaking,True,talk/talk-3,E.4.6,5.0,
+en,interaction,3,0.05,69,speaking,True,follow/talk-3/0 follow/talk-3/1 follow/talk-3/2,E.4.6,5.0,
+en,monologue,4,0.05,70,speaking,True,talk/talk-4,E.3.3,5.0,
+en,interaction,4,0.05,70,speaking,True,follow/talk-4/0 follow/talk-4/1 follow/talk-4/2,E.3.3,5.0,
+en,monologue,5,0.05,71,speaking,True,talk/talk-5,E.4.4,5.0,
+en,interaction,5,0.05,71,speaking,True,follow/talk-5/0 follow/talk-5/1 follow/talk-5/2,E.4.4,5.0,
+en,monologue,6,0.05,72,speaking,True,talk/talk-6,E.4.3,5.0,
+en,interaction,6,0.05,72,speaking,True,follow/talk-6/0 follow/talk-6/1 follow/talk-6/2,E.4.3,5.0,
+en,monologue,7,0.05,73,speaking,True,talk/talk-7,E.4.5,5.0,
+en,interaction,7,0.05,73,speaking,True,follow/talk-7/0 follow/talk-7/1 follow/talk-7/2,E.4.5,5.0,
+en,monologue,8,0.05,74,speaking,True,talk/talk-8,E.3.1,5.0,
+en,interaction,8,0.05,74,speaking,True,follow/talk-8/0 follow/talk-8/1 follow/talk-8/2,E.3.1,5.0,
+en,monologue,9,0.05,75,speaking,True,talk/talk-9,E.4.2,5.0,
+en,interaction,9,0.05,75,speaking,True,follow/talk-9/0 follow/talk-9/1 follow/talk-9/2,E.4.2,5.0,
+en,monologue,10,0.05,76,speaking,True,talk/talk-10,E.3.11,5.0,
+en,interaction,10,0.05,76,speaking,True,follow/talk-10/0 follow/talk-10/1 follow/talk-10/2,E.3.11,5.0,
+bw,written,real company project,0.2,80,project,True,project/full/decision-01,B.3.10.4,20.0,
+bw,presentation,present own work,0.2,82,speaking,True,hall/BP/0/0 hall/BP/0/1 hall/BP/0/2 hall/BP/0/3 hall/BP/1/0 hall/BP/1/1 hall/BP/1/2 hall/BP/1/3 hall/BP/2/0 hall/BP/2/1 hall/BP/2/2 hall/BP/2/3,B.3.10.4,20.0,
+bw,oral,1,0.06666666666666667,84,speaking,True,case/case-1-1/0 case/case-1-2/0 case/case-1-3/0 case/case-1-4/0 case/case-1-5/0,B.3.10.6,6.6667,
+bw,oral,2,0.06666666666666667,85,speaking,True,case/case-2-1/0 case/case-2-2/0 case/case-2-3/0 case/case-2-4/0 case/case-2-5/0,B.3.10.6,6.6667,
+bw,oral,3,0.06666666666666667,86,speaking,True,case/case-3-1/0 case/case-3-2/0 case/case-3-3/0 case/case-3-4/0 case/case-3-5/0,B.3.10.6,6.6667,
+bw,oral,4,0.06666666666666667,87,speaking,True,case/case-4-1/0 case/case-4-2/0 case/case-4-3/0 case/case-4-4/0 case/case-4-5/0,B.3.10.5,6.6667,
+bw,oral,5,0.06666666666666667,88,speaking,True,case/case-5-1/0 case/case-5-2/0 case/case-5-3/0 case/case-5-4/0 case/case-5-5/0,B.3.10.2,6.6667,
+bw,oral,6,0.06666666666666667,89,speaking,True,case/case-6-1/0 case/case-6-2/0 case/case-6-3/0 case/case-6-4/0 case/case-6-5/0,B.3.10.4,6.6667,
+bw,oral,7,0.06666666666666667,90,speaking,True,case/case-7-1/0 case/case-7-2/0 case/case-7-3/0 case/case-7-4/0 case/case-7-5/0,B.3.10.3,6.6667,
+bw,oral,8,0.06666666666666667,91,speaking,True,case/case-8-1/0 case/case-8-2/0 case/case-8-3/0 case/case-8-4/0 case/case-8-5/0,B.3.10.3,6.6667,
+bw,oral,9,0.06666666666666667,92,speaking,True,case/case-9-1/0 case/case-9-2/0 case/case-9-3/0 case/case-9-4/0 case/case-9-5/0,B.3.10.7,6.6667,

@@ -8,7 +8,15 @@ var labn=12
 var query_value=0.0
 const PHASES={"intro":0,"lesson":1,"guide":2,"hint":2,"solved":2,"transfer":3,"follow":3,"judge":3,"end":4,"review":4,"reveal":4,"rationale":4,"reflection":4,"own":4}
 
+func mission_evidence():
+	var part=run.phase
+	if part=="hint":part="guide"
+	if part=="review" and int(run.get("version",0))%2==1 and mid in alt:part="alt"
+	if part=="follow":part+="%d"%int(run.follow)
+	return "mission/"+mid+"/"+part
+
 func play_view():
+	if run.phase in ["intro","guide","hint","review","transfer","follow","rationale","own"]:Journal.begin(self,mission_evidence())
 	var here=run.phase
 	var duel=here in ["review","reveal","rationale","reflection","own"]
 	page("fox" if duel else active,.0)
@@ -92,6 +100,7 @@ func choice_view(p):
 
 func choose(i):
 	if run.phase=="intro":
+		Journal.mark(self,mission_evidence(),i==task.right,null,false,{"choice":i})
 		timing.finish("hit" if i==task.right else "miss")
 		run["guess"]=i
 		if i!=task.right:fault()
@@ -101,10 +110,12 @@ func choose(i):
 		s.marks[mid]=m
 		progress_step("lesson")
 	elif run.phase=="review":
+		Journal.mark(self,mission_evidence(),i==recall_item().key,null,false,{"choice":i,"review":true})
 		timing.finish("hit" if i==recall_item().key else "miss")
 		run.reply=i
 		progress_step("rationale")
 	elif run.phase in ["guide","hint"]:
+		Journal.mark(self,mission_evidence(),i==task.correct,null,run.assist,{"choice":i})
 		if i==task.correct:
 			timing.finish("hit" if not run.assist else "miss")
 			run["guided"]=true
@@ -123,6 +134,7 @@ func choose(i):
 			progress_step("hint" if run.errors<2 else "solved")
 
 func reveal_guide():
+	Journal.mark(self,mission_evidence(),false,null,true,{"kind":"reveal"})
 	timing.finish("miss")
 	run.assist=true
 	progress_step("solved")
@@ -253,6 +265,7 @@ func submit_transfer():
 			return
 		var distance=absf(raw.to_float()-task.value)
 		var ok=distance<=task.eps
+		Journal.mark(self,mission_evidence(),ok,null,run.trial>0 or run.get("assist",false),{"work":true,"first":run.trial==0})
 		run["math_ok"]=ok
 		if not ok:
 			fault()
@@ -269,6 +282,7 @@ func submit_transfer():
 		timing.finish("hit" if ok and int(run.trial)==0 else "miss")
 		progress_step("judge")
 	else:
+		Journal.mark(self,mission_evidence(),null,null,run.assist,{"kind":"open"})
 		timing.finish("text")
 		progress_step("follow")
 
@@ -285,6 +299,7 @@ func submit_follow():
 	if words(run.extra)<2:
 		setmsg("Add your key point." if active=="en" else loc("Ein paar Stichworte fehlen noch."))
 	else:
+		Journal.mark(self,mission_evidence(),null,null,null,{"kind":"open"})
 		timing.finish("text")
 		progress_step("judge")
 
@@ -294,7 +309,9 @@ func judge_view(p):
 	var words_used=("\n\n".join([run.num,run.answer,run.extra])).strip_edges()
 	var readback=field(21,66,457,280,"",words_used,own,true)
 	readback.editable=false
-	txt(loc("Welcher Schritt fehlt? Zeige für jeden Haken die passende Stelle in deiner Antwort."),24,365,451,105,22,PAPER,"strong",own)
+	var cue=preload("res://learning/open_guides.gd").get_note("mission/"+mid+"/follow"+str(int(run.get("follow",0))))
+	if cue.is_empty():cue=loc("Welcher Schritt fehlt? Zeige für jeden Haken die passende Stelle in deiner Antwort.")
+	txt(cue,24,355,451,126,21,PAPER,"strong",own)
 	tag(loc("Muster   /   Vergleiche deinen Weg"),42,151,686,p)
 	btn(loc("Vergrößern"),735,147,218,42,read_own,"ghost",19,p,"mine")
 	var b=box(40,208,915,221,PAPER,GOLD,12,p)
@@ -472,6 +489,7 @@ func check_reason():
 	if words(run.answer)<3:
 		setmsg("Explain your reason first." if active=="en" else loc("Begründe deine Wahl, bevor du vergleichst."))
 		return
+	Journal.mark(self,mission_evidence(),null,null,null,{"kind":"open"})
 	timing.finish("text")
 	if int(run.reply)==recall_item().key:progress_step("reflection")
 	else:check_recall(int(run.reply),false)
@@ -488,6 +506,7 @@ func extra_case(ok):
 	if ok and not original:
 		setmsg(loc("Dieses Beispiel ist schon bekannt. Verwende einen neuen Fall."))
 		return
+	Journal.mark(self,mission_evidence(),null,null,null,{"kind":"open" if ok else "skip"})
 	if ok:
 		m.seal=true
 		m.held=true

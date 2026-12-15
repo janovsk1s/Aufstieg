@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b121e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="FLUX">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="description" content="Learn and practise maths, German, English, business and Latvian offline in short sessions.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; script-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'">
+  <title>FLUX · Academy</title>
+  <link rel="icon" href="flux.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="phone.css">
+  <link rel="stylesheet" href="sessions.css">
+</head>
+<body>
+  <div id="shell">
+    <main id="screen">
+      <div class="boot"><img src="flux.svg" width="70" height="70" alt="FLUX"><h1>FLUX</h1>
+        <p>Opening Academy…</p><noscript>Enable JavaScript to run the offline lessons.</noscript>
+      </div>
+    </main>
+    <nav id="nav" aria-label="FLUX"></nav>
+  </div>
+  <div role="status" id="toast" aria-live="polite"></div>
+  <div id="overlay" hidden></div>
+  <input type="file" id="restore" accept=".json,application/json" hidden>
+  <script src="lessons.js"></script>
+  <script src="study.js"></script>
+  <script src="rush.js"></script>
+  <script src="visual.js"></script>
+  <script src="storage.js"></script>
+  <script src="handoff.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

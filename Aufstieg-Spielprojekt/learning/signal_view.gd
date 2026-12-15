@@ -1,10 +1,14 @@
 extends RefCounted
 
+const Trace=preload("res://learning/answer_journal.gd")
+
 ## A stationary choice task. It has no access to the runner or its records.
 const Task=preload("res://learning/signals.gd")
 const LIVE=["waiting","release","presenting","live","feedback"]
 var g
+var origin="today"
 var task=Task.new()
+var logged_trial=-1
 var cards=[]
 var pad=[]
 var cue
@@ -13,42 +17,57 @@ var block_label
 var counter
 var progress
 var saved=false
+var benchmark=""
+var layout="DFJK"
+var active_keys=[KEY_D,KEY_F,KEY_J,KEY_K]
+
+func start_check(step):
+	benchmark=step
+	origin="checks"
+	start()
 
 func open(game):
 	g=game
+	benchmark=""
 	task.state="idle"
 	task.ticket+=1
 	menu()
 
 func history():
-	return g.s.get("signal_checks",[]).filter(func(r):return int(r.get("protocol",0))==Task.VERSION and r.get("device","")=="keyboard" and int(r.n)==Task.TOTAL)
+	var selected=g.bindings.signal_layout(g)
+	return g.s.get("signal_checks",[]).filter(func(r):return int(r.get("protocol",0))==Task.VERSION and r.get("device","")=="keyboard" and int(r.n)==Task.TOTAL and r.get("layout","DFJK")==selected)
 
 func ms(n):
 	return "—" if n<0 else str(roundi(n))+" ms"
 
 func heading(title):
 	g.page("flat")
-	g.btn(g.loc("‹   Heute"),53,39,185,59,g.go.bind("today"),"ghost",21,null,"back")
+	g.btn(g.loc("‹   Heute") if origin=="today" else g.loc("‹   Zurück"),53,39,185,59,g.go.bind(origin),"ghost",21,null,"back")
 	g.tag(g.loc("Reaktion    /    Tastatur    /    01"),277,53,600,null,g.GREEN)
 	g.glyph("logo",1471,35,75,69,g.SUN)
 	g.txt(title,49,124,1455,117,89,g.PAPER,"race")
 
 func menu():
+	if benchmark:
+		benchmark=""
+		g.checks.return_metric("reaction")
+		return
 	task.state="idle"
+	layout=g.bindings.signal_layout(g)
 	heading(g.loc("SIGNALTEST"))
 	var p=g.box(56,269,804,571,g.BLUE,g.CLEAR,0)
 	g.tag(g.loc("Vier Felder    /    Vier Tasten"),37,32,710,p,g.PAPER)
 	for i in 4:
 		var tile=g.box(39+184*i,106,171,157,g.SUN if i==2 else g.INK,g.CLEAR,2,p)
-		g.txt(Task.LETTERS[i],0,0,171,152,91,g.INK if i==2 else g.PAPER,"race",tile,1)
+		g.txt(layout[i],0,0,171,152,91,g.INK if i==2 else g.PAPER,"race",tile,1)
 	g.txt(g.loc("Drücke die Taste des hellen Feldes. Nur der erste Druck zählt. Warte vor jedem Versuch auf das Signal."),40,294,720,122,28,g.PAPER,"strong",p)
 	g.btn(g.loc("8 Proben starten    /    Enter    ›"),39,454,725,76,start,"gold",26,p,"signal_start")
 	var r=g.box(883,269,659,571,Color("20242c"),g.CLEAR,0)
 	g.tag(g.loc("Danach    /    2 × 24 Signale"),35,31,590,r,g.SUN)
-	g.txt(g.loc("Zuerst genau, dann schnell. Lege links zwei Finger auf D und F, rechts auf J und K. Wiederholungen sind möglich. Du hast pro Signal 1,8 Sekunden."),35,85,586,144,24,g.PAPER,"body",r)
+	g.txt(("Place one finger on each key. The same key can repeat. You have 1.8 seconds per signal." if g.english else "Lege einen Finger auf jede Taste. Dieselbe Taste kann zweimal folgen. Du hast pro Signal 1,8 Sekunden."),35,85,586,144,24,g.PAPER,"body",r)
 	g.line(36,245,584,r)
 	var past=history()
-	g.tag(g.loc("Letzter Test auf diesem PC"),35,268,595,r,g.GREEN)
+	g.tag(("Last test" if g.english else "Letzter Test")+"    /    "+layout,35,268,595,r,g.GREEN)
 	var text=g.loc("Dein erster Vergleichswert entsteht nach 48 Signalen.")
 	if not past.is_empty():
 		var last=past.back()
@@ -59,7 +78,10 @@ func menu():
 	if g.keys.keyboard:g.keys.select(g.hooks.signal_start)
 
 func start():
+	layout=g.bindings.signal_layout(g,not benchmark.is_empty())
+	for i in 4:active_keys[i]=layout.unicode_at(i)
 	saved=false
+	logged_trial=-1
 	task.start(Time.get_ticks_usec())
 	build()
 
@@ -72,7 +94,7 @@ func build():
 	g.page("flat")
 	task.held.clear()
 	for i in 4:
-		if Input.is_key_pressed(Task.KEYS[i]):task.held[i]=true
+		if Input.is_key_pressed(active_keys[i]):task.held[i]=true
 	g.btn(g.loc("Pause    /    Esc"),1321,43,222,62,pause,"ghost",22,null,"signal_pause")
 	g.glyph("logo",57,40,67,65,g.SUN)
 	block_label=g.txt("",147,33,795,79,31,g.PAPER,"strong")
@@ -84,9 +106,9 @@ func build():
 	for i in 4:
 		var x=172+313*i+(15 if i>=2 else 0)
 		var stationary=g.box(x,343,294,286,Color("1d222b"),g.BORDER,3)
-		g.txt(Task.LETTERS[i],0,0,294,268,142,Color("939eac"),"race",stationary,1)
+		g.txt(layout[i],0,0,294,268,142,Color("939eac"),"race",stationary,1)
 		var active=g.box(x,343,294,286,g.SUN,g.CLEAR,3)
-		g.txt(Task.LETTERS[i],0,0,294,268,142,g.INK,"race",active,1)
+		g.txt(layout[i],0,0,294,268,142,g.INK,"race",active,1)
 		g.box(36,251,222,7,g.INK,g.CLEAR,0,active)
 		cards.append(active)
 		pad.append(g.box(x+42,650,210,7,g.BORDER,g.CLEAR,0))
@@ -95,6 +117,13 @@ func build():
 	refresh()
 
 func refresh():
+	if task.state=="feedback" and logged_trial!=task.index:
+		logged_trial=task.index
+		var r=task.last
+		var phase="warm" if task.index<Task.WARM else "trial"
+		var age=r.ms*.001 if r.ms>=0 else (Task.LIMIT_US*.000001 if r.outcome=="omitted" else null)
+		Trace.mark(g,"signal/"+phase+"/"+str(r.key),r.outcome=="hit",age,false,
+			{"step":task.index,"kind":"timeout" if r.outcome=="omitted" else "answer"})
 	if task.state=="done":
 		finish()
 		return
@@ -123,12 +152,19 @@ func refresh():
 		var out=task.last.outcome
 		cue.text={"hit":g.loc("TREFFER"),"wrong":g.loc("FALSCHE TASTE"),"early":g.loc("VOR DEM SIGNAL"),"fast":g.loc("ZU FRÜH"),"omitted":g.loc("ZEIT VORBEI")}[out]
 		cue.add_theme_color_override("font_color",g.GREEN if out=="hit" else g.RED)
-		note.text=ms(task.last.ms) if out=="hit" else g.loc("Gesucht war   ")+Task.LETTERS[task.last.key]
+		note.text=ms(task.last.ms) if out=="hit" else g.loc("Gesucht war   ")+layout[task.last.key]
 		if out in ["early","fast"]:note.text=g.loc("Warte auf das helle Feld.")
 		pad[task.last.key].visible=out not in ["early","fast"]
 
 func presented(token):
-	if g.screen=="signals" and not g.focus_pending:task.presented(token,Time.get_ticks_usec())
+	if g.screen!="signals" or g.focus_pending or task.state!="presenting" or token!=task.ticket:return
+	task.presented(token,Time.get_ticks_usec())
+	# A stalled draw can pause the task inside the render callback. The
+	# regular tick no longer runs in that state, so replace the cue here.
+	if task.state=="paused":show_stalled_pause.call_deferred(task.ticket)
+
+func show_stalled_pause(token):
+	if g.screen=="signals" and task.state=="paused" and token==task.ticket:intermission()
 
 func tick():
 	if task.state not in LIVE:return
@@ -158,7 +194,7 @@ func intermission():
 
 func input(e):
 	if not e is InputEventKey:return false
-	var key=Task.KEYS.find(e.keycode)
+	var key=active_keys.find(e.keycode)
 	if task.state in LIVE:
 		if e.keycode==KEY_ESCAPE and e.pressed and not e.echo:
 			pause()
@@ -171,7 +207,7 @@ func input(e):
 		return e.keycode!=KEY_TAB and e.keycode not in [KEY_ENTER,KEY_KP_ENTER,KEY_SPACE]
 	if not e.pressed or e.echo:return false
 	if e.keycode==KEY_ESCAPE:
-		if task.state=="idle":g.go("today")
+		if task.state=="idle":g.go(origin)
 		else:menu()
 		return true
 	if e.keycode in [KEY_ENTER,KEY_KP_ENTER] and not is_instance_valid(g.keys.owner()):
@@ -183,7 +219,15 @@ func input(e):
 
 func finish():
 	var result=task.summary()
+	result.layout=layout
 	if result.n!=Task.TOTAL:return
+	if benchmark:
+		if saved:return
+		saved=true
+		var final=g.checks.record_check("reaction",benchmark,result)
+		benchmark=""
+		g.checks.return_metric("reaction",final)
+		return
 	if not saved:
 		result.day=g.day
 		if not g.s.has("signal_checks"):g.s.signal_checks=[]
@@ -215,7 +259,7 @@ func show_result(result):
 	g.txt(g.loc("Nur richtige Erstreaktionen zählen zur Zeit. Tastatur und Bildschirm beeinflussen diese Softwaremessung. Sie gilt für diese Aufgabe."),60,681,1470,57,20,g.MUTED,"body")
 	g.btn(g.loc("Alle Tests   ›"),56,772,439,77,archive,"ghost",24,null,"signal_history")
 	g.btn(g.loc("Noch einmal"),510,772,438,77,start,"teal",24,null,"again")
-	g.btn(g.loc("Zurück zu Heute   ›"),966,772,575,77,g.go.bind("today"),"gold",24,null,"signal_exit")
+	g.btn(g.loc("Zurück zu Heute   ›") if origin=="today" else g.loc("Zurück"),966,772,575,77,g.go.bind(origin),"gold",24,null,"signal_exit")
 
 func archive():
 	task.state="archive"

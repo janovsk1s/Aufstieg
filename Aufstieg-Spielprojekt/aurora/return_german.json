@@ -1,0 +1,267 @@
+[
+  {
+    "id": "aur_de_01",
+    "kind": "text",
+    "title": "Idas Nachtrag vom Nordkai",
+    "prompt": "Ida meldet der Sternwarte: „Die Ersatzlinsen sind erst am Abend eingelangt.“ Für das Funkbuch brauchst du ihre Aussage in indirekter Rede. „Ida meldet, die Ersatzlinsen ___.“",
+    "ask": "Nur die Lücke ohne Punkt. Verwende den Konjunktiv I. Behalte Wortlaut und Zeitangabe bei.",
+    "answers": [
+      "seien erst am Abend eingelangt"
+    ],
+    "why": "„Einlangen“ bildet das Perfekt mit „sein“. Der Plural „die Ersatzlinsen“ verlangt „seien“. Die Zeitangabe steht zwischen dem Hilfsverb und dem Partizip."
+  },
+  {
+    "id": "aur_de_02",
+    "kind": "text",
+    "title": "Der Wagen im Depot",
+    "prompt": "Die Talstation hat den Wagen gefunden. Emil hat mit diesem Wagen die leeren Kisten abgeholt. Ergänze den Einschub. „Der Wagen, ___, steht jetzt im Depot.“",
+    "ask": "Nur der Relativsatz ohne Kommas. Beginne mit „mit“, nimm eine Form von „der“ und behalte den Wortlaut bei.",
+    "answers": [
+      "mit dem Emil die leeren Kisten abgeholt hat"
+    ],
+    "why": "Die Präposition gehört in den Relativsatz. „Mit“ verlangt den Dativ, daher „mit dem“. Das Hilfsverb „hat“ rückt ans Ende. Der Satz erklärt, welchen Wagen die Talstation meint."
+  },
+  {
+    "id": "aur_de_03",
+    "kind": "text",
+    "title": "Der Stern auf dem Deckel",
+    "prompt": "Die Pension sucht jetzt einen Koffer. Auf seinem Deckel ist ein Stern eingeritzt. Ergänze die Ortsangabe. „Bitte bringt den Koffer, ___ ein Stern eingeritzt ist, zur Pension.“",
+    "ask": "Ersetze „seinem“ durch ein Relativpronomen im Genitiv. Gib die drei Wörter ab „auf“ ein.",
+    "answers": [
+      "auf dessen Deckel"
+    ],
+    "why": "„Dessen“ verweist auf den Koffer und nennt den Besitzer des Deckels. Die Ortsangabe „auf dem Deckel“ steht im Dativ. Das ändert den Genitiv des Relativpronomens nicht."
+  },
+  {
+    "id": "aur_de_04",
+    "kind": "text",
+    "title": "Das unscharfe Bild",
+    "prompt": "Die Sternwarte hat neue Fotoplatten erhalten. Das Bild vom See bleibt unscharf. Für das Funkbuch soll die Lieferung als Einräumung vor dem unerwarteten Ergebnis stehen.",
+    "ask": "Ein Satz mit „Obwohl die Sternwarte“. Behalte Zeitformen und Wörter bei. Mit Komma und Punkt.",
+    "answers": [
+      "Obwohl die Sternwarte neue Fotoplatten erhalten hat, bleibt das Bild vom See unscharf."
+    ],
+    "why": "„Obwohl“ leitet den Nebensatz ein. Das Hilfsverb „hat“ schließt ihn ab. Der ganze Nebensatz besetzt die erste Stelle, deshalb folgt nach dem Komma sofort „bleibt“."
+  },
+  {
+    "id": "aur_de_05",
+    "kind": "text",
+    "title": "Die Poststelle fragt nach",
+    "prompt": "Im Funkbuch steht: „Die Klinik rechnet mit einer Verzögerung.“ Der Poststelle fehlt die Angabe nach „mit“. Frag nach der erwarteten Sache.",
+    "ask": "Frage direkt mit „wo-“ und der passenden Präposition. Ersetze nur „mit einer Verzögerung“. Mit Fragezeichen.",
+    "answers": [
+      "Womit rechnet die Klinik?"
+    ],
+    "why": "„Rechnen“ bindet die Erwartung mit „mit“ an. Bei einer Sache wird daraus das Fragewort „womit“. Das gebeugte Verb steht direkt dahinter, danach folgt das Subjekt."
+  },
+  {
+    "id": "aur_de_06",
+    "kind": "text",
+    "title": "Getrennte Ziele",
+    "prompt": "Im Frachtbuch stehen zwei Zeilen. „Wir liefern die Lampen an die Talstation. Wir liefern die Akkus an die Sternwarte.“ Fasse beide Aufträge zusammen. „Wir liefern ___.“",
+    "ask": "Nur die Lücke ohne Punkt. Verbinde beide Sendungen samt Ziel mit „sowohl … als auch“. Lampen zuerst, wortgetreu.",
+    "answers": [
+      "sowohl die Lampen an die Talstation als auch die Akkus an die Sternwarte"
+    ],
+    "why": "Die beiden Teile haben denselben Aufbau. Auf die Fracht folgt jeweils das Ziel. Das Bindewortpaar verbindet gleichrangige Satzteile ohne Komma. So bleibt jede Sendung ihrem Ziel zugeordnet."
+  },
+  {
+    "id": "aur_de_07",
+    "kind": "text",
+    "title": "Zwei Pilotinnen am Steg",
+    "prompt": "Die Bergstation sucht zwei Botinnen. Das Team hat den Pilotinnen die Briefe anvertraut. Ergänze den Hinweis für die Abholung. „Die Pilotinnen, ___, warten am Steg.“",
+    "ask": "Nur der Relativsatz ohne Kommas. Ersetze „den Pilotinnen“ durch eine Form von „die“. Behalte das Perfekt.",
+    "answers": [
+      "denen das Team die Briefe anvertraut hat"
+    ],
+    "why": "Man vertraut jemandem etwas an. Die Briefe sind das Akkusativobjekt, die Pilotinnen das Dativobjekt. Der Dativ Plural des Relativpronomens lautet „denen“."
+  },
+  {
+    "id": "aur_de_08",
+    "kind": "text",
+    "title": "Namen hinter der Scheibe",
+    "prompt": "Emil sortierte die Pakete. Gleichzeitig schrieb Ida die Namen von der Scheibe ab. Halte den Ablauf für die Hütte in einem Satz fest.",
+    "ask": "Beginne mit „Während Emil“. Streiche „Gleichzeitig“, behalte sonst den Wortlaut bei. Mit Komma und Punkt.",
+    "answers": [
+      "Während Emil die Pakete sortierte, schrieb Ida die Namen von der Scheibe ab."
+    ],
+    "why": "„Während“ zeigt, dass sich die Vorgänge zeitlich überschneiden. Der Nebensatz endet mit „sortierte“. Im Hauptsatz bildet „schrieb … ab“ die Satzklammer um Ida und die weiteren Angaben."
+  },
+  {
+    "id": "aur_de_09",
+    "kind": "text",
+    "title": "Die Wirte packen an",
+    "prompt": "Die Wirte melden: „Wir bringen die Glocken zur Seilbahn und nehmen die Kiste mit.“ Ergänze die indirekte Rede. „Die Wirte melden, sie ___.“",
+    "ask": "Nur die Lücke ohne Punkt. Wortgetreu im Konjunktiv II als Ersatzform, ohne „würden“ und ohne zweites „sie“.",
+    "answers": [
+      "brächten die Glocken zur Seilbahn und nähmen die Kiste mit"
+    ],
+    "why": "In der dritten Person Plural klingen „bringen“ und „nehmen“ im Konjunktiv I wie im Indikativ. „Brächten“ und „nähmen“ kennzeichnen die Wiedergabe. Die Vorsilbe von „mitnehmen“ bleibt am Schluss."
+  },
+  {
+    "id": "aur_de_10",
+    "kind": "text",
+    "title": "Verspätung am Klinikschalter",
+    "prompt": "Die Klinik fragt nach der Verzögerung. Das Lager musste jeden Karton einzeln wiegen. Formuliere den Grund ohne Nennung des Lagers. „Die Abholung dauerte länger, weil ___.“",
+    "ask": "Nur die Lücke ohne Punkt. Vorgangspassiv im Präteritum mit „müssen“. Beginne mit „jeder Karton“.",
+    "answers": [
+      "jeder Karton einzeln gewogen werden musste"
+    ],
+    "why": "Das frühere Akkusativobjekt wird zum Subjekt „jeder Karton“. Das Passiv braucht „gewogen werden“. Im weil-Satz schließt das gebeugte Modalverb „musste“ die Verbgruppe ab."
+  },
+  {
+    "id": "aur_de_11",
+    "kind": "text",
+    "title": "Jause am Fenster",
+    "prompt": "Die Hütte ergänzt die Speisekarte. „Steirisches Weckerl“ ist die Bezeichnung für die Beilage. Sie ist heute knusprig. „Wir servieren die Suppe mit ___.“",
+    "ask": "Nur die Lücke ohne Komma oder Punkt. Beuge „ein – knusprig – steirisch – Weckerl“ in dieser Reihenfolge.",
+    "answers": [
+      "einem knusprigen steirischen Weckerl"
+    ],
+    "why": "„Mit“ verlangt den Dativ. Das sächliche „Weckerl“ erhält den Artikel „einem“. Er zeigt den Fall bereits an, deshalb enden beide folgenden Adjektive auf „-en“."
+  },
+  {
+    "id": "aur_de_12",
+    "kind": "text",
+    "title": "Der versiegelte Umschlag",
+    "prompt": "Die Sternwarte funkt: „Der Umschlag wurde neu versiegelt. Gleich danach verließ er die Kuppel.“ Bring die Reihenfolge auf den Punkt. „Sobald ___, verließ er die Kuppel.“",
+    "ask": "Nur die Lücke ohne Komma. Beginne mit „der Umschlag“. Verwende das Plusquamperfekt im Vorgangspassiv.",
+    "answers": [
+      "der Umschlag neu versiegelt worden war"
+    ],
+    "why": "Das Versiegeln war schon abgeschlossen, als der Umschlag die Kuppel verließ. Im Plusquamperfekt Passiv steht „war … versiegelt worden“. Im Nebensatz rückt „war“ hinter „worden“."
+  },
+  {
+    "id": "aur_de_13",
+    "kind": "text",
+    "title": "Die Liste für den Rückflug",
+    "prompt": "Am Schalter bleibt wenig Platz für den Eintrag. „Die Talstation prüft die Namen der Gäste, die gestern ins Tal zurückgekehrt sind.“ Verdichte den Relativsatz zu einem Attribut. „Die Talstation prüft die Namen ___.“",
+    "ask": "Nur die Lücke ohne Punkt. Mit „der“ beginnen, Partizip II verwenden, „gestern ins Tal“ beibehalten.",
+    "answers": [
+      "der gestern ins Tal zurückgekehrten Gäste"
+    ],
+    "why": "„Wessen Namen?“ verlangt hier den Genitiv Plural. Zwischen „der“ und „Gäste“ stehen die Angaben „gestern ins Tal“ und das gebeugte Partizip „zurückgekehrten“. Das Hilfsverb entfällt."
+  },
+  {
+    "id": "aur_de_14",
+    "kind": "text",
+    "title": "Vertauschte Pakete am Kai",
+    "prompt": "Die Hafenchefin berichtet: „Die Pakete wurden am Kai vertauscht.“ Wer das getan hat, ist unbekannt. Gib die Aussage als Bericht über einen abgeschlossenen Vorgang wieder. „Sie berichtet, dass ___.“",
+    "ask": "Nur die Lücke ohne Punkt. Beginne mit „die Pakete“. Konjunktiv I im Vorgangspassiv, Ort beibehalten.",
+    "answers": [
+      "die Pakete am Kai vertauscht worden seien"
+    ],
+    "why": "„Wurden vertauscht“ wird in der indirekten Rede zu „seien vertauscht worden“. „Seien“ gehört zum Plural „die Pakete“ und steht im dass-Satz ganz am Ende. Die handelnde Person bleibt offen."
+  },
+  {
+    "id": "aur_de_15",
+    "kind": "text",
+    "title": "Kamen beide Lichtzeichen an?",
+    "prompt": "Die Technikerin der Sternwarte fragt: „Hat die Hütte beide Lichtzeichen empfangen?“ Die Antwort steht noch aus. Ergänze den Satz im Protokoll. „Die Technikerin möchte wissen, ___.“",
+    "ask": "Nur die indirekte Entscheidungsfrage ohne Satzzeichen. Indikativ Perfekt, gleicher Wortlaut ab „die Hütte“.",
+    "answers": [
+      "ob die Hütte beide Lichtzeichen empfangen hat"
+    ],
+    "why": "Die direkte Frage erlaubt Ja oder Nein. Deshalb beginnt die indirekte Frage mit „ob“. Aus „Hat die Hütte … empfangen?“ wird im eingebetteten Satz „ob die Hütte … empfangen hat“."
+  },
+  {
+    "id": "aur_de_16",
+    "kind": "text",
+    "title": "Emils Fund im Schrank",
+    "prompt": "Im Fundbuch der Bergstation steht: „Nach der Entdeckung des Abholscheins durch Emil rief die Wirtin im Tal an.“ Verwandle die Entdeckung in einen Nebensatz. „Nachdem ___, rief die Wirtin im Tal an.“",
+    "ask": "Nur die Lücke ohne Komma. Beginne mit „Emil“, verwende „entdecken“ im Plusquamperfekt Aktiv.",
+    "answers": [
+      "Emil den Abholschein entdeckt hatte"
+    ],
+    "why": "„Durch Emil“ bezeichnet den Handelnden. Er wird zum Subjekt, „des Abholscheins“ zum Akkusativobjekt. „Entdeckt hatte“ zeigt, dass der Fund dem Anruf vorausging."
+  },
+  {
+    "id": "aur_de_17",
+    "kind": "text",
+    "title": "Wem fehlt ein Album?",
+    "prompt": "Die Klinik verständigt mehrere Familien. Jede von ihnen vermisst noch ein Fotoalbum. Im Rundschreiben fehlt die Verbindung zwischen den Sätzen. „Die Klinik verständigt ___ noch ein Fotoalbum fehlt.“",
+    "ask": "Nur die Lücke. Beuge „diejenigen“ und das Relativpronomen „die“ im Plural. Setze das Komma dazwischen.",
+    "answers": [
+      "diejenigen, denen"
+    ],
+    "why": "„Verständigen“ verlangt den Akkusativ Plural „diejenigen“. Im Relativsatz fehlt jemandem etwas. Dort steht „denen“ im Dativ, während „ein Fotoalbum“ das Subjekt ist."
+  },
+  {
+    "id": "aur_de_18",
+    "kind": "text",
+    "title": "Die Durchsage am Kai",
+    "prompt": "Die Anzeige am Kai blieb dunkel. Ida musste den Fahrplan vorlesen. Beschreibe, was ihr bei funktionierender Anzeige erspart geblieben wäre. „Hätte die Anzeige funktioniert, ___.“",
+    "ask": "Nur die Lücke ohne Punkt. Irreale Vergangenheit mit „müssen“. Wortfolge „Ida – den Fahrplan – nicht – vorlesen“.",
+    "answers": [
+      "hätte Ida den Fahrplan nicht vorlesen müssen"
+    ],
+    "why": "Der Rückblick verlangt „hätte“. Die Verneinung hebt die Notwendigkeit auf. Steht ein weiterer Infinitiv bei „müssen“, verwendet man den Ersatzinfinitiv „vorlesen müssen“."
+  },
+  {
+    "id": "aur_de_19",
+    "kind": "text",
+    "title": "Der späte Abzug",
+    "prompt": "Die Fotografin teilt der Sternwarte mit: „Ich konnte den Abzug erst am Abend schicken.“ Gib in indirekter Rede wieder, wann der Versand möglich war. „Die Fotografin erklärt, sie ___.“",
+    "ask": "Nur die Lücke ohne Punkt. Verwende den Konjunktiv I mit „können“. Übernimm die übrigen Wörter unverändert.",
+    "answers": [
+      "habe den Abzug erst am Abend schicken können"
+    ],
+    "why": "Die vergangene Möglichkeit steht in der indirekten Rede im Perfekt. „Sie“ meint eine Person, daher „habe“. Zu „schicken“ tritt der Ersatzinfinitiv „können“. „Könne“ allein würde die Zeit verschieben."
+  },
+  {
+    "id": "aur_de_20",
+    "kind": "text",
+    "title": "Eine offene Zustellfrage",
+    "prompt": "Das Berghotel fragt rückblickend: „Konnte die Poststelle den Brief vor der Abfahrt zustellen?“ Der neue Bericht soll offenlassen, wer zuständig war. „Das Hotel fragt, ___.“",
+    "ask": "Nur die Lücke ohne Punkt. Passiv mit „können“ im Präteritum. Beginne die indirekte Frage mit „ob der Brief“.",
+    "answers": [
+      "ob der Brief vor der Abfahrt zugestellt werden konnte"
+    ],
+    "why": "Das frühere Objekt „den Brief“ steht als Subjekt im Nominativ. „Zugestellt werden“ bezeichnet den Vorgang. „Konnte“ bleibt im Präteritum und schließt die indirekte Frage ab."
+  },
+  {
+    "id": "aur_de_21",
+    "kind": "text",
+    "title": "Schriftzug im Gegenlicht",
+    "prompt": "Auf dem Abzug vom Anleger verblasst der Schriftzug allmählich. Die Archivarin kann den Ort dennoch bestimmen. „Trotz ___ erkennt die Archivarin den Anleger.“",
+    "ask": "Nur die Lücke. Genitiv mit „der – allmählich – verblassen – Schriftzug“. Bilde ein Attribut mit Partizip I.",
+    "answers": [
+      "des allmählich verblassenden Schriftzugs",
+      "des allmählich verblassenden Schriftzuges"
+    ],
+    "why": "Das Verblassen dauert an, daher Partizip I. Nach „des“ erhält „verblassend“ die Endung „-en“. „Allmählich“ beschreibt den Vorgang und bleibt unverändert. „Schriftzugs“ und „Schriftzuges“ sind möglich."
+  },
+  {
+    "id": "aur_de_22",
+    "kind": "text",
+    "title": "Ein leerer Platz am Rahmen",
+    "prompt": "In der Sternwarte wird ein Bild restauriert. An seinem Rahmen fehlt der silberne Stern. Ersetze den zweiten Satz durch einen Einschub. „Das Bild, ___, wird restauriert.“",
+    "ask": "Nur der Relativsatz ohne Kommas. Beginne mit „an“. Ersetze „seinem“ durch ein Relativpronomen im Genitiv.",
+    "answers": [
+      "an dessen Rahmen der silberne Stern fehlt"
+    ],
+    "why": "„An“ bezeichnet einen Ort und gehört zu „Rahmen“. „Dessen“ drückt die Zugehörigkeit zum sächlichen „Bild“ aus. Das Subjekt des Relativsatzes ist „der silberne Stern“, das Verb „fehlt“ steht hinten."
+  },
+  {
+    "id": "aur_de_23",
+    "kind": "text",
+    "title": "Nach Kassaschluss",
+    "prompt": "Die Kassiererinnen der Bergbahn erklären: „Wir konnten die Briefe erst nach Kassaschluss zählen.“ Gib die Aussage in indirekter Rede wieder. „Die Kassiererinnen erklären, sie ___.“",
+    "ask": "Nur die Lücke ohne Punkt. Nutze den Konjunktiv II als Ersatzform und behalte „können“ sowie die Zeitangabe bei.",
+    "answers": [
+      "hätten die Briefe erst nach Kassaschluss zählen können"
+    ],
+    "why": "Im Plural ist „sie haben“ als Konjunktiv I nicht erkennbar. „Hätten“ kennzeichnet hier die Redewiedergabe. Auf „zählen“ folgt der Ersatzinfinitiv „können“. Die Einschränkung „erst“ bleibt erhalten."
+  },
+  {
+    "id": "aur_de_24",
+    "kind": "text",
+    "title": "Die letzte Unterschrift",
+    "prompt": "Die Talstation hatte die Liste berichtigt. Trotzdem durfte die Station sie nicht aushängen. Berichte über die Liste und lass die Handelnden weg. Behalte beide Zeitstufen bei.",
+    "ask": "Ein Satz im Vorgangspassiv mit „Obgleich die Liste“. Danach „durfte sie nicht“. Wortgetreu, mit Komma und Punkt.",
+    "answers": [
+      "Obgleich die Liste berichtigt worden war, durfte sie nicht ausgehängt werden."
+    ],
+    "why": "„Berichtigt worden war“ bezeichnet den schon abgeschlossenen Vorgang. Im Hauptsatz trägt „durfte“ das Präteritum. „Ausgehängt werden“ bleibt als passiver Infinitiv am Ende. „Sie“ verweist auf die Liste."
+  }
+]

@@ -1,5 +1,7 @@
 # Reicht Aufstieg für die Berufsreifeprüfung?
 
+[FLUX 2.6 · Aktueller Praxisplan mit Quellen und Grenzen auf Englisch](FLUX-Lernen.md). Der folgende frühere Bericht bezieht sich auf die jeweils genannte Ausgabe.
+
 **Mit Aufstieg allein würde ich mich nicht auf alle vier Prüfungen verlassen.** Die kurzen Aufgaben üben das Abrufen, machen Fehler sichtbar und helfen beim Rechnen unter Zeitdruck. Die Prüfung verlangt außerdem vollständige Texte, nachvollziehbare Lösungswege, freies Sprechen und ein eigenes Projekt. Bei zehn Wochenstunden ist der Sommertermin für alle vier Fächer riskant, vor allem wenn die mathematischen Grundlagen oder das Projekt noch fehlen.
 
 Beginne mit **zwei Stunden Spiel pro Woche** und nutze die übrigen acht für deine Projektarbeit, vollständige Aufgaben und Rückmeldungen. Das ist ein Vorschlag für die erste Woche. Ob es zeitlich reicht, entscheidet vor allem, was du jetzt schon ohne das Spiel lösen kannst. Bei größeren Lücken wäre es sinnvoll, einzelne Antritte auf einen späteren Termin zu verschieben. Entscheide anhand der unabhängigen Aufgaben und des Projektstands spätestens zur Anmeldung, für welche Fächer du tatsächlich antrittst.

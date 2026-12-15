@@ -51,7 +51,9 @@ func run_all():
 	if turbo:key(KEY_V)
 	# Progress is a fixture only. No completed runs and no save are needed.
 	m.records.unlocked=5
-	for stage in 6:
+	var endless="--endlos" in OS.get_cmdline_user_args()
+	if endless:await endless_retries(m,turbo)
+	for stage in (0 if endless else 6):
 		if stage>0:key(KEY_RIGHT)
 		key(KEY_ENTER)
 		check(g.screen=="chase" and g.runner.stage_id==stage,"Strecke "+str(stage))
@@ -100,3 +102,43 @@ func run_all():
 	print("RESTART   ",restarts,"   median %.2f ms   p95 %.2f ms   max %.2f ms"%[durations[restarts/2],durations[int(restarts*.95)],durations[-1]])
 	print("CHECKS   ",checks,"   FAILURES   ",failures)
 	quit(1 if failures>0 else 0)
+
+func endless_retries(m,turbo):
+	key(KEY_I)
+	key(KEY_ENTER)
+	await process_frame
+	var snapshots=[]
+	for i in 200:
+		# The inspection seed below must not enter the player's history.
+		var before=m.records.openings.front()
+		var stale=weakref(g.city.route_root.get_child(0))
+		g.runner.run_frame(.12)
+		if i%2==1:key(KEY_TAB)
+		var start=Time.get_ticks_usec()
+		key(KEY_R)
+		durations.append((Time.get_ticks_usec()-start)*.001)
+		restarts+=1
+		var r=g.runner
+		check(r.endless and r.turbo==turbo and r.race_time==0. and not r.paused,"Sofortstart")
+		check(r.waves.opening.moves[0]!=before.moves[0] and r.waves.opening.foe!=before.foe and r.waves.sky!=before.sky,"Neue erste Reaktion "+str(i))
+		check(m.records.openings.size()<=r.Waves.HISTORY and m.records.openings.front()==r.waves.opening,"Kurzer Verlauf")
+		await process_frame
+		await process_frame
+		check(stale.get_ref()==null,"Alte Strecke freigegeben")
+		if (i+1)%25!=0:continue
+		# Compare the same set of meshes after a run of random formations.
+		m.start_infinite(44112)
+		await process_frame
+		await process_frame
+		await process_frame
+		var snapshot=[get_node_count(),Performance.get_monitor(Performance.OBJECT_RESOURCE_COUNT),Performance.get_monitor(Performance.OBJECT_ORPHAN_NODE_COUNT)]
+		print("ENDLESS ",i+1," nodes/resources/orphans ",snapshot,"  static %.2f MiB   textures %.2f MiB"%[OS.get_static_memory_usage()/1048576.,RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TEXTURE_MEM_USED)/1048576.])
+		if snapshots.size()>=2:
+			check(snapshot[0]==snapshots[-1][0] and snapshot[2]==snapshots[-1][2],"Knoten bleiben stabil")
+			check(snapshot[1]<=snapshots[1][1]+4,"Begrenzte Ressourcen")
+		snapshots.append(snapshot)
+	key(KEY_ESCAPE)
+	g.hooks.flux_bank.pressed.emit()
+	key(KEY_ESCAPE)
+	key(KEY_ESCAPE)
+	check(g.screen=="flux" and m.menu=="levels","Levelwahl aus Endlos")

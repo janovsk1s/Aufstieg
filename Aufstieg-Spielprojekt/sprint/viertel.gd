@@ -1,7 +1,7 @@
 extends RefCounted
 
 ## Hand-placed landmarks and signage on the viaduct. All scenery stays outside
-## the three playable lanes. Reuse the mission portraits in the outdoor prints.
+## the three playable lanes. Reuse the four equipment panels in the prints.
 const Geo=preload("res://sprint/geo.gd")
 const Track=preload("res://sprint/kurs.gd")
 const BLACK=Color("111824")
@@ -14,9 +14,9 @@ const TURQUOISE=Color("218e8e")
 const COPPER=Color("38877c")
 const BRASS=Color("db9937")
 const GLASS=Color("152f59")
-const SKIN=preload("res://art/pulse/team.png")
+const SKIN=preload("res://art/horizon/equipment.png")
 var city
-var prints:StandardMaterial3D
+var prints:ShaderMaterial
 var rng:=RandomNumberGenerator.new()
 var trains=[]
 var boards=[]
@@ -26,10 +26,9 @@ var l
 func setup(world):
 	city=world
 	rng.seed=4014
-	prints=StandardMaterial3D.new()
-	prints.albedo_texture=SKIN
-	prints.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
-	prints.shading_mode=BaseMaterial3D.SHADING_MODE_UNSHADED
+	prints=ShaderMaterial.new()
+	prints.shader=preload("res://sprint/tafel.gdshader")
+	prints.set_shader_parameter("print_map",SKIN)
 
 func build(part:Node3D,index:int,concrete,lights):
 	g=concrete
@@ -80,8 +79,8 @@ func poster(part:Node3D,d:float,signum:int,who:int,width:float):
 	var origin:=Vector2((who%2)*.5,int(who/2)*.5)
 	var p:=centre+b.z*.035
 	display.quad(p-x-y,p+x-y,p+x+y,p-x+y,Color.WHITE,origin+Vector2(.009,.484),origin+Vector2(.491,.022))
-	var portrait=display.deploy(part,prints,false)
-	boards.append([portrait,night_sign(part,p,b,width,k,who)])
+	var print_panel=display.deploy(part,prints,false)
+	boards.append([print_panel,night_sign(part,p,b,width,k,who)])
 	# Ribbed cap and bright slashes are visible edge-on in the pass.
 	for j in 4:
 		var spot:=p+x*signum*.89-y*.98+b.z*.088+Vector3.UP*(.33+j*.23)
@@ -91,7 +90,7 @@ func poster(part:Node3D,d:float,signum:int,who:int,width:float):
 		l.box(pt,Vector3(.29,.169,.17),k,b)
 
 func night_sign(part,origin,b,width,tone,who):
-	# FLUX swaps the course portraits for illuminated race placards.
+	# FLUX swaps the equipment prints for illuminated race placards.
 	var board=Node3D.new()
 	part.add_child(board)
 	board.transform=Transform3D(b,origin)

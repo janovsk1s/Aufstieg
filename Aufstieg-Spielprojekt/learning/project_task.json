@@ -1,0 +1,44 @@
+{
+  "id": "decision-01",
+  "title": "Selbst erledigen oder vergeben?",
+  "brief": [
+    [
+      "01   Betrieb und Auftrag",
+      "Wähle mit einem Betrieb einen laufenden Prozess, etwa die Auslieferung. Vergleiche Eigenleistung mit einem Angebot von außen. Lege Zeitraum, Ziel, Umfang und Grenze der Entscheidung schriftlich fest. Stimme das echte Thema mit der Schule ab."
+    ],
+    [
+      "02   Handbuch",
+      "Plane Auftrag, Kontext, Umfeld, Arbeitspakete, Meilensteine, Personal und Kosten. Führe dein eigenes Tätigkeitsprotokoll mit Stunden. Bei VBS ist die erste Handbuchfassung binnen drei Wochen nach Anmeldung einzureichen."
+    ],
+    [
+      "03   Theorie und Belege",
+      "Begründe mit Fachliteratur, welche Kosten sich bei der Entscheidung ändern. Hole die Freigabe für echte Mengen, Zeiten, Kosten und das Angebot ein. Dokumentiere Quellen, Datum, Einheiten und Unsicherheiten getrennt von deinen Annahmen."
+    ],
+    [
+      "04   Rechnen und entscheiden",
+      "Vergleiche bei gleicher Menge und Leistung die relevanten Gesamtkosten beider Wege. Vermeide doppelte Fixkosten. Prüfe, wann ein anderer Preis oder eine andere Menge deine Empfehlung kippt. Besprich auch Qualität und Ausfallrisiko."
+    ],
+    [
+      "05   Abgeben und verteidigen",
+      "Schreibe die Arbeit selbst, bei VBS etwa 20–25 Textseiten, ungefähr je zur Hälfte Theorie und Praxis. Stelle die Empfehlung mit Tabelle und Grenzen vor. Prüfe Anhänge, Quellen, Protokoll und Scan mit der aktuellen Abgabeliste."
+    ],
+    [
+      "06   Zweite Kontrolle",
+      "Lass eine zweite Person Quelle, Rechnung und Gegenbeispiel an deiner Fassung prüfen. Sie nennt zu jedem Punkt die Seite und einen Befund. Korrigiere danach eine konkrete Stelle und gib der neuen Fassung eine eigene Kennung."
+    ]
+  ],
+  "checks": [
+    [
+      "Quelle finden",
+      "Wähle einen wichtigen Wert. Verfolge ihn bis zum freigegebenen Beleg. Stimmen Zeitraum, Einheit und Umfang?"
+    ],
+    [
+      "Rechnung wiederholen",
+      "Berechne die Entscheidung mit den belegten Daten neu. Stimmen Rechenweg, Einheiten und Ergebnis?"
+    ],
+    [
+      "Entscheidung prüfen",
+      "Ändere einen Preis oder eine Menge. Kann die Person erklären, ob und warum sich die Empfehlung ändert?"
+    ]
+  ]
+}

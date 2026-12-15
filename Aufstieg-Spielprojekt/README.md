@@ -1,22 +1,104 @@
-# Aufstieg · Wien 2091 · 2.4.0
+# FLUX · 2.9.0 für Windows
 
-[Quick start in English](../Quickstart.md) · [Research review](../Learning-review.md) · [Lerncheck](../Lerncheck.md)
+**[FLUX für Windows herunterladen](https://github.com/janovsk1s/Aufstieg/releases/download/v2.9.0/FLUX-2.9.0.exe)** · [Erste Proben](../reports/brp/final/BASELINE.md) · [Lernstand und Wochenblätter](../FLUX-Readiness.cmd) · [Ergebnisse und Grenzen](../reports/brp/final/RESULTS.md)
 
-Ein 3D-Lernspiel zur österreichischen Berufsreifeprüfung mit deutscher und englischer Bedienung. Übernimm eine Kuriersendung über den Dächern Wiens, fliege eine Runde Kopfrechnen oder wähle eines von drei weiteren Fachspielen. Die 77 ausführlichen Stadtfälle, der Lernplan und der Prüfsaal sind weiterhin spielbar.
+**K → Zum Prüfsaal → Erste Proben** führt zu den vollständigen Proben. Verwende unbekannte Aufgaben. Trage die Bewertung mit dem offiziellen Schlüssel ein und nutze **Erste Probe abgleichen** für die unabhängige Zweitkorrektur. **K → Q → F3** öffnet die Matheaufgaben mit Punkteschlüssel. **Lernplan → Wochenfokus** zeigt drei Vorschläge pro Fach. Nutze zuerst den obersten Eintrag.
+
+**F8** pausiert die Spiele. Die Uhr einer Prüfung im Prüfsaal läuft weiter. Unter **Einstellungen → Spieltasten** kannst du Tasten ändern.
+
+[Bild vom Suchflug](../Aurora.png) · [Quick start in English](../Quickstart.md) · [Research review](../Learning-review.md) · [Lerncheck](../Lerncheck.md)
+
+FLUX verbindet die Vorbereitung auf die österreichische Berufsreifeprüfung mit deutscher und lettischer Schreibpraxis und kurzen Spielen für den Alltag. Die vier Prüfungsfächer haben einen gemeinsamen Lernplan. Die lettischen Übungen und die Ergebnisse im freien Spiel bleiben getrennt. [So prüfst du Fortschritt](../FLUX-Lernen.md) erklärt die Methoden und ihre Grenzen auf Englisch.
+
+## Unterwegs
+
+Die [Handyversion](../FLUX-Mobile/README.md) enthält alle 147 Lektionen, kurze Runden, Kopfrechnen und Schreibübungen. Sie kommt ohne das Laufspiel aus. Die Version 2.9.0 gilt für Windows.
+
+Öffne am PC mit **L** die Academy und drücke in der Bibliothek **F6**. Exportiere die Lektionen und kopiere die Datei privat auf das Handy. Wähle dort **Einstellungen → Datei importieren**. Für den Rückweg nimm **Lektionen exportieren** und wähle die Datei am PC unter **L → F6** aus. **Nur neue** behält vorhandene Lektionen, **Auch ersetzen** übernimmt gemeinsame Lektionen samt Notizen aus der Datei. Das Zurücksetzen des letzten Imports verwirft auch spätere Änderungen an Lektionen. **Handy sichern** erstellt eine separate Sicherung einschließlich deiner Texte.
+
+## Zuerst verstehen
+
+Drücke **L** für die **[Academy](../Academy.md)**. **1** öffnet das Training, **2** die Spiele. Die direkten Tasten funktionieren weiterhin. Mit **Strg + F** suchst du in 147 Lektionen nach einem Begriff oder einer Stoffnummer. Der Lernpfad **M** zeigt, was du vorher brauchst und worauf die Lektion vorbereitet. Merke dir ein Thema, um später weiterzumachen.
+
+Probiere **Steigung**. Sinkt die Temperatur in drei Minuten von 42 °C auf 39 °C, beträgt die Änderung 39 − 42 = −3 °C. Auf eine Minute entfallen im Mittel −3 ÷ 3 = −1 °C. Bewege den Regler und prüfe, wann die Linie waagrecht liegt. Im Ringflug kommst du vom Rechenweg über **L** direkt zur passenden Lektion. **Esc** bringt dich zur pausierten Rechnung zurück.
+
+**1–6** wechseln außerhalb der Eingabefelder zwischen Erklärung, Experiment, Beispiel, geführter Aufgabe, selbstständigem Versuch und Anwendung. **F1** hilft, **F3** zeigt bei einer Aufgabe die Lösung. Nach der ersten selbstständig gelösten Aufgabe folgen neue Fragen nach 7, 30 und 90 Tagen. Fehler führen zu einer Wiederholung am nächsten Tag. Eigene Notizen bleiben auf dem Rechner. Ein gelöstes Kurzbeispiel belegt keine Prüfungsreife.
+
+Eine zweite Erklärung steht immer offline bereit. **F4** bietet optional eine einzelne kostenpflichtige API-Anfrage mit eigenem Schlüssel an. Erst nach deiner Bestätigung werden der angezeigte Lerntext und die Frage mit dem Arbeitsauftrag an OpenAI übermittelt. Ein Spielstand enthält keinen API-Schlüssel. Prüfe KI-Antworten an einer verlässlichen Quelle.
+
+## Erster Einsatz im Wintertal
+
+**O → 7 → Enter** startet in AURORA einen Suchflug. In der Hafenmeldung steht zum Beispiel, wem die Briefmarken fehlen. Die zweite Meldung liefert Lagerbestand, Verladungen und Rücksendungen. Wähle auf dem Radar mit den Pfeiltasten die Spalte der richtigen Person und die Zeile des berechneten Bestands. **Enter** bestätigt das Ziel. Bei einem Fehler siehst du beide Lösungswege. Beim nächsten Versuch wandern die Beschriftungen. Löse danach die Sprachaufgabe und bring deine Lieferung ins Tal.
+
+![Suchflug auf dem Radar](../Peilflug.png)
+
+- **1** mischt die Fächer. **2 bis 6** wählen Mathematik, Deutsch, Englisch, BWRW oder Lettisch. **7** verbindet das Lesen von Meldungen mit einer Rechnung und einer Antwort in der jeweiligen Sprache. **Q** wählt die geschützte Route. **E** führt durch den Sturm und bringt bei Erfolg 120 Zusatzpunkte.
+- Gib eine Zahl ein oder schließe eine Textantwort mit **Enter** ab. Satzteile setzt du mit **Q W E R** zusammen. **Rücktaste** nimmt das letzte Teil zurück. **F1** hilft beim Lösen. Nur ein selbstständiger erster Treffer bringt das zusätzliche Startlicht und die volle Schubreserve.
+- Lenke mit **A / D** oder den Pfeiltasten. Halte die **Leertaste** für Schub, Magnet und Schild. Mit **F** aktivierst du vor dem Start die Flughilfe. Sie übernimmt bei losgelassenen Lenktasten. **Esc** pausiert den Flug. Wenn du zum Hangar zurückkehrst, behältst du die gelöste Aufgabe. Die Etappe beginnt beim nächsten Start von vorn.
+- Jeder versorgte Ort bringt einen Stern. Der zweite belohnt die erste selbstständige Lösung. Für den dritten brauchst du mindestens 85 % der Lichter ohne Sturmtreffer und ohne Flughilfe. Öffne mit **L** die Lackierungen. Mit 3, 8 und 15 Sternen kommen weitere dazu. Rekorde werden je Funkkanal und Flughilfe getrennt geführt.
+- **B** in AURORA zeigt fünf Lichtspuren. Eine gesperrte Farbe führt dich direkt zur passenden Übung. Für Mathe zählt eine offene Rechnung mit Ansatz und richtiger Zahl. Bei Deutsch und Lettisch zählen vier verschiedene bearbeitete Regeln. Ein geprüftes deutsches Textpaket zählt ebenfalls. Bei Englisch und BWRW genügt ein gespeicherter Vortrag ab 90 Sekunden. **1–5** wählen eine verdiente Farbe und **0** die Standardspur. Die Farbe steht für Übung. Das Spiel prüft weder den Rechenweg noch deinen gesprochenen Text.
+
+### Rückrufe aus dem Tal
+
+Drücke nach der fünften Lieferung **R** im Ergebnis, im Hangar oder im AURORA-Menü. Über der Sternwarte erscheint ein Sternbild. **1–5** wählen den Ort. Das Spiel schlägt zuerst eine unterbrochene Antwort oder einen Ort vor, an dem du Hilfe gebraucht hast.
+
+Beim Suchflug ändert sich die Lage nach der Lieferung. Wenn zum Beispiel noch 137 Kisten im Hafen stehen, brauchen jetzt 18 Teams je acht Kisten und vier müssen als Reserve zurückbleiben. Berechne die Nachbestellung und beantworte danach die neue Nachricht in der Sprache der Station. **F1** zeigt den ursprünglichen Funkspruch mit Lösungsweg und beiden Radarhinweisen. **F3** zeigt die neue Lösung. Sobald du sie aus dem Kopf wiedergeben kannst, leuchtet der Stern. Hilfe und Korrekturen bleiben erkennbar.
+
+- **C** legt nach dem fünften Rückruf die Lackierung Komet an. Später geht das auch im Hangar mit **L → 5**.
+- **Q / E** wechseln zwischen den letzten drei abgeschlossenen Flügen. Du kannst einen erledigten Rückruf noch einmal lesen. Ab dem Folgetag bietet **T** das älteste offene Sternbild an.
+- **Esc** bringt dich zur Übersicht zurück. Das Spiel speichert erledigte Teile und Hilfe, aber keine getippten Entwürfe der Rückrufe. Deine Punkte vom Hinflug und dein BRP-Lernstand bleiben unverändert.
+
+## Deutsch mit dem Schreibziel C1–C2
+
+**N → Enter** beginnt eine Runde mit vier ganzen Sätzen. Arbeite ohne Vorlage. Nutze **Alt + A / O / U / S** für ä, ö, ü und ß. Mit **Shift** erhältst du die Großbuchstaben. **F1** zeigt die Regel im Training. Vergleiche beim ersten Unterschied die markierte Stelle und begründe die Änderung. Probiere den Satz mit **R** noch einmal aus dem Kopf. Dein erster Versuch bleibt erhalten. Auch Formulierungen außerhalb der hinterlegten Lösungen können sprachlich richtig sein.
+
+Im Grammatikmenü öffnet **R** die Regeln und Beispiele. Die 16 Themen reichen von indirekter Rede und Modalverben über Kasus und Satzbau bis zur Zeichensetzung. Jedes Thema hat vier Übungssätze und drei reservierte Satzproben für Tag 7, 30 und 90 nach dem ersten Versuch. Wenn du die Regel vorher öffnest, gilt die Übung als unterstützt. **V** zeigt Termine und Ergebnisse.
+
+**N → W** öffnet die Schreibwerkstatt mit acht Situationen. Schreibe 100–150 Wörter, lege den Entwurf mit **Strg + Enter** fest und reagiere auf eine neue Information. Überarbeite deinen Text und begründe eine Änderung. Lokales Speichern und eine einzelne Anfrage für KI-Hinweise wählst du getrennt. Für ganze Textpakete öffne **K → W**. Eine Einstufung auf C1 oder C2 erfordert auch freie Texte und eine unabhängige Rückmeldung.
+
+## Prüfe, was bleibt
+
+**A** zeigt deine persönlichen Startwerte. Wähle mit **1 bis 6** Mathematik, Deutsch, Englisch, BWRW, Lettisch oder Entscheidungen. Schreibe zuerst deine Antwort. Erst danach erscheinen drei Begründungen. Für einen vollen Treffer müssen beide Teile stimmen. **7** prüft 16 Kopfrechnungen mit bewusster Abgabe per **Enter**. **8** prüft drei wechselnde Aufträge und einen späteren Abruf. **9** misst die erste Tastenwahl im Signaltest. Lies immer Trefferquote und Zeit gemeinsam.
+
+Für die ersten sechs Bereiche kannst du einen zusätzlichen Fall in einem neuen Zusammenhang lösen. Nach 7, 30 und 90 Tagen stehen frische Checks an. Verpasste Zeitpunkte werden nicht am selben Tag nachgeholt. **T** zeigt offene Aufgaben an. In der Auswertung öffnen **1 bis 4** die Erklärungen. **P** führt zur passenden Übung.
+
+**G** öffnet 15 Alltagseinsätze. Markiere mit **Q W E R T** genau zwei Belege und bestätige mit **Enter**. Nach der Änderung wählst du mit **Q W E** eine Handlung. Für den freiwilligen Versuch zu Hause schätzt du eine Anzahl von 0 bis 3 und trägst frühestens am nächsten Tag deine Beobachtung ein. Dafür gibt es keine Punkte.
 
 ## Gleich loslegen
 
-Schließe eine laufende ältere Fassung. Starte **[Aufstieg-2.4.0.exe](https://github.com/janovsk1s/Aufstieg/releases/download/v2.4.0/Aufstieg-2.4.0.exe)** unter Windows 64 Bit. Falls du auch die frühere Aufstieg.exe behältst, verwenden beide Fassungen dasselbe lokale Profil. Die EXE enthält die Engine und alle Spieldaten. Du kannst sie einzeln verschieben. Das Spiel läuft offline, ohne Konto und ohne installierte Entwicklungsumgebung. Die Ausgabe ist nicht digital signiert. Der [Gameplay-Film](https://github.com/janovsk1s/Aufstieg/releases/download/v2.4.0/Aufstieg-Gameplay.mp4) zeigt die echte Spielansicht mit vorgegebenen Eingaben. Einzelbilder gibt es vom [Sprint](../Wien.png) und vom [Ringflug](../Ringflug.png).
+Schließe eine laufende ältere Fassung. Starte **[FLUX-2.9.0.exe](https://github.com/janovsk1s/Aufstieg/releases/download/v2.9.0/FLUX-2.9.0.exe)** unter Windows 64 Bit. Alle Fassungen verwenden dasselbe lokale Profil. Die EXE enthält die Engine und alle Spieldaten. Du kannst sie einzeln verschieben. Das Spiel läuft offline, ohne Konto und ohne installierte Entwicklungsumgebung. Die Ausgabe ist nicht digital signiert. Einzelbilder gibt es vom [Wintermenü](../FLUX-2.7.png), vom [Sprint](../Wien.png) und vom [Ringflug](../Ringflug.png). [Version und Prüfsumme](https://github.com/janovsk1s/Aufstieg/releases/tag/v2.9.0).
 
-- **F2** schaltet im Startmenü auf Englisch und wieder zurück. Die Wahl bleibt gespeichert. Englisch umfasst die gemeinsamen Menüs, Mathematik und FLUX. Aufgaben für Deutsch, Englisch und BWRW bleiben in der jeweiligen Übungssprache. Einige Fachspiele verwenden deutsche Anweisungen. Angefangene Runden und eigene Texte bleiben erhalten.
-- **T** öffnet **Heute**. Hier findest du Entwürfe, passende Übungen nach Fehlern, fällige Wiederholungen und die nächsten Termine. Rechts erreichst du das Prüfungstraining, dein Zeitbudget und den Signaltest. Die blaue Fläche öffnet deine Ergebnisse.
+- **F2** schaltet im Startmenü auf Englisch und wieder zurück. Die Wahl bleibt gespeichert. Englisch umfasst die gemeinsamen Menüs, Mathematik und FLUX Run. Aufgaben für Deutsch, Englisch und BWRW bleiben in der jeweiligen Übungssprache. Einige Fachspiele verwenden deutsche Anweisungen. Angefangene Runden und eigene Texte bleiben erhalten.
+- **K** öffnet das BRP-Training für Mathematik, Deutsch, gesprochenes Englisch und BWRW. **C** startet „Latviešu valoda“. **M**, **S** und **D** öffnen Gedächtnis, Reaktion und Entscheiden. **J** öffnet das Tagesrätsel.
+- **T** öffnet **Heute**. Hier findest du Entwürfe, passende Übungen nach Fehlern, fällige Wiederholungen und die nächsten Termine. Rechts erreichst du das Prüfungstraining, dein Zeitbudget und den Signaltest. Die blaue Fläche öffnet deine Ergebnisse. **V** zeigt den Fortschritt. Wechsle dort mit **Q / W** zwischen Prüfung und Alltag.
 - **Enter** startet den Sprint oder setzt den letzten Lauf fort. Beim ersten Mal bestätigt die Leertaste die kurze Einführung.
-- **Q** öffnet das Kopfrechnen. Wähle zum Beispiel „Mal & Geteilt“, „Basis“ und „60 s“. Tippe das Ergebnis. Eine richtige Zahl bringt dich automatisch weiter. Starte neue Themen am besten mit „Ohne Uhr“.
+- **Q** öffnet das Kopfrechnen. Wähle zum Beispiel „Mal & Geteilt“, „Basis“ und „60 s“. **R** startet direkt die schwierigere Variante Rush. **C** öffnet die Rechenkette. Tippe das Ergebnis. Eine richtige Zahl bringt dich automatisch weiter. Starte neue Themen am besten mit „Ohne Uhr“.
 - **I** öffnet im Startmenü den **Dauerlauf**. Im Ringflug startet **I** bei der Themenwahl einen **Dauerflug** mit immer neuen Rechnungen.
 - **W**, **E** und **R** starten die Spiele für Deutsch, Englisch und BWRW.
 - **P** öffnet die Stoffliste. Wähle mit **Q / W / E / R** ein Fach und drücke **Enter** für die erste Praxisprobe. Jedes Lernziel hat zwei kurze Aufgaben ohne Antwortauswahl.
 - **Lernzentrale → Tempo & Treffer** zeigt deine aktiven Zeiten, richtige erste Versuche und zurückgelegte Entwürfe. Im Ringflug findest du die eigene Auswertung unter **Meine Zeiten**.
 - **F11** wechselt zwischen Fenster und Vollbild. Unter **Zahnrad → Bild & Auflösung → Nativ** erhältst du die volle Monitorauflösung. Auch Musik, Ton und Kamerabewegung kannst du getrennt einstellen. **Esc** pausiert den Sprint und den Flug oder führt ins vorherige Menü. **F1** zeigt im Startmenü die Tastenbelegung für den Sprint.
+
+## Winter und Tagesroute
+
+Mit **Y** wechselst du im Startmenü zwischen Automatik, Winter, Frühling, Sommer, Herbst und Aus. Die Automatik nimmt im Dezember, Jänner und Februar den Winter. Mit **B** wechselst du zwischen Fjord, Caldera und Wien. Die Wahl bleibt gespeichert. Im Winter säumen verschneite Tannen, Sterne und Lichterketten die Strecke. Die Mitte bleibt für die Signale frei. Schalte Bewegung in den Einstellungen aus, um die schwebenden Flocken zu entfernen.
+
+**J** startet die Tagesroute. Ordne drei Stationen mit **Q / W / E** so, dass du alle Fristen einhältst und möglichst früh fertig wirst. Alle Minuten zählen ab dem Start. Du musst nicht zurückfahren. **Rücktaste** entfernt den letzten Halt. Bestätige mit **Enter**. Nach der Meldung musst du neu planen und am letzten Halt die Zeitreserve berechnen. Bei Verspätung ist sie negativ. Vergleiche anschließend alle sechs Möglichkeiten. Pro Tag zählt die erste abgeschlossene Lösung. **P** öffnet eine neue Übungsroute.
+
+## Lettisch schreiben
+
+**C** führt zu „Latviešu valoda“. **R** öffnet die Regeln. In einer Runde bearbeitest du sechs Sätze. Lies nach einem Fehler den Grund und verbessere die Stelle selbst. Mit **F1** holst du Hilfe. Hast du die passende Regel heute angesehen, zählt ein Treffer als unterstützt. Später kehrt die Regel mit einem anderen Satz wieder. Die automatische Kontrolle kennt die hinterlegten Lösungen. Eine sinnvolle Alternative kann deshalb abgelehnt werden.
+
+Mit **Alt + A C E G I K L N S U Z** schreibst du **ā č ē ģ ī ķ ļ ņ š ū ž**, mit **Umschalt** dazu die Großbuchstaben. Die Zeichenleiste funktioniert auch ohne lettische Tastatur.
+
+Unter **C → W** findest du zehn längere Aufgaben, fünf begründete Entscheidungen ab 150 Wörtern und fünf Forumsbeiträge ab 200 Wörtern. Probiere „Latviešu valoda Vīnē“. Vergleiche nach dem Schreiben zwei Fassungen eines Beispiels. Überarbeite deinen Entwurf und begründe eine Änderung. Hol für einen neuen Text eine zweite Meinung ein. C1 ist ein Lernziel. Das Spiel vergibt kein Sprachniveau.
+
+## Kurze Spiele und echte Versuche
+
+- **M · Winterpost** zeigt einen Auftrag und dann eine Änderung. Tippe den aktuellen Stand aus dem Gedächtnis ein. Nach zwei weiteren Aufträgen kommt der erste zurück. Mit steigender Stufe merkst du dir bis zu fünf Angaben und übernimmst bis zu zwei Änderungen. Runden mit und ohne Uhr bleiben getrennt. Eine unterbrochene Runde zählt nicht.
+- **S · Signaltest** misst die Wahl zwischen vier Tasten. Vergleiche Fehler und Zeit nur am selben Gerät.
+- **D · Entscheiden** beginnt mit einer Rechnung. Wähle erst danach mit **Q / W / E**. Für einen Treffer müssen Zahl und Entscheidung stimmen. Notiere eine kleine überprüfbare Änderung. Miss etwa morgen, wie lange du tatsächlich bis zum Bahnsteig brauchst. Halte später das Ergebnis fest.
+- **T → V → W** zeigt bei der Winterpost bis zu fünf Runden derselben Stufe und Zeitvorgabe. Beim späten Abruf liegt der erste Auftrag noch in derselben Runde. Bei Lettisch und Entscheidungen liegen die späteren Prüfungen an anderen Tagen. Der Reaktionswert, die eigenen Beobachtungen und die tägliche Route bleiben einzeln sichtbar.
 
 ## Von der kurzen Runde zur Prüfung
 
@@ -59,11 +141,18 @@ Im Ringflug wählst du ein Thema oder den Mix und eine von drei Stufen. Die Wolk
 | Zeitmodus | Regel |
 |---|---|
 | Ohne Uhr | Freies Rechnen mit Lösungshilfe. Die Eingabezeit wird erfasst, es gibt keinen Countdown. |
-| Rennen | Die Basisstufe beginnt mit 6–10 Sekunden pro Rechnung. Die Zeit passt sich nach der Zehnerrunde an. |
+| Rennen | Die Basisstufe beginnt mit 6–10 Sekunden pro Rechnung. Die Zeit lässt sich fest einstellen oder nach der Leistung anpassen. |
 | Limit | Kurze, feste Zeit je Rechnung abhängig von Thema und Stufe. |
 | 60 s | Zehn Ringe mit je sechs Sekunden. Schnelle Treffer sparen Restzeit. Pro Ring kannst du bis zu sechs gesparte Sekunden zusätzlich nutzen. Die reine Rechenzeit beträgt höchstens eine Minute. |
+| Rush | Neun von zehn Treffern gewinnen. Rush überspringt das Aufwärmen und wählt anspruchsvollere Beispiele deiner Stufe. Auch hier wählst du zwischen adaptiven und festen Zeiten. |
 
-Im Ringflug, im Sprint und in der Rechenwerkstatt wartet das Spiel nach der letzten Ziffer kurz auf die nächste Eingabe. So kannst du etwa „35“ tippen, wenn „3“ die Lösung wäre. Nach 0,22 Sekunden ohne weitere Ziffer zählt ein Treffer automatisch. Für die Wertung zählt die Zeit der letzten Eingabe. Mit **Enter** kannst du sofort abgeben. Bei einem Zeitlimit zählt auch ein Treffer kurz vor Ablauf.
+Drücke in der Flugauswahl **R** für den Schnellstart. Für einen langen Durchgang wählst du **Rush** und dann **I**. Nach der Auswertung startet **R** eine neue Runde mit denselben Einstellungen. Die Vergleichsgruppe für Rush hat eigene Bestzeiten.
+
+**A** schaltet in der Auswahl für Rennen, Rush und Rechenkette zwischen festen und adaptiven Zeiten um. Kürzer wird das Zeitbudget nach mindestens neun richtigen Erstversuchen in zehn Aufgaben, wenn die letzten vier richtig waren und die Treffer im Median höchstens 75 % der verfügbaren Zeit benötigten. Ein Fehler entspannt die Uhr um eine Stufe, ein Zeitablauf um zwei. Eine Stufe entspricht acht Prozent der Ausgangszeit. Die Anpassung berücksichtigt die jeweilige Rechenart, Stufe und den Gesamtverlauf. Rekorde bleiben nach Zeitregel getrennt.
+
+Ringflug, AURORA und Rechenkette reagieren sofort auf die passende Ziffer. Folgt innerhalb von 115 Millisekunden noch eine Ziffer, kann sie die vorige Zahl ergänzen. So bleibt „35“ bei rascher Eingabe eine Zahl, auch wenn „3“ die Lösung wäre. Nach einer längeren Pause kann schon die kürzere Lösung gelten. Im Sprint und in der Rechenwerkstatt zählen Treffer nach 0,22 Sekunden. Mit **Enter** kannst du bewusst abgeben.
+
+**Q → C → Enter** startet die Rechenkette. Das Ergebnis wird zur nächsten Startzahl. Jede vierte Aufgabe hat zwei Schritte. Tippe nur das ganzzahlige Endergebnis. Treffer füllen die Zeitreserve auf. Eine abgegebene falsche Zahl oder Zeitablauf kostet eines von drei Leben. Prüfe danach deine Fehler am Rechenweg.
 
 Das freiwillige Aufwärmen endet nach zwei Treffern. „Direkt ins Rennen“ überspringt es. Abgabe, Zeitüberschreitung und Auflösung werden unterschieden. Beim Lesen der Fehlererklärung, im Aufwärmen und in Pausen zählt die Rennuhr nicht weiter. Eine schnelle falsche Antwort spart keine Zeit für den nächsten Ring. Die Punkteprämie für Tempo ist so klein, dass ein zusätzlicher Treffer immer wichtiger bleibt.
 
@@ -196,25 +285,28 @@ Der [VBS-Sommertermin](https://externisten.vbs.ac.at/richtung/berufsreifepruefun
 
 Menüillustrationen sind gemalte Bilder mit fester Ausgangsauflösung. „Nachschärfen“ betont ihre Kanten beim Vergrößern. Die [Auflösungsskalierung von Godot](https://docs.godotengine.org/en/4.5/tutorials/rendering/multiple_resolutions.html) lässt Text und 3D-Szenen getrennt von diesen Bildern zeichnen.
 
-Unter **Zahnrad → Updates / GitHub** gibst du einmal den Namen eines vertrauenswürdigen öffentlichen Projekts wie `Besitzer/Aufstieg` oder dessen GitHub-Adresse ein. Erst „Nach Updates suchen“ fragt die [jüngste stabile Veröffentlichung](https://docs.github.com/en/rest/releases/releases#get-the-latest-release) ab. Die Adresse bleibt auf diesem PC. Es gibt keine automatische Anfrage beim Start.
+Unter **Zahnrad → Updates / GitHub** steht das Originalprojekt `janovsk1s/Aufstieg`. Erst „Nach Updates suchen“ fragt die [jüngste stabile Veröffentlichung](https://docs.github.com/en/rest/releases/releases#get-the-latest-release) ab. Beim Start erfolgt keine Netzabfrage. Das öffentliche Projekt benötigt keinen Zugangsschlüssel.
 
-1. Prüfe Quelle und Version. Wähle **Herunterladen**, um das Paket in `%APPDATA%\AufstiegBRP\Updates` abzulegen. Das Spiel prüft Größe und [SHA-256 von GitHub](https://docs.github.com/en/rest/releases/assets#get-a-release-asset). Die Prüfsumme belegt die Übereinstimmung mit dem angebotenen Paket. Vertraue nur einem dir bekannten Herausgeber.
-2. Wähle **Ordner öffnen** und schließe die laufende Version. Entpacke eine ZIP-Datei in einen eigenen Ordner und starte dort die EXE. Die alte Version bleibt erhalten. Der Spielstand liegt getrennt davon. Vor einem Versionswechsel empfiehlt sich eine Sicherung.
+1. Prüfe Herausgeber und Version. Bei einer neueren Veröffentlichung legt **Herunterladen** das Paket in `%APPDATA%\AufstiegBRP\Updates` ab. FLUX prüft Größe und [SHA-256 von GitHub](https://docs.github.com/en/rest/releases/assets#get-a-release-asset). Die Übereinstimmung allein belegt nicht, dass der Herausgeber vertrauenswürdig ist.
+2. Prüfe die Installation und wähle **Installieren und neu starten**. Nur für das Originalprojekt kann FLUX eine zweite, geprüfte EXE auswählen. Deine ursprüngliche Datei bleibt erhalten und öffnet die gewählte Fassung beim nächsten Start. Für andere öffentliche Quellen ist nur ein manueller Download möglich.
+3. Zur Rückkehr öffnest du die ursprüngliche EXE einmal mit `-- --original`. Wähle in den Updates **Original verwenden**, beende das Spiel und öffne die ursprüngliche EXE erneut. Die Wahl der Version setzt den Spielstand nicht zurück.
 
-Für die Veröffentlichung braucht das Projekt ein öffentliches GitHub Release mit einer Versionsnummer wie `v2.4.0`. Passe die Version in `project.godot` und dem Windows-Exportprofil gemeinsam an. Lade als Release-Datei bevorzugt `Aufstieg-Freunde.zip` hoch. Auch `Aufstieg.zip` oder `Aufstieg.exe` bis 300 MiB sind möglich. Ohne passende Datei mit Prüfsumme führt das Spiel zur Release-Seite. Ein Push in einen Branch genügt nicht.
+Ein Update braucht eine stabile GitHub-Veröffentlichung mit Versionsnummer und Prüfsumme. Unterstützt sind unter anderem `FLUX-2.7.0.exe` oder `FLUX-Freunde-2.7.0.zip` für das Beispiel-Tag `v2.7.0`. Das Archiv enthält genau eine `FLUX.exe` mit eingebetteten Spieldaten. Download und EXE dürfen jeweils höchstens 300 MiB groß sein. Ein Push in einen Branch genügt nicht.
 
 ## Spielstand und Datenschutz
 
-Unter **Zahnrad → Spielstand anzeigen** gelangst du zu `%APPDATA%\AufstiegBRP`. Dort liegen die lesbare `stand.json` und die vorherige Fassung `stand.bak`. Schließe das Spiel vor einer manuellen Sicherung und kopiere beide Dateien. Verwende nur ein Spielfenster gleichzeitig. Der Fortschritt wird bei Entscheidungen und kurz nach Texteingaben gespeichert. Texte aus der Praxisprobe und den neuen Deutschpaketen werden nur nach deiner Auswahl dauerhaft gespeichert. Beim Löschen kann die vorherige Fassung noch in der Sicherung stehen. Die App speichert die Ergebnisse und Bearbeitungszeiten der Übungen getrennt von diesen Texten. Die eigene Auswertung bleibt unverschlüsselt auf dem PC. Gib keine vertraulichen Projekt- oder Kundendaten in Antworten ein.
+Unter **Zahnrad → Spielstand anzeigen** gelangst du zu `%APPDATA%\AufstiegBRP`. Dort liegen die lesbare `stand.json` und die vorherige Fassung `stand.bak`. Schließe das Spiel vor einer manuellen Sicherung und kopiere beide Dateien. Verwende nur ein Spielfenster gleichzeitig. Der Fortschritt wird bei Entscheidungen und kurz nach Texteingaben gespeichert. Entwürfe aus der Praxisprobe, den Deutschpaketen und den lettischen Schreibaufgaben werden nur nach deiner Auswahl dauerhaft gespeichert. Beim Löschen kann die vorherige Fassung noch in der Sicherung stehen. Die App speichert die Ergebnisse und Bearbeitungszeiten der Übungen getrennt von diesen Texten. Die eigene Auswertung bleibt unverschlüsselt auf dem PC. Gib keine vertraulichen Projekt- oder Kundendaten in Antworten ein.
 
-Die Spielleitung reagiert regelbasiert. Die App startet keine Hintergrundbetreuung, meldet dich nirgends an und sendet weder Lernantworten noch Prüfungsergebnisse an einen Dienst. Für eine gemeinsame Nachbesprechung kannst du selbst einen einzelnen Versuch aus dem Journal auswählen. Externe Quellen öffnen sich auf deinen Klick.
+Übungsauswahl und Wiederholung laufen lokal. Eigene Versuche und die zugehörigen Notizen können im Spielstand stehen. Externe Quellen öffnen sich auf deinen Klick. Die App zeichnet keine Stimme auf.
+
+**Freiwillige Schreibhilfe.** Im lettischen Editor und bei der Prüfung eines deutschen Textes kannst du **KI** wählen. Prüfe Aufgabe und Entwurf und entferne persönliche Angaben. Erst **Einmal senden** übermittelt diese einzelne Aufgabe, die gewählte Fassung und eine Anweisung für das Feedback mit deinem eigenen API-Schlüssel an [OpenAI](https://developers.openai.com/api/docs/models/gpt-5.4-mini). Dabei können Kosten entstehen. Der Schlüssel wird nicht im Profil gespeichert. Die Antwortspeicherung ist deaktiviert. Für Missbrauchsprotokolle gelten die [Datenregeln von OpenAI](https://developers.openai.com/api/docs/guides/your-data). FLUX zeigt Änderungsvorschläge zu wörtlich gefundenen Passagen. Prüfe sie selbst. Dein Text bleibt unverändert.
 
 <details>
 <summary>Geheimer Spielmodus für Freundinnen und Freunde</summary>
 
-## FLUX
+## FLUX Run
 
-Tippe im **Startmenü** nacheinander **F L U X**. Sobald die Drohne erscheint, wähle mit **← / →** eine Strecke und drücke **Enter**. Du startest direkt im Lauf. In FLUX gibt es keine Lernaufgaben und keine Laufhilfe.
+Tippe im **Startmenü** nacheinander **F L U X**. Sobald die Drohne erscheint, wähle mit **← / →** eine Strecke und drücke **Enter**. Du startest direkt im Lauf. In FLUX Run gibt es keine Lernaufgaben und keine Laufhilfe. Nach dem Entdecken öffnest du den Modus auch unter **Spielen**. **M** zeigt die Gegner. Achte beim Manta auf die Höhe, beim geteilten Prisma auf die Lücke und bei Switch auf beide Signale.
 
 Für die schwerste Variante drücke in der Levelwahl **V**. **Vollgas** erhöht das Grundtempo um 15 % und gibt dir ein einziges Leben. Du kannst es schon im ersten Level einschalten. Das Spiel merkt sich die Wahl, bis du wieder **V** drückst.
 
@@ -237,15 +329,19 @@ Ein Zieleinlauf öffnet die nächste Strecke für alle Personen im selben Window
 
 ### Endlos und Reaktion
 
-**I** öffnet in der FLUX-Levelwahl den Endlosmodus. Starte mit **Enter**. Pro Welle kommen zwölf Hindernisse. Das Tempo steigt, der Abstand sinkt und die Gegner zeigen ihre Absicht später. Jede dritte Welle endet mit einer dreiteiligen Krone. Die Zufallsstrecke wechselt mit jedem Start. **V** wählt Normal oder Vollgas. **Esc → Lauf werten** speichert deine Bestweite nach dem ersten Hindernis. **R** verwirft den Lauf und startet sofort neu. Mit **T** siehst du die Bestweiten für das gewählte Tempo.
+**I** öffnet in der FLUX-Levelwahl den Endlosmodus. Starte mit **Enter**. Pro Welle kommen zwölf Hindernisse. Das Tempo steigt, der Abstand sinkt und die Gegner zeigen ihre Absicht später. Die Krone greift einmal pro drei Wellen an. Sie kann mitten in der zweiten oder dritten Welle auftauchen und dreimal hintereinander angreifen. Die festen Level behalten ihre Strecken für den Zeitvergleich.
+
+**R** verwirft den Lauf und startet sofort neu. Die erste Bewegung, die erste Gegnerreaktion und das Licht wechseln. Das Spiel merkt sich im lokalen FLUX-Profil bis zu acht kurze Startfolgen, auch nach dem Schließen des Spiels. **V** wählt Normal oder Vollgas. **Esc → Lauf werten** speichert deine Bestweite nach dem ersten Hindernis. **T** zeigt die Bestweiten für das gewählte Tempo.
 
 **Erste Wahl** zeigt den Anteil der gewerteten Angriffe, auf die deine erste Bewegung gepasst und bei denen du erfolgreich ausgewichen bist. Reaktionen unter 100 ms gelten als Frühstart. **Reaktion** gibt den Median der letzten bis zu 101 gültigen Treffer vom eingeblendeten Signal bis zur ersten Eingabe an. Pausen, Konter und bereits entschiedene Situationen ohne neue Reaktion bleiben außen vor. Vergleiche bei ähnlichem Tempo zuerst die Trefferquote und dann die Zeit. Bildschirm und Eingabegerät beeinflussen die Messung. Diese Werte beschreiben dein Spiel.
 
 ### Lokale Duelle
 
+Mit **K** öffnest du in der Levelwahl oder vor dem Endloslauf die lokale Liga. Für jede abgeschlossene Strecke erhältst du je Tempo zwei Punkte, für die Zielzeit einen weiteren. Im Endlosmodus gibt es je Tempo einen Punkt bei 250, 500, 900, 1 500, 2 500 und 4 000 Metern. Sieben Ränge reichen von Rookie bis Zenith. Die Höchstwertung ist 48. Die eigenen besten Läufe zählen, die Lernergebnisse bleiben außen vor.
+
 Mit **N** wählt jede Person ein Kürzel mit bis zu zehn Zeichen. **T** zeigt die fünf besten Zeiten der gewählten Strecke und Tempostufe. Bei Gleichstand entscheidet die Punktzahl. Mit **G** kannst du den Geist des schnellsten Laufs ein- oder ausblenden. Oben links bedeutet ein Minus, dass du vorne liegst.
 
-Zum Weitergeben reicht [Aufstieg-Freunde.zip](https://github.com/janovsk1s/Aufstieg/releases/download/v2.4.0/Aufstieg-Freunde.zip). Entpacke die Datei und starte die EXE. Das Archiv enthält das vollständige Spiel ohne persönliche Spielstände. Gib das geheime Wort separat weiter. Der [FLUX-Film](https://github.com/janovsk1s/Aufstieg/releases/download/v2.4.0/FLUX-Gameplay.mp4) zeigt Ausschnitte aus allen sechs Strecken sowie die Fahrt gegen den Geist und den Endlosmodus. [Spielbild ansehen](../FLUX.png).
+Teile den [Download auf GitHub](https://github.com/janovsk1s/Aufstieg/releases/tag/v2.9.0). Die EXE enthält keine persönlichen Spielstände. Gib das geheime Wort separat weiter. [Spielbild ansehen](../FLUX.png).
 
 Ab Version 2.2 stehen Kürzel, Freischaltungen, Medaillen, Einstellungen und je Strecke und Tempo bis zu 50 persönliche Bestzeiten in `flux2.json`. Die Sicherung heißt `flux2.bak`. Für den Geist merkt sich das Spiel alle zwei Meter Laufzeit, seitliche Position, Sprunghöhe, Rutschen und Boost. Es speichert dafür keine Tastendrücke. Die Lernhistorie bleibt getrennt. Es gibt keine Online-Rangliste. Kürzel schützen den Zugang zu den lokalen Daten nicht.
 

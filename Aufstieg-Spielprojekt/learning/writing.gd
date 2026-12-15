@@ -1,5 +1,7 @@
 extends RefCounted
 
+const Trace=preload("res://learning/answer_journal.gd")
+
 ## Original writing assignments in German. Save the texts only when the
 ## learner opts in. A review records judgments, never an exam result.
 const LIMIT=300*60
@@ -27,6 +29,8 @@ var note
 var regex=RegEx.new()
 var text_pos=[[],[]]
 var reading_pos=[0.,0.]
+var revision_tasks={}
+var revision_editor
 
 func _init():
 	regex.compile("[\\p{L}\\p{N}]+(?:[-’'][\\p{L}\\p{N}]+)*")
@@ -37,6 +41,9 @@ func count_words(value):
 func open(studio):
 	owner=weakref(studio)
 	g=studio.g
+	if revision_tasks.is_empty():
+		for exercise in studio.read_bank("source_revision"):
+			revision_tasks[exercise.id]=exercise
 	menu()
 
 func draft_for(id):
@@ -58,7 +65,8 @@ func menu():
 		g.txt(pack.title,25,57,645,71,37,g.PAPER,"title",b)
 		g.txt(pack.tasks[0].genre+"    +    "+pack.tasks[1].genre,26,135,606,46,24,g.MUTED,"strong",b)
 		g.glyph("arrow",662,139,30,30,g.PAPER,b)
-	g.txt(g.loc("Wähle ein Paket und bearbeite beide Texte auf Deutsch. Plane Zeit für die Lektüre und die Überarbeitung ein. Bei der Prüfung wählst du eines von drei Paketen."),52,632,976,176,25,g.PAPER)
+	g.txt(g.loc("Wähle ein Paket und bearbeite beide Texte auf Deutsch. Plane Zeit für die Lektüre und die Überarbeitung ein. Bei der Prüfung wählst du eines von drei Paketen."),52,610,976,126,22,g.PAPER)
+	g.btn("Mit eigenen Texten zur mündlichen Übung   ›",52,756,955,78,preload("res://learning/german_oral.gd").choose.bind(g),"teal",22,null,"oral_sources")
 	g.txt(g.loc("Eigene Texte und fiktive Quellen. Die Wortzählung ist eine Orientierung. Eine zweite Person sollte deine Texte mit dem offiziellen Raster prüfen."),1069,631,473,181,22,g.MUTED)
 	if g.keys.keyboard:g.keys.select(g.hooks.packet0)
 
@@ -133,6 +141,7 @@ func back():
 		"choose":menu()
 		"delete":choose(row)
 		"review":show()
+		"revision","revision_solution":review()
 		"write":
 			if paused:resume()
 			else:pause()
@@ -244,7 +253,17 @@ func tick(delta):
 		if int(elapsed)%60==0:save()
 
 func input(e):
-	if stage!="write" or paused or not (e is InputEventKey and e.pressed):return false
+	if not (e is InputEventKey and e.pressed) or paused:return false
+	if stage=="review" and e.keycode==KEY_F4 and not e.alt_pressed:
+		if not e.echo:revise()
+		return true
+	if stage=="revision" and e.ctrl_pressed and e.keycode in [KEY_ENTER,KEY_KP_ENTER]:
+		if not e.echo:compare_revision(false)
+		return true
+	if stage in ["revision","revision_solution"] and e.keycode==KEY_ESCAPE:
+		if not e.echo:review()
+		return true
+	if stage!="write":return false
 	if e.keycode==KEY_F4 and not e.alt_pressed:
 		if not e.echo:switch(1-index)
 		return true
@@ -286,7 +305,11 @@ func review():
 			note.text=g.loc("Schreibe zuerst in beiden Textfeldern.")
 			note.add_theme_color_override("font_color",g.SUN)
 			return
+		for part in 2:
+			Trace.mark(g,"write/%s/%d"%[row.id,part],null,elapsed,null,{"kind":"open","part":part,"language":"de"})
 		save(true)
+	if stage=="revision":Trace.mark(g,revision_id(),null,null,null,{"kind":"abort","language":"de"})
+	revision_editor=null
 	stage="review"
 	var item=row.tasks[index]
 	hub.header(g.loc("TEXTE VERGLEICHEN"),g.loc("Selbsteinschätzung   /   keine Note"),show)
@@ -296,7 +319,10 @@ func review():
 		var fits=words>=target*9/10 and words<=target*11/10
 		var b=g.btn("",49+i*497,142,478,61,review_part.bind(i),"teal" if i==index else "ghost",21,null,"review"+str(i))
 		g.txt(str(i+1)+"    "+row.tasks[i].genre+"    /    "+str(words)+"    /    "+range_text(row.tasks[i]),12,0,452,61,21,g.PAPER if fits else g.SUN,"strong",b,1)
-	g.btn(g.loc("Weiter schreiben"),1041,142,508,61,show,"ghost",22,null,"edit_pair")
+	g.btn("AI" if g.english else "KI",1041,142,101,61,feedback,"teal",22,null,"writing_ai")
+	g.hooks.writing_ai.tooltip_text="OpenAI    /    "+("Optional review of this draft" if g.english else "Diesen Entwurf freiwillig prüfen lassen")
+	g.btn("F4   Revise" if g.english else "F4   Satz prüfen",1156,142,186,61,revise,"ghost",20,null,"revision_try")
+	g.btn(g.loc("Weiter schreiben"),1354,142,195,61,show,"ghost",20,null,"edit_pair")
 	var sample=g.field(49,223,671,349,"",texts[index],null,true)
 	sample.editable=false
 	g.txt(item.look,49,583,671,133,22,g.PAPER,"body")
@@ -315,6 +341,61 @@ func review():
 	g.txt(g.loc("Gelbe Wortzahl außerhalb des Zielbereichs. Besprich Ausgleich und Gewichtung mit einer Fachperson."),443,735,654,68,19,g.MUTED)
 	g.btn(g.loc("Beurteilungsanleitung") + "   ↗",445,813,639,50,g.link_to.bind(Marking.GUIDE),"ghost",19,null,"rubric_source")
 	g.btn(g.loc("Eintrag speichern   ›") if complete else g.loc("Zum anderen Text   ›"),1111,760,438,78,complete_review,"gold",22,null,"finish_pair")
+
+func revision_id():
+	return "revision/"+row.id+"/"+str(index)
+
+func revise():
+	if stage!="review":return
+	stage="revision"
+	Trace.begin(g,revision_id())
+	draw_revision("",false)
+	revision_editor.grab_focus()
+
+func compare_revision(reveal):
+	if stage!="revision":return
+	var attempt=revision_editor.text.strip_edges()
+	if not reveal and count_words(attempt)==0:
+		revision_editor.grab_focus()
+		return
+	Trace.mark(g,revision_id(),null,null,reveal,{"kind":"reveal" if reveal else "open","language":"de"})
+	stage="revision_solution"
+	draw_revision(attempt,true)
+
+func draw_revision(attempt,solution):
+	# A private scratch field. The model never reads or edits the personal essay.
+	var task=row.tasks[index]
+	var v=revision_tasks[row.id+"/"+str(index)]
+	hub.header("SATZ ÜBERARBEITEN",task.genre+"   /   Ohne Note",review)
+	var panel=g.box(49,151,729,705,Color("20242c"),g.CLEAR,3)
+	g.tag("Beleg   /   Fiktiver Übungstext",23,16,680,panel,g.ACC.de)
+	var context=v.excerpt+"\n\nGesamter Text   ↓\n"+task.headline+"\n"+task.source+"\n\n"+task.body
+	var original=g.field(22,59,684,233,"",context,panel,true)
+	original.editable=false
+	g.tag("Schwache Fassung",23,315,680,panel,g.SUN)
+	g.txt(v.weak,24,356,681,132,24,g.PAPER,"strong",panel)
+	g.tag("Dein Auftrag",23,509,680,panel,g.ACC.de)
+	g.txt(v.task,24,548,681,141,23,g.PAPER,"body",panel)
+	g.tag("Deine Fassung   /   Nur für diese Übung",815,166,725,null,g.ACC.de)
+	revision_editor=g.field(813,211,736,135 if solution else 306,"Formuliere die Stelle neu …" if not solution else "Beispiel ohne eigene Fassung geöffnet.",attempt,null,true)
+	if not solution:
+		g.txt("Die Quelle kannst du im linken Feld nachlesen. Vergleiche deine Fassung mit einem Beispiel. Dein eigener Aufsatz bleibt unverändert.",816,535,721,121,22,g.MUTED,"body")
+		g.btn("Beispiel direkt ansehen",813,685,736,65,compare_revision.bind(true),"ghost",22,null,"revision_reveal")
+		g.btn("Vergleichen    /    Strg + Enter",813,775,736,81,compare_revision.bind(false),"gold",24,null,"revision_compare")
+		return
+	revision_editor.editable=false
+	g.tag("Eine mögliche Fassung",816,360,720,null,g.GREEN)
+	g.txt(v.model,816,394,721,131,22,g.PAPER,"strong")
+	g.txt(v.why,816,529,721,117,21,g.MUTED,"body")
+	g.txt(v.apply,816,654,721,101,22,g.GREEN,"strong")
+	g.btn("Zur Übersicht",813,775,289,81,review,"ghost",21,null,"revision_back")
+	g.btn("Eigenen Text überarbeiten   ›",1117,775,432,81,show,"gold",22,null,"revision_write")
+
+func feedback():
+	if stage!="review":return
+	var item=row.tasks[index]
+	var prompt=item.genre+"    /    "+range_text(item)+"\n"+item.instructions+"\n"+item.headline+"\n"+item.body
+	g.mentor.open(g,"de",prompt,texts[index],review)
 
 func review_part(i):
 	index=i

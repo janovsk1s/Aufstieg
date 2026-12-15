@@ -9,7 +9,6 @@ const SHADE=Color("11141df5")
 var dash_ui={}
 var hud_fx
 var launch_debounce=0.
-var flux=preload("res://flux/spiel.gd").new()
 
 func prepare_city():
 	if not is_instance_valid(city):
@@ -18,12 +17,19 @@ func prepare_city():
 		city.name="Wien2091"
 		add_child(city)
 		for i in 6:city.build_block(i)
+	city.landscape.select(city,region_index())
+	city.season.select(city,season_index())
 	city.visible=true
 	city.cam.environment=city.env
 	city.cam.current=true
 
 func start_sprint(long_run:=false):
 	prepare_city()
+	# The overhead lane signs are cached across language and binding changes.
+	for lane in 3:
+		var legend=bindings.pick(lane)
+		for row in city.gates:
+			if row[lane][1].text!=legend:city.write_sign(row[lane][1],legend)
 	screen="sprint"
 	runner=ENGINE.new()
 	runner.language=lang
@@ -151,13 +157,17 @@ func rim(label,width=6):
 func ready_view():
 	var cap=box(46,45,424,64,INK,CLEAR,0)
 	glyph("logo",14,8,47,47,SUN,cap)
-	txt(loc("WIEN   /   DONAUKANAL"),80,0,329,61,31,PAPER,"title",cap)
+	txt((region_name()+"   /   "+loc(Terrain.ROUTES[region_index()][0])).to_upper(),80,0,329,61,31,PAPER,"title",cap)
 	box(43,616,1514,241,Color("10131bf9"),CLEAR,1)
 	var desc=loc("Du läufst von selbst. Sammle grüne Zellen und wähle an fünf Toren die richtige Antwort.")
 	if runner.assist_on:desc=loc("Die Laufhilfe übernimmt die Strecke. Die fünf Entscheidungen gehören dir.")
 	txt(loc("LIEFERUNG 01"),76,632,506,75,58,SUN,"race")
 	txt(desc,80,719,526,103,23,PAPER,"body")
 	var commands=[["A   D",loc("Spur")],[loc("LEER"),loc("Sprung")],["SHIFT","Slide"]]
+	if bindings.codes[0]!=bindings.DEFAULTS[0]:
+		commands[0][0]=bindings.label(0,0)+"   "+bindings.label(0,1)
+		commands[1][0]=bindings.label(0,2)
+		commands[2][0]=bindings.label(0,3)
 	for i in commands.size():
 		var pair=commands[i]
 		var b=box(650+i*146,672,123,76,Color("282d37"),BORDER,2)
@@ -170,7 +180,7 @@ func ready_view():
 
 func drive_view():
 	var segment=runner.stage_id if screen=="chase" else mini(5,runner.section)
-	var label=runner.info.name if screen=="chase" else GAMEPLAY.DISTRICTS[segment]
+	var label=runner.info.name if screen=="chase" else Terrain.ROUTES[region_index()][segment]
 	var head=box(34,31,341,73,SHADE,CLEAR,0)
 	var number=box(0,0,73,73,GOLD,CLEAR,0,head)
 	dash_ui.wave=txt("%02d"%(segment+1) if segment<5 or screen=="chase" else loc("Z"),1,-2,67,73,48,INK,"race",number,1)
@@ -192,7 +202,7 @@ func drive_view():
 	var fuel=box(1245,771,319,91,SHADE,CLEAR,0)
 	glyph("bolt",13,11,45,46,SUN,fuel)
 	dash_ui.boost=txt("",68,4,191,54,30,PAPER,"race",fuel)
-	txt(loc("STRG"),220,7,82,47,19,GOLD,"strong",fuel,2)
+	txt(bindings.label(0,4) if bindings.custom else loc("STRG"),220,7,82,47,19,GOLD,"strong",fuel,2)
 	dash_ui.pips=[]
 	for i in 6:
 		dash_ui.pips.append(box(18+i*48,62,43,13,GOLD,CLEAR,0,fuel))
@@ -266,7 +276,7 @@ func check_hint():
 	if kind==RAMP:return
 	var caption={LOW:[loc("LEER"),loc("SPRINGEN")],HIGH:["SHIFT",loc("RUTSCHEN")],WALL:["A" if x>info.lane*GAMEPLAY.LANE else "D",loc("SPUR WECHSELN")]}[kind]
 	v.visible=true
-	dash_ui.hint_key.text=caption[0]
+	dash_ui.hint_key.text=bindings.cue(caption[0])
 	dash_ui.hint.text=caption[1]
 	var reach=runner.cue_distance(kind) if screen=="chase" else runner.speed*.68
 	var now=kind==WALL or delta<=reach+1.12
@@ -294,7 +304,8 @@ func question_header():
 	var label=loc(q.get("split",""))
 	if english and label.begins_with("Fuchs war "):label=loc("Fuchs war %.1f m vorn")%label.get_slice(" ",2).replace(",",".").to_float()
 	if label!="":txt(label,803,12,261,35,19,MUTED,"strong",head,2)
-	var limit=20 if f=="ma" else (25 if f=="bw" else 30)
+	var limit=preload("res://sprint/response_budget.gd").seconds(q)
+	Journal.begin(self,"gate/"+q.id+"."+str(int(q.variant)))
 	timing.mount(q,"gate",f,limit,Rect2(1206,24,259,45),lang.original_cards.get(q.id,cards[q.id]).title,q.id)
 	return head
 
@@ -370,13 +381,13 @@ func choice_gate_view():
 		var band=box(0,0,358,175,SHADE,PAPER,2,b,0,2)
 		var label=txt(q.options[i],17,10,324,153,30,PAPER,"strong",b,1)
 		var tab=box(131,177,96,39,INK,CLEAR,1,b)
-		var key=txt(LETTERS[i],0,-2,96,40,25,PAPER,"strong",tab,1)
+		var key=txt(bindings.pick(i),0,-2,96,40,25,PAPER,"strong",tab,1)
 		dash_ui.choices.append([band,label,tab,key])
 		b.mouse_entered.connect(runner.select_lane.bind(i))
 		b.focus_entered.connect(runner.select_lane.bind(i))
 	update_select()
 	var help=box(378,760,844,77,SHADE,CLEAR,0)
-	txt(loc("Q   W   E   oder klicken     /     A  D   wählen     /     Leertaste   bestätigen"),15,0,814,74,22,PAPER,"strong",help,1)
+	txt(bindings.labels(1)+"    /    "+("Pick or click    ·    Space to confirm" if english else "Wählen oder klicken    ·    Leertaste bestätigt"),15,0,814,74,22,PAPER,"strong",help,1)
 
 func choose_gate(i):
 	if runner.phase=="choice":runner.commit_answer(i)
@@ -424,6 +435,7 @@ func review_gate_view():
 
 func pause_sprint():
 	if not runner or runner.paused or runner.closed or runner.phase in ["finish","crash"]:return
+	answer_log.hold()
 	runner.paused=true
 	if screen=="chase" and runner.endless:runner.reaction.pause_cue()
 	sprint_music.stream_paused=true
@@ -433,6 +445,7 @@ func pause_sprint():
 
 func resume_sprint():
 	if not runner or not runner.paused:return
+	answer_log.resume()
 	runner.paused=false
 	sprint_music.stream_paused=false
 	wind.stream_paused=false
@@ -444,7 +457,7 @@ func pause_view():
 	var p=panel(354,42,892,816)
 	txt(loc("PAUSE"),38,20,568,84,66,GOLD,"race",p)
 	txt(loc("ESC   /   Weiter"),558,38,290,51,22,MUTED,"strong",p,2)
-	txt(loc("A / D   Spur     •     Leertaste   Sprung     •     Shift   Slide     •     Strg   Boost"),39,107,813,52,21,PAPER,"strong",p)
+	txt(bindings.directions(english),39,107,813,52,21,PAPER,"strong",p)
 	line(38,172,807,p)
 	txt(loc("Tempo"),40,196,217,58,25,PAPER,"strong",p)
 	for i in 3:
@@ -568,7 +581,7 @@ func result_screen():
 	var heading=box(56,44,1489,160,Color("11141af4"),CLEAR,0)
 	glyph("logo",37,33,96,96,col,heading)
 	txt(loc("SENDUNG ZUGESTELLT"),162,12,900,93,76,PAPER,"race",heading)
-	tag(loc("Wien    /    ")+memory.subject_label(f)+(loc("    /    Mit Laufhilfe") if data.assist else "")+"    /    "+str(int(data.cells))+loc(" Zellen    /    Beste Kombo ×")+str(int(data.chain)),167,110,968,heading,MUTED)
+	tag(region_name()+"    /    "+memory.subject_label(f)+(loc("    /    Mit Laufhilfe") if data.assist else "")+"    /    "+str(int(data.cells))+loc(" Zellen    /    Beste Kombo ×")+str(int(data.chain)),167,110,968,heading,MUTED)
 	txt(loc("%05d PKT")%int(data.score),996,20,444,83,63,SUN,"race",heading,2)
 	txt(loc("Neuer Bestwert") if data.record else loc("Bestwert  %05d")%int(memory.profile.best),984,101,454,44,22,MUTED,"strong",heading,2)
 	var detail=box(56,225,923,603,Color("0d1119fa"),CLEAR,0)

@@ -229,6 +229,26 @@ func log_detail(r):
 	btn(loc("‹   Alle Versuche"),42,600,378,68,go.bind("book"),"ghost",21,p)
 	btn(loc("Zum Fall   ›"),790,600,385,68,enter.bind(r.id),"gold",22,p)
 
+const Seasons=preload("res://sprint/jahreszeit.gd")
+
+func season_index():
+	return Seasons.resolve(int(s.get("season",Seasons.AUTO)),int(day.substr(5,2)))
+
+func season_name():
+	var name=loc(Seasons.NAMES[season_index()])
+	return ("Auto   ·   "+name) if int(s.get("season",-1))==Seasons.AUTO else name
+
+func cycle_season():
+	var choice=int(s.get("season",Seasons.AUTO))
+	# Manual winter, spring, summer, autumn, off, then automatic.
+	s.season=1 if choice==Seasons.AUTO else (Seasons.AUTO if choice==0 else (choice+1)%5)
+	save_game()
+	if season_index()==Seasons.WINTER:play("frost",-4.)
+	else:play("hoover",-3.,1.16)
+	no_anim=true
+	go(screen)
+	if keys.keyboard and hooks.has("season"):keys.select(hooks.season)
+
 func options_view():
 	page("map",.42)
 	btn(loc("‹   Zurück"),36,31,190,57,go.bind(home_return),"dark",22,null,"back")
@@ -242,10 +262,12 @@ func options_view():
 		btn(loc("Ein") if o[1] else loc("Aus"),550,110+i*77,215,56,setting.bind(i),"teal" if o[1] else "ghost",23,p,"opt"+str(i))
 	btn(loc("Bild & Auflösung    ›"),44,419,353,61,go.bind("display"),"teal",22,p,"display")
 	btn("Updates    /    GitHub    ›",420,419,350,61,go.bind("updates"),"ghost",21,p,"updates")
-	txt(loc("Tab oder Pfeiltasten zum Auswählen, Enter zum Bestätigen. Esc pausiert den Lauf. F11 wechselt ins Vollbild."),43,487,728,71,20,MUTED,"body",p)
+	btn(loc("Jahreszeit    /    ")+season_name(),44,493,353,61,cycle_season,"ghost",21,p,"season")
+	btn(loc("Tasten    /    F1"),420,493,350,61,go.bind("guide"),"ghost",21,p,"shortcuts")
 	btn(loc("Quellen & Mitwirkende"),44,568,353,56,go.bind("sources"),"ghost",20,p)
 	btn(loc("Spielstand anzeigen"),420,568,350,56,show_folder,"ghost",20,p)
-	btn(loc("Speichern und beenden"),44,649,726,60,stop_game,"gold",22,p,"quit")
+	btn("Game keys   ›" if english else "Spieltasten   ›",44,649,353,60,bindings.open.bind(self),"teal",22,p,"keymap")
+	btn(loc("Speichern und beenden"),420,649,350,60,stop_game,"gold",22,p,"quit")
 
 func show_folder():
 	if not auto:OS.shell_open(OS.get_user_data_dir())
@@ -254,7 +276,9 @@ var stopping=false
 func stop_game():
 	if stopping:return
 	stopping=true
-	if updater.busy:updater.cancel()
+	if screen=="updates":updater.cancel()
+	if screen=="academy":academy.leave()
+	mentor.clear()
 	if wait_save or screen not in ["flux","chase"]:save_game()
 	set_process(false)
 	set_process_input(false)

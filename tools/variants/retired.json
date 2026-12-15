@@ -1,0 +1,50 @@
+{
+  "w009-1": {
+    "disabled": true,
+    "issue": "Draft options 3 and 4 both yield 0.79. Keep option 3, replace the competing distractor.",
+    "previous": {
+      "id": "w009-1",
+      "exercise": 9,
+      "draw": 1,
+      "catalogue": 39,
+      "kind": "pair",
+      "skills": [
+        "M.3.5.3",
+        "M.A",
+        "M.C"
+      ],
+      "key": [
+        0,
+        2
+      ],
+      "places": 3,
+      "view": {},
+      "de": [
+        "Zwei Stationen",
+        "Zwei Stationen arbeiten unabhängig. Fehleranteile 0,3 und 0,7. Ordnen Sie die Wahrscheinlichkeiten zu.\n1   Nur die erste meldet einen Fehler.\n2   Mindestens eine meldet einen Fehler.",
+        "Nur der erste Fehler verlangt einen fehlerfreien zweiten Schritt. Mindestens einer ist das Gegenereignis zu keinem.",
+        "Beide Pfadausdrücke richtig auswählen.",
+        "",
+        [
+          "0,3 · 0,3",
+          "0,3 · 0,7",
+          "1 − 0,7 · 0,3",
+          "1 − 0,3 · 0,7"
+        ]
+      ],
+      "en": [
+        "Two stations",
+        "Two independent stations have fault probabilities 0.3 and 0.7. Match the probabilities.\n1   Only the first reports a fault.\n2   At least one reports a fault.",
+        "Only the first requires a clean second step. At least one is the complement of none.",
+        "Both path expressions required.",
+        "",
+        [
+          "0.3 · 0.3",
+          "0.3 · 0.7",
+          "1 − 0.7 · 0.3",
+          "1 − 0.3 · 0.7"
+        ]
+      ]
+    }
+  }
+}

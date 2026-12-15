@@ -1,0 +1,517 @@
+﻿id,group,subject,topic,format,difficulty,catalogue,primary,source
+mission/ma0/rationale,self-explanation,ma,"A 3.2, 3.8 · Lineare Kosten und Schnittpunkt",writing,application,19,M.3.3.2,play.gd
+mission/ma0/own,personal example,ma,"A 3.2, 3.8 · Lineare Kosten und Schnittpunkt",writing,application,19,M.3.3.2,play.gd
+mission/ma1/rationale,self-explanation,ma,"A 1.2, 1.3 · Größen und Zehnerpotenzen",writing,application,2,M.3.1.3,play.gd
+mission/ma1/own,personal example,ma,"A 1.2, 1.3 · Größen und Zehnerpotenzen",writing,application,2,M.3.1.3,play.gd
+mission/ma2/rationale,self-explanation,ma,A 1.5 · Prozentwerte und Grundwert,writing,application,4,M.3.1.4,play.gd
+mission/ma2/own,personal example,ma,A 1.5 · Prozentwerte und Grundwert,writing,application,4,M.3.1.4,play.gd
+mission/ma3/rationale,self-explanation,ma,A 2.7 · Zwei lineare Gleichungen,writing,application,12,M.3.2.3,play.gd
+mission/ma3/own,personal example,ma,A 2.7 · Zwei lineare Gleichungen,writing,application,12,M.3.2.3,play.gd
+mission/ma4/rationale,self-explanation,ma,"A 2.5, 2.6 · Geometrische Formeln umstellen",writing,application,11,M.3.2.1,play.gd
+mission/ma4/own,personal example,ma,"A 2.5, 2.6 · Geometrische Formeln umstellen",writing,application,11,M.3.2.1,play.gd
+mission/ma5/rationale,self-explanation,ma,A 2.9 · Quadratische Gleichungen im Kontext,writing,application,14,M.3.2.2,play.gd
+mission/ma5/own,personal example,ma,A 2.9 · Quadratische Gleichungen im Kontext,writing,application,14,M.3.2.2,play.gd
+mission/ma6/rationale,self-explanation,ma,A 2.12 · Winkel im rechtwinkeligen Dreieck,writing,application,17,M.3.2.4,play.gd
+mission/ma6/own,personal example,ma,A 2.12 · Winkel im rechtwinkeligen Dreieck,writing,application,17,M.3.2.4,play.gd
+mission/ma7/rationale,self-explanation,ma,"A 3.5, 3.6 · Linear oder exponentiell?",writing,application,23,M.3.3.1,play.gd
+mission/ma7/own,personal example,ma,"A 3.5, 3.6 · Linear oder exponentiell?",writing,application,23,M.3.3.1,play.gd
+mission/ma8/rationale,self-explanation,ma,"A 2.10, 3.5 · Exponentialgleichungen lösen",writing,application,15,M.3.3.1,play.gd
+mission/ma8/own,personal example,ma,"A 2.10, 3.5 · Exponentialgleichungen lösen",writing,application,15,M.3.3.1,play.gd
+mission/ma9/rationale,self-explanation,ma,A 3.10 · Sinus im Bogenmaß,writing,application,27,M.3.3.1,play.gd
+mission/ma9/own,personal example,ma,A 3.10 · Sinus im Bogenmaß,writing,application,27,M.3.3.1,play.gd
+mission/ma10/rationale,self-explanation,ma,A 4.2 · Mittlere und momentane Änderungsrate,writing,application,29,M.3.4.3,play.gd
+mission/ma10/own,personal example,ma,A 4.2 · Mittlere und momentane Änderungsrate,writing,application,29,M.3.4.3,play.gd
+mission/ma11/rationale,self-explanation,ma,"A 4.3, 4.4 · Ableiten und Extremwerte prüfen",writing,application,31,M.3.4.4,play.gd
+mission/ma11/own,personal example,ma,"A 4.3, 4.4 · Ableiten und Extremwerte prüfen",writing,application,31,M.3.4.4,play.gd
+mission/ma12/rationale,self-explanation,ma,A 4.6–4.8 · Aus Raten Bestände ermitteln,writing,application,35,M.3.4.6,play.gd
+mission/ma12/own,personal example,ma,A 4.6–4.8 · Aus Raten Bestände ermitteln,writing,application,35,M.3.4.6,play.gd
+mission/ma13/rationale,self-explanation,ma,"A 5.1, 5.2 · Häufigkeiten, Mittelwert und Median",writing,application,37,M.3.5.1,play.gd
+mission/ma13/own,personal example,ma,"A 5.1, 5.2 · Häufigkeiten, Mittelwert und Median",writing,application,37,M.3.5.1,play.gd
+mission/ma14/rationale,self-explanation,ma,"A 5.3, 5.4 · Wahrscheinlichkeiten und Pfadregeln",writing,application,39,M.3.5.3,play.gd
+mission/ma14/own,personal example,ma,"A 5.3, 5.4 · Wahrscheinlichkeiten und Pfadregeln",writing,application,39,M.3.5.3,play.gd
+mission/ma15/rationale,self-explanation,ma,A 5.5 · Binomialverteilung und Gegenereignis,writing,application,40,M.3.5.4,play.gd
+mission/ma15/own,personal example,ma,A 5.5 · Binomialverteilung und Gegenereignis,writing,application,40,M.3.5.4,play.gd
+mission/ma16/rationale,self-explanation,ma,A 5.6 · Normalverteilung und Quantile,writing,application,41,M.3.5.4,play.gd
+mission/ma16/own,personal example,ma,A 5.6 · Normalverteilung und Quantile,writing,application,41,M.3.5.4,play.gd
+mission/ma17/rationale,self-explanation,ma,B_P_1.1 · Vereinigungen und Schnittmengen,writing,application,42,M.3.1.1,play.gd
+mission/ma17/own,personal example,ma,B_P_1.1 · Vereinigungen und Schnittmengen,writing,application,42,M.3.1.1,play.gd
+mission/ma18/rationale,self-explanation,ma,"B_P_2.1 · Vektorsumme, Betrag und Skalarprodukt",writing,application,43,M.3.2.5,play.gd
+mission/ma18/own,personal example,ma,"B_P_2.1 · Vektorsumme, Betrag und Skalarprodukt",writing,application,43,M.3.2.5,play.gd
+mission/ma19/rationale,self-explanation,ma,B_P_2.2 · Kosinus- und Sinussatz,writing,application,44,M.3.2.4,play.gd
+mission/ma19/own,personal example,ma,B_P_2.2 · Kosinus- und Sinussatz,writing,application,44,M.3.2.4,play.gd
+mission/ma20/rationale,self-explanation,ma,B_P_3.1 · Polynommodelle bis Grad vier,writing,application,45,M.3.3.1,play.gd
+mission/ma20/own,personal example,ma,B_P_3.1 · Polynommodelle bis Grad vier,writing,application,45,M.3.3.1,play.gd
+mission/ma21/rationale,self-explanation,ma,B_P_3.2 · Arithmetische und geometrische Folgen,writing,application,46,M.3.4.1,play.gd
+mission/ma21/own,personal example,ma,B_P_3.2 · Arithmetische und geometrische Folgen,writing,application,46,M.3.4.1,play.gd
+mission/ma22/rationale,self-explanation,ma,B_P_3.3 · Logarithmus und Umkehrfunktion,writing,application,47,M.3.3.4,play.gd
+mission/ma22/own,personal example,ma,B_P_3.3 · Logarithmus und Umkehrfunktion,writing,application,47,M.3.3.4,play.gd
+mission/ma23/rationale,self-explanation,ma,B_P_4.1 · Polynome aus Bedingungen ermitteln,writing,application,48,M.3.4.4,play.gd
+mission/ma23/own,personal example,ma,B_P_4.1 · Polynome aus Bedingungen ermitteln,writing,application,48,M.3.4.4,play.gd
+mission/ma24/rationale,self-explanation,ma,B_P_5.1 · Regression und Korrelation,writing,application,49,M.3.5.2,play.gd
+mission/ma24/own,personal example,ma,B_P_5.1 · Regression und Korrelation,writing,application,49,M.3.5.2,play.gd
+mission/ma25/rationale,self-explanation,ma,B_P_5.2 · Erwartungswert und Verteilungsfunktion,writing,application,50,M.3.5.4,play.gd
+mission/ma25/own,personal example,ma,B_P_5.2 · Erwartungswert und Verteilungsfunktion,writing,application,50,M.3.5.4,play.gd
+mission/ma26/rationale,self-explanation,ma,A 1.1 · Zahlenmengen und Zahlengerade,writing,application,0,M.3.1.1,play.gd
+mission/ma26/own,personal example,ma,A 1.1 · Zahlenmengen und Zahlengerade,writing,application,0,M.3.1.1,play.gd
+mission/ma27/rationale,self-explanation,ma,A 1.4 · Überschlagen und kaufmännisch runden,writing,application,3,M.3.1.2,play.gd
+mission/ma27/own,personal example,ma,A 1.4 · Überschlagen und kaufmännisch runden,writing,application,3,M.3.1.2,play.gd
+mission/ma28/rationale,self-explanation,ma,A 1.6 · Betrag und Abstand,writing,application,5,M.3.1.1,play.gd
+mission/ma28/own,personal example,ma,A 1.6 · Betrag und Abstand,writing,application,5,M.3.1.1,play.gd
+mission/ma29/rationale,self-explanation,ma,A 2.2 · Rationale und negative Exponenten,writing,application,7,M.3.2.1,play.gd
+mission/ma29/own,personal example,ma,A 2.2 · Rationale und negative Exponenten,writing,application,7,M.3.2.1,play.gd
+mission/ma30/rationale,self-explanation,ma,A 2.8 · Lineare Systeme mit drei Unbekannten,writing,application,13,M.3.2.3,play.gd
+mission/ma30/own,personal example,ma,A 2.8 · Lineare Systeme mit drei Unbekannten,writing,application,13,M.3.2.3,play.gd
+mission/ma31/rationale,self-explanation,ma,A 2.11 · Gleichungen mit Technologie lösen,writing,application,16,M.3.3.3,play.gd
+mission/ma31/own,personal example,ma,A 2.11 · Gleichungen mit Technologie lösen,writing,application,16,M.3.3.3,play.gd
+mission/ma32/rationale,self-explanation,ma,A 3.3 · Potenzfunktionen und Wurzelfunktionen,writing,application,20,M.3.3.1,play.gd
+mission/ma32/own,personal example,ma,A 3.3 · Potenzfunktionen und Wurzelfunktionen,writing,application,20,M.3.3.1,play.gd
+mission/ma33/rationale,self-explanation,ma,A 4.1 · Grenzwerte und Stetigkeit,writing,application,28,M.3.4.2,play.gd
+mission/ma33/own,personal example,ma,A 4.1 · Grenzwerte und Stetigkeit,writing,application,28,M.3.4.2,play.gd
+mission/bw0/rationale,self-explanation,bw,"Rohertrag, Spanne und Liquidität unterscheiden",writing,application,86,B.3.10.6,play.gd
+mission/bw0/own,personal example,bw,"Rohertrag, Spanne und Liquidität unterscheiden",writing,application,86,B.3.10.6,play.gd
+mission/bw1/rationale,self-explanation,bw,Meldebestand aus Verbrauch und Lieferzeit ableiten,writing,application,90,B.3.10.3,play.gd
+mission/bw1/own,personal example,bw,Meldebestand aus Verbrauch und Lieferzeit ableiten,writing,application,90,B.3.10.3,play.gd
+mission/bw2/rationale,self-explanation,bw,Abweichungen vom Kaufvertrag belegen und klären,writing,application,88,B.3.10.2,play.gd
+mission/bw2/own,personal example,bw,Abweichungen vom Kaufvertrag belegen und klären,writing,application,88,B.3.10.2,play.gd
+mission/bw3/rationale,self-explanation,bw,Marketingmaßnahmen am Kampagnenziel beurteilen,writing,application,91,B.3.10.3,play.gd
+mission/bw3/own,personal example,bw,Marketingmaßnahmen am Kampagnenziel beurteilen,writing,application,91,B.3.10.3,play.gd
+mission/bw4/rationale,self-explanation,bw,Personal nach Qualifikation und Engpass einsetzen,writing,application,89,B.3.10.4,play.gd
+mission/bw4/own,personal example,bw,Personal nach Qualifikation und Engpass einsetzen,writing,application,89,B.3.10.4,play.gd
+mission/bw5/rationale,self-explanation,bw,"Brutto, Netto und Personalaufwand trennen",writing,application,87,B.3.10.5,play.gd
+mission/bw5/own,personal example,bw,"Brutto, Netto und Personalaufwand trennen",writing,application,87,B.3.10.5,play.gd
+mission/bw6/rationale,self-explanation,bw,Zielkauf und Zahlung getrennt verbuchen,writing,application,84,B.3.10.6,play.gd
+mission/bw6/own,personal example,bw,Zielkauf und Zahlung getrennt verbuchen,writing,application,84,B.3.10.6,play.gd
+mission/bw7/rationale,self-explanation,bw,"Netto, Steuer und Brutto richtig verbuchen",writing,application,84,B.3.10.6,play.gd
+mission/bw7/own,personal example,bw,"Netto, Steuer und Brutto richtig verbuchen",writing,application,84,B.3.10.6,play.gd
+mission/bw8/rationale,self-explanation,bw,Lineare Abschreibung und Buchwert erklären,writing,application,85,B.3.10.6,play.gd
+mission/bw8/own,personal example,bw,Lineare Abschreibung und Buchwert erklären,writing,application,85,B.3.10.6,play.gd
+mission/bw9/rationale,self-explanation,bw,Vorauszahlungen zeitlich richtig abgrenzen,writing,application,85,B.3.10.6,play.gd
+mission/bw9/own,personal example,bw,Vorauszahlungen zeitlich richtig abgrenzen,writing,application,85,B.3.10.6,play.gd
+mission/bw10/rationale,self-explanation,bw,Zusatzauftrag mit Deckungsbeitrag beurteilen,writing,application,86,B.3.10.6,play.gd
+mission/bw10/own,personal example,bw,Zusatzauftrag mit Deckungsbeitrag beurteilen,writing,application,86,B.3.10.6,play.gd
+mission/bw11/rationale,self-explanation,bw,Gemeinkosten mit Bezugsgrößen zurechnen,writing,application,86,B.3.10.6,play.gd
+mission/bw11/own,personal example,bw,Gemeinkosten mit Bezugsgrößen zurechnen,writing,application,86,B.3.10.6,play.gd
+mission/bw12/rationale,self-explanation,bw,Bilanzveränderungen und Finanzierung erklären,writing,application,92,B.3.10.7,play.gd
+mission/bw12/own,personal example,bw,Bilanzveränderungen und Finanzierung erklären,writing,application,92,B.3.10.7,play.gd
+mission/bw13/rationale,self-explanation,bw,Statische Amortisation berechnen und einordnen,writing,application,92,B.3.10.7,play.gd
+mission/bw13/own,personal example,bw,Statische Amortisation berechnen und einordnen,writing,application,92,B.3.10.7,play.gd
+mission/bw14/rationale,self-explanation,bw,Praxisfrage und Projektauftrag eingrenzen,writing,application,79,B.3.10.4,play.gd
+mission/bw14/own,personal example,bw,Praxisfrage und Projektauftrag eingrenzen,writing,application,79,B.3.10.4,play.gd
+mission/bw15/rationale,self-explanation,bw,"Projektstruktur, Meilensteine und Ressourcen planen",writing,application,79,B.3.10.4,play.gd
+mission/bw15/own,personal example,bw,"Projektstruktur, Meilensteine und Ressourcen planen",writing,application,79,B.3.10.4,play.gd
+mission/bw16/rationale,self-explanation,bw,"Quellen, Praxisdaten und Arbeitsprotokoll prüfen",writing,application,80,B.3.10.4,play.gd
+mission/bw16/own,personal example,bw,"Quellen, Praxisdaten und Arbeitsprotokoll prüfen",writing,application,80,B.3.10.4,play.gd
+mission/bw17/rationale,self-explanation,bw,Projekt präsentieren und fachlich verteidigen,writing,application,82,B.3.10.4,play.gd
+mission/bw17/own,personal example,bw,Projekt präsentieren und fachlich verteidigen,writing,application,82,B.3.10.4,play.gd
+mission/bw18/rationale,self-explanation,bw,Projektabgabe mit der VBS-Checkliste prüfen,writing,application,81,B.3.10.4,play.gd
+mission/bw18/own,personal example,bw,Projektabgabe mit der VBS-Checkliste prüfen,writing,application,81,B.3.10.4,play.gd
+mission/en0/rationale,self-explanation,en,Unternehmen · Eine Reklamation klären,writing,application,72,E.4.3,play.gd
+mission/en0/own,personal example,en,Unternehmen · Eine Reklamation klären,writing,application,72,E.4.3,play.gd
+mission/en1/rationale,self-explanation,en,Tourismus · Ein Angebot aushandeln,writing,application,67,E.3.6,play.gd
+mission/en1/own,personal example,en,Tourismus · Ein Angebot aushandeln,writing,application,67,E.3.6,play.gd
+mission/en2/rationale,self-explanation,en,Transport · Verbindungen vergleichen,writing,application,68,E.4.2,play.gd
+mission/en2/own,personal example,en,Transport · Verbindungen vergleichen,writing,application,68,E.4.2,play.gd
+mission/en3/rationale,self-explanation,en,Marketing · Aussagen und Reichweite beurteilen,writing,application,69,E.4.6,play.gd
+mission/en3/own,personal example,en,Marketing · Aussagen und Reichweite beurteilen,writing,application,69,E.4.6,play.gd
+mission/en4/rationale,self-explanation,en,Menschenrechte · Teilhabe und Privatsphäre,writing,application,70,E.3.3,play.gd
+mission/en4/own,personal example,en,Menschenrechte · Teilhabe und Privatsphäre,writing,application,70,E.3.3,play.gd
+mission/en5/rationale,self-explanation,en,Internationale Wirtschaft · Lieferketten abwägen,writing,application,71,E.4.4,play.gd
+mission/en5/own,personal example,en,Internationale Wirtschaft · Lieferketten abwägen,writing,application,71,E.4.4,play.gd
+mission/en6/rationale,self-explanation,en,Persönliches Umfeld · Grenzen und Ziele erklären,writing,application,73,E.4.5,play.gd
+mission/en6/own,personal example,en,Persönliches Umfeld · Grenzen und Ziele erklären,writing,application,73,E.4.5,play.gd
+mission/en7/rationale,self-explanation,en,Gesellschaft und Kultur · Quellen einordnen,writing,application,74,E.3.1,play.gd
+mission/en7/own,personal example,en,Gesellschaft und Kultur · Quellen einordnen,writing,application,74,E.3.1,play.gd
+mission/en8/rationale,self-explanation,en,Wirtschaft und Ökologie · Zielkonflikte erklären,writing,application,75,E.4.2,play.gd
+mission/en8/own,personal example,en,Wirtschaft und Ökologie · Zielkonflikte erklären,writing,application,75,E.4.2,play.gd
+mission/en9/rationale,self-explanation,en,Arbeitswelt · Im Bewerbungsgespräch überzeugen,writing,application,76,E.3.11,play.gd
+mission/en9/own,personal example,en,Arbeitswelt · Im Bewerbungsgespräch überzeugen,writing,application,76,E.3.11,play.gd
+mission/en10/rationale,self-explanation,en,Monolog B2 · Einen Zahlenimpuls auswerten,writing,application,77,E.4.1,play.gd
+mission/en10/own,personal example,en,Monolog B2 · Einen Zahlenimpuls auswerten,writing,application,77,E.4.1,play.gd
+mission/en11/rationale,self-explanation,en,Dialog B2 · Auf einen Einwand spontan reagieren,writing,application,78,E.3.2,play.gd
+mission/en11/own,personal example,en,Dialog B2 · Auf einen Einwand spontan reagieren,writing,application,78,E.3.2,play.gd
+mission/de0/rationale,self-explanation,de,Leserbrief · Wirkung und Zielgruppe,writing,application,59,D.10.2,play.gd
+mission/de0/own,personal example,de,Leserbrief · Wirkung und Zielgruppe,writing,application,59,D.10.2,play.gd
+mission/de1/rationale,self-explanation,de,Zusammenfassung · Kernaussagen bündeln,writing,application,63,D.12.2,play.gd
+mission/de1/own,personal example,de,Zusammenfassung · Kernaussagen bündeln,writing,application,63,D.12.2,play.gd
+mission/de2/rationale,self-explanation,de,Kommentar · Eine Position pointiert begründen,writing,application,58,D.10.2,play.gd
+mission/de2/own,personal example,de,Kommentar · Eine Position pointiert begründen,writing,application,58,D.10.2,play.gd
+mission/de3/rationale,self-explanation,de,Erörterung · Gegensätze abwägen,writing,application,57,D.10.1,play.gd
+mission/de3/own,personal example,de,Erörterung · Gegensätze abwägen,writing,application,57,D.10.1,play.gd
+mission/de4/rationale,self-explanation,de,"Textanalyse · Mittel, Beleg und Funktion",writing,application,61,D.6.6,play.gd
+mission/de4/own,personal example,de,"Textanalyse · Mittel, Beleg und Funktion",writing,application,61,D.6.6,play.gd
+mission/de5/rationale,self-explanation,de,Textinterpretation · Mehrdeutigkeit am Text prüfen,writing,application,62,D.8.1,play.gd
+mission/de5/own,personal example,de,Textinterpretation · Mehrdeutigkeit am Text prüfen,writing,application,62,D.8.1,play.gd
+mission/de6/rationale,self-explanation,de,Meinungsrede · Publikum zum Handeln bewegen,writing,application,60,D.10.2,play.gd
+mission/de6/own,personal example,de,Meinungsrede · Publikum zum Handeln bewegen,writing,application,60,D.10.2,play.gd
+mission/de7/rationale,self-explanation,de,Operatoren · Aufgaben vollständig erfassen,writing,application,64,D.6.2,play.gd
+mission/de7/own,personal example,de,Operatoren · Aufgaben vollständig erfassen,writing,application,64,D.6.2,play.gd
+mission/de8/rationale,self-explanation,de,Mündlich · Präsentieren und Kritik beantworten,writing,application,66,D.4.3,play.gd
+mission/de8/own,personal example,de,Mündlich · Präsentieren und Kritik beantworten,writing,application,66,D.4.3,play.gd
+mission/de9/rationale,self-explanation,de,Sprachrichtigkeit · Bezüge und Kommas prüfen,writing,application,55,D.14.2,play.gd
+mission/de9/own,personal example,de,Sprachrichtigkeit · Bezüge und Kommas prüfen,writing,application,55,D.14.2,play.gd
+mission/de10/rationale,self-explanation,de,Klausurtechnik · Zeit und Wortvorgaben prüfen,writing,application,65,D.12.2,play.gd
+mission/de10/own,personal example,de,Klausurtechnik · Zeit und Wortvorgaben prüfen,writing,application,65,D.12.2,play.gd
+mission/de11/rationale,self-explanation,de,Zuhören · Aussagen präzisieren und rückfragen,writing,application,51,D.1.5,play.gd
+mission/de11/own,personal example,de,Zuhören · Aussagen präzisieren und rückfragen,writing,application,51,D.1.5,play.gd
+arithmetic/0_*_*,arithmetic,arithmetic,addition,generated number,fluency,,,learning/retention.gd
+arithmetic/1_*_*,arithmetic,arithmetic,subtraction,generated number,fluency,,,learning/retention.gd
+arithmetic/2_*_*,arithmetic,arithmetic,multiplication,generated number,fluency,,,learning/retention.gd
+arithmetic/3_*_*,arithmetic,arithmetic,division,generated number,fluency,,,learning/retention.gd
+dispatch/0/*,memory,memory,meeting place,generated recall,adaptive,,,learning/dispatch.gd
+dispatch/1/*,memory,memory,time,generated recall,adaptive,,,learning/dispatch.gd
+dispatch/2/*,memory,memory,parcels,generated recall,adaptive,,,learning/dispatch.gd
+dispatch/3/*,memory,memory,locker,generated recall,adaptive,,,learning/dispatch.gd
+dispatch/4/*,memory,memory,code,generated recall,adaptive,,,learning/dispatch.gd
+route/0/*,route,judgement,plan,generated problem,application,,,learning/route.gd
+route/1/*,route,judgement,replan,generated problem,application,,,learning/route.gd
+route/2/*,route,judgement,calculate,generated problem,application,,,learning/route.gd
+signal/warm/0,reaction,reaction,warm D,key press,timed,,,learning/signals.gd
+signal/warm/1,reaction,reaction,warm F,key press,timed,,,learning/signals.gd
+signal/warm/2,reaction,reaction,warm J,key press,timed,,,learning/signals.gd
+signal/warm/3,reaction,reaction,warm K,key press,timed,,,learning/signals.gd
+signal/trial/0,reaction,reaction,trial D,key press,timed,,,learning/signals.gd
+signal/trial/1,reaction,reaction,trial F,key press,timed,,,learning/signals.gd
+signal/trial/2,reaction,reaction,trial J,key press,timed,,,learning/signals.gd
+signal/trial/3,reaction,reaction,trial K,key press,timed,,,learning/signals.gd
+mock/M,session,ma,A and P,external or rehearsal,exam session,,,exam.gd
+mock/D,session,de,text pair,external or rehearsal,exam session,,,exam.gd
+mock/DM,session,de,presentation and defence,external or rehearsal,exam session,,,exam.gd
+mock/E,session,en,talk and dialogue,external or rehearsal,exam session,,,exam.gd
+mock/BP,session,bw,presentation,external or rehearsal,exam session,,,exam.gd
+mock/BM,session,bw,discussion,external or rehearsal,exam session,,,exam.gd
+paper-mark/2024-05/1a1,manual mark,ma,A 2.8 · Lineare Systeme mit mehreren Unbekannten,open,external paper,13,M.3.2.3,learning/math_marks.json
+paper-mark/2024-05/1a2,manual mark,ma,A 2.8 · Lineare Systeme mit mehreren Unbekannten,open,external paper,13,M.3.2.3,learning/math_marks.json
+paper-mark/2024-05/1b1,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,short,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2024-05/1b2,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,open,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2024-05/2a1,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2024-05/2a2,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2024-05/2b1,manual mark,ma,A 1.5 · Prozent und Promille,pick,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2024-05/2c1,manual mark,ma,A 5.6 · Normalverteilung,plot,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2024-05/2c2,manual mark,ma,A 5.6 · Normalverteilung,plot,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2024-05/3a1,manual mark,ma,A 4.2 · Änderungsraten,open,external paper,29,M.3.4.3,learning/math_marks.json
+paper-mark/2024-05/3b1,manual mark,ma,A 1.2 · Festkomma und Gleitkomma,open,external paper,1,M.3.1.2,learning/math_marks.json
+paper-mark/2024-05/3c1,manual mark,ma,A 5.6 · Normalverteilung,short,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2024-05/3d1,manual mark,ma,A 5.5 · Binomialverteilung,open,external paper,40,M.3.5.4,learning/math_marks.json
+paper-mark/2024-05/3e1,manual mark,ma,A 2.6 · Formeln und Abhängigkeiten,pick,external paper,11,M.3.2.1,learning/math_marks.json
+paper-mark/2024-05/4a1,manual mark,ma,"A 5.2 · Lage, Streuung und Boxplot",open,external paper,37,M.3.5.1,learning/math_marks.json
+paper-mark/2024-05/4b1,manual mark,ma,A 2.5 · Elementare Geometrie,plot,external paper,10,M.3.2.4,learning/math_marks.json
+paper-mark/2024-05/5a1,manual mark,ma,A 2.7 · Lineare Systeme mit zwei Unbekannten,open,external paper,12,M.3.2.3,learning/math_marks.json
+paper-mark/2024-05/5b1,manual mark,ma,A 3.5 · Exponentielle Modelle,short,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2024-05/5b2,manual mark,ma,A 2.10 · Exponentialgleichungen,open,external paper,15,M.3.3.1,learning/math_marks.json
+paper-mark/2024-05/5c1,manual mark,ma,A 3.5 · Exponentielle Modelle,pick,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2024-05/6a1,manual mark,ma,A 3.9 · Anwendungsmodelle,open,external paper,26,M.3.3.1,learning/math_marks.json
+paper-mark/2024-05/6a2,manual mark,ma,A 4.2 · Änderungsraten,open,external paper,29,M.3.4.3,learning/math_marks.json
+paper-mark/2024-05/6a3,manual mark,ma,A 4.2 · Änderungsraten,gaps,external paper,29,M.3.4.3,learning/math_marks.json
+paper-mark/2024-05/6b1,manual mark,ma,A 3.4 · Eigenschaften von Polynomen,pair,external paper,21,M.3.3.3,learning/math_marks.json
+paper-mark/2024-05/7a1,manual mark,ma,A 1.5 · Prozent und Promille,open,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2024-05/7a2,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2024-05/7a3,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2024-05/7b1,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2024-05/7b2,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2024-05/7b3,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2024-05/8a1,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2024-05/8a2,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,plot,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2024-05/8b1,manual mark,ma,B_P_5.1 · Regression und Korrelation,open,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2024-05/8b2,manual mark,ma,B_P_5.1 · Regression und Korrelation,open,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2024-05/8c1,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,open,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2024-05/8c2,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,pair,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2024-05/8c3,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,plot,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2024-05/9a1,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,short,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2024-05/9a2,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,plot,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2024-05/9a3,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,open,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2024-05/9a4,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,plot,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2024-05/9b1,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,pick,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2024-09/1a1,manual mark,ma,A 2.7 · Lineare Systeme mit zwei Unbekannten,open,external paper,12,M.3.2.3,learning/math_marks.json
+paper-mark/2024-09/1a2,manual mark,ma,A 2.7 · Lineare Systeme mit zwei Unbekannten,open,external paper,12,M.3.2.3,learning/math_marks.json
+paper-mark/2024-09/1b1,manual mark,ma,A 2.8 · Lineare Systeme mit mehreren Unbekannten,open,external paper,13,M.3.2.3,learning/math_marks.json
+paper-mark/2024-09/1c1,manual mark,ma,A 3.4 · Eigenschaften von Polynomen,pair,external paper,21,M.3.3.3,learning/math_marks.json
+paper-mark/2024-09/2a1,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2024-09/2a2,manual mark,ma,A 2.5 · Elementare Geometrie,open,external paper,10,M.3.2.4,learning/math_marks.json
+paper-mark/2024-09/2a3,manual mark,ma,A 2.6 · Formeln und Abhängigkeiten,short,external paper,11,M.3.2.1,learning/math_marks.json
+paper-mark/2024-09/2b1,manual mark,ma,A 1.5 · Prozent und Promille,open,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2024-09/3a1,manual mark,ma,"A 5.2 · Lage, Streuung und Boxplot",pick,external paper,37,M.3.5.1,learning/math_marks.json
+paper-mark/2024-09/3b1,manual mark,ma,A 5.5 · Binomialverteilung,pair,external paper,40,M.3.5.4,learning/math_marks.json
+paper-mark/2024-09/3b2,manual mark,ma,A 5.5 · Binomialverteilung,open,external paper,40,M.3.5.4,learning/math_marks.json
+paper-mark/2024-09/3c1,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,short,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2024-09/3c2,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,open,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2024-09/4a1,manual mark,ma,A 4.2 · Änderungsraten,pick,external paper,29,M.3.4.3,learning/math_marks.json
+paper-mark/2024-09/4a2,manual mark,ma,A 1.3 · Größen und Einheiten,short,external paper,2,M.3.1.3,learning/math_marks.json
+paper-mark/2024-09/4b1,manual mark,ma,A 1.5 · Prozent und Promille,open,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2024-09/4c1,manual mark,ma,A 3.2 · Lineare Funktionen,open,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2024-09/4c2,manual mark,ma,A 3.2 · Lineare Funktionen,open,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2024-09/5a1,manual mark,ma,A 4.4 · Kurvenverlauf und Extremwerte,open,external paper,31,M.3.4.4,learning/math_marks.json
+paper-mark/2024-09/5a2,manual mark,ma,A 4.2 · Änderungsraten,pick,external paper,29,M.3.4.3,learning/math_marks.json
+paper-mark/2024-09/5b1,manual mark,ma,"A 4.5 · Funktion, Ableitung und Stammfunktion",short,external paper,32,M.3.4.5,learning/math_marks.json
+paper-mark/2024-09/6a1,manual mark,ma,A 3.5 · Exponentielle Modelle,open,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2024-09/6a2,manual mark,ma,A 2.10 · Exponentialgleichungen,open,external paper,15,M.3.3.1,learning/math_marks.json
+paper-mark/2024-09/6b1,manual mark,ma,A 5.6 · Normalverteilung,pick,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2024-09/7a1,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2024-09/7a2,manual mark,ma,A 5.3 · Laplace und relative Häufigkeit,open,external paper,38,M.3.5.3,learning/math_marks.json
+paper-mark/2024-09/7b1,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,plot,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2024-09/7b2,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,pair,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2024-09/7c1,manual mark,ma,B_P_5.2 · Diskrete Zufallsvariablen,short,external paper,50,M.3.5.4,learning/math_marks.json
+paper-mark/2024-09/7c2,manual mark,ma,B_P_5.2 · Diskrete Zufallsvariablen,open,external paper,50,M.3.5.4,learning/math_marks.json
+paper-mark/2024-09/8a1,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,plot,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2024-09/8a2,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,open,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2024-09/8b1,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,plot,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2024-09/8b2,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,open,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2024-09/8c1,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,open,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2024-09/8c2,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,pick,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2024-09/9a1,manual mark,ma,B_P_5.1 · Regression und Korrelation,open,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2024-09/9a2,manual mark,ma,B_P_5.1 · Regression und Korrelation,open,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2024-09/9b1,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,short,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2024-09/9b2,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2024-09/9b3,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,short,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2024-09/9b4,manual mark,ma,A 2.6 · Formeln und Abhängigkeiten,pick,external paper,11,M.3.2.1,learning/math_marks.json
+paper-mark/2025-01/1a1,manual mark,ma,"A 5.2 · Lage, Streuung und Boxplot",short,external paper,37,M.3.5.1,learning/math_marks.json
+paper-mark/2025-01/1b1,manual mark,ma,A 5.1 · Häufigkeiten und Diagramme,plot,external paper,36,M.3.5.1,learning/math_marks.json
+paper-mark/2025-01/1c1,manual mark,ma,A 5.6 · Normalverteilung,open,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2025-01/1c2,manual mark,ma,A 5.6 · Normalverteilung,open,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2025-01/2a1,manual mark,ma,A 3.4 · Eigenschaften von Polynomen,pick,external paper,21,M.3.3.3,learning/math_marks.json
+paper-mark/2025-01/2a2,manual mark,ma,A 2.8 · Lineare Systeme mit mehreren Unbekannten,open,external paper,13,M.3.2.3,learning/math_marks.json
+paper-mark/2025-01/2b1,manual mark,ma,A 4.8 · Orientierter Flächeninhalt,open,external paper,35,M.3.4.6,learning/math_marks.json
+paper-mark/2025-01/2c1,manual mark,ma,A 4.4 · Kurvenverlauf und Extremwerte,open,external paper,31,M.3.4.4,learning/math_marks.json
+paper-mark/2025-01/2c2,manual mark,ma,A 3.7 · Nullstellen,open,external paper,24,M.3.3.3,learning/math_marks.json
+paper-mark/2025-01/3a1,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2025-01/3a2,manual mark,ma,A 2.5 · Elementare Geometrie,open,external paper,10,M.3.2.4,learning/math_marks.json
+paper-mark/2025-01/3b1,manual mark,ma,A 5.5 · Binomialverteilung,pair,external paper,40,M.3.5.4,learning/math_marks.json
+paper-mark/2025-01/4a1,manual mark,ma,A 1.5 · Prozent und Promille,open,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2025-01/4b1,manual mark,ma,A 4.2 · Änderungsraten,pick,external paper,29,M.3.4.3,learning/math_marks.json
+paper-mark/2025-01/4c1,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2025-01/4c2,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2025-01/5a1,manual mark,ma,A 1.3 · Größen und Einheiten,open,external paper,2,M.3.1.3,learning/math_marks.json
+paper-mark/2025-01/5b1,manual mark,ma,A 3.2 · Lineare Funktionen,open,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2025-01/5b2,manual mark,ma,A 2.4 · Lineare Gleichungen,open,external paper,9,M.3.2.2,learning/math_marks.json
+paper-mark/2025-01/5c1,manual mark,ma,A 4.8 · Orientierter Flächeninhalt,open,external paper,35,M.3.4.6,learning/math_marks.json
+paper-mark/2025-01/5d1,manual mark,ma,"A 5.2 · Lage, Streuung und Boxplot",pair,external paper,37,M.3.5.1,learning/math_marks.json
+paper-mark/2025-01/6a1,manual mark,ma,A 3.5 · Exponentielle Modelle,open,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2025-01/6a2,manual mark,ma,A 2.10 · Exponentialgleichungen,open,external paper,15,M.3.3.1,learning/math_marks.json
+paper-mark/2025-01/6b1,manual mark,ma,A 1.2 · Festkomma und Gleitkomma,short,external paper,1,M.3.1.2,learning/math_marks.json
+paper-mark/2025-01/7a1,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2025-01/7a2,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2025-01/7a3,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,open,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2025-01/7b1,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2025-01/7b2,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2025-01/7b3,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2025-01/7c1,manual mark,ma,A 5.3 · Laplace und relative Häufigkeit,open,external paper,38,M.3.5.3,learning/math_marks.json
+paper-mark/2025-01/7c2,manual mark,ma,B_P_5.2 · Diskrete Zufallsvariablen,open,external paper,50,M.3.5.4,learning/math_marks.json
+paper-mark/2025-01/8a1,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,pair,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2025-01/8a2,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,open,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2025-01/8a3,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,open,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2025-01/8b1,manual mark,ma,B_P_5.1 · Regression und Korrelation,open,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2025-01/8b2,manual mark,ma,B_P_5.1 · Regression und Korrelation,plot,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2025-01/8b3,manual mark,ma,B_P_5.1 · Regression und Korrelation,open,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2025-01/9a1,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,plot,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2025-01/9a2,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,open,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2025-01/9a3,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,short,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2025-01/9b1,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,pick,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2025-05/1a1,manual mark,ma,A 5.6 · Normalverteilung,short,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2025-05/1b1,manual mark,ma,A 5.6 · Normalverteilung,open,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2025-05/1b2,manual mark,ma,A 5.6 · Normalverteilung,open,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2025-05/2a1,manual mark,ma,A 2.7 · Lineare Systeme mit zwei Unbekannten,open,external paper,12,M.3.2.3,learning/math_marks.json
+paper-mark/2025-05/2b1,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,short,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2025-05/2b2,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,open,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2025-05/2c1,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,pick,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2025-05/2c2,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2025-05/3a1,manual mark,ma,A 3.2 · Lineare Funktionen,open,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2025-05/3a2,manual mark,ma,A 3.2 · Lineare Funktionen,pick,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2025-05/3b1,manual mark,ma,A 4.3 · Ableitungsregeln,open,external paper,30,M.3.4.4,learning/math_marks.json
+paper-mark/2025-05/3b2,manual mark,ma,A 4.4 · Kurvenverlauf und Extremwerte,open,external paper,31,M.3.4.4,learning/math_marks.json
+paper-mark/2025-05/3c1,manual mark,ma,A 4.8 · Orientierter Flächeninhalt,open,external paper,35,M.3.4.6,learning/math_marks.json
+paper-mark/2025-05/4a1,manual mark,ma,"A 5.2 · Lage, Streuung und Boxplot",plot,external paper,37,M.3.5.1,learning/math_marks.json
+paper-mark/2025-05/4b1,manual mark,ma,A 4.4 · Kurvenverlauf und Extremwerte,pick,external paper,31,M.3.4.4,learning/math_marks.json
+paper-mark/2025-05/4c1,manual mark,ma,A 3.5 · Exponentielle Modelle,open,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2025-05/4c2,manual mark,ma,A 2.10 · Exponentialgleichungen,open,external paper,15,M.3.3.1,learning/math_marks.json
+paper-mark/2025-05/5a1,manual mark,ma,A 3.5 · Exponentielle Modelle,open,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2025-05/5b1,manual mark,ma,A 3.6 · Lineares oder exponentielles Modell,open,external paper,23,M.3.3.1,learning/math_marks.json
+paper-mark/2025-05/5b2,manual mark,ma,A 3.5 · Exponentielle Modelle,open,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2025-05/5c1,manual mark,ma,A 1.3 · Größen und Einheiten,open,external paper,2,M.3.1.3,learning/math_marks.json
+paper-mark/2025-05/6a1,manual mark,ma,A 2.5 · Elementare Geometrie,open,external paper,10,M.3.2.4,learning/math_marks.json
+paper-mark/2025-05/6b1,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2025-05/6c1,manual mark,ma,A 2.6 · Formeln und Abhängigkeiten,pair,external paper,11,M.3.2.1,learning/math_marks.json
+paper-mark/2025-05/7a1,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,plot,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2025-05/7a2,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2025-05/7a3,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2025-05/7b1,manual mark,ma,B_P_5.1 · Regression und Korrelation,open,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2025-05/7b2,manual mark,ma,A 1.5 · Prozent und Promille,open,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2025-05/7c1,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,open,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2025-05/7c2,manual mark,ma,B_P_5.2 · Diskrete Zufallsvariablen,open,external paper,50,M.3.5.4,learning/math_marks.json
+paper-mark/2025-05/8a1,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,open,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2025-05/8a2,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,pick,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2025-05/8b1,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,open,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2025-05/8b2,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,pair,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2025-05/8c1,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,open,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2025-05/8c2,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,open,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2025-05/9a1,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2025-05/9a2,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2025-05/9b1,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,short,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2025-05/9c1,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,open,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2025-05/9d1,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,open,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2025-09/1a1,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,short,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2025-09/1a2,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,open,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2025-09/1b1,manual mark,ma,A 5.5 · Binomialverteilung,open,external paper,40,M.3.5.4,learning/math_marks.json
+paper-mark/2025-09/1b2,manual mark,ma,A 5.5 · Binomialverteilung,gaps,external paper,40,M.3.5.4,learning/math_marks.json
+paper-mark/2025-09/2a1,manual mark,ma,A 3.4 · Eigenschaften von Polynomen,short,external paper,21,M.3.3.3,learning/math_marks.json
+paper-mark/2025-09/2a2,manual mark,ma,A 4.8 · Orientierter Flächeninhalt,open,external paper,35,M.3.4.6,learning/math_marks.json
+paper-mark/2025-09/2b1,manual mark,ma,A 1.5 · Prozent und Promille,short,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2025-09/3a1,manual mark,ma,A 3.2 · Lineare Funktionen,gaps,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2025-09/3b1,manual mark,ma,A 2.2 · Potenzregeln und Wurzeln,short,external paper,7,M.3.2.1,learning/math_marks.json
+paper-mark/2025-09/3c1,manual mark,ma,A 4.2 · Änderungsraten,open,external paper,29,M.3.4.3,learning/math_marks.json
+paper-mark/2025-09/3c2,manual mark,ma,A 4.4 · Kurvenverlauf und Extremwerte,short,external paper,31,M.3.4.4,learning/math_marks.json
+paper-mark/2025-09/4a1,manual mark,ma,A 2.8 · Lineare Systeme mit mehreren Unbekannten,open,external paper,13,M.3.2.3,learning/math_marks.json
+paper-mark/2025-09/4b1,manual mark,ma,A 3.10 · Winkelfunktionen und Bogenmaß,plot,external paper,27,M.3.3.1,learning/math_marks.json
+paper-mark/2025-09/4c1,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,pick,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2025-09/4d1,manual mark,ma,A 1.3 · Größen und Einheiten,open,external paper,2,M.3.1.3,learning/math_marks.json
+paper-mark/2025-09/5a1,manual mark,ma,A 3.2 · Lineare Funktionen,open,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2025-09/5a2,manual mark,ma,A 3.2 · Lineare Funktionen,open,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2025-09/5a3,manual mark,ma,A 1.5 · Prozent und Promille,open,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2025-09/5b1,manual mark,ma,A 1.2 · Festkomma und Gleitkomma,short,external paper,1,M.3.1.2,learning/math_marks.json
+paper-mark/2025-09/5c1,manual mark,ma,A 3.5 · Exponentielle Modelle,open,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2025-09/6a1,manual mark,ma,"A 5.2 · Lage, Streuung und Boxplot",plot,external paper,37,M.3.5.1,learning/math_marks.json
+paper-mark/2025-09/6b1,manual mark,ma,A 3.5 · Exponentielle Modelle,open,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2025-09/6c1,manual mark,ma,A 4.2 · Änderungsraten,pick,external paper,29,M.3.4.3,learning/math_marks.json
+paper-mark/2025-09/6c2,manual mark,ma,A 2.11 · Gleichungen mit Technologie lösen,open,external paper,16,M.3.3.3,learning/math_marks.json
+paper-mark/2025-09/7a1,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2025-09/7a2,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2025-09/7a3,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2025-09/7b1,manual mark,ma,B_P_5.2 · Diskrete Zufallsvariablen,short,external paper,50,M.3.5.4,learning/math_marks.json
+paper-mark/2025-09/7b2,manual mark,ma,B_P_5.2 · Diskrete Zufallsvariablen,open,external paper,50,M.3.5.4,learning/math_marks.json
+paper-mark/2025-09/8a1,manual mark,ma,B_P_5.1 · Regression und Korrelation,open,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2025-09/8a2,manual mark,ma,B_P_5.1 · Regression und Korrelation,open,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2025-09/8b1,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2025-09/8b2,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2025-09/8b3,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2025-09/8c1,manual mark,ma,A 5.1 · Häufigkeiten und Diagramme,open,external paper,36,M.3.5.1,learning/math_marks.json
+paper-mark/2025-09/8c2,manual mark,ma,A 1.5 · Prozent und Promille,open,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2025-09/9a1,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,open,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2025-09/9a2,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,plot,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2025-09/9a3,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,open,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2025-09/9b1,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,short,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2025-09/9b2,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,plot,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2025-09/9b3,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,open,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2026-05/1a1,manual mark,ma,A 3.5 · Exponentielle Modelle,plot,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2026-05/1b1,manual mark,ma,A 2.10 · Exponentialgleichungen,open,external paper,15,M.3.3.1,learning/math_marks.json
+paper-mark/2026-05/1c1,manual mark,ma,"A 4.5 · Funktion, Ableitung und Stammfunktion",pair,external paper,32,M.3.4.5,learning/math_marks.json
+paper-mark/2026-05/1d1,manual mark,ma,A 3.5 · Exponentielle Modelle,open,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2026-05/1d2,manual mark,ma,A 3.5 · Exponentielle Modelle,open,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2026-05/2a1,manual mark,ma,A 5.5 · Binomialverteilung,open,external paper,40,M.3.5.4,learning/math_marks.json
+paper-mark/2026-05/2a2,manual mark,ma,A 5.5 · Binomialverteilung,open,external paper,40,M.3.5.4,learning/math_marks.json
+paper-mark/2026-05/2b1,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,short,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2026-05/2c1,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,pair,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2026-05/3a1,manual mark,ma,A 4.8 · Orientierter Flächeninhalt,short,external paper,35,M.3.4.6,learning/math_marks.json
+paper-mark/2026-05/3a2,manual mark,ma,A 3.4 · Eigenschaften von Polynomen,short,external paper,21,M.3.3.3,learning/math_marks.json
+paper-mark/2026-05/3b1,manual mark,ma,A 4.4 · Kurvenverlauf und Extremwerte,open,external paper,31,M.3.4.4,learning/math_marks.json
+paper-mark/2026-05/3b2,manual mark,ma,A 1.5 · Prozent und Promille,open,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2026-05/4a1,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2026-05/4a2,manual mark,ma,A 1.4 · Überschlag und Rundung,pick,external paper,3,M.3.1.2,learning/math_marks.json
+paper-mark/2026-05/4b1,manual mark,ma,A 3.2 · Lineare Funktionen,plot,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2026-05/5a1,manual mark,ma,"A 5.2 · Lage, Streuung und Boxplot",open,external paper,37,M.3.5.1,learning/math_marks.json
+paper-mark/2026-05/5a2,manual mark,ma,"A 5.2 · Lage, Streuung und Boxplot",pick,external paper,37,M.3.5.1,learning/math_marks.json
+paper-mark/2026-05/5b1,manual mark,ma,A 2.8 · Lineare Systeme mit mehreren Unbekannten,open,external paper,13,M.3.2.3,learning/math_marks.json
+paper-mark/2026-05/5c1,manual mark,ma,"A 5.2 · Lage, Streuung und Boxplot",gaps,external paper,37,M.3.5.1,learning/math_marks.json
+paper-mark/2026-05/6a1,manual mark,ma,A 3.2 · Lineare Funktionen,pick,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2026-05/6a2,manual mark,ma,A 4.8 · Orientierter Flächeninhalt,open,external paper,35,M.3.4.6,learning/math_marks.json
+paper-mark/2026-05/6b1,manual mark,ma,A 3.2 · Lineare Funktionen,short,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2026-05/6b2,manual mark,ma,A 2.5 · Elementare Geometrie,open,external paper,10,M.3.2.4,learning/math_marks.json
+paper-mark/2026-05/7a1,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2026-05/7a2,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2026-05/7a3,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2026-05/7b1,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2026-05/7b2,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,plot,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2026-05/7c1,manual mark,ma,A 5.6 · Normalverteilung,open,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2026-05/7c2,manual mark,ma,A 5.6 · Normalverteilung,open,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2026-05/8a1,manual mark,ma,B_P_3.3 · Logarithmusfunktionen,open,external paper,47,M.3.3.4,learning/math_marks.json
+paper-mark/2026-05/8a2,manual mark,ma,A 1.5 · Prozent und Promille,open,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2026-05/8b1,manual mark,ma,A 1.3 · Größen und Einheiten,open,external paper,2,M.3.1.3,learning/math_marks.json
+paper-mark/2026-05/8c1,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,pair,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2026-05/9a1,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2026-05/9a2,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,short,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2026-05/9a3,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,pick,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2026-05/9b1,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,short,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2026-05/9b2,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,open,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2026-05/9c1,manual mark,ma,B_P_5.1 · Regression und Korrelation,short,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2026-05/9c2,manual mark,ma,A 2.9 · Quadratische Gleichungen,open,external paper,14,M.3.2.2,learning/math_marks.json
+paper-mark/2026-09/1a1,manual mark,ma,A 2.8 · Lineare Systeme mit mehreren Unbekannten,open,external paper,13,M.3.2.3,learning/math_marks.json
+paper-mark/2026-09/1b1,manual mark,ma,A 3.4 · Eigenschaften von Polynomen,open,external paper,21,M.3.3.3,learning/math_marks.json
+paper-mark/2026-09/1b2,manual mark,ma,A 3.4 · Eigenschaften von Polynomen,short,external paper,21,M.3.3.3,learning/math_marks.json
+paper-mark/2026-09/1b3,manual mark,ma,A 4.8 · Orientierter Flächeninhalt,pick,external paper,35,M.3.4.6,learning/math_marks.json
+paper-mark/2026-09/2a1,manual mark,ma,A 4.8 · Orientierter Flächeninhalt,open,external paper,35,M.3.4.6,learning/math_marks.json
+paper-mark/2026-09/2a2,manual mark,ma,A 4.2 · Änderungsraten,plot,external paper,29,M.3.4.3,learning/math_marks.json
+paper-mark/2026-09/2b1,manual mark,ma,A 5.6 · Normalverteilung,short,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2026-09/2b2,manual mark,ma,A 5.6 · Normalverteilung,open,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2026-09/3a1,manual mark,ma,A 1.2 · Festkomma und Gleitkomma,short,external paper,1,M.3.1.2,learning/math_marks.json
+paper-mark/2026-09/3a2,manual mark,ma,A 1.5 · Prozent und Promille,open,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2026-09/3b1,manual mark,ma,A 3.5 · Exponentielle Modelle,pick,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2026-09/3b2,manual mark,ma,A 3.5 · Exponentielle Modelle,gaps,external paper,22,M.3.3.1,learning/math_marks.json
+paper-mark/2026-09/4a1,manual mark,ma,A 5.3 · Laplace und relative Häufigkeit,open,external paper,38,M.3.5.3,learning/math_marks.json
+paper-mark/2026-09/4b1,manual mark,ma,A 5.5 · Binomialverteilung,open,external paper,40,M.3.5.4,learning/math_marks.json
+paper-mark/2026-09/4c1,manual mark,ma,A 4.2 · Änderungsraten,pick,external paper,29,M.3.4.3,learning/math_marks.json
+paper-mark/2026-09/4c2,manual mark,ma,A 4.2 · Änderungsraten,open,external paper,29,M.3.4.3,learning/math_marks.json
+paper-mark/2026-09/4c3,manual mark,ma,A 3.2 · Lineare Funktionen,open,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2026-09/5a1,manual mark,ma,A 3.4 · Eigenschaften von Polynomen,short,external paper,21,M.3.3.3,learning/math_marks.json
+paper-mark/2026-09/5a2,manual mark,ma,"A 4.5 · Funktion, Ableitung und Stammfunktion",pick,external paper,32,M.3.4.5,learning/math_marks.json
+paper-mark/2026-09/5b1,manual mark,ma,A 2.8 · Lineare Systeme mit mehreren Unbekannten,open,external paper,13,M.3.2.3,learning/math_marks.json
+paper-mark/2026-09/6a1,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2026-09/6a2,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2026-09/6b1,manual mark,ma,"A 5.2 · Lage, Streuung und Boxplot",pair,external paper,37,M.3.5.1,learning/math_marks.json
+paper-mark/2026-09/6b2,manual mark,ma,"A 5.2 · Lage, Streuung und Boxplot",short,external paper,37,M.3.5.1,learning/math_marks.json
+paper-mark/2026-09/7a1,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,plot,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2026-09/7a2,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,open,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2026-09/7a3,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,open,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2026-09/7b1,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,short,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2026-09/8a1,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,short,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2026-09/8a2,manual mark,ma,B_P_5.2 · Diskrete Zufallsvariablen,short,external paper,50,M.3.5.4,learning/math_marks.json
+paper-mark/2026-09/8a3,manual mark,ma,B_P_5.2 · Diskrete Zufallsvariablen,open,external paper,50,M.3.5.4,learning/math_marks.json
+paper-mark/2026-09/8b1,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2026-09/8b2,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,open,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2026-09/8b3,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,pair,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2026-09/8c1,manual mark,ma,B_P_5.1 · Regression und Korrelation,short,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2026-09/8d1,manual mark,ma,B_P_5.1 · Regression und Korrelation,gaps,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2026-09/9a1,manual mark,ma,A 1.3 · Größen und Einheiten,open,external paper,2,M.3.1.3,learning/math_marks.json
+paper-mark/2026-09/9b1,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2026-09/9b2,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2026-09/9b3,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,pair,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2026-09/9c1,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2026-09/9c2,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,plot,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2026-01/1a1,manual mark,ma,A 3.2 · Lineare Funktionen,short,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2026-01/1b1,manual mark,ma,A 2.9 · Quadratische Gleichungen,open,external paper,14,M.3.2.2,learning/math_marks.json
+paper-mark/2026-01/1b2,manual mark,ma,A 4.4 · Kurvenverlauf und Extremwerte,short,external paper,31,M.3.4.4,learning/math_marks.json
+paper-mark/2026-01/1c1,manual mark,ma,"A 5.2 · Lage, Streuung und Boxplot",short,external paper,37,M.3.5.1,learning/math_marks.json
+paper-mark/2026-01/2a1,manual mark,ma,A 2.5 · Elementare Geometrie,open,external paper,10,M.3.2.4,learning/math_marks.json
+paper-mark/2026-01/2b1,manual mark,ma,A 4.8 · Orientierter Flächeninhalt,short,external paper,35,M.3.4.6,learning/math_marks.json
+paper-mark/2026-01/2c1,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,open,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2026-01/2c2,manual mark,ma,A 5.4 · Baumdiagramme und Pfadregeln,open,external paper,39,M.3.5.3,learning/math_marks.json
+paper-mark/2026-01/3a1,manual mark,ma,A 5.1 · Häufigkeiten und Diagramme,open,external paper,36,M.3.5.1,learning/math_marks.json
+paper-mark/2026-01/3b1,manual mark,ma,A 2.8 · Lineare Systeme mit mehreren Unbekannten,open,external paper,13,M.3.2.3,learning/math_marks.json
+paper-mark/2026-01/3c1,manual mark,ma,A 5.5 · Binomialverteilung,open,external paper,40,M.3.5.4,learning/math_marks.json
+paper-mark/2026-01/4a1,manual mark,ma,A 4.8 · Orientierter Flächeninhalt,pick,external paper,35,M.3.4.6,learning/math_marks.json
+paper-mark/2026-01/4b1,manual mark,ma,A 2.5 · Elementare Geometrie,open,external paper,10,M.3.2.4,learning/math_marks.json
+paper-mark/2026-01/4b2,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,open,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2026-01/5a1,manual mark,ma,A 5.6 · Normalverteilung,short,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2026-01/5a2,manual mark,ma,A 5.6 · Normalverteilung,open,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2026-01/5a3,manual mark,ma,A 5.6 · Normalverteilung,pair,external paper,41,M.3.5.4,learning/math_marks.json
+paper-mark/2026-01/5b1,manual mark,ma,A 2.10 · Exponentialgleichungen,open,external paper,15,M.3.3.1,learning/math_marks.json
+paper-mark/2026-01/6a1,manual mark,ma,A 2.6 · Formeln und Abhängigkeiten,open,external paper,11,M.3.2.1,learning/math_marks.json
+paper-mark/2026-01/6a2,manual mark,ma,A 2.6 · Formeln und Abhängigkeiten,short,external paper,11,M.3.2.1,learning/math_marks.json
+paper-mark/2026-01/6a3,manual mark,ma,A 1.5 · Prozent und Promille,open,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2026-01/6b1,manual mark,ma,A 3.2 · Lineare Funktionen,open,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2026-01/6b2,manual mark,ma,A 1.5 · Prozent und Promille,open,external paper,4,M.3.1.4,learning/math_marks.json
+paper-mark/2026-01/6c1,manual mark,ma,A 4.4 · Kurvenverlauf und Extremwerte,gaps,external paper,31,M.3.4.4,learning/math_marks.json
+paper-mark/2026-01/7a1,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2026-01/7a2,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2026-01/7b1,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,pair,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2026-01/7b2,manual mark,ma,B_P_3.2 · Arithmetische und geometrische Folgen,open,external paper,46,M.3.4.1,learning/math_marks.json
+paper-mark/2026-01/7c1,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,plot,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2026-01/7c2,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2026-01/7c3,manual mark,ma,B_P_1.1 · Mengen und Venn-Diagramme,short,external paper,42,M.3.1.1,learning/math_marks.json
+paper-mark/2026-01/8a1,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,open,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2026-01/8a2,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,plot,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2026-01/8b1,manual mark,ma,B_P_4.1 · Polynome aus Bedingungen,open,external paper,48,M.3.4.4,learning/math_marks.json
+paper-mark/2026-01/8c1,manual mark,ma,A 2.12 · Rechtwinkeliges Dreieck,short,external paper,17,M.3.2.4,learning/math_marks.json
+paper-mark/2026-01/8c2,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,short,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2026-01/8d1,manual mark,ma,B_P_5.1 · Regression und Korrelation,open,external paper,49,M.3.5.2,learning/math_marks.json
+paper-mark/2026-01/8d2,manual mark,ma,A 3.2 · Lineare Funktionen,open,external paper,19,M.3.3.2,learning/math_marks.json
+paper-mark/2026-01/9a1,manual mark,ma,B_P_2.2 · Allgemeines Dreieck,open,external paper,44,M.3.2.4,learning/math_marks.json
+paper-mark/2026-01/9b1,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,pick,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2026-01/9b2,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,plot,external paper,43,M.3.2.5,learning/math_marks.json
+paper-mark/2026-01/9b3,manual mark,ma,B_P_2.1 · Vektoren in der Ebene,gaps,external paper,43,M.3.2.5,learning/math_marks.json

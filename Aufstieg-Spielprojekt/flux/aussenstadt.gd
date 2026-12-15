@@ -39,6 +39,7 @@ func build(scene):
 		part.hide()
 		ink=T.ACCENT[PAINT[index]]
 		city.road(part,i,PAINT[index])
+		part=city.landscape.city_group(part)
 		g=Geo.new()
 		n=Geo.new()
 		glass=Geo.new()
@@ -52,9 +53,12 @@ func build(scene):
 			_:finale()
 		pylon(22.5,-1 if index%2 else 1)
 		pylon(157.5,1 if index%2 else -1)
+		city.foliage.finish(part)
 		g.deploy(part,city.solid)
 		n.deploy(part,city.neon,false)
 		glass.deploy(part,city.windows_mat,false)
+	city.landscape.select(city,city.landscape.index)
+	city.season.select(city,city.season.choice)
 	g=null
 	n=null
 	glass=null

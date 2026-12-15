@@ -1,0 +1,2 @@
+case,runs,crash_free,clean,frames,p50_ms,p95_ms,p99_ms,over_budget_pct,inputs,received,cpu_p50_ms,cpu_p95_ms,dispatch_p50_ms,dispatch_p95_ms,dispatch_p99_ms,load_ms,issues
+dispatch,3,3,2,3373,4.218,4.258,4.415,94.1,186,126,0.155,0.197,4.156,4.198,4.265,27.589,absent or lost input | input had no effect Backspace dispatch | input had no effect X dispatch

@@ -1,0 +1,532 @@
+[
+  {
+    "id": "aur_en_01",
+    "kind": "text",
+    "title": "A signature at the pier",
+    "prompt": "The clinic now has two receipts for one shipment. The courier asks, “Did the harbour office sign for both cases?” Pass this on as an indirect question. “Could you check ___?”",
+    "ask": "Start with a conjunction for a yes-or-no question. Keep the simple past and all other words. No punctuation.",
+    "answers": [
+      "whether the harbour office signed for both cases",
+      "if the harbour office signed for both cases"
+    ],
+    "why": "In an embedded yes-or-no question, use “whether” or “if” and put the subject before the verb. The past tense moves from “did” to “signed”. Keeping “both” preserves the courier’s concern."
+  },
+  {
+    "id": "aur_en_02",
+    "kind": "text",
+    "title": "Where did the parcel go?",
+    "prompt": "The lodge has read the label, but the porter moved the parcel before the guest arrived. Ask “Where did the porter leave the parcel?” as a polite indirect question.",
+    "ask": "Start with “Could you tell me where”. Keep the other words and tense. End with a question mark.",
+    "answers": [
+      "Could you tell me where the porter left the parcel?"
+    ],
+    "why": "After “where” the subject comes before the verb. The direct question’s “did … leave” becomes “left”. The whole sentence still asks a question, so it ends with a question mark."
+  },
+  {
+    "id": "aur_en_03",
+    "kind": "text",
+    "title": "More than one blue case",
+    "prompt": "The porter has six blue cases. Two have red straps. Replace the repeated noun phrase in “Do you mean the blue cases with red straps?” using the plural substitute for “blue cases”.",
+    "ask": "Write the whole question. Keep “the” and the words after “cases”. Use a final question mark.",
+    "answers": [
+      "Do you mean the ones with red straps?"
+    ],
+    "why": "“Ones” stands for a plural count noun that both speakers can identify. The article and “with red straps” narrow the group to the intended pair. “One” would ask about just a single case."
+  },
+  {
+    "id": "aur_en_04",
+    "kind": "text",
+    "title": "Spell the surname",
+    "prompt": "The harbour heard the lake’s name this time, but the guest’s surname is unclear. Turn “Could you spell the surname on the envelope?” into a request using MIND.",
+    "ask": "Start “Would you mind”. Change only the form of SPELL after that. Include the whole question and its final mark.",
+    "answers": [
+      "Would you mind spelling the surname on the envelope?"
+    ],
+    "why": "After “would you mind”, the requested action takes the -ing form. “Spell” becomes “spelling”. Naming the envelope lets the caller know exactly which spelling you need."
+  },
+  {
+    "id": "aur_en_05",
+    "kind": "text",
+    "title": "Before the snow melted",
+    "prompt": "The ski lodge found a loose bakery label in the snow. It became detached before anyone opened the box. Complete “By the time we opened the box, the label ___.”",
+    "ask": "Use COME with the particle meaning “become detached”. Give only the three lower-case words in the past perfect.",
+    "answers": [
+      "had come off"
+    ],
+    "why": "The past perfect “had come off” places the loss of the label before the opening of the box. “Come” has the same base form and past participle. “Came” is the simple past."
+  },
+  {
+    "id": "aur_en_06",
+    "kind": "text",
+    "title": "The return bags have moved",
+    "prompt": "The clinic asks, “Have the two return bags reached the boat?” They are still in the lobby. Give a short negative answer, then repeat the location using the same subject pronoun.",
+    "ask": "Start “No,”. Use THEY twice without contractions. Keep “still in the lobby”. Use two full stops.",
+    "answers": [
+      "No, they have not. They are still in the lobby."
+    ],
+    "why": "The question uses the present perfect with “have”, so the short answer repeats that auxiliary. The bags are plural, which calls for “they” and “are” in the sentence giving their location."
+  },
+  {
+    "id": "aur_en_07",
+    "kind": "text",
+    "title": "How long was the bell silent?",
+    "prompt": "The cable car operator writes, “We have been without the bell since the start of our shift.” The shift began two hours ago. Report the duration instead of the starting point.",
+    "ask": "Replace only the phrase starting with “since”. Use TWO HOURS. Enter three lower-case words, no punctuation.",
+    "answers": [
+      "for two hours"
+    ],
+    "why": "“Since” points to a starting event. “For” introduces the length of the interval. The shift is still running, so the present perfect can stay unchanged when you switch to “for two hours”."
+  },
+  {
+    "id": "aur_en_08",
+    "kind": "text",
+    "title": "A change on the guest list",
+    "prompt": "The guide’s name has been corrected. You need to check the spelling before issuing a ticket. Combine “Could you confirm the guide’s surname?” and “we issue the ticket” with BEFORE.",
+    "ask": "Start with the request. Keep the two clauses in order. Use no comma and end with a question mark.",
+    "answers": [
+      "Could you confirm the guide’s surname before we issue the ticket?"
+    ],
+    "why": "“Before” puts the check ahead of issuing the ticket. The time clause uses “we issue” even though the ticket will be issued later. The whole request ends with a question mark."
+  },
+  {
+    "id": "aur_en_09",
+    "kind": "text",
+    "title": "What was happening on the line?",
+    "prompt": "The observatory asks why you missed the word “portraits”. The voice kept splitting into fragments throughout the call. Complete “I missed that word because your voice ___.”",
+    "ask": "Use BREAK with the particle for an intermittent signal. Enter three lower-case words in the past continuous.",
+    "answers": [
+      "was breaking up"
+    ],
+    "why": "“Was breaking up” describes an ongoing problem when the word was spoken. The singular subject “your voice” takes “was”. “Broke up” would give a simple past event instead of that background."
+  },
+  {
+    "id": "aur_en_10",
+    "kind": "text",
+    "title": "How much of the programme is set?",
+    "prompt": "The lodge has booked the rehearsal but is still waiting for news of the concert. Contrast “I can confirm the rehearsal” with a negative version of “I can confirm the concert” using BUT. End with YET.",
+    "ask": "Keep the clauses in that order. Write the negative as one uncontracted word. Use a comma and a full stop.",
+    "answers": [
+      "I can confirm the rehearsal, but I cannot confirm the concert yet."
+    ],
+    "why": "“Cannot” limits the second claim. Ending it with “yet” leaves room for later confirmation. Naming both events prevents guests from treating the rehearsal booking as a promise of a concert."
+  },
+  {
+    "id": "aur_en_11",
+    "kind": "text",
+    "title": "A possible mistake in the log",
+    "prompt": "The clerk said “lower pier”. Your notes say “upper pier”. Acknowledge a possible earlier mistake in your notes without blaming the clerk. “I might ___ the wrong pier.”",
+    "ask": "Use WRITE DOWN in the perfect infinitive. Type the three missing words in lower case.",
+    "answers": [
+      "have written down"
+    ],
+    "why": "“Might have written down” allows for an earlier error. After a modal, “have” stays in its base form. The past participle is “written”, followed here by the particle “down”."
+  },
+  {
+    "id": "aur_en_12",
+    "kind": "text",
+    "title": "Split the return order",
+    "prompt": "The clinic needs the empty cases today. The straps can wait until tomorrow. Suggest “collect the cases today” and “return the straps tomorrow” as one proposal.",
+    "ask": "Start with “How about”. Link the two actions with “and” in that order. Keep all other words. End with “?”.",
+    "answers": [
+      "How about collecting the cases today and returning the straps tomorrow?"
+    ],
+    "why": "Both actions depend on “How about”, so use parallel -ing forms. Pairing “today” with the cases and “tomorrow” with the straps tells the clinic exactly which part can wait."
+  },
+  {
+    "id": "aur_en_13",
+    "kind": "text",
+    "title": "No confirmation from the film crew",
+    "prompt": "The cable car clerk saw a film crew’s bags on the last boat. Nobody saw the crew board. Leave room for doubt about a possible past journey. “The crew ___ the last boat.”",
+    "ask": "Use a modal of possibility starting with M and the perfect infinitive of TAKE. Type three lower-case words.",
+    "answers": [
+      "may have taken",
+      "might have taken"
+    ],
+    "why": "“May have taken” and “might have taken” both express a possibility about the past. The bags are evidence of a shipment. They do not establish that the crew travelled with them."
+  },
+  {
+    "id": "aur_en_14",
+    "kind": "text",
+    "title": "Where were the boxes stored?",
+    "prompt": "The clinic has a collection time but no location for the archive boxes. The question is “Where were the archive boxes stored?” Make it an indirect question for the next shift.",
+    "ask": "Begin with “Can you find out where”. Keep the past passive and all other words. Include the question mark.",
+    "answers": [
+      "Can you find out where the archive boxes were stored?"
+    ],
+    "why": "In an indirect question the subject “the archive boxes” precedes “were”. Keep the past passive “were stored” because the person responsible is unknown. The whole request still needs a question mark."
+  },
+  {
+    "id": "aur_en_15",
+    "kind": "text",
+    "title": "A deadline, then a holding period",
+    "prompt": "The lodge must receive the sheet music no later than noon. The choir will keep it through the afternoon, handing it back at five. “Deliver it ___ noon. Keep it ___ five.”",
+    "ask": "Give the two missing prepositions in order, first B…, then U…. Use lower case and one space, no punctuation.",
+    "answers": [
+      "by until"
+    ],
+    "why": "“By noon” sets the latest acceptable delivery time. “Until five” gives the endpoint of a continuing action. Swapping the two would blur the deadline and how long the choir may keep the music."
+  },
+  {
+    "id": "aur_en_16",
+    "kind": "text",
+    "title": "A claim worth checking",
+    "prompt": "The porter says “The camera belongs to the observatory.” Attribute the claim using “According to the porter”. Then turn “Check the register.” into a request starting with “Can you”.",
+    "ask": "Keep all other words. Write two sentences. Put a comma after the source and an end mark on each sentence.",
+    "answers": [
+      "According to the porter, the camera belongs to the observatory. Can you check the register?"
+    ],
+    "why": "“According to the porter” attributes the claim to its source. The following question asks for separate evidence. Keeping the two functions distinct helps the listener avoid treating the claim as verified."
+  },
+  {
+    "id": "aur_en_17",
+    "kind": "text",
+    "title": "A smaller lid for the lodge",
+    "prompt": "The lodge is keeping the crate. It needs a smaller lid in place of its broken one. Rewrite “Please take out the broken lid and fit a smaller one.” Use REPLACE and WITH.",
+    "ask": "Begin “Please”. Keep “the broken lid” and “a smaller one”. Use only the words specified. End with a full stop.",
+    "answers": [
+      "Please replace the broken lid with a smaller one."
+    ],
+    "why": "With “replace”, name the item being removed first. “With” introduces the new item. Reversing the objects would ask the lodge to put the broken lid back."
+  },
+  {
+    "id": "aur_en_18",
+    "kind": "text",
+    "title": "An address we never copied",
+    "prompt": "The parcel missed the lodge. Make this past condition more formal without changing its meaning. “If we had copied the address, the parcel would have reached the lodge.”",
+    "ask": "Omit “if” and invert the subject and auxiliary. Write the full sentence. Keep the comma and full stop.",
+    "answers": [
+      "Had we copied the address, the parcel would have reached the lodge."
+    ],
+    "why": "In a past counterfactual, “had” can move before the subject in place of “if”. Keep “copied” as a past participle and “would have reached” in the result clause. Neither event happened."
+  },
+  {
+    "id": "aur_en_19",
+    "kind": "text",
+    "title": "The curator calls back",
+    "prompt": "The clinic found a folder, and the owner has called. Combine “Nora called.” and “Her folder was found at the clinic.” Insert the second fact after Nora as extra information about her.",
+    "ask": "Replace “Her” with a possessive relative pronoun. Keep all other words. Use two commas and a full stop.",
+    "answers": [
+      "Nora, whose folder was found at the clinic, called."
+    ],
+    "why": "“Whose” links the folder to Nora. Her name already identifies the caller, so commas set off the extra information. Removing that clause leaves the main statement “Nora called.”"
+  },
+  {
+    "id": "aur_en_20",
+    "kind": "text",
+    "title": "A choice for the curator",
+    "prompt": "The observatory wants the entire set of frames, but space is limited. Ask “Which frames would you send first?” indirectly after acknowledging the request. “I understand you need the full set. Could you tell me ___?”",
+    "ask": "Keep the original words. Type only the missing clause in lower case. Omit punctuation.",
+    "answers": [
+      "which frames you would send first"
+    ],
+    "why": "“Which frames” is the object of “send”. Keep “you” before the modal “would” in the embedded question. Asking the curator to set priorities leaves the decision with the person who needs the frames."
+  },
+  {
+    "id": "aur_en_21",
+    "kind": "text",
+    "title": "The choir booking is on hold",
+    "prompt": "The choir director has yet to sign a form at the harbour. Rewrite “If the director does not sign the form, we cannot confirm the seat.” Use UNLESS to express the same condition.",
+    "ask": "Begin with “Unless”. Keep the second clause unchanged. Use SIGN in the present simple, a comma and a full stop.",
+    "answers": [
+      "Unless the director signs the form, we cannot confirm the seat."
+    ],
+    "why": "“Unless” means “if … not” here. Remove “does not” and put the third-person ending on “signs”. A second negative in that clause would reverse the booking condition."
+  },
+  {
+    "id": "aur_en_22",
+    "kind": "text",
+    "title": "A correction for the print shop",
+    "prompt": "The cable car clerk first reported 14 prints, then corrected the order to 40. Confirm the revised total before contrasting it with the original figure. “We need ___ prints, not ___.”",
+    "ask": "Spell both numbers in order. Type only the two lower-case words, separated by one space.",
+    "answers": [
+      "forty fourteen"
+    ],
+    "why": "“Forty” names four tens and drops the u of “four”. “Fourteen” keeps that u and ends in -teen. Reading the corrected quantity first makes the live order clear."
+  },
+  {
+    "id": "aur_en_23",
+    "kind": "text",
+    "title": "Moving the concert",
+    "prompt": "The gallery concert has already been mentioned over the radio. Shorten “Please put the concert off until Friday.” Replace the noun phrase with a single object pronoun.",
+    "ask": "Type the complete sentence. Keep the same phrasal verb, time phrase and punctuation.",
+    "answers": [
+      "Please put it off until Friday."
+    ],
+    "why": "“Put off” means postpone. With a noun, either “put off the concert” or “put the concert off” works. The pronoun “it” must go between “put” and “off”."
+  },
+  {
+    "id": "aur_en_24",
+    "kind": "text",
+    "title": "When the log can be released",
+    "prompt": "The clinic wants the radio log. Promise “I will send the log” at the first moment after “both clerks sign the release”. Combine the two in that order using AS SOON AS.",
+    "ask": "Use the present perfect for SIGN. Keep all other words. No contractions or comma. Add a full stop.",
+    "answers": [
+      "I will send the log as soon as both clerks have signed the release."
+    ],
+    "why": "“Will” marks the future promise in the main clause. After “as soon as”, the present perfect marks completion before the log goes out. “Both clerks” is plural, so use “have signed”."
+  },
+  {
+    "id": "aur_lv_01",
+    "kind": "text",
+    "title": "Etiķetes klīnikas kastēm",
+    "prompt": "Ostā ir vairākas kastes. Klīnikai paredzētas tikai tās, kam no rīta piestiprināja jaunas etiķetes. «Kastes, ___ mēs no rīta piestiprinājām jaunas etiķetes, vedīsim uz klīniku.»",
+    "ask": "Ieraksti tikai vietniekvārda «kurš» atbilstošo formu ar mazo sākumburtu.",
+    "answers": [
+      "kurām"
+    ],
+    "why": "Ko piestiprinājām? Etiķetes. Kam tās piestiprinājām? Kastēm. Vietniekvārds pārņem vārda «kastes» dzimti un skaitli, bet locījumu nosaka tā uzdevums palīgteikumā. Vajadzīgs daudzskaitļa datīvs «kurām»."
+  },
+  {
+    "id": "aur_lv_02",
+    "kind": "text",
+    "title": "Skats uz ezera krastu",
+    "prompt": "Viesnīcas žurnālā jāieraksta, ko Līga pamanīja, vērojot krastu. Norobežo divdabja teicienu šajā ierakstā. «Līga vērojot ezera krastu pamanīja laivu.»",
+    "ask": "Pārraksti visu teikumu bez pēdiņām. Pievieno tikai komatus. Saglabā punktu.",
+    "answers": [
+      "Līga, vērojot ezera krastu, pamanīja laivu."
+    ],
+    "why": "Līga gan vēroja krastu, gan pamanīja laivu. Divdabis «vērojot» kopā ar vārdiem «ezera krastu» veido divdabja teicienu. Teikuma vidū to norobežo ar komatiem no abām pusēm."
+  },
+  {
+    "id": "aur_lv_03",
+    "kind": "text",
+    "title": "Pasta maisu galamērķis",
+    "prompt": "Pasta maisi tagad jāsadala pa maršrutiem. «Atsevišķi nolikti tie maisi, ___ līdz vakaram jānonāk kalna stacijā.»",
+    "ask": "Ieraksti tikai vietniekvārda «kurš» atbilstošo formu ar mazo sākumburtu.",
+    "answers": [
+      "kuriem"
+    ],
+    "why": "Pārveido palīgteikumu par atsevišķu teikumu. «Maisiem jānonāk kalna stacijā.» Vajadzības izteiksmē darītājs ir datīvā. «Maisi» ir vīriešu dzimtes daudzskaitlī, tāpēc raksti «kuriem»."
+  },
+  {
+    "id": "aur_lv_04",
+    "kind": "text",
+    "title": "Kur tagad ir nūjas?",
+    "prompt": "Viesnīcā saņemta nepārbaudīta ziņa par nūjām. Darbinieks saka, ka tās tagad ir pie mantu glabātavas. «Pēc darbinieka teiktā, nūjas tagad ___ pie mantu glabātavas.»",
+    "ask": "Lieto «atrasties» atstāstījuma izteiksmes vienkāršajā tagadnē. Raksti tikai trūkstošo vārdu.",
+    "answers": [
+      "atrodoties"
+    ],
+    "why": "Atstāstījuma izteiksme rāda, ka ziņas avots ir cits cilvēks. No «atrodas» veido «atrodoties». Atgriezeniskajam darbības vārdam šajā formā saglabājas izskaņa «-oties»."
+  },
+  {
+    "id": "aur_lv_05",
+    "kind": "text",
+    "title": "Pateicība par zvaigžņu karti",
+    "prompt": "Observatorijas karti sagatavoja divas jaunās pētnieces. Papildini viesnīcas atbildi. «Par karti pateicāmies abām ___.»",
+    "ask": "Pārveido «jaunā pētniece» daudzskaitlī atbilstoši teikumam. Raksti abus vārdus ar mazo sākumburtu.",
+    "answers": [
+      "jaunajām pētniecēm"
+    ],
+    "why": "Pateicāmies kam? Abām pētniecēm. Īpašības vārdu ar noteikto galotni saskaņo ar lietvārdu sieviešu dzimtes daudzskaitļa datīvā. No «jaunā» iegūst «jaunajām»."
+  },
+  {
+    "id": "aur_lv_06",
+    "kind": "text",
+    "title": "Kad kurjers parakstījās?",
+    "prompt": "Uzvārds uz aploksnes beidzot salasīts. Tagad klīnika precizē notikumu secību. Apvieno teikumus «Kurjers parakstījās žurnālā.» un «Dežurante viņam pasniedza aploksni.» Otru pievieno kā laika palīgteikumu.",
+    "ask": "Sāc ar «Kurjers». Lieto saikli «kad». Saglabā vārdu secību. Raksti visu teikumu ar komatu un punktu.",
+    "answers": [
+      "Kurjers parakstījās žurnālā, kad dežurante viņam pasniedza aploksni."
+    ],
+    "why": "Kad kurjers parakstījās žurnālā? Uz šo jautājumu atbild laika palīgteikums. Ja tas seko virsteikumam, komatu raksta pirms saikļa «kad»."
+  },
+  {
+    "id": "aur_lv_07",
+    "kind": "text",
+    "title": "Ko dara kalna stacija?",
+    "prompt": "Osta grib zināt, kas ar ziņām notiek uzreiz pēc saņemšanas. «Mēs katru ziņu vispirms ___ un pēc tam ___ tālāk.»",
+    "ask": "Lieto «lasīt» un «dot» šādā secībā vienkāršajā tagadnē. Raksti ar mazajiem burtiem, formas atdali ar atstarpi.",
+    "answers": [
+      "lasām dodam"
+    ],
+    "why": "Abas darbības veic «mēs», taču patskanis galotnē atšķiras. Darbības vārdam «lasīt» tagadnē ir forma «lasām» ar garo ā, bet «dot» šajā pašā personā ir «dodam» ar īso a."
+  },
+  {
+    "id": "aur_lv_08",
+    "kind": "text",
+    "title": "Divas pārbaudītājas",
+    "prompt": "Ieva un Ilze kopā salīdzina kastu etiķetes un pamana drukas kļūdu. «Ieva un Ilze, ___ abas etiķetes, pamanīja drukas kļūdu.»",
+    "ask": "No «salīdzināt» izveido daļēji lokāmo divdabi ar izskaņu «-dams» atbilstošā formā. Raksti vienu vārdu.",
+    "answers": [
+      "salīdzinādamas"
+    ],
+    "why": "Etiķetes salīdzina tās pašas divas sievietes, kuras pamana kļūdu. Daļēji lokāmo divdabi saskaņo ar darītājām sieviešu dzimtes daudzskaitlī. Par vienu rakstītu «salīdzinādama», par abām – «salīdzinādamas»."
+  },
+  {
+    "id": "aur_lv_09",
+    "kind": "text",
+    "title": "Kas pazudis no mapes?",
+    "prompt": "Reisu saraksts beidzot atrasts, tomēr tam nav pievienots jaunais pielikums. Papildini ostas ziņu. «Mapē joprojām nav ___.»",
+    "ask": "Pārveido «jaunais pielikums» atbilstoši teikumam. Saglabā noteikto galotni. Raksti tikai abus vārdus.",
+    "answers": [
+      "jaunā pielikuma"
+    ],
+    "why": "Noliedzot esamību, aiz «nav» lieto ģenitīvu. «Mapē ir jaunais pielikums» kļūst par «Mapē nav jaunā pielikuma». Vīriešu dzimtes vienskaitļa ģenitīvā «jaunais» pārtop par «jaunā»."
+  },
+  {
+    "id": "aur_lv_10",
+    "kind": "text",
+    "title": "Vai sūtījums jau nodots?",
+    "prompt": "Viesnīca vēlas precizēt, vai sūtījums nodots kurjeram. Pārveido jautājumu «Vai kurjers jau ir saņēmis sūtījumu?» par netiešu jautājumu teikumā, kas sākas ar «Viesnīca jautā».",
+    "ask": "Saglabā visus vārdus un to secību. Raksti visu teikumu bez pēdiņām. Ievieto komatu un beigu pieturzīmi.",
+    "answers": [
+      "Viesnīca jautā, vai kurjers jau ir saņēmis sūtījumu."
+    ],
+    "why": "Netiešo jautājumu ievada «vai», pirms kura liek komatu. Viss teikums vēsta par viesnīcas jautājumu, tāpēc beigās liek punktu. Jautājuma zīme būtu vajadzīga tiešajā jautājumā."
+  },
+  {
+    "id": "aur_lv_11",
+    "kind": "text",
+    "title": "Pēdējā pietura",
+    "prompt": "No abām pieturām tagad jāizvēlas viena. «Pietura, uz ___ vakar aizveda vēstules, šodien ir slēgta.»",
+    "ask": "Ieraksti tikai vietniekvārda «kurš» atbilstošo formu ar mazo sākumburtu.",
+    "answers": [
+      "kuru"
+    ],
+    "why": "Vēstules aizveda uz pieturu. Nosaucot virzienu, aiz «uz» vienskaitlī lieto akuzatīvu. Tāpēc par vienu pieturu saka «uz kuru», bet par vairākām – «uz kurām»."
+  },
+  {
+    "id": "aur_lv_12",
+    "kind": "text",
+    "title": "Attēlus vēl var pazīt",
+    "prompt": "Sniegs ir samērcējis fotogrāfijas, taču sejas joprojām redzamas. Apvieno teikumus «Sejas var pazīt.» un «Ūdens ir sabojājis attēlu malas.» Izsaki pieļāvumu ar «lai gan».",
+    "ask": "Sāc ar «Sejas». Nemaini pārējo vārdu secību. Raksti visu teikumu bez pēdiņām ar komatu un punktu.",
+    "answers": [
+      "Sejas var pazīt, lai gan ūdens ir sabojājis attēlu malas."
+    ],
+    "why": "Bojājums varētu traucēt pazīt sejas, tomēr tās joprojām var pazīt. Pieļāvuma palīgteikumu ievada saliktais saiklis «lai gan». Komats jāliek pirms visa saikļa."
+  },
+  {
+    "id": "aur_lv_13",
+    "kind": "text",
+    "title": "Mākoņi virs ezera",
+    "prompt": "Observatorijas palīdze saka, ka mākoņi šobrīd virzās prom no ezera. Tu to neredzi un atstāsti viņas teikto. «Palīdze ziņo, ka mākoņi no ezera ___.»",
+    "ask": "Pārveido «attālināties» atstāstījuma izteiksmes vienkāršajā tagadnē. Raksti vienu vārdu.",
+    "answers": [
+      "attālinoties"
+    ],
+    "why": "Atstāstījuma izteiksmes tagadnē no «attālinās» veido «attālinoties». Šī forma nemainās atkarībā no skaitļa. Gan viens mākonis, gan vairāki mākoņi attālinoties."
+  },
+  {
+    "id": "aur_lv_14",
+    "kind": "text",
+    "title": "Ko atrada somā?",
+    "prompt": "Īpašnieks grib zināt, vai somā bija abas meklētās lietas. Pārveido «Somā atrada karti un piezīmju grāmatiņu.» Katru atradumu uzsver ar atkārtoto saikli «gan».",
+    "ask": "Aizstāj «un» ar «gan …, gan …». Saglabā vārdu secību. Raksti visu teikumu ar komatu un punktu.",
+    "answers": [
+      "Somā atrada gan karti, gan piezīmju grāmatiņu."
+    ],
+    "why": "«Karti» un «piezīmju grāmatiņu» atbild uz vienu jautājumu – ko atrada? Saistot vienlīdzīgus teikuma locekļus ar atkārtotu saikli, komatu raksta pirms otrā «gan»."
+  },
+  {
+    "id": "aur_lv_15",
+    "kind": "text",
+    "title": "Veidlapa klīnikas reģistratūrā",
+    "prompt": "Klīnikas administratorei pēc sūtījuma saņemšanas ir pienākums aizpildīt veidlapu. «Pēc sūtījuma saņemšanas administratorei ___.»",
+    "ask": "Lieto «aizpildīt» vajadzības izteiksmē un «veidlapa» atbilstošā locījumā. Raksti tikai šos divus vārdus.",
+    "answers": [
+      "jāaizpilda veidlapa"
+    ],
+    "why": "Vajadzības izteiksmē norāda, kam kas jādara. Darītāja ir datīvā «administratorei», bet lietvārds, kas nosauc aizpildāmo dokumentu, ir nominatīvā «veidlapa». Darbības vārdam «jā-» pievieno bez atstarpes."
+  },
+  {
+    "id": "aur_lv_16",
+    "kind": "text",
+    "title": "Pēc atgriešanās ostā",
+    "prompt": "Marta un Ieva atgriezās no observatorijas. Tikai pēc tam abas nodeva kartes ostas darbiniekiem. «___ no observatorijas, Marta un Ieva nodeva kartes ostas darbiniekiem.»",
+    "ask": "No «atgriezties» veido darāmās kārtas pagātnes divdabi. Raksti vienu vārdu ar lielo sākumburtu.",
+    "answers": [
+      "Atgriezušās"
+    ],
+    "why": "Divdabis norāda uz darbību, kas jau pabeigta pirms karšu nodošanas. Par vienu sievieti raksta «atgriezusies», par divām – «atgriezušās». Teikuma sākumā vajadzīgs lielais sākumburts."
+  },
+  {
+    "id": "aur_lv_17",
+    "kind": "text",
+    "title": "Pastkartēm vajag markas",
+    "prompt": "Ostā šķiro pastkartes. Markas trūkst tikai tām, kas vakar atnestas no viesnīcas. «Vakar no viesnīcas ___ pastkartēm trūkst marku.»",
+    "ask": "No «atnest» veido ciešamās kārtas pagātnes divdabi ar noteikto galotni. Raksti tikai trūkstošo vārdu.",
+    "answers": [
+      "atnestajām"
+    ],
+    "why": "Kam trūkst marku? Pastkartēm. Divdabi «atnests» saskaņo ar šo lietvārdu sieviešu dzimtes daudzskaitļa datīvā. Runa ir par konkrētajām pastkartēm, tāpēc lieto noteikto galotni «-ajām»."
+  },
+  {
+    "id": "aur_lv_18",
+    "kind": "text",
+    "title": "Divas darbības vienlaikus",
+    "prompt": "Kurjers pārrakstīja adresi. Tikmēr dispečere salīdzināja zīmējumu ar pasūtījumu. Sasaisti abas darbības vienā teikumā. Laika palīgteikumā nosauc kurjera darbību.",
+    "ask": "Sāc ar «Kamēr». Izlaid «tikmēr», saglabā visus citus vārdus un to secību. Lieto komatu un punktu.",
+    "answers": [
+      "Kamēr kurjers pārrakstīja adresi, dispečere salīdzināja zīmējumu ar pasūtījumu."
+    ],
+    "why": "Kurjers pārraksta, dispečere salīdzina. Katrai darbībai ir savs darītājs. «Kamēr» ievada palīgteikumu, kuru no virsteikuma atdala ar komatu. Sākums «Pārrakstot adresi, dispečere…» mainītu darītāju."
+  },
+  {
+    "id": "aur_lv_19",
+    "kind": "text",
+    "title": "Kam pieder ieraksts?",
+    "prompt": "Kurjerei ir jauna grāmatiņa. Vadītājas grāmatiņu viņa ielika somā, bet adresi pierakstīja savējā. «Kurjere ierakstīja adresi ___ piezīmju grāmatiņā.»",
+    "ask": "Papildini ar «savs» un «jaunā» tieši šādā secībā. Saskaņo abus vārdus ar lietvārdu «grāmatiņā».",
+    "answers": [
+      "savā jaunajā"
+    ],
+    "why": "«Savs» norāda uz piederību darītājai – kurjerei. Kur viņa rakstīja? Grāmatiņā. Gan vietniekvārds, gan īpašības vārds ar noteikto galotni jālieto sieviešu dzimtes vienskaitļa lokatīvā."
+  },
+  {
+    "id": "aur_lv_20",
+    "kind": "text",
+    "title": "Vēstule Zanei",
+    "prompt": "Viesnīcas pārvaldnieci Zani ostā jau pazīst. Ievieto amata nosaukumu «viesnīcas pārvaldniece» kā savrupinātu pielikumu uzreiz aiz vārda «Zanei». «Kurjers Zanei pasniedza vēstuli.»",
+    "ask": "Pielāgo amata nosaukuma locījumu. Pārējos vārdus nemaini. Raksti visu teikumu ar diviem komatiem un punktu.",
+    "answers": [
+      "Kurjers Zanei, viesnīcas pārvaldniecei, pasniedza vēstuli."
+    ],
+    "why": "Kam kurjers pasniedza vēstuli? Zanei. Pielikuma pamatvārdu lieto tajā pašā locījumā – datīvā «pārvaldniecei». Savrupināto amata nosaukumu teikuma vidū no abām pusēm norobežo ar komatiem."
+  },
+  {
+    "id": "aur_lv_21",
+    "kind": "text",
+    "title": "Rītdienas brauciens",
+    "prompt": "Ārste šorīt ieradās pie ezera. Klīnikas administratore tagad stāsta par viņas plānoto atceļu. «Pēc administratores teiktā, ārste rīt ___ klīnikā.»",
+    "ask": "Lieto «atgriezties» atstāstījuma izteiksmes vienkāršajā nākotnē. Raksti vienu vārdu.",
+    "answers": [
+      "atgriezīšoties"
+    ],
+    "why": "Atceļš vēl tikai plānots, un tu pārstāsti cita cilvēka teikto. Atstāstījuma izteiksmes nākotni šeit veido no «atgriezīšos». Saglabā garo ī un atgriezenisko izskaņu – «atgriezīšoties»."
+  },
+  {
+    "id": "aur_lv_22",
+    "kind": "text",
+    "title": "Soma no ostas",
+    "prompt": "Klīnikas darbiniece grib precizēt, kas noticis ar somu. Žurnālā pazuduši komati. «Klīnika jautā vai soma kuru vakar nosūtīja no ostas jau ir viesnīcā.»",
+    "ask": "Ieraksti visu teikumu bez pēdiņām. Pievieno tikai trūkstošos komatus. Saglabā punktu.",
+    "answers": [
+      "Klīnika jautā, vai soma, kuru vakar nosūtīja no ostas, jau ir viesnīcā."
+    ],
+    "why": "«Vai» ievada netiešo jautājumu. To pārtrauc palīgteikums «kuru vakar nosūtīja no ostas», kas paskaidro vārdu «soma». Tāpēc vajadzīgs komats gan pirms «vai», gan abās paskaidrojošās daļas pusēs."
+  },
+  {
+    "id": "aur_lv_23",
+    "kind": "text",
+    "title": "Novērojumu žurnāls ir gatavs",
+    "prompt": "Osta gaida ziņu par novērojumu žurnālu. Darbu pabeiguši divi observatorijas pētnieki. «Abi pētnieki ir ___ ierakstus un ___ žurnālu.»",
+    "ask": "No «pārbaudīt» un «parakstīt» veido darāmās kārtas pagātnes divdabjus. Raksti tos secīgi ar vienu atstarpi.",
+    "answers": [
+      "pārbaudījuši parakstījuši"
+    ],
+    "why": "Kas veicis abas darbības? Abi pētnieki. Saliktajā tagadnē abi divdabji saskaņojas ar darītājiem vīriešu dzimtes daudzskaitlī. Palīgdarbības vārds «ir» attiecas uz abiem divdabjiem."
+  },
+  {
+    "id": "aur_lv_24",
+    "kind": "text",
+    "title": "Trūkst pirmās dziesmas",
+    "prompt": "Viesnīcas darbinieki nokavēja pārraides sākumu un neierakstīja pirmo dziesmu. Iztēlojies citu pagātnes iznākumu. «Ja darbinieki būtu ieslēguši radio agrāk, viņi ___ arī pirmo dziesmu.»",
+    "ask": "Lieto «ierakstīt» vēlējuma izteiksmes saliktajā formā. Raksti tikai trūkstošos divus vārdus.",
+    "answers": [
+      "būtu ierakstījuši"
+    ],
+    "why": "Nosacījums pagātnē nepiepildījās. Iespējamo rezultātu izsaka ar «būtu» un darāmās kārtas pagātnes divdabi. «Viņi» norāda uz vīriešu dzimtes daudzskaitli, tāpēc izvēlies «ierakstījuši»."
+  }
+]

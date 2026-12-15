@@ -1,8 +1,20 @@
-# Wie du mit Aufstieg übst
+# Wie du mit FLUX übst
 
 **Der erste Maßstab ist die Zahl richtiger Antworten.** Für das Tempo vergleichst du erst danach, wie lange deine richtigen Antworten gebraucht haben. Ob du etwas behalten hast, siehst du besser an einer neuen Aufgabe an einem anderen Tag.
 
+**T → V zeigt den Fortschritt.** Die vier BRP-Fächer zeigen Übung und externe Nachweise getrennt. Bei Lettisch und Entscheidungen zählt für den späteren Abruf der erste fällige Versuch eines Tages. Die Abstände von 1, 3, 7, 14 und 30 Tagen sind Spielregeln. Mehrere richtige Antworten am selben Tag verlängern sie nicht. Die Sätze und Fälle sind endlich. Unbekannte Aufgaben außerhalb des Spiels liefern den besseren Vergleich.
+
+**Winterpost und Tagesroute** verlangen einen aktualisierten Auftrag oder einen geänderten Plan. Das Ergebnis gilt für diese Aufgaben. [Forschung zum Gedächtnistraining](https://pubmed.ncbi.nlm.nih.gov/27474138/) gibt keinen Anlass, aus einem guten Ergebnis eine allgemeine Leistungssteigerung abzuleiten. Der [Praxisplan](../FLUX-Lernen.md) zeigt mögliche Prüfungen an echten Beispielen.
+
 **T öffnet Heute.** Beginne mit einem fälligen Fall oder einer Aufgabe zu einem früheren Fehler. In der blauen Ergebniskarte kannst du später zwischen Praxisprobe, Prüfungstraining, Ringflug, Signaltest und Torverlauf wechseln. Das [Forschungsprotokoll auf Englisch](../Learning-review.md) trennt Befunde zu Lerntechniken, Regeln im Spiel und offene Fragen.
+
+## Was AURORA prüft
+
+In **O → 7** muss eine Person aus einer Meldung hervorgehen und eine Rechnung zum Messwert passen. Erst dann schreibst du die Antwort. Bei einer Korrektur behalten die Hinweise ihren Inhalt und die Felder wechseln den Platz. Eine Lösung im Spiel ist eine Gelegenheit zum Üben. Für die spätere Anwendung sind dieselbe Idee in einem anderen Kontext und eine neue selbstständige Lösung wichtig. Die [Metaanalyse zum Lerntransfer](https://pubmed.ncbi.nlm.nih.gov/29733621/) und die [Übersicht über Lernspiele](https://research-portal.uu.nl/en/publications/a-meta-analysis-of-the-cognitive-and-motivational-effects-of-seri/) erklären, warum sich das Spiel mit längerer Arbeit, Rückmeldung und mehreren Sitzungen ergänzen sollte.
+
+**A** trennt den Startwert von einem neuen Kontext sowie den Checks an Tag 7, 30 und 90. Vier kurze Fälle pro Fach sind eine kleine Stichprobe. Spätere Treffer können auf zwischenzeitliche Übung, einen leichteren Fall oder Vorwissen zurückgehen. Das sind persönliche Beobachtungen. Ein kontrollierter Wirksamkeitsnachweis für FLUX fehlt.
+
+**N** prüft einzelne Formen mit ganzen Sätzen. Übe danach in **N → W** die Überarbeitung eines eigenen Textes. Für einen anspruchsvolleren Vergleich schreibe später bei gleichem Zeitbudget zu einem unbekannten Thema. Bitte eine zweite Person, neben Grammatik auch Verständlichkeit, Wortwahl, Zusammenhang und Aufgabenerfüllung zu prüfen. Siehe die [GER-Beschreibungen](https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4#page=132) und die [Bewertungskriterien des Goethe-Instituts](https://www.goethe.de/pro/relaunch/prf/my/Handbuch_Pruefungsziele_Testbeschreibung_C1.pdf#page=45).
 
 ## Ein Versuch für die nächste Woche
 
@@ -58,7 +70,7 @@ Nach **W → A** kannst du z. B. prüfen, was eine negative Steigung bedeutet. E
 
 Drücke **P** im Startmenü und öffne in der Stoffliste eine **Praxisprobe**. Du übst zuerst ohne Auswahl. Schreib den Lösungsweg vor der Zahl auf oder sprich deine Antwort laut aus. Öffne den Vergleich erst dann. Mit **Was ändert sich?** probierst du dasselbe Prinzip in einem veränderten Fall. Sage vorher, was du jeweils beibehalten oder ändern wirst. Mit **F8** kannst du die Zeit messen. Wenn du eine längere Zahl mit Denkpausen eingibst oder dich ohne Zwischenrückmeldung testen willst, wähle mit **F6** vor der Eingabe „Nur Enter“.
 
-Bei automatischer Abgabe kann das Spiel nicht im Voraus wissen, ob zum Beispiel nach „3“ noch eine „5“ kommt. Es wartet in der Praxisprobe 0,45 Sekunden, im Ringflug, im Sprint und in der Rechenwerkstatt 0,22 Sekunden. Die Uhr für einen Treffer zählt bis zur letzten Eingabe. Eine längere Pause kann die Zahl vorzeitig bestätigen. Der getrennte Praxischeck bewertet erst nach der Abgabe.
+Bei automatischer Abgabe kann das Spiel nicht im Voraus wissen, ob zum Beispiel nach „3“ noch eine „5“ kommt. In der Praxisprobe wartet es 0,45 Sekunden, im Sprint und in der Rechenwerkstatt 0,22 Sekunden. Im Ringflug und in Relay erscheint die nächste Aufgabe sofort. Eine weitere Ziffer innerhalb von 115 Millisekunden kann die vorherige Eingabe noch ergänzen. Die Uhr für einen Treffer zählt bis zur letzten Eingabe. Eine längere Pause kann die Zahl vorzeitig bestätigen. Der getrennte Praxischeck bewertet erst nach der Abgabe.
 
 Die 93 Aufgabenpaare geben dir Gelegenheit, zu erklären, zu rechnen und zu vergleichen. Bei 108 der 186 Aufgaben prüft das Spiel eine Zahl. Eine richtige Zahl allein sagt wenig darüber aus, ob dein Ansatz stimmt. Bei den übrigen 78 Antworten vergleichst du den Inhalt selbst mit einem Beispiel. Lies deine Begründung einem Gegenüber vor und bitte um eine Rückfrage, die im Beispiel fehlt.
 
@@ -83,7 +95,7 @@ Im Ringflug ist das Aufwärmen standardmäßig aktiv. Zwei richtige Antworten oh
 | Leistung | 1 000 Punkte je Treffer und höchstens 60 zusätzliche Punkte für Tempo. Auch neun maximal schnelle Treffer ergeben weniger als zehn richtige. |
 | Ergebnis | Ab acht von zehn Ringen gewinnst du das Rennen. Persönliche Rekorde vergleichen erst Treffer, dann den Median der richtigen Eingaben, getrennt nach Thema, Stufe und Modus. |
 | Rennen | Zu Beginn 6 bis 10 Sekunden je Ring auf „Basis“. „Aufbau“ gibt 2,5 Sekunden, „Profi“ 5 Sekunden zusätzlich. |
-| Anpassung | Bei mindestens neun Treffern und einem Median der verbrauchten Zeitanteile unter 75 % sinkt der Zeitfaktor um 0,075. Unter acht Treffern oder ab zwei Zeitüberschreitungen steigt er um 0,15. Er bleibt zwischen 0,68 und 1,70. |
+| Anpassung | In Rennen, Rush und Rechenkette verkürzt sich das Budget in 8-Prozent-Schritten. Nötig sind mindestens 9 von 10 richtigen Erstversuchen, vier Treffer am Ende und ein Zeitanteil von höchstens 75 % im Median der Treffer. Fehler entlasten um einen Schritt, Zeitüberschreitungen um zwei. Der Faktor liegt zwischen 0,60 und 1,24. Untergrenzen für einzelne Modi gelten zusätzlich. Die Schwellen sind Spielregeln. |
 | Limit | Fester Faktor 0,66. Die Zeit wird pro Aufgabe auf eine Zehntelsekunde gerundet. |
 | 60 s | Jeder Ring bringt sechs Sekunden. Bei einem Treffer in vier Sekunden sparst du zwei Sekunden. Für den nächsten Ring hast du dann acht. Höchstens sechs gesparte Sekunden lassen sich pro Ring zusätzlich einsetzen. Fehler geben keine Zeitgutschrift. Die zehn Ringe brauchen zusammen höchstens 60 aktive Sekunden. |
 | Denkpausen | Bei einem Fehler stoppt der Flug für die Erklärung. In „Ohne Uhr“ kannst du den Rechenweg anfordern. Die Zehnerrunde unterscheidet Fehler, abgelaufene Zeiten und gezeigte Lösungen. |
@@ -128,4 +140,4 @@ Unter **Tempo & Treffer** siehst du die letzten 600 abgeschlossenen Schritte nac
 
 **Ein Beispiel.** Bei zehn zeitlich begrenzten Aufgaben hast du acht auf Anhieb richtig, zwei davon mit Nachzeit. Deine Auswertung zeigt 8/10 direkt richtig und 6/10 rechtzeitig richtig. Damit siehst du, ob du vor allem die Rechenwege oder die Geschwindigkeit trainieren solltest.
 
-**Grenzen der Aussage.** Die Studien belegen einzelne Lernprinzipien. Die Wirkung von Aufstieg selbst, die optimale Rundendauer für dich und ein Vorteil der 3D-Darstellung für dein Lernen sind nicht untersucht. Tempo, Punkte und Selbstauskünfte sind keine Prüfungsnote. Die Fachspiele vergeben weder Transfersiegel noch offizielle Nachweise. Für die vollständigen Anforderungen siehe [Stoffabgleich](Stoffabgleich.md).
+**Grenzen der Aussage.** Die Studien belegen einzelne Lernprinzipien. Die Wirkung von FLUX selbst, die optimale Rundendauer für dich und ein Vorteil der 3D-Darstellung für dein Lernen sind nicht untersucht. Tempo, Punkte und Selbstauskünfte sind keine Prüfungsnote. Die Fachspiele vergeben weder Transfersiegel noch offizielle Nachweise. Für die vollständigen Anforderungen siehe [Stoffabgleich](Stoffabgleich.md).

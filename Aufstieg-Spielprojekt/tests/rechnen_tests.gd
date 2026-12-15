@@ -71,8 +71,11 @@ func _initialize():
 					verify(last.won==(count>=8) and last.score>=count*1000 and last.score<=(count*1060),"Wertung")
 					verify(last.median==-1 if count==0 else is_equal_approx(last.median,1.+(count-1)*.05),"Median")
 					verify(p.current.is_empty(),"Ende")
-					if speed==1 and count<8:verify(last.next_factor>last.factor,"Mehr Zeit")
-					if speed==1 and count>=9:verify(last.next_factor<last.factor,"Weniger Zeit")
+					verify(last.first_correct<=last.first_n and last.first_n<=10 and last.first_correct<=count,"Erstversuche")
+					verify(last.adaptive==(speed==1),"Nur Rennen und Rush passen sich an")
+					for row in last.log:
+						if speed!=1:verify(row.step==0 and not row.has("next_step"),"Feste und freie Uhr bleiben unabhängig")
+						elif not row.ok:verify(row.next_step<=row.step,"Nach Fehlern nie weniger Zeit")
 	p.config.timer=Math.MINUTE
 	for trial in 320:
 		p.config.track=trial%8
@@ -110,5 +113,49 @@ func _initialize():
 		engine.advance()
 	verify(r.log.size()==0 and r.phase=="count" and r.warm==0 and r.score==0,"Aufwärmen zählt nicht")
 	verify(p.rounds==704 and p.history.size()==80,"Historie")
+	rush_tests()
 	print("RACES ",p.rounds,"   CHECKS ",checks,"   FAILURES ",failures)
 	quit(1 if failures>0 else 0)
+
+func rush_tests():
+	var p=engine.profile
+	var config=p.config
+	config.warm=true
+	var questions=0
+	for topic in 8:
+		for level in 3:
+			config.track=topic
+			config.level=level
+			Math.set_mode(config,2)
+			var limit_key=Math.record_key(config)
+			Math.set_mode(config,Math.RUSH)
+			var key=Math.record_key(config)
+			verify(key!=limit_key and config.timer==2 and config.rush,"Eigene Bestzeit, alter Zeitmodus lesbar")
+			for correct in [8,9,10]:
+				engine.start()
+				engine.start_clock()
+				var r=engine.race
+				verify(r.warm==0 and r.phase=="solve","Kein Aufwärmen")
+				var last={}
+				for i in 10:
+					verify(topic==0 or r.q.type==topic,"Richtiges Thema")
+					verify(Math.demanding(r.q),"Anspruchsvolle Variante "+str(r.q.form))
+					verify(r.q.form!=last.get("form") and r.q.value!=last.get("value"),"Neue Frage und Zahl")
+					verify(r.limit==Math.rush_budget(r.q.type,level,r.step),"Rush folgt dem geprüften Tempo")
+					verify(Math.rush_budget(r.q.type,level,0)<Math.time_budget(r.q.type,level,.66),"Rush startet schneller als Limit")
+					last=r.q
+					r.age=.9
+					r.draft=str(int(r.q.value)+int(i>=correct))
+					verify(engine.check(),"Abgabe in Rush")
+					engine.advance()
+					questions+=1
+				verify(p.last.won==(correct>=9) and p.last.correct==correct,"Nur neun oder zehn Treffer gewinnen")
+				verify(Math.record_key(p.last)==key and p.best[key].correct==correct,"Rush-Rekord")
+	for topic in range(1,8):
+		for level in 3:
+			var last=INF
+			for step in range(Math.Pace.EASIEST,Math.Pace.HARDEST+3):
+				var seconds=Math.rush_budget(topic,level,step)
+				verify(seconds>=2. and (seconds<last if step<=Math.Pace.HARDEST else seconds==last),"Begrenzte Tempostufen")
+				last=seconds
+	print("RUSH ",questions," Rechnungen in allen 24 Kombinationen von Strecke und Stufe")

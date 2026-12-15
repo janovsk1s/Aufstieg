@@ -3,7 +3,7 @@ extends RefCounted
 ## Shared economy with Mein Laden. This first-person view places one physical
 ## notebook for each copy the player has in stock or orders for the next sale.
 const Rig=preload("res://arcade/buehne.gd")
-const Geo=preload("res://sprint/geo.gd")
+const Geo=preload("res://sprint/parts.gd")
 const DARK=Color("11141df8")
 const PALETTE=[Color("f63b0c"),Color("c68eff"),Color("d4ff14"),Color("2460e7"),Color("197877"),Color("fdb84c")]
 var g
@@ -39,9 +39,24 @@ func build(b):
 	var led:=Geo.new()
 	var rot:=Basis(Vector3.RIGHT,.29)
 	tray.box(Vector3(0,-37,-16),Vector3(1047,53,385),Color("322841"),rot)
+	var planks:=Geo.new()
+	planks.uvs=true
 	for j in 17:
 		var strip:Vector3=rot.x*(-487+j*60)+rot.y*(-13.)
 		tray.box(strip,Vector3(59.,23.,370.),Color("976040").lightened(.05*(j%3)),rot)
+		var top:=strip+rot.y*11.74
+		var x:=rot.x*29.5
+		var z:=rot.z*185.
+		var uv:=Vector2(j*.157,j*.237)
+		planks.quad(top-x+z,top+x+z,top+x-z,top-x-z,Color.WHITE,uv,uv+Vector2(.146,.93))
+		for side in [-1,1]:tray.screw(top+rot.z*169.*side,2.7,rot.y)
+	var timber=StandardMaterial3D.new()
+	timber.albedo_texture=preload("res://art/surface/fine_grained_wood_col_1k.jpg")
+	timber.normal_enabled=true
+	timber.normal_texture=preload("res://art/surface/fine_grained_wood_nor_gl_1k.jpg")
+	timber.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
+	timber.roughness=.54
+	planks.deploy(table,timber,false)
 	tray.plate(Vector3(0,-109,161),Vector3(1061,94,34),15,Rig.INK)
 	tray.box(Vector3(0,-84,180),Vector3(1039,15,12),Color("ffaf32"))
 	for j in 26:
@@ -143,6 +158,7 @@ func display():
 	g.txt("NACHTMARKT",17,0,350,61,40,g.PAPER,"race",title)
 	g.txt("BWRW",297,1,150,60,21,g.ACC.bw,"strong",title,2)
 	if a.phase=="open":
+		g.shop_watch(a)
 		g.timing.mount(a,"day"+str(a.index),"bw",60,Rect2(751,33,237,63),g.shop_names[a.market]+"   /   Tag "+str(a.index+1))
 	elif a.phase=="receipt" and a.history.back().has("pace"):
 		var times=g.box(751,33,237,63,g.INK,g.CLEAR,0)
@@ -175,7 +191,7 @@ func controls():
 	for j in 3:
 		var col=g.INK if a.price==j else g.PAPER
 		var b=g.btn("",26+j*188,140,177,102,set_price.bind(j),"gold" if a.price==j else "ghost",26,p,"price"+str(j))
-		g.txt(g.LETTERS[j],9,9,38,39,22,col,"strong",b,1)
+		g.txt(g.bindings.pick(j),9,9,38,39,22,col,"strong",b,1)
 		g.txt(str(g.shop_prices[j])+" €",0,6,177,48,35,col,"title",b,1)
 		var want=g.shop_markets[a.market][i][j+1]+(4 if a.sign or a.choose else 0)
 		g.txt("%d Anfragen"%want,3,56,171,37,19,col,"strong",b,1)
@@ -239,10 +255,14 @@ func max_stock():
 
 func set_price(n):
 	if a.phase!="open":return
+	if a.price==n:return
+	var was=int(a.price)
 	a.price=n
 	flick=1.
-	g.save_game()
-	display()
+	g.button_state(g.hooks["price"+str(was)],"ghost")
+	g.button_state(g.hooks["price"+str(n)],"gold")
+	refresh()
+	g.delay_save()
 
 func toggle_sign():
 	if a.phase!="open" or a.sign or a.cash<50:return

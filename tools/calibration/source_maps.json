@@ -1,0 +1,244 @@
+{
+  "documents": {
+    "min7089": {
+      "url": "https://www.matura.gv.at/index.php?eID=dumpFile&f=7089&t=f&token=d97334b02208a01d0effa05d72b6215298374ae5",
+      "sha256": "d58349e728fb6d1e6486a156201f565f7186f8ecb48ac29e6f25781e2d24670d"
+    },
+    "min7095": {
+      "url": "https://www.matura.gv.at/index.php?eID=dumpFile&f=7095&t=f&token=a709cb98c5f367e5e4b6a2da5c7307ff982bc2d1",
+      "sha256": "7ecf0e08866c3a8f77e8428c8ac191bee6a1c9f8e6870f9f19d5209d0daa0923"
+    },
+    "min6813": {
+      "url": "https://www.matura.gv.at/index.php?eID=dumpFile&f=6813&t=f&token=2fc28e918f2e194f210716fbccbe8845c74dda9d",
+      "sha256": "82ddf49886ae19b145ea9ba2e73713b80d6fb6b7ff25af7f2861bea1ceb14802"
+    },
+    "min6826": {
+      "url": "https://www.matura.gv.at/index.php?eID=dumpFile&t=f&f=6826&token=27eb707b451005bddd8d60d954be55067e81ae00",
+      "sha256": "2897d04bddf19042f0c1363cd9a44525c41d38c4e2c76886c1cb9497d420f581"
+    },
+    "min12698": {
+      "url": "https://www.matura.gv.at/index.php?eID=dumpFile&f=12698&t=f&token=23cb39f0ff377d45977031712b25ea7186f1b4c8",
+      "sha256": "fa4983e68b574ca3b88f18f5c46661d807458d1a1ab0646fdc26d714950c18f0"
+    },
+    "oral": {
+      "url": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2026/02/brp-enws-externisten-info-ab-6-2019.pdf",
+      "sha256": "6c228bad450793704c7fb57876f6fbd043e1d35d066c50aa8881a509ecf04daa"
+    },
+    "doral": {
+      "url": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2022/06/tipps-fuer-d-mndl-brp.pdf",
+      "sha256": "bd93b6fb4085d9ce5b52469a2d61634146a3b475ed929ebd9363716b7ebdc5a1"
+    },
+    "project": {
+      "url": "https://externisten.vbs.ac.at/wp-content/uploads/sites/16/2024/10/brp-projektarbeit-bwrw-ab2024.pdf",
+      "sha256": "b2aa1aa549d8b5f3d3064f6e91ada74ad32ca3d8684aff52d5ddb91613b1350b"
+    },
+    "oesz": {
+      "url": "https://www.oesz.at/material/praxisheft40.pdf",
+      "sha256": "f434de588b8d7234dc9fb72cf0f95ef4d4e804a771bc1c81af3a26bbe8b37c5e"
+    }
+  },
+  "papers": {
+    "2026-09": [
+      {
+        "number": 1,
+        "pages": [
+          1
+        ],
+        "credit": "a1* b1 b2 b3"
+      },
+      {
+        "number": 2,
+        "pages": [
+          2
+        ],
+        "credit": "a1 a2 b1 b2"
+      },
+      {
+        "number": 3,
+        "pages": [
+          3
+        ],
+        "credit": "a1 a2 b1 b2*"
+      },
+      {
+        "number": 4,
+        "pages": [
+          4
+        ],
+        "credit": "a1 b1 c1 c2 c3"
+      },
+      {
+        "number": 5,
+        "pages": [
+          5
+        ],
+        "credit": "a1 a2 b1"
+      },
+      {
+        "number": 6,
+        "pages": [
+          6
+        ],
+        "credit": "a1 a2 b1* b2"
+      },
+      {
+        "number": 7,
+        "pages": [
+          1
+        ],
+        "credit": "a1 a2 a3 b1"
+      },
+      {
+        "number": 8,
+        "pages": [
+          2,
+          3
+        ],
+        "credit": "a1 a2 a3 b1 b2 b3 c1 d1*"
+      },
+      {
+        "number": 9,
+        "pages": [
+          4,
+          5
+        ],
+        "credit": "a1 b1 b2 b3* c1 c2"
+      }
+    ],
+    "2026-05": [
+      {
+        "number": 1,
+        "pages": [
+          7,
+          8
+        ],
+        "credit": "a1 b1 c1* d1 d2"
+      },
+      {
+        "number": 2,
+        "pages": [
+          9
+        ],
+        "credit": "a1 a2 b1 c1"
+      },
+      {
+        "number": 3,
+        "pages": [
+          10
+        ],
+        "credit": "a1 a2* b1 b2"
+      },
+      {
+        "number": 4,
+        "pages": [
+          11
+        ],
+        "credit": "a1 a2 b1*"
+      },
+      {
+        "number": 5,
+        "pages": [
+          12
+        ],
+        "credit": "a1 a2 b1* c1"
+      },
+      {
+        "number": 6,
+        "pages": [
+          13
+        ],
+        "credit": "a1 a2 b1 b2"
+      },
+      {
+        "number": 7,
+        "pages": [
+          6,
+          7
+        ],
+        "credit": "a1 a2 a3 b1 b2 c1 c2"
+      },
+      {
+        "number": 8,
+        "pages": [
+          8
+        ],
+        "credit": "a1 a2 b1 c1*"
+      },
+      {
+        "number": 9,
+        "pages": [
+          9,
+          10
+        ],
+        "credit": "a1 a2 a3 b1 b2 c1 c2"
+      }
+    ],
+    "2026-01": [
+      {
+        "number": 1,
+        "pages": [
+          14
+        ],
+        "credit": "a1 b1 b2* c1"
+      },
+      {
+        "number": 2,
+        "pages": [
+          15
+        ],
+        "credit": "a1 b1 c1 c2"
+      },
+      {
+        "number": 3,
+        "pages": [
+          16
+        ],
+        "credit": "a1 b1* c1"
+      },
+      {
+        "number": 4,
+        "pages": [
+          17
+        ],
+        "credit": "a1 b1 b2"
+      },
+      {
+        "number": 5,
+        "pages": [
+          18
+        ],
+        "credit": "a1* a2 a3* b1"
+      },
+      {
+        "number": 6,
+        "pages": [
+          19
+        ],
+        "credit": "a1 a2 a3 b1 b2 c1"
+      },
+      {
+        "number": 7,
+        "pages": [
+          11
+        ],
+        "credit": "a1 a2 b1 b2 c1 c2 c3"
+      },
+      {
+        "number": 8,
+        "pages": [
+          12,
+          13
+        ],
+        "credit": "a1 a2 b1* c1 c2 d1 d2"
+      },
+      {
+        "number": 9,
+        "pages": [
+          14,
+          15
+        ],
+        "credit": "a1 b1 b2 b3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2966 @@
+[
+  {
+    "id": "ma_rate",
+    "domain": "ma",
+    "target": "ma-29",
+    "title": [
+      "Änderungsraten",
+      "Rates of change"
+    ],
+    "practice": [
+      "Übe A 4.2 in der Praxisprobe. Markiere am Graphen zwei Punkte und erkläre die Einheit der Steigung.",
+      "Practise A 4.2. Mark two points on a graph and explain what the unit of the slope tells you."
+    ],
+    "variants": [
+      {
+        "id": "ma_rate_01",
+        "kind": "number",
+        "prompt": [
+          "Um 9.12 Uhr warten 51 Bestellungen auf Abholung, um 9.21 Uhr noch 15. Neue kamen hinzu, keine wurde storniert. Um wie viele Bestellungen je Minute änderte sich der offene Bestand im Mittel? Nur die Zahl mit Vorzeichen.",
+          "At 9:12 there are 51 orders waiting for pickup. At 9:21 there are 15. More arrived and none were cancelled. What was the average change in the queue per minute? Include the sign."
+        ],
+        "answers": [
+          "-4"
+        ],
+        "ask": [
+          "Was lässt sich über die abgeholten Bestellungen sagen?",
+          "What can we tell about the pickups?"
+        ],
+        "options": [
+          [
+            "Es wurden mehr als 36 Bestellungen abgeholt.",
+            "More than 36 orders were collected."
+          ],
+          [
+            "Es wurden genau 36 Bestellungen abgeholt.",
+            "Exactly 36 orders were collected."
+          ],
+          [
+            "Es wurden weniger als 36 Bestellungen abgeholt.",
+            "Fewer than 36 orders were collected."
+          ]
+        ],
+        "why": [
+          "(15 − 51) ÷ 9 = −4 pro Minute. Die Zahl der offenen Bestellungen sank um 36. Weil zusätzlich neue Bestellungen eingingen und keine storniert wurde, müssen mehr als 36 abgeholt worden sein.",
+          "(15 − 51) ÷ 9 = −4 per minute. The queue shrank by 36. The number collected must cover that drop plus the new arrivals."
+        ]
+      },
+      {
+        "id": "ma_rate_02",
+        "kind": "number",
+        "prompt": [
+          "Der Kilometerzähler eines Lieferwagens zeigt um 8 Uhr 138 km, um 8.30 Uhr 156 km und um 12 Uhr 162 km. Welche mittlere Strecke in km pro Stunde ergibt sich von 8 bis 12 Uhr einschließlich Pausen? Nur die Zahl.",
+          "At 8 am a van’s odometer reads 138 km, at 8:30 am it reads 156 km and at 12 noon it reads 162 km. What is the average distance in km per hour from 8 to 12, including stops? Enter just the number."
+        ],
+        "answers": [
+          "6"
+        ],
+        "ask": [
+          "Wie vergleichst du die beiden Teilintervalle?",
+          "How do the two legs compare?"
+        ],
+        "options": [
+          [
+            "Die ersten 30 Minuten hatten das höhere mittlere Tempo.",
+            "The first 30 minutes had the higher average speed."
+          ],
+          [
+            "Die letzten 3,5 Stunden hatten das höhere mittlere Tempo.",
+            "The last 3.5 hours had the higher average speed."
+          ],
+          [
+            "In beiden Zeiträumen war das mittlere Tempo gleich.",
+            "The average speed was the same in both periods."
+          ]
+        ],
+        "why": [
+          "24 km in 4 h ergeben 6 km/h. Zuerst fuhr der Wagen 18 km in 0,5 h, danach nur 6 km in 3,5 h. Mittlere Geschwindigkeiten zählen im Gesamtwert nach ihrer jeweiligen Dauer.",
+          "24 km in 4 hours gives 6 km/h. The van covered 18 km in 0.5 hours, then just 6 km in 3.5 hours. Each interval's average speed contributes according to its duration."
+        ]
+      },
+      {
+        "id": "ma_rate_03",
+        "kind": "number",
+        "prompt": [
+          "Ein Kühlraum hat vor dem Start 5 °C. Nach 2 Stunden sind es −1 °C, nach 5 Stunden −10 °C. Gesucht ist die mittlere Temperaturänderung je Stunde von Stunde 2 bis Stunde 5. Nur die Zahl mit Vorzeichen.",
+          "A cold room starts at 5 °C. At hour 2 it is −1 °C and at hour 5 it is −10 °C. What is the average temperature change per hour from hour 2 to hour 5? Enter the signed number."
+        ],
+        "answers": [
+          "-3"
+        ],
+        "ask": [
+          "Wofür reichen die drei Messungen aus?",
+          "What can the three readings establish?"
+        ],
+        "options": [
+          [
+            "Alle drei Werte passen zu einer Geraden über der Zeit.",
+            "All three readings fit a straight line against time."
+          ],
+          [
+            "Die Temperatur sank durchgehend um 3 °C in jeder Stunde.",
+            "The temperature fell by exactly 3 °C in every hour."
+          ],
+          [
+            "Im zweiten Zeitabschnitt beschleunigte sich die Abkühlung im Mittel.",
+            "Cooling was faster on average in the second interval."
+          ]
+        ],
+        "why": [
+          "[−10 − (−1)] ÷ (5 − 2) = −3 °C/h. Auch von Stunde 0 bis 2 sind es im Mittel −3 °C/h. Eine Gerade passt zu den Messpunkten. Zwischenwerte fehlen.",
+          "[−10 − (−1)] ÷ (5 − 2) = −3 °C/h. Hours 0 to 2 also average −3 °C/h. A line fits the points. The readings give no detail between them."
+        ]
+      },
+      {
+        "id": "ma_rate_04",
+        "kind": "number",
+        "prompt": [
+          "Bei einem Bühnentest gilt für die Höhe in Metern h(t) = t² + 2. Die Zeit t wird in Sekunden gemessen. Wie groß ist die mittlere Steigung in m/s zwischen t = 2 und t = 6? Nur die Zahl.",
+          "In a stage test the height in metres is h(t) = t² + 2, with time in seconds. Find the average slope in m/s between t = 2 and t = 6. Enter just the number."
+        ],
+        "answers": [
+          "8"
+        ],
+        "ask": [
+          "Wie verhält sich die momentane Steigung bei t = 6 zum Mittel?",
+          "How does the instantaneous slope at t = 6 compare with the average?"
+        ],
+        "options": [
+          [
+            "Sie ist größer. Die Tangente am Ende ist steiler als die Sekante.",
+            "It is higher. The final tangent is steeper than the secant."
+          ],
+          [
+            "Sie ist gleich. Die Sekante endet genau am letzten Messpunkt.",
+            "It is equal. The secant passes through the final point."
+          ],
+          [
+            "Sie ist kleiner. Der konstante Term flacht die Kurve am Ende ab.",
+            "It is lower. The constant term flattens the curve near the end."
+          ]
+        ],
+        "why": [
+          "h(2) = 6 und h(6) = 38. Die Sekante hat die Steigung (38 − 6) ÷ 4 = 8 m/s. Die momentane Steigung folgt aus h′(t) = 2t. Bei 6 s sind es 12 m/s.",
+          "h(2) = 6 and h(6) = 38. The secant slope is (38 − 6) ÷ 4 = 8 m/s. The instantaneous slope is h′(t) = 2t. At 6 seconds it is 12 m/s."
+        ]
+      },
+      {
+        "id": "ma_rate_05",
+        "kind": "number",
+        "prompt": [
+          "Ein Akku startet mit 62 % Ladung. Nach einer Stunde zeigt er 38 %, nach drei Stunden wieder 62 %. Wie groß ist die mittlere Änderung über alle drei Stunden in Prozentpunkten pro Stunde? Nur die Zahl.",
+          "A battery starts at 62%, drops to 38% after one hour and reads 62% again after three hours. What is its average change over all three hours in percentage points per hour? Enter the number."
+        ],
+        "answers": [
+          "0"
+        ],
+        "ask": [
+          "Wie groß war die mittlere Änderung von Stunde 1 bis Stunde 3?",
+          "What was the average change from hour 1 to hour 3?"
+        ],
+        "options": [
+          [
+            "Sie betrug +12 Prozentpunkte pro Stunde.",
+            "It was +12 percentage points per hour."
+          ],
+          [
+            "Sie betrug +24 Prozentpunkte pro Stunde.",
+            "It was +24 percentage points per hour."
+          ],
+          [
+            "Sie betrug −12 Prozentpunkte pro Stunde.",
+            "It was −12 percentage points per hour."
+          ]
+        ],
+        "why": [
+          "(62 − 62) ÷ 3 = 0. Der Rückgang und die spätere Zunahme gleichen einander aus. Allein während der letzten zwei Stunden stieg die Anzeige um 24 Punkte, also im Mittel um 12 Punkte pro Stunde.",
+          "(62 − 62) ÷ 3 = 0. The drop and the recovery cancel out. In the last two hours alone the reading rose by 24 points, or an average of 12 points per hour."
+        ]
+      },
+      {
+        "id": "ma_rate_06",
+        "kind": "number",
+        "prompt": [
+          "Eine Sonde ist nach 30 Sekunden noch 22,5 m über dem Talboden. Nach 2 Minuten sind es 15 m. Bestimme die mittlere Höhenänderung in Metern pro Minute. Nur die Zahl mit Vorzeichen.",
+          "After 30 seconds a probe is 22.5 m above the valley floor. After 2 minutes it is 15 m up. Find the average change in height in metres per minute. Enter the signed number."
+        ],
+        "answers": [
+          "-5"
+        ],
+        "ask": [
+          "Wann käme sie bei unveränderter Rate am Boden an?",
+          "When would it reach the ground if that rate stayed constant?"
+        ],
+        "options": [
+          [
+            "5 Minuten nach dem Start der Uhr.",
+            "5 minutes after the timer started."
+          ],
+          [
+            "3 Minuten nach dem Start der Uhr.",
+            "3 minutes after the timer started."
+          ],
+          [
+            "6 Minuten nach dem Start der Uhr.",
+            "6 minutes after the timer started."
+          ]
+        ],
+        "why": [
+          "30 s sind 0,5 min. Die Höhe sinkt um 7,5 m in 1,5 min. Das ergibt −5 m/min. Für die restlichen 15 m wären 3 weitere Minuten nötig. Die Uhr zeigt dann 2 + 3 = 5 min.",
+          "30 s is 0.5 min. Height falls by 7.5 m in 1.5 min, giving −5 m/min. The remaining 15 m would take another 3 minutes, so the timer would show 2 + 3 = 5 minutes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ma_base",
+    "domain": "ma",
+    "target": "ma-4",
+    "title": [
+      "Prozent und Bezugsgröße",
+      "Choosing the right base"
+    ],
+    "practice": [
+      "Übe A 1.5 in der Praxisprobe. Benenne vor jeder Rechnung die Menge, die 100 % entspricht.",
+      "Practise A 1.5. Before calculating, name the quantity that represents 100%."
+    ],
+    "variants": [
+      {
+        "id": "ma_base_01",
+        "kind": "number",
+        "prompt": [
+          "Nach einer Ermäßigung um 15 % kostet ein Kurs 136 Euro. Wie viele Euro kostete er davor? Gib nur die Zahl ein.",
+          "After a 15% reduction, a course costs €136. What was its price in euros before the reduction? Enter just the number."
+        ],
+        "answers": [
+          "160"
+        ],
+        "ask": [
+          "Der Anbieter erhöht den reduzierten Preis um 15 %. Was passiert?",
+          "The provider increases the reduced price by 15%. What happens?"
+        ],
+        "options": [
+          [
+            "Der neue Preis liegt 3,60 Euro unter dem ersten Preis.",
+            "The new price is €3.60 below the original price."
+          ],
+          [
+            "Der neue Preis entspricht genau dem ursprünglichen Preis.",
+            "The new price is exactly the same as the original price."
+          ],
+          [
+            "Der neue Preis liegt 3,60 Euro über dem ersten Preis.",
+            "The new price is €3.60 above the original price."
+          ]
+        ],
+        "why": [
+          "136 Euro sind 85 % des ersten Preises. 136 ÷ 0,85 = 160. Die Erhöhung bezieht sich auf den kleineren Preis. 136 × 1,15 = 156,40 Euro.",
+          "€136 is 85% of the original price. 136 ÷ 0.85 = 160. The increase applies to the lower price. 136 × 1.15 = €156.40."
+        ]
+      },
+      {
+        "id": "ma_base_02",
+        "kind": "number",
+        "prompt": [
+          "Letztes Jahr kamen 32 % der Gäste mit dem Rad, heuer 40 %. Um wie viel Prozent ist der Radanteil relativ zum Vorjahr gestiegen? Nur die Zahl.",
+          "Last year 32% of guests arrived by bike. This year 40% did. By what percentage did the cycling share increase relative to last year? Enter just the number."
+        ],
+        "answers": [
+          "25"
+        ],
+        "ask": [
+          "Letztes Jahr kamen 500 Gäste, heuer 390. Wie änderte sich die Zahl der Radgäste?",
+          "There were 500 guests last year and 390 this year. How did the number of cyclists change?"
+        ],
+        "options": [
+          [
+            "Es kamen vier Radgäste weniger.",
+            "Four fewer cyclists came."
+          ],
+          [
+            "Es kamen acht Radgäste mehr.",
+            "Eight more cyclists came."
+          ],
+          [
+            "Es kamen vier Radgäste mehr.",
+            "Four more cyclists came."
+          ]
+        ],
+        "why": [
+          "8 Prozentpunkte auf 32 ergeben 8 ÷ 32 = 25 %. Der Anteil stieg, doch es kamen 0,40 × 390 = 156 Radgäste. Zuvor waren es 0,32 × 500 = 160.",
+          "The 8 percentage point gain relative to 32 is 8 ÷ 32 = 25%. The share rose, yet 0.40 × 390 = 156 cyclists came, down from 0.32 × 500 = 160."
+        ]
+      },
+      {
+        "id": "ma_base_03",
+        "kind": "number",
+        "prompt": [
+          "Von 7 500 Sendungen gingen 45 an die falsche Filiale. Wie viele Fehlleitungen je 1 000 Sendungen sind das? Gib die Promillezahl ein.",
+          "Out of 7,500 parcels, 45 went to the wrong branch. How many misrouted parcels is that per 1,000? Enter the rate per thousand."
+        ],
+        "answers": [
+          "6"
+        ],
+        "ask": [
+          "Das Ziel für 9 000 neue Sendungen liegt bei höchstens 0,5 %. Was ist zulässig?",
+          "The target for 9,000 new parcels is at most 0.5%. What is allowed?"
+        ],
+        "options": [
+          [
+            "Bis zu 45 Fehler, also die gleiche Anzahl wie zuvor.",
+            "Up to 45 errors, the same count as before."
+          ],
+          [
+            "Bis zu 54 Fehler, weil das Volumen um 20 % steigt.",
+            "Up to 54 errors because volume increases by 20%."
+          ],
+          [
+            "Bis zu 5 Fehler, weil das Ziel 0,5 je Tausend bedeutet.",
+            "Up to 5 errors because the target means 0.5 per thousand."
+          ]
+        ],
+        "why": [
+          "45 ÷ 7 500 × 1 000 = 6 ‰, also 0,6 %. Bei 9 000 Sendungen entsprechen 0,5 % genau 45 Fehlern. Die gleiche Fehlerzahl ergibt hier eine kleinere Quote.",
+          "45 ÷ 7,500 × 1,000 = 6 per thousand, or 0.6%. At 9,000 parcels, 0.5% is exactly 45 errors. The same count gives a lower rate."
+        ]
+      },
+      {
+        "id": "ma_base_04",
+        "kind": "number",
+        "prompt": [
+          "Bei einer Abstimmung stimmen 80 % von 50 Personen am Vormittag und 40 % von 50 Personen am Abend dafür. Niemand stimmt zweimal ab. Wie viel Prozent aller Stimmen sind dafür? Nur die Zahl.",
+          "In a vote, 80% of 50 morning voters and 40% of 50 evening voters support a proposal. Nobody votes twice. What percentage of all votes support it? Enter just the number."
+        ],
+        "answers": [
+          "60"
+        ],
+        "ask": [
+          "Am Abend stimmen stattdessen 150 Personen bei gleicher Quote ab. Welcher Gesamtanteil folgt?",
+          "Suppose 150 people vote in the evening at the same rate. What is the overall share?"
+        ],
+        "options": [
+          [
+            "50 %, weil 100 von 200 Personen zustimmen.",
+            "50%, because 100 out of 200 vote in favour."
+          ],
+          [
+            "60 %, weil beide Zeitfenster gleich lang zählen.",
+            "60%, because both time slots count equally."
+          ],
+          [
+            "70 %, weil die größere Gruppe stärker gewichtet wird.",
+            "70%, because the larger group carries more weight."
+          ]
+        ],
+        "why": [
+          "40 + 20 = 60 von 100. Mit 150 Abendstimmen sind es 40 + 60 = 100 von 200. Der einfache Mittelwert der zwei Prozentsätze passt nur bei gleich großen Gruppen oder gleichen Quoten.",
+          "40 + 20 = 60 out of 100. With 150 evening voters the tally is 40 + 60 = 100 out of 200. A simple mean of two rates works only for equal group sizes or identical rates."
+        ]
+      },
+      {
+        "id": "ma_base_05",
+        "kind": "number",
+        "prompt": [
+          "Ein Wasserbehälter verliert 25 % seines Inhalts. Danach werden 16 Liter nachgefüllt. Jetzt enthält er 76 Liter. Wie viele Liter gingen verloren? Nur die Zahl.",
+          "A tank loses 25% of its contents. After 16 litres are added, it holds 76 litres. How many litres were lost? Enter just the number."
+        ],
+        "answers": [
+          "20"
+        ],
+        "ask": [
+          "Um wie viel Prozent des jetzigen Inhalts müsste man bis zum Anfangsstand nachfüllen?",
+          "What percentage of the current contents must be added to restore the initial level?"
+        ],
+        "options": [
+          [
+            "Um rund 5,3 %, denn 4 Liter fehlen bei 76 Litern.",
+            "About 5.3%, because 4 litres are missing from 76."
+          ],
+          [
+            "Um genau 5 %, denn 4 Liter fehlen bei anfangs 80 Litern.",
+            "Exactly 5%, because 4 litres are missing from the initial 80."
+          ],
+          [
+            "Um rund 6,7 %, denn nach dem Verlust waren es 60 Liter.",
+            "About 6.7%, because 60 litres remained after the loss."
+          ]
+        ],
+        "why": [
+          "Nach dem Verlust waren es 76 − 16 = 60 Liter, also 75 % von 80 Litern. Verloren gingen 20 Liter. Jetzt fehlen noch 4 Liter. Die Bezugsgröße ist der jetzige Inhalt, also 4 ÷ 76 ≈ 5,3 %.",
+          "Immediately after the loss, 76 − 16 = 60 litres remained, or 75% of 80. The loss was 20 litres. Another 4 litres are needed now. The base is the current 76, giving 4 ÷ 76 ≈ 5.3%."
+        ]
+      },
+      {
+        "id": "ma_base_06",
+        "kind": "number",
+        "prompt": [
+          "Im April waren 120 von 600 Geräten repariert. Im Mai sind es insgesamt 225 von inzwischen 750 Geräten. Welcher Prozentsatz ist im Mai repariert? Nur die Zahl.",
+          "In April 120 of 600 devices had been repaired. In May the cumulative total is 225 out of a fleet that has grown to 750. What percentage is repaired in May? Enter just the number."
+        ],
+        "answers": [
+          "30"
+        ],
+        "ask": [
+          "Die Flotte bleibt bei 750. Wie viele weitere Reparaturen fehlen für den doppelten Aprilanteil?",
+          "The fleet stays at 750. How many more repairs would double April’s share?"
+        ],
+        "options": [
+          [
+            "75, denn das Ziel sind 300 reparierte Geräte.",
+            "75, because the target is 300 repaired devices."
+          ],
+          [
+            "15, denn das Ziel sind 240 reparierte Geräte.",
+            "15, because the target is 240 repaired devices."
+          ],
+          [
+            "225, denn das Ziel sind 450 reparierte Geräte.",
+            "225, because the target is 450 repaired devices."
+          ]
+        ],
+        "why": [
+          "Im Mai sind 225 ÷ 750 = 30 % repariert. Der Aprilanteil war 120 ÷ 600 = 20 %. Sein Doppeltes sind 40 % der heutigen Flotte. 0,40 × 750 − 225 = 75.",
+          "In May 225 ÷ 750 = 30% are repaired. April’s share was 120 ÷ 600 = 20%. Double that is 40% of today’s fleet. 0.40 × 750 − 225 = 75."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ma_cross",
+    "domain": "ma",
+    "target": "ma-25",
+    "title": [
+      "Schnittpunkte deuten",
+      "Interpreting intersections"
+    ],
+    "practice": [
+      "Übe A 3.8 in der Praxisprobe. Zeichne beide Verläufe und prüfe, welche Lösungen im Kontext sinnvoll sind.",
+      "Practise A 3.8. Sketch both graphs and check which solutions make sense in context."
+    ],
+    "variants": [
+      {
+        "id": "ma_cross_01",
+        "kind": "number",
+        "prompt": [
+          "Eine offene Werkstatt bietet A für 18 Euro Grundpreis plus 3 Euro je Stunde und B für 6 Euro plus 4 Euro je Stunde an. Nach wie vielen Stunden sind die Gesamtkosten gleich? Nur die Zahl.",
+          "A workshop offers plan A at €18 plus €3 per hour and B at €6 plus €4 per hour. After how many hours are the total costs equal? Enter just the number."
+        ],
+        "answers": [
+          "12"
+        ],
+        "ask": [
+          "Was gilt bei 15 Stunden?",
+          "Which statement holds at 15 hours?"
+        ],
+        "options": [
+          [
+            "A spart 3 Euro gegenüber B.",
+            "A saves €3 compared with B."
+          ],
+          [
+            "B spart 3 Euro gegenüber A.",
+            "B saves €3 compared with A."
+          ],
+          [
+            "A spart 15 Euro gegenüber B.",
+            "A saves €15 compared with B."
+          ]
+        ],
+        "why": [
+          "18 + 3x = 6 + 4x ergibt x = 12. Beide kosten dann 54 Euro. Für jede weitere Stunde spart A einen Euro. Bei 15 Stunden kostet A 63 Euro und B 66 Euro.",
+          "18 + 3x = 6 + 4x gives x = 12. Both then cost €54. Each additional hour saves €1 with A. At 15 hours A costs €63 and B costs €66."
+        ]
+      },
+      {
+        "id": "ma_cross_02",
+        "kind": "number",
+        "prompt": [
+          "Zwei Behälter enthalten 96 und 24 Liter. Aus dem ersten fließen 5 Liter pro Minute ab, in den zweiten fließen 3 Liter pro Minute hinein. Nach wie vielen Minuten enthalten sie gleich viel? Nur die Zahl.",
+          "Two tanks hold 96 and 24 litres. The first drains at 5 litres per minute. The second fills at 3 litres per minute. After how many minutes are the two levels equal in litres? Enter just the number."
+        ],
+        "answers": [
+          "9"
+        ],
+        "ask": [
+          "Beide Flüsse stoppen beim Gleichstand. Wie viel Wasser ist insgesamt noch da?",
+          "Both flows stop when the volumes match. What total volume remains?"
+        ],
+        "options": [
+          [
+            "102 Liter, denn die Summe sinkt um 2 Liter je Minute.",
+            "102 litres, because the total drops by 2 litres per minute."
+          ],
+          [
+            "120 Liter, denn zwischen beiden Behältern herrscht Ausgleich.",
+            "120 litres, because the two tanks reach a balance."
+          ],
+          [
+            "48 Liter, denn die Differenz sinkt um 8 Liter je Minute.",
+            "48 litres, because the gap falls by 8 litres per minute."
+          ]
+        ],
+        "why": [
+          "Der Abstand von 72 Litern schrumpft um 5 + 3 = 8 je Minute. Nach 9 Minuten enthalten beide 51 Liter. Der Gesamtinhalt sank von 120 um 9 × (5 − 3) auf 102 Liter.",
+          "The 72-litre gap shrinks by 5 + 3 = 8 per minute. After 9 minutes each tank holds 51 litres. The total fell from 120 by 9 × (5 − 3), leaving 102 litres."
+        ]
+      },
+      {
+        "id": "ma_cross_03",
+        "kind": "number",
+        "prompt": [
+          "Ein Radfahrer startet um 8 Uhr mit konstant 12 km/h. Eine Fahrerin folgt um 9 Uhr auf derselben Strecke mit 16 km/h. Wie viele Stunden nach 8 Uhr holt sie ihn ein, wenn beide durchfahren? Nur die Zahl.",
+          "A cyclist leaves at 8 am at a steady 12 km/h. Another leaves at 9 am on the same route at 16 km/h. If both keep riding, how many hours after 8 am will the second catch the first? Enter just the number."
+        ],
+        "answers": [
+          "4"
+        ],
+        "ask": [
+          "Die Strecke endet bei km 45. Wer kommt zuerst an?",
+          "The route ends at km 45. Who finishes first?"
+        ],
+        "options": [
+          [
+            "Der erste Radfahrer. Der Treffpunkt läge erst bei km 48.",
+            "The first cyclist. They would meet at km 48."
+          ],
+          [
+            "Die zweite Fahrerin. Sie holt ihn schon bei km 36 ein.",
+            "The second cyclist. They meet at km 36."
+          ],
+          [
+            "Beide gleichzeitig. Die 45 km entsprechen der Aufholstrecke.",
+            "They finish together. The catch-up distance is 45 km."
+          ]
+        ],
+        "why": [
+          "Mit t seit 8 Uhr gilt 12t = 16(t − 1). Daraus folgt t = 4. Das Treffen läge bei 12 × 4 = 48 km. Bis zum Ziel bei km 45 behält der erste Radfahrer seinen Vorsprung.",
+          "With t measured from 8 am, 12t = 16(t − 1), giving t = 4. They would meet at 12 × 4 = 48 km. The first cyclist is still ahead at the 45 km finish."
+        ]
+      },
+      {
+        "id": "ma_cross_04",
+        "kind": "number",
+        "prompt": [
+          "Ein Bogen hat die Höhe h(x) = 6x − x² in Metern für 0 ≤ x ≤ 6. An welcher Stelle rechts vom Scheitel erreicht er wieder 5 m Höhe? Gib die x-Koordinate ein.",
+          "An arch has height h(x) = 6x − x² metres for 0 ≤ x ≤ 6. Where on the right of the peak does it return to a height of 5 m? Enter the x-coordinate."
+        ],
+        "answers": [
+          "5"
+        ],
+        "ask": [
+          "Über welche horizontale Breite ist der Bogen mindestens 5 m hoch?",
+          "Across what horizontal width is the arch at least 5 m high?"
+        ],
+        "options": [
+          [
+            "4 m, gemessen zwischen den beiden Schnittpunkten.",
+            "4 m, measured between the two intersections."
+          ],
+          [
+            "5 m, gemessen vom linken Fuß bis zur rechten Lösung.",
+            "5 m, measured from the left foot to the right solution."
+          ],
+          [
+            "2 m, gemessen vom Scheitel bis zur rechten Lösung.",
+            "2 m, measured from the peak to the right solution."
+          ]
+        ],
+        "why": [
+          "6x − x² = 5 führt zu (x − 1)(x − 5) = 0. Die rechte Lösung ist 5. Zwischen x = 1 und x = 5 liegt der Bogen auf oder über 5 m Höhe. Die Breite ist 5 − 1 = 4 m.",
+          "6x − x² = 5 gives (x − 1)(x − 5) = 0. The higher x-value is 5. From x = 1 to x = 5 the arch is at least 5 m high, a width of 5 − 1 = 4 m."
+        ]
+      },
+      {
+        "id": "ma_cross_05",
+        "kind": "number",
+        "prompt": [
+          "Für n ganze Hefte verlangt Druckerei A 13 + 2n Euro, Druckerei B 4n Euro. Ab welcher ganzen Stückzahl ist A erstmals günstiger als B? Nur die Zahl.",
+          "For n whole booklets, printer A charges 13 + 2n euros and B charges 4n euros. At what positive whole quantity does A first become cheaper than B? Enter just the number."
+        ],
+        "answers": [
+          "7"
+        ],
+        "ask": [
+          "Was bedeutet der Schnittpunkt der Geraden?",
+          "What does the intersection of the lines mean?"
+        ],
+        "options": [
+          [
+            "Bei 6,5 liegt die rechnerische Gleichheit zwischen zwei möglichen Mengen.",
+            "At 6.5 the theoretical tie lies between two possible quantities."
+          ],
+          [
+            "Bei 6 entsteht der letzte Gleichstand, bevor A erstmals günstiger wird.",
+            "At 6 the prices are tied for the last time before A becomes cheaper."
+          ],
+          [
+            "Bei 7 sind die Kosten gleich, weil beide Druckereien ganze Hefte verkaufen.",
+            "At 7 the prices are equal because both printers sell whole booklets."
+          ]
+        ],
+        "why": [
+          "13 + 2n = 4n ergibt n = 6,5. Bei 6 Heften kostet A 25 Euro und B 24 Euro. Bei 7 sind es 27 und 28 Euro. Erst dort ist A günstiger, ein kaufbarer Gleichstand fehlt.",
+          "13 + 2n = 4n gives n = 6.5. At 6 booklets A costs €25 and B €24. At 7 they cost €27 and €28. A first wins at 7. No whole order gives equal prices."
+        ]
+      },
+      {
+        "id": "ma_cross_06",
+        "kind": "number",
+        "prompt": [
+          "Ein Messgerät zeigt f(t) = (t − 3)² + 4 an, ein zweites g(t) = 4. Die Zeit t zählt Minuten seit Beginn. Nach wie vielen Minuten stimmen die Anzeigen überein? Nur die Zahl.",
+          "One sensor reads f(t) = (t − 3)² + 4 and another g(t) = 4. Time t is in minutes from the start. After how many minutes do the readings agree? Enter just the number."
+        ],
+        "answers": [
+          "3"
+        ],
+        "ask": [
+          "Was geschieht direkt vor und nach diesem Zeitpunkt?",
+          "What happens immediately before and after that time?"
+        ],
+        "options": [
+          [
+            "Das erste Gerät liegt auf beiden Seiten höher.",
+            "The first sensor reads higher on both sides."
+          ],
+          [
+            "Das erste Gerät wechselt von oben nach unten.",
+            "The first sensor goes from above to below."
+          ],
+          [
+            "Das erste Gerät wechselt von unten nach oben.",
+            "The first sensor goes from below to above."
+          ]
+        ],
+        "why": [
+          "Die Differenz f − g ist (t − 3)². Nur bei t = 3 ist sie null. Für Zeiten davor und danach ist das Quadrat positiv. Der Graph berührt die Gerade, ohne sie zu durchqueren.",
+          "The difference f − g is (t − 3)². It vanishes only at t = 3. The square is positive on either side. The graph touches the line without crossing it."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ma_branch",
+    "domain": "ma",
+    "target": "ma-39",
+    "title": [
+      "Zufall auf mehreren Wegen",
+      "Probability trees"
+    ],
+    "practice": [
+      "Übe A 5.4 in der Praxisprobe. Zeichne einen Baum und markiere alle Pfade, die zum gesuchten Ereignis gehören.",
+      "Practise A 5.4. Draw a tree and mark every path leading to the event of interest."
+    ],
+    "variants": [
+      {
+        "id": "ma_branch_01",
+        "kind": "number",
+        "prompt": [
+          "60 % der Fahrgäste steigen um. Von diesen verpassen 30 % den Anschluss. Wie viel Prozent aller Fahrgäste steigen um und verpassen den Anschluss? Nur die Zahl.",
+          "60% of passengers change trains. Of those, 30% miss their connection. What percentage of all passengers both change trains and miss the connection? Enter just the number."
+        ],
+        "answers": [
+          "18"
+        ],
+        "ask": [
+          "Welcher Anteil aller Fahrgäste steigt um und erreicht den Anschluss?",
+          "What share of all passengers change trains and make the connection?"
+        ],
+        "options": [
+          [
+            "42 %, denn sie sind 70 % der Gruppe, die überhaupt umsteigt.",
+            "42%, as 70% of those changing trains make the connection."
+          ],
+          [
+            "70 %, denn dies ist die Gegenquote unter den Umsteigenden.",
+            "70%, the complement of the miss rate among travellers changing trains."
+          ],
+          [
+            "82 %, denn das ist der Gegenanteil zu allen mit verpasstem Anschluss.",
+            "82%, the complement of all passengers who miss the connection."
+          ]
+        ],
+        "why": [
+          "60 % × 0,30 = 18 % verpassen den Anschluss. Weitere 60 % × 0,70 = 42 % schaffen ihn. Die übrigen 40 % steigen gar nicht um.",
+          "60% × 0.30 = 18% miss their connection. Another 60% × 0.70 = 42% make it. The other 40% stay on the same train."
+        ]
+      },
+      {
+        "id": "ma_branch_02",
+        "kind": "number",
+        "prompt": [
+          "Drei von sechs Freiwilligen sind am Empfang geschult. Zwei verschiedene Personen werden zufällig als Team ausgelost. Wie hoch ist die Wahrscheinlichkeit in Prozent, dass mindestens eine geschult ist? Nur die Zahl.",
+          "Three of six volunteers are trained to staff the welcome desk. Two different volunteers are selected at random as a team. Give the probability, as a percentage, that the team includes at least one trained person. Enter just the number."
+        ],
+        "answers": [
+          "80"
+        ],
+        "ask": [
+          "Eine geschulte Person steht fest. Mit welcher Chance ist die zweite ausgeloste auch geschult?",
+          "One trained volunteer is assigned. What is the chance a random second person is trained too?"
+        ],
+        "options": [
+          [
+            "40 %, denn zwei der fünf übrigen Personen sind geschult.",
+            "40%, because two of the five remaining people are trained."
+          ],
+          [
+            "50 %, denn die Hälfte aller Freiwilligen ist geschult.",
+            "50%, because half of the full group has been trained."
+          ],
+          [
+            "60 %, denn drei der fünf übrigen Personen sind geschult.",
+            "60%, because three of the five remaining people are trained."
+          ]
+        ],
+        "why": [
+          "Ein Team ohne Schulung hat die Wahrscheinlichkeit 3/6 × 2/5 = 20 %. Das Gegenereignis hat daher 80 %. Steht eine geschulte Person bereits fest, sind noch zwei der fünf übrigen geschult. Das ergibt 2/5 = 40 %.",
+          "The chance of an untrained pair is 3/6 × 2/5 = 20%. The probability of at least one trained person is its complement, 80%. Assigning one trained volunteer first leaves two trained among five remaining people, or 2/5 = 40%."
+        ]
+      },
+      {
+        "id": "ma_branch_03",
+        "kind": "number",
+        "prompt": [
+          "Zwei unabhängige Messungen liefern mit 20 % bzw. 40 % Wahrscheinlichkeit ein Warnsignal. Wie hoch ist die Wahrscheinlichkeit in Prozent für genau ein Signal? Nur die Zahl.",
+          "Two independent sensors trigger with probabilities of 20% and 40% respectively. What is the percentage chance that one sensor triggers while the other stays silent? Enter just the number."
+        ],
+        "answers": [
+          "44"
+        ],
+        "ask": [
+          "Wie ändert sich das Ergebnis, wenn mindestens ein Signal genügt?",
+          "How does the result change if at least one alert is enough?"
+        ],
+        "options": [
+          [
+            "Es steigt um 8 Prozentpunkte auf 52 %.",
+            "It rises by 8 percentage points to 52%."
+          ],
+          [
+            "Es steigt um 16 Prozentpunkte auf 60 %.",
+            "It rises by 16 percentage points to 60%."
+          ],
+          [
+            "Es steigt um 4 Prozentpunkte auf 48 %.",
+            "It rises by 4 percentage points to 48%."
+          ]
+        ],
+        "why": [
+          "Nur das erste Signal hat die Wahrscheinlichkeit 0,20 × 0,60 = 0,12. Nur das zweite hat 0,80 × 0,40 = 0,32. Zusammen sind das 44 %. Beide Signale gemeinsam liefern weitere 0,20 × 0,40 = 8 %.",
+          "First only has probability 0.20 × 0.60 = 0.12. Second only gives 0.80 × 0.40 = 0.32. That makes 44%. Both together add 0.20 × 0.40 = 8% more."
+        ]
+      },
+      {
+        "id": "ma_branch_04",
+        "kind": "number",
+        "prompt": [
+          "Ein Lager erhält 75 % der Lieferungen von A und den Rest von B. Bei A sind 8 % der Lieferungen verspätet, bei B 16 %. Wie viel Prozent aller Lieferungen sind verspätet? Nur die Zahl.",
+          "A depot receives 75% of its deliveries from A and the rest from B. A is late on 8% of its deliveries and B on 16%. What percentage of all deliveries are late? Enter just the number."
+        ],
+        "answers": [
+          "10"
+        ],
+        "ask": [
+          "Eine zufällig ausgewählte Lieferung ist verspätet. Von wem stammt sie eher?",
+          "A randomly selected delivery is late. Which supplier is it more likely to be from?"
+        ],
+        "options": [
+          [
+            "Eher von A. Sechs von zehn verspäteten Lieferungen kommen von A.",
+            "A is more likely. Six in ten late deliveries come from A."
+          ],
+          [
+            "Eher von B. Die Verspätungsquote von B ist doppelt so hoch.",
+            "B is more likely. Its own late rate is twice as high."
+          ],
+          [
+            "Gleich häufig von beiden. Im Mittel beträgt die Quote 10 %.",
+            "Equally likely. The overall late rate is 10%."
+          ]
+        ],
+        "why": [
+          "Von 100 Lieferungen kommen im Mittel 75 × 0,08 = 6 verspätet von A und 25 × 0,16 = 4 verspätet von B. Das ergibt 10 %. Unter den verspäteten Lieferungen stellt A 6 von 10.",
+          "In 100 deliveries we expect 75 × 0.08 = 6 late ones from A and 25 × 0.16 = 4 from B, giving 10% overall. A accounts for 6 of those 10 late deliveries."
+        ]
+      },
+      {
+        "id": "ma_branch_05",
+        "kind": "number",
+        "prompt": [
+          "Ein Download gelingt beim ersten Versuch mit 80 % Wahrscheinlichkeit. Scheitert er, startet ein zweiter Versuch mit 70 % Erfolgschance. Mit wie viel Prozent Wahrscheinlichkeit klappt es in höchstens zwei Versuchen? Nur die Zahl.",
+          "A download succeeds on the first attempt with probability 80%. A first failure triggers one retry with a 70% chance of success. What percentage of downloads succeed within the two attempts? Enter just the number."
+        ],
+        "answers": [
+          "94"
+        ],
+        "ask": [
+          "Wie viele zweite Versuche sind im Mittel bei 500 solchen Downloads nötig?",
+          "On average, how many second attempts are needed for 500 downloads?"
+        ],
+        "options": [
+          [
+            "100, weil 20 % nach dem ersten Versuch noch offen sind.",
+            "100, as 20% are unresolved after the first attempt."
+          ],
+          [
+            "30, weil 6 % nach beiden Versuchen noch offen sind.",
+            "30, as 6% are unresolved after both attempts."
+          ],
+          [
+            "150, weil 30 % beim zweiten Versuch scheitern.",
+            "150, as 30% fail at the second attempt."
+          ]
+        ],
+        "why": [
+          "Die erfolgreichen Pfade ergeben 0,80 + 0,20 × 0,70 = 0,94. Zum zweiten Versuch kommen alle, die zuerst scheitern. Bei 500 sind das im Mittel 500 × 0,20 = 100.",
+          "The successful paths give 0.80 + 0.20 × 0.70 = 0.94. Every first failure triggers a second attempt. For 500 downloads that is 500 × 0.20 = 100 on average."
+        ]
+      },
+      {
+        "id": "ma_branch_06",
+        "kind": "number",
+        "prompt": [
+          "Eine Bühne ist mit Wahrscheinlichkeit 40 % belegt. Bei Belegung ist der Nebenraum mit 90 % Wahrscheinlichkeit frei, sonst mit 20 %. Wie groß ist die Wahrscheinlichkeit in Prozent, dass der Nebenraum frei ist? Nur die Zahl.",
+          "A stage is booked with probability 40%. The side room is free with probability 90% when the stage is booked and 20% otherwise. What is the percentage chance that the side room is free? Enter just the number."
+        ],
+        "answers": [
+          "48"
+        ],
+        "ask": [
+          "Sind die Belegungen der beiden Räume unabhängig?",
+          "Are the bookings of the two spaces independent?"
+        ],
+        "options": [
+          [
+            "Nein, die Chance auf einen freien Nebenraum hängt vom Bühnenstatus ab.",
+            "No, side-room availability changes with stage status."
+          ],
+          [
+            "Ja, die beiden Buchungszustände der Bühne schließen sich gegenseitig aus.",
+            "Yes, the two booking states of the stage are mutually exclusive."
+          ],
+          [
+            "Ja, die Wahrscheinlichkeiten aller vier Pfade ergeben zusammen 100 %.",
+            "Yes, the four path probabilities add up to 100%."
+          ]
+        ],
+        "why": [
+          "Für einen freien Nebenraum gibt es zwei Pfade. 0,40 × 0,90 + 0,60 × 0,20 = 0,48. Bei Unabhängigkeit wäre seine Chance auf Verfügbarkeit in beiden Zweigen gleich. Hier stehen 90 % gegen 20 %.",
+          "There are two paths to an available side room. 0.40 × 0.90 + 0.60 × 0.20 = 0.48. Independence would require the same availability in both branches. Here it is 90% versus 20%."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "de_report",
+    "domain": "de",
+    "target": "de-63",
+    "title": [
+      "Quellen wiedergeben",
+      "Reporting sources"
+    ],
+    "practice": [
+      "Übe die Zusammenfassung in der Praxisprobe. Trenne Aussagen der Quelle von deiner Deutung und markiere Zeitangaben.",
+      "Practise the German summary. Separate the source’s statements from your interpretation and mark time references."
+    ],
+    "variants": [
+      {
+        "id": "de_report_01",
+        "kind": "text",
+        "prompt": "Die Sprecherin sagt am Montag über den Lesesaal: „Er ist bis Donnerstag nur vormittags offen.“ Ergänze die neutrale Wiedergabe im Konjunktiv I mit genau einem Verb. „Laut Sprecherin ___ der Lesesaal bis Donnerstag nur vormittags offen.“",
+        "answers": [
+          "sei"
+        ],
+        "ask": "Welche Meldung lässt den Geltungszeitraum der Auskunft unverändert?",
+        "options": [
+          "Laut Sprecherin steht der Lesesaal bis Donnerstag nur am Vormittag zur Verfügung.",
+          "Die Sprecherin kündigt für Freitag die Rückkehr zum ganztägigen Lesebetrieb an.",
+          "Die Sprecherin bestätigt eine Schließung des Lesesaals für Donnerstagvormittag."
+        ],
+        "why": "Zu „er ist“ gehört im Konjunktiv I „er sei“. Die Auskunft beschreibt eine Einschränkung bis Donnerstag. Zum Angebot ab Freitag enthält sie keine Angabe. Auch eine Schließung am Vormittag lässt sich daraus nicht ableiten."
+      },
+      {
+        "id": "de_report_02",
+        "kind": "text",
+        "prompt": "Die Chorleiterin erklärt: „Der Chor hat im März zweimal im Freien geprobt.“ Setze nur das Hilfsverb im Konjunktiv I ein. „Die Leiterin erklärt, der Chor ___ im März zweimal im Freien geprobt.“",
+        "answers": [
+          "habe"
+        ],
+        "ask": "Wie bleibt der Umfang der Aussage in einer kurzen Zusammenfassung erhalten?",
+        "options": [
+          "Laut Leiterin probte der Chor im März zweimal im Freien.",
+          "Laut Leiterin gab es im März insgesamt zwei Chorproben.",
+          "Laut Leiterin trat der Chor im März zweimal im Freien auf."
+        ],
+        "why": "„Der Chor habe geprobt“ gibt eine abgeschlossene Handlung in indirekter Rede wieder. Gezählt sind die Proben im Freien. Ob es weitere Proben gab oder Publikum dabei war, bleibt offen."
+      },
+      {
+        "id": "de_report_03",
+        "kind": "text",
+        "prompt": "Eine Entwicklerin über einen Test: „Das Programm kann die Wartezeit bei kleinen Dateien verkürzen.“ Ergänze das Modalverb im Konjunktiv I. „Nach ihrer Einschätzung ___ das Programm die Wartezeit bei kleinen Dateien verkürzen.“ Nur ein Wort.",
+        "answers": [
+          "könne"
+        ],
+        "ask": "Welche Formulierung erhält den Status des Befunds?",
+        "options": [
+          "Die Entwicklerin sieht bei kleinen Dateien die Möglichkeit einer Zeitersparnis.",
+          "Die Entwicklerin meldet bei kleinen Dateien eine gemessene Zeitersparnis.",
+          "Die Entwicklerin erwartet bei kleinen Dateien die stärkste Zeitersparnis."
+        ],
+        "why": "„Kann“ wird zu „könne“. Das Modalverb drückt hier eine Möglichkeit aus. Für eine gemessene Ersparnis bräuchte man Vergleichszeiten, für die größte Ersparnis zusätzlich Daten zu anderen Dateigrößen."
+      },
+      {
+        "id": "de_report_04",
+        "kind": "text",
+        "prompt": "Im Protokoll steht die Aussage des Obmanns: „Der Verein wird den Platz mieten, falls die Förderung kommt.“ Gib nur das Futur-Hilfsverb im Konjunktiv I ein. „Der Verein ___ den Platz mieten, falls die Förderung komme.“",
+        "answers": [
+          "werde"
+        ],
+        "ask": "Welcher Satz gibt den Zusammenhang für einen Bericht wieder?",
+        "options": [
+          "Der Obmann knüpft die geplante Platzmiete an den Erhalt der Förderung.",
+          "Der Obmann nennt den Mietvertrag als Bedingung für den Förderantrag.",
+          "Der Obmann will mit der bewilligten Förderung die Kosten der Platzmiete decken."
+        ],
+        "why": "„Wird“ lautet in der indirekten Rede „werde“. Die Förderung ist eine Bedingung für die Mietabsicht. Die Aussage bestätigt weder eine Bewilligung noch eine Voraussetzung für den Antrag."
+      },
+      {
+        "id": "de_report_05",
+        "kind": "text",
+        "prompt": "Der Prüfbericht hält fest: „Die Auslastung liegt an Werktagen im Mittel bei 68 Prozent.“ Setze das Verb in den Konjunktiv I. „Dem Bericht zufolge ___ die Auslastung an Werktagen im Mittel bei 68 Prozent.“ Nur das Verb.",
+        "answers": [
+          "liege"
+        ],
+        "ask": "Welche Aussage wäre noch durch den Bericht gedeckt?",
+        "options": [
+          "Der Bericht gibt die mittlere Auslastung an Werktagen mit 68 Prozent an.",
+          "Der Bericht bestätigt eine volle Auslastung an 68 Prozent der Werktage.",
+          "Laut Bericht liegt der häufigste Auslastungswert werktags bei 68 Prozent."
+        ],
+        "why": "Der Konjunktiv I lautet „liege“. Die 68 Prozent beschreiben den Mittelwert der Auslastung. Der Anteil voller Tage und der häufigste Einzelwert wären andere Kennzahlen."
+      },
+      {
+        "id": "de_report_06",
+        "kind": "text",
+        "prompt": "Die Kuratorin sagt: „Das Museum darf die Skizze im Lesesaal zeigen, sofern die Leihgeberin zustimmt.“ Ergänze das Modalverb im Konjunktiv I. „Das Museum ___ die Skizze im Lesesaal zeigen, sofern die Leihgeberin zustimme.“ Nur ein Wort.",
+        "answers": [
+          "dürfe"
+        ],
+        "ask": "Welche Überschrift wahrt den Unterschied zwischen Erlaubnis und Entscheidung?",
+        "options": [
+          "Kuratorin über mögliche Präsentation im Lesesaal mit Zustimmung der Leihgeberin",
+          "Kuratorin bestätigt Termin für Präsentation im Lesesaal nach erteilter Zustimmung",
+          "Kuratorin sieht bei Zustimmung der Leihgeberin eine Pflicht zur Präsentation im Lesesaal"
+        ],
+        "why": "„Darf“ wird zu „dürfe“. Die Äußerung beschreibt, unter welcher Bedingung eine Präsentation erlaubt wäre. Ein Termin, eine bereits erteilte Zustimmung und eine Pflicht zum Zeigen gehen über die Quelle hinaus."
+      }
+    ]
+  },
+  {
+    "id": "de_analysis",
+    "domain": "de",
+    "target": "de-61",
+    "title": [
+      "Sprache und Wirkung",
+      "Language and effect"
+    ],
+    "practice": [
+      "Übe die Textanalyse in der Praxisprobe. Notiere zu einer Textstelle das sprachliche Mittel und seine Wirkung im Zusammenhang.",
+      "Practise German text analysis. Link one feature of a passage to its possible effect in context."
+    ],
+    "variants": [
+      {
+        "id": "de_analysis_01",
+        "kind": "text",
+        "prompt": "„Wieder regnet es ins Archiv. Wieder tragen wir Kisten. Wieder vertagen wir die Reparatur.“ Schreibe das Wort ab, das alle drei Satzanfänge verbindet. Behalte die Großschreibung bei.",
+        "answers": [
+          "Wieder"
+        ],
+        "ask": "Wie verändert „Bei Regen tragen wir Kisten und vertagen die Reparatur“ die Wirkung?",
+        "options": [
+          "Das Verdichten nimmt dem Vorwurf den Takt der wiederkehrenden Versäumnisse.",
+          "Das Verdichten verstärkt die Steigerung vom einzelnen Schaden bis zum Beschluss.",
+          "Das Verdichten verschiebt den Vorwurf durch eine neue Sprecherperspektive."
+        ],
+        "why": "Die Anapher „Wieder“ gibt jedem Vorgang einen eigenen Akzent und lässt die Folge wie einen Kreislauf wirken. In der Kurzfassung bleibt die Wir-Perspektive erhalten, die drei gleich gebauten Anläufe entfallen."
+      },
+      {
+        "id": "de_analysis_02",
+        "kind": "text",
+        "prompt": "„Jeden Morgen schluckt das Drehkreuz die erste Schicht. Am Abend stehen die Menschen wieder vor der Tür.“ Welches Verb stellt das Drehkreuz als etwas Lebendiges dar? Schreibe die Verbform genau ab.",
+        "answers": [
+          "schluckt"
+        ],
+        "ask": "Welche Deutung lässt sich unmittelbar am Verb belegen?",
+        "options": [
+          "Es kann die Ankunft der Beschäftigten als Verlust individueller Sichtbarkeit zeigen.",
+          "Es kann den Ausfall der Zugangskontrolle als Folge technischer Mängel erklären.",
+          "Es kann die Rückkehr der Beschäftigten als freiwilligen Neustart erscheinen lassen."
+        ],
+        "why": "„Schluckt“ überträgt eine körperliche Handlung auf den Eingang. Die Gruppe scheint darin zu verschwinden. Der Wortlaut legt diese Wirkung nahe, liefert aber keine technische Ursache und keine Auskunft über Motive."
+      },
+      {
+        "id": "de_analysis_03",
+        "kind": "text",
+        "prompt": "Eine Sprecherin sagt: „Sie haben ein Problem, hieß es im März. Heute wissen wir, wie groß die Aufgabe ist.“ Welches Personalpronomen schließt die Sprecherin im zweiten Satz ausdrücklich ein? Nur das Wort aus dem Text.",
+        "answers": [
+          "wir"
+        ],
+        "ask": "Was ändert die Fassung „Heute kennt die Leitung das Ausmaß der Aufgabe“?",
+        "options": [
+          "Die Leitung wird benannt. Die persönliche Einbindung durch das Pronomen entfällt.",
+          "Der Kreis der Verantwortlichen erweitert sich ausdrücklich auf das ganze Publikum.",
+          "Die Sprecherin grenzt sich ausdrücklich von der genannten Leitung ab."
+        ],
+        "why": "„Wir“ schließt die Sprecherin ein, lässt aber offen, wer sonst dazugehört. „Die Leitung“ nennt eine Gruppe. Ob die Sprecherin selbst dazugehört, geht aus der neuen Formulierung nicht hervor."
+      },
+      {
+        "id": "de_analysis_04",
+        "kind": "text",
+        "prompt": "„Der nächste Bus kommt wohl um neun. Die Wartenden ziehen die Schals enger.“ Welches einzelne Wort schwächt die Sicherheit der Zeitangabe ab? Schreibe es unverändert ab.",
+        "answers": [
+          "wohl"
+        ],
+        "ask": "Welche Wirkung hätte das Streichen dieses Worts?",
+        "options": [
+          "Die Ankunftszeit klänge bestimmter, obwohl die Informationsquelle offen bliebe.",
+          "Die Uhrzeit würde dadurch als wörtliches Zitat aus dem Fahrplan erkennbar.",
+          "Der Satz würde vom Bericht über die Zukunft zur Beschreibung des Wartens wechseln."
+        ],
+        "why": "„Wohl“ kennzeichnet hier eine Vermutung. Ohne die Partikel erscheint die Ankunft als festere Aussage. Eine Quelle oder eine tatsächliche Garantie entsteht durch das Streichen nicht."
+      },
+      {
+        "id": "de_analysis_05",
+        "kind": "text",
+        "prompt": "„Die Bühne war fertig. Die Musik begann. Bezahlt wurde erst zwei Monate später.“ Welches Partizip im letzten Satz hebt die ausstehende Leistung hervor? Schreibe die Form samt Großschreibung ab.",
+        "answers": [
+          "Bezahlt"
+        ],
+        "ask": "Was verschiebt „Der Veranstalter bezahlte erst zwei Monate später“ im Fokus?",
+        "options": [
+          "Ein zuvor ungenannter Handelnder steht jetzt am Satzanfang.",
+          "Der ursprüngliche Satz benennt zuerst den Empfänger der Zahlung.",
+          "Die Überarbeitung lenkt durch ein neues Zeitmaß auf die Dauer."
+        ],
+        "why": "Der Ausgangssatz stellt mit „Bezahlt“ das Partizip an die Spitze. Die Passivform lässt den Handelnden aus. Die aktive Fassung stellt den Veranstalter nach vorn und fügt damit eine Zuordnung hinzu. Die Dauer bleibt gleich."
+      },
+      {
+        "id": "de_analysis_06",
+        "kind": "text",
+        "prompt": "„Die Warteliste ist in einem Monat um 40 Namen gewachsen. Das seien nur 40 Namen, heißt es aus dem Büro.“ Welches Wort im zweiten Satz bewertet die Größenordnung? Gib es so ein, wie es dort steht.",
+        "answers": [
+          "nur"
+        ],
+        "ask": "Wodurch unterscheidet sich die Wertung von der bloßen Zahlenangabe?",
+        "options": [
+          "Die zitierte Stelle stuft den Zuwachs sprachlich als gering ein.",
+          "Die Redaktion legt eine Obergrenze für den künftigen Zuwachs fest.",
+          "Das Büro bezweifelt mit dem Ausdruck die Richtigkeit der Zählung."
+        ],
+        "why": "„Nur“ verkleinert die dargestellte Bedeutung derselben Zahl. Der Zusatz „heißt es aus dem Büro“ ordnet diese Sicht dem Büro zu. Ob 40 im Verhältnis zur bisherigen Liste viel oder wenig sind, ist damit offen."
+      }
+    ]
+  },
+  {
+    "id": "de_task",
+    "domain": "de",
+    "target": "de-64",
+    "title": [
+      "Arbeitsaufträge lesen",
+      "Interpreting instructions"
+    ],
+    "practice": [
+      "Öffne in der Praxisprobe „Operatoren und Arbeitsaufträge“. Übersetze jeden Auftrag vor dem Schreiben in einen Absatzplan.",
+      "Practise German task verbs. Turn each instruction into a paragraph plan before writing."
+    ],
+    "variants": [
+      {
+        "id": "de_task_01",
+        "kind": "text",
+        "prompt": "„Vergleichen Sie Leihe und Kauf hinsichtlich Kosten und Verfügbarkeit. Begründen Sie Ihre Wahl. Skizzieren Sie die nächsten Schritte.“ Welches Verb verlangt, beide Modelle an denselben Maßstäben zu messen? Schreibe die Verbform mit großem Anfangsbuchstaben ab.",
+        "answers": [
+          "Vergleichen"
+        ],
+        "ask": "Welcher Aufbau erfüllt genau diesen Teilauftrag?",
+        "options": [
+          "Erst die Kosten beider Modelle gegenüberstellen, dann den Zugang bei Bedarf.",
+          "Erst die Kosten des Kaufs erläutern, dann den Zugang zum Leihangebot schildern.",
+          "Erst den Ablauf des Leihens beschreiben, dann die Gründe für die eigene Wahl nennen."
+        ],
+        "why": "„Vergleichen“ verlangt hier zwei gemeinsame Kriterien. Zu den Kosten und zur Verfügbarkeit müssen jeweils beide Modelle vorkommen. Eine Eigenschaft nur für das eine und eine andere nur für das andere Modell reichen dafür nicht."
+      },
+      {
+        "id": "de_task_02",
+        "kind": "text",
+        "prompt": "„Nennen Sie zwei Standorte. Beschreiben Sie die Verkehrsanbindung. Begründen Sie Ihre Empfehlung für einen Standort.“ Welches Verb verlangt eine nachvollziehbare Stütze für die eigene Wahl? Übernimm es mit großem Anfangsbuchstaben.",
+        "answers": [
+          "Begründen"
+        ],
+        "ask": "Der Kurs endet um 22 Uhr. Welche Passage führt die Begründung aus?",
+        "options": [
+          "Ich empfehle Nord, weil der Bus um 22.30 Uhr die Heimfahrt nach Kursende sichert.",
+          "Ich empfehle Nord. Für Süd liegt der Busfahrplan vor, für Nord eine Liste der Räume.",
+          "Ich empfehle Nord und würde nun gleich einen Termin zur Besichtigung vereinbaren."
+        ],
+        "why": "„Begründen“ verknüpft die Empfehlung mit einem tragfähigen Grund. Der späte Bus passt zum Kursende. Vorhandene Unterlagen oder ein Plan für die Besichtigung erklären für sich genommen keine Standortwahl."
+      },
+      {
+        "id": "de_task_03",
+        "kind": "text",
+        "prompt": "„Nennen Sie das Thema des Kommentars. Analysieren Sie, wie die Autorin mit Fragen auf Einwände reagiert. Bewerten Sie ihren Vorschlag.“ Welches Auftragsverb verlangt die Untersuchung der sprachlichen Gestaltung? Schreibe die Verbform samt Großschreibung ab.",
+        "answers": [
+          "Analysieren"
+        ],
+        "ask": "Welche Notiz führt vom Textbeleg zur Funktion?",
+        "options": [
+          "„Wer zahlt?“ greift die Kostenkritik auf und bereitet die Antwort im nächsten Absatz vor.",
+          "„Wer zahlt?“ steht im dritten Absatz. Zwei weitere Fragen schließen den Kommentar der Autorin ab.",
+          "„Wer zahlt?“ betrifft die Finanzierung. Der Vorschlag erscheint mir insgesamt zu teuer."
+        ],
+        "why": "„Analysieren“ richtet sich hier auf das Zusammenspiel von Form und Argumentation. Die Frage zitiert den Einwand und leitet zur Antwort über. Das Zählen von Fragen oder ein eigenes Urteil allein erfüllt den Auftrag nicht."
+      },
+      {
+        "id": "de_task_04",
+        "kind": "text",
+        "prompt": "„Erörtern Sie Chancen und Risiken einer Öffnung des Schulhofs für das Viertel. Skizzieren Sie mögliche Regeln. Formulieren Sie einen Appell.“ Welches Verb verlangt die Auseinandersetzung mit gegenläufigen Argumenten? Genau mit großem Anfangsbuchstaben abschreiben.",
+        "answers": [
+          "Erörtern"
+        ],
+        "ask": "Welche Gliederung führt diesen Auftrag am weitesten aus?",
+        "options": [
+          "Den Bedarf an Freiraum begründen, den Lärmeinwand prüfen und die Folgen beider Seiten abwägen.",
+          "Mehr Freiraum fordern, einen Termin nennen und die Nachbarschaft zur Mithilfe aufrufen.",
+          "Den Schulhof beschreiben, die geplanten Öffnungszeiten nennen und die Regeln erläutern."
+        ],
+        "why": "„Erörtern“ verlangt hier eine begründete Auseinandersetzung mit Chancen und Risiken. Dafür braucht es Argumente und deren Gewichtung. Der Appell und die Beschreibung des Vorhabens erfüllen andere Teile des Auftrags."
+      },
+      {
+        "id": "de_task_05",
+        "kind": "text",
+        "prompt": "„Erläutern Sie die Maßnahme. Bewerten Sie ihre Eignung für Berufstätige anhand der Erreichbarkeit. Nennen Sie eine Alternative.“ Welches Verb verlangt hier ein begründetes Urteil anhand eines Kriteriums? Genau mit großem Anfangsbuchstaben abschreiben.",
+        "answers": [
+          "Bewerten"
+        ],
+        "ask": "Welche Passage erfüllt den Auftrag für Beschäftigte mit Dienstende um 17 Uhr?",
+        "options": [
+          "Die letzte Führung beginnt um 16 Uhr. Damit eignet sich das Angebot für diese Gruppe kaum.",
+          "Führungen beginnen um 12, 14 und 16 Uhr. Die Teilnahme ist nach Anmeldung möglich.",
+          "Die Führung gefällt mir wegen der anschaulichen Modelle. Weitere Modelle wären willkommen."
+        ],
+        "why": "„Bewerten“ verbindet ein Kriterium mit einem Urteil. Das Ende der Arbeitszeit liegt nach der letzten Startzeit. Darauf gründet sich die eingeschränkte Eignung. Eine Aufzählung oder ein Urteil über die Modelle greift das Kriterium nicht auf."
+      },
+      {
+        "id": "de_task_06",
+        "kind": "text",
+        "prompt": "„Beschreiben Sie die Abfallmenge. Begründen Sie Ihren Vorschlag zur Reduktion. Appellieren Sie an die Standbetreiber, ihn umzusetzen.“ Welches Verb verlangt eine direkte Handlungsaufforderung an die Adressaten? Übernimm die Verbform mit großem Anfangsbuchstaben.",
+        "answers": [
+          "Appellieren"
+        ],
+        "ask": "Der Vorschlag ist ein gemeinsames Pfandsystem. Welcher Schluss erfüllt den Auftrag?",
+        "options": [
+          "Liebe Standbetreiber, schließen Sie sich dem Pfandsystem an, um Einwegabfall zu vermeiden!",
+          "Liebe Standbetreiber, ein gemeinsames Pfandsystem würde den Abfall am Markt verringern.",
+          "Liebe Marktgäste, fragen Sie beim nächsten Besuch an jedem Stand gezielt nach Bechern mit Pfand!"
+        ],
+        "why": "„Appellieren“ verlangt hier eine Aufforderung an eine bestimmte Gruppe. Die Anrede und „schließen Sie sich … an“ treffen Adressaten und Handlung. Eine Begründung oder eine Bitte an die Kundschaft würde einen anderen Zweck erfüllen."
+      }
+    ]
+  },
+  {
+    "id": "de_edit",
+    "domain": "de",
+    "target": "de-55",
+    "title": [
+      "Präzise Korrespondenz",
+      "Precise correspondence"
+    ],
+    "practice": [
+      "Übe Sprachbewusstsein in der Praxisprobe. Prüfe bei jeder E-Mail Anrede, Bezug der Pronomen und die erbetene Handlung.",
+      "Practise German correspondence. Check forms of address, pronoun references and the requested action."
+    ],
+    "variants": [
+      {
+        "id": "de_edit_01",
+        "kind": "text",
+        "prompt": "Du schreibst einer bisher unbekannten Kundin. „Guten Tag, Frau Wolf! Ich schicke ___ den Entwurf zur Freigabe.“ Ergänze die höfliche Form von „dir“. Nur das Pronomen mit korrekter Großschreibung.",
+        "answers": [
+          "Ihnen"
+        ],
+        "ask": "Welche Fortsetzung erbittet ausdrücklich eine Entscheidung bis Freitag?",
+        "options": [
+          "Bitte teilen Sie mir bis Freitag mit, ob Sie den Entwurf freigeben.",
+          "Bitte teilen Sie mir mit, ob Sie den Entwurf bis Freitag erhalten.",
+          "Bitte sehen Sie sich den Entwurf bis Freitag noch einmal an."
+        ],
+        "why": "„Schicken“ verlangt für die Empfängerin den Dativ. Das Anredepronomen „Ihnen“ schreibt man groß. Die Bitte um eine Mitteilung zur Freigabe betrifft die Entscheidung. Eine Empfangsbestätigung oder bloße Durchsicht hat ein anderes Ziel."
+      },
+      {
+        "id": "de_edit_02",
+        "kind": "text",
+        "prompt": "„Vielen Dank für die zwei Skizzen, ___ Maße wir noch prüfen.“ Ergänze das Relativpronomen im Genitiv. Nur das fehlende Wort in Kleinschreibung.",
+        "answers": [
+          "deren"
+        ],
+        "ask": "Was ändert die Formulierung „Vielen Dank für den Plan, dessen Maße wir noch prüfen“?",
+        "options": [
+          "Das Bezugswort wechselt zum männlichen Singular. Der Genitiv bleibt erhalten.",
+          "Der Bezug wechselt zum männlichen Singular. Das Pronomen steht nun im Akkusativ.",
+          "Der Bezug bleibt bei den Maßen im Plural. Nur das Bezugswort davor fällt weg."
+        ],
+        "why": "Die Maße gehören zu den Skizzen. Für den Plural steht im Genitiv „deren“. Im zweiten Satz ist der Plan das Bezugswort, daher „dessen“. Die Mehrzahl „Maße“ bestimmt die Form des Relativpronomens nicht."
+      },
+      {
+        "id": "de_edit_03",
+        "kind": "text",
+        "prompt": "Die Teilnahme steht noch nicht fest. Schreibe die direkte Frage „Nehmen Sie teil?“ als indirekte Ja-Nein-Frage. „Bitte teilen Sie uns mit, ___ Sie teilnehmen.“ Ergänze nur die einleitende Konjunktion in Kleinschreibung.",
+        "answers": [
+          "ob"
+        ],
+        "ask": "Was würde „Bitte bestätigen Sie, dass Sie teilnehmen“ eher voraussetzen?",
+        "options": [
+          "Die Teilnahme wird bereits erwartet und soll bestätigt werden.",
+          "Die Teilnahme ist ausgeschlossen und soll abgesagt werden.",
+          "Die Veranstaltung ist offen und ihr Termin soll festgelegt werden."
+        ],
+        "why": "„Ob“ leitet die indirekte Entscheidungsfrage ein. Sowohl Ja als auch Nein beantworten sie. Bei „bestätigen Sie, dass …“ wird dagegen eine bestimmte Aussage zur Bestätigung vorgelegt."
+      },
+      {
+        "id": "de_edit_04",
+        "kind": "text",
+        "prompt": "„Der Vorschlag, ___ die Redaktion zugestimmt hat, liegt bei.“ Setze die passende Form des Relativpronomens „der“ ein. Nur ein Wort, kleingeschrieben.",
+        "answers": [
+          "dem"
+        ],
+        "ask": "Wie heißt der Einschub nach dem Austausch von „zugestimmt“ durch „geprüft“?",
+        "options": [
+          "„den die Redaktion geprüft hat“",
+          "„dem die Redaktion geprüft hat“",
+          "„der die Redaktion geprüft hat“"
+        ],
+        "why": "Die Redaktion hat dem Vorschlag zugestimmt. Das Verb verlangt den Dativ. Sie hat den Vorschlag geprüft. Hier verlangt „prüfen“ den Akkusativ. Das Bezugswort bleibt in beiden Fällen männlich und im Singular."
+      },
+      {
+        "id": "de_edit_05",
+        "kind": "text",
+        "prompt": "An eine Bewerberin schreibst du: „Guten Tag, Frau Lenz! ___ Unterlagen sind angekommen.“ Ersetze „Deine“ durch die passende Höflichkeitsform. Gib nur dieses Wort mit korrekter Großschreibung ein.",
+        "answers": [
+          "Ihre"
+        ],
+        "ask": "Frau Lenz soll eine Kopie schicken. Welche Zeile benennt Handlung und Zuständigkeit eindeutig?",
+        "options": [
+          "Bitte senden Sie mir bis Mittwoch eine Kopie Ihres Zeugnisses.",
+          "Bitte bestätigen Sie mir bis Mittwoch, dass Sie eine Kopie besitzen.",
+          "Ich sende Ihnen bis Mittwoch eine Kopie des vorgelegten Zeugnisses."
+        ],
+        "why": "„Ihre“ ist hier die höfliche Anrede mit dem Bezugswort „Unterlagen“ im Plural. „Senden Sie mir …“ macht die Adressatin zur Handelnden. Eine Bestätigung des Besitzes oder ein Versand durch den Absender erfüllt die Bitte nicht."
+      },
+      {
+        "id": "de_edit_06",
+        "kind": "text",
+        "prompt": "„___ ich gestern den Kalender öffnete, fehlte der Termin.“ Wähle zwischen „wenn“ und „als“ für ein einmaliges vergangenes Ereignis. Schreibe nur das Wort am Satzanfang mit korrekter Großschreibung.",
+        "answers": [
+          "Als"
+        ],
+        "ask": "Welche Fassung beschreibt stattdessen eine wiederholte Beobachtung in der Vergangenheit?",
+        "options": [
+          "Immer wenn ich den Kalender öffnete, fehlte der Termin.",
+          "Als ich den Kalender wieder öffnete, fehlte der Termin.",
+          "Seit ich den Kalender öffne, fehlt der Termin."
+        ],
+        "why": "Ein bestimmter vergangener Zeitpunkt verlangt hier „Als“. „Immer wenn“ mit Präteritum beschreibt mehrere vergangene Fälle. „Als … wieder“ bezeichnet ein weiteres einzelnes Öffnen. „Seit“ setzt einen zeitlichen Ausgangspunkt."
+      }
+    ]
+  },
+  {
+    "id": "en_negotiate",
+    "domain": "en",
+    "target": "en-78",
+    "title": [
+      "Negotiating next steps",
+      "Negotiating next steps"
+    ],
+    "practice": [
+      "Übe den B2-Dialog in der Praxisprobe. Frage nach einer Bedingung, biete eine Lösung an und fasse die Einigung laut zusammen.",
+      "Practise B2 interaction. Ask about a condition, propose a solution and sum up the agreement aloud."
+    ],
+    "variants": [
+      {
+        "id": "en_negotiate_01",
+        "kind": "text",
+        "prompt": "A visitor says, “Is the room available?” Turn this into a polite indirect question. “Could you check whether ___?” Use exactly these four words in the gap, in the right order, with no punctuation. available / room / is / the",
+        "answers": [
+          "the room is available"
+        ],
+        "ask": "The room is free after 3. The visitor needs to start at 2. What resolves the clash?",
+        "options": [
+          "“I have a smaller room available at two. How many seats will you need?”",
+          "“I can hold your preferred room from three. May I have your name?”",
+          "“I can list the equipment in the main room. Will you need a screen?”"
+        ],
+        "why": "After “whether” use statement order, “the room is available”. A two o’clock alternative meets the fixed start time. Checking the group size tests whether the smaller room is a workable offer."
+      },
+      {
+        "id": "en_negotiate_02",
+        "kind": "text",
+        "prompt": "A colleague asks you to chair a call while you are on a train. Complete the request with one form of MOVE, in lower case. “Would you mind ___ the call to noon?”",
+        "answers": [
+          "moving"
+        ],
+        "ask": "“The client can only join at eleven.” Which reply enables live client participation?",
+        "options": [
+          "“Could Jo chair at eleven if I send her the agenda before I leave?”",
+          "“Could we ask the client to approve the minutes after our noon call?”",
+          "“Could I chair from noon and invite the client to the second half?”"
+        ],
+        "why": "“Would you mind” takes the -ing form, so use “moving”. Asking Jo to chair preserves the time when the client can participate. Reading minutes later would give the client a different role."
+      },
+      {
+        "id": "en_negotiate_03",
+        "kind": "text",
+        "prompt": "A partner says, “We need something lighter.” Ask for clarification. Complete “Could you explain ___ by ‘lighter’?” Use these three words once each, in order appropriate to the sentence. mean / what / you. No punctuation.",
+        "answers": [
+          "what you mean"
+        ],
+        "ask": "They mean less reading, but every safety step must stay. Which proposal fits?",
+        "options": [
+          "“Shall I put each step in a labelled diagram with a short caption?”",
+          "“Shall I keep the full instructions and add a glossary at the end?”",
+          "“Shall I cut the final checks and offer to explain them on request?”"
+        ],
+        "why": "Use “what you mean” inside an indirect question. A diagram with a caption for each step can reduce reading while preserving coverage. A glossary adds text, and omitting checks would lose required steps."
+      },
+      {
+        "id": "en_negotiate_04",
+        "kind": "text",
+        "prompt": "It is Tuesday. The organiser doubts you can provide the full order by Friday. Use the formal hypothetical form of BE, one lower-case word. “If I ___ able to send part of it today, would that help?”",
+        "answers": [
+          "were"
+        ],
+        "ask": "They need 12 units by Thursday, the rest by Monday. Which reply checks both conditions?",
+        "options": [
+          "“Would 12 units this afternoon and the remaining units on Monday work?”",
+          "“Would half the order this afternoon and the rest next Tuesday work?”",
+          "“Would delivery of the full order on Friday morning suit you better?”"
+        ],
+        "why": "The formal unreal conditional uses “If I were”. A shipment of 12 on Tuesday meets the first deadline. The balance on Monday meets the second one. A Friday shipment would miss the first deadline."
+      },
+      {
+        "id": "en_negotiate_05",
+        "kind": "text",
+        "prompt": "A supplier corrects your reading of a message they sent yesterday. Use HAVE and MISUNDERSTAND to express a possible past error. “I may ___ your email.” Type only the two missing words in lower case.",
+        "answers": [
+          "have misunderstood"
+        ],
+        "ask": "The quote covers setup, while support costs extra. Which reply checks that distinction?",
+        "options": [
+          "“So setup is included. Could you quote separately for six months of support?”",
+          "“So support is included. Could you quote separately for the initial setup?”",
+          "“So both services are included. Could you send a breakdown of the package?”"
+        ],
+        "why": "“May have misunderstood” places the possible error in the past. Restating what is included and requesting a separate support price confirms the supplier’s distinction before an order is made."
+      },
+      {
+        "id": "en_negotiate_06",
+        "kind": "text",
+        "prompt": "Lee suggests a provisional date. Complete “Could we agree ___ the date once the hall is booked?” Use CONFIRM with the required infinitive marker. Type only the two words in lower case.",
+        "answers": [
+          "to confirm"
+        ],
+        "ask": "Lee handles bookings. The hall is on hold until Tuesday. Which handover respects that?",
+        "options": [
+          "“The date is provisional. Lee will check the booking before we announce it.”",
+          "“The booking is final. Lee will check the date after we announce it.”",
+          "“The date is fixed until Tuesday. Lee will arrange a new venue next week.”"
+        ],
+        "why": "Use “agree to confirm”. A hold keeps the option open until a deadline. Checking the booking before announcing the date respects that distinction. An announcement now would treat a provisional arrangement as final."
+      }
+    ]
+  },
+  {
+    "id": "en_chart",
+    "domain": "en",
+    "target": "en-77",
+    "title": [
+      "Briefing with figures",
+      "Briefing with figures"
+    ],
+    "practice": [
+      "Übe den englischen Monolog mit Impulsmaterial. Beschreibe erst den Verlauf, dann eine mögliche Erklärung und ihre Grenzen.",
+      "Practise an English briefing. Describe the trend first, then offer a possible explanation and its limits."
+    ],
+    "variants": [
+      {
+        "id": "en_chart_01",
+        "kind": "text",
+        "prompt": "Museum visits in thousands were 18 in April, 24 in May and 21 in June. Complete a briefing with the simple past of RISE. “Attendance ___ in May before slipping in June.” Enter one lower-case word.",
+        "answers": [
+          "rose"
+        ],
+        "ask": "Which closing line captures both the reversal and the overall movement?",
+        "options": [
+          "“June was below May’s peak but still ahead of the April figure.”",
+          "“June reversed the May gain and took visits back to April’s level.”",
+          "“June extended the rise that began between April and May.”"
+        ],
+        "why": "The simple past of “rise” is “rose”. Visits rose from 18,000 to 24,000, then fell to 21,000. June lost half the gain and finished 3,000 visits above April."
+      },
+      {
+        "id": "en_chart_02",
+        "kind": "text",
+        "prompt": "Last year 48% of respondents commuted by rail. This year 52% do. Fill the gap with either BY or TO. “Rail’s share increased ___ four percentage points.” Type just the word in lower case.",
+        "answers": [
+          "by"
+        ],
+        "ask": "The surveys had different sample sizes. What can you tell the audience?",
+        "options": [
+          "“Rail took a larger share. We need both sample sizes to compare headcounts.”",
+          "“Rail attracted four more people. The sample sizes affect the shares alone.”",
+          "“Rail users increased by four per cent. The figures show that relative gain.”"
+        ],
+        "why": "“By” introduces the change. “To” would introduce the final share, 52%. Subtracting the shares gives four percentage points. Counts also depend on how many people responded in each survey."
+      },
+      {
+        "id": "en_chart_03",
+        "kind": "text",
+        "prompt": "A café’s 2025 chart lists 120 evening bookings, 75 morning bookings and 45 afternoon bookings. Complete the sentence with the simple past of ACCOUNT. “Evening sessions ___ for half of bookings.” One lower-case word.",
+        "answers": [
+          "accounted"
+        ],
+        "ask": "Which line would misrepresent the chart by changing what was counted?",
+        "options": [
+          "“Half of the café’s individual customers came in the evening.”",
+          "“The two earlier slots together matched the evening total.”",
+          "“The largest share of reservations was for evening sessions.”"
+        ],
+        "why": "Use “accounted for”. The evening figure is 120 of 240 bookings. Customers can book more than once, so their distribution by time is unknown. The other lines keep bookings as the unit."
+      },
+      {
+        "id": "en_chart_04",
+        "kind": "text",
+        "prompt": "A café sold 90 lunches on Monday, 90 on Tuesday and 96 on Wednesday. Use the simple past of REMAIN. “Sales ___ stable from Monday to Tuesday.” Type just the missing word in lower case.",
+        "answers": [
+          "remained"
+        ],
+        "ask": "A new menu began on Wednesday. Which follow-up tests whether it made a difference?",
+        "options": [
+          "“How does the change compare with ordinary Wednesday sales at similar cafés?”",
+          "“How did the number of menu choices change when the café switched on Wednesday?”",
+          "“Was there a change from Monday to Tuesday before the new menu was available?”"
+        ],
+        "why": "“Remained stable” describes the two equal readings. Wednesday’s increase coincides with the menu change. A comparison with normal Wednesday patterns at similar cafés helps distinguish a menu effect from regular variation."
+      },
+      {
+        "id": "en_chart_05",
+        "kind": "text",
+        "prompt": "On route A, 87% of trains were on time. On route B, 92% were. Complete the comparison with one lower-case word. “The proportion of on-time trains was lower on A ___ on B.”",
+        "answers": [
+          "than"
+        ],
+        "ask": "Which line explains why the chart cannot settle a passenger’s choice of the faster route?",
+        "options": [
+          "“A service can run to time and still have a longer scheduled journey.”",
+          "“A route with more late trains must have a shorter scheduled journey.”",
+          "“A difference in punctuality measures the average delay in minutes.”"
+        ],
+        "why": "A comparative such as “lower” takes “than”. The chart measures adherence to a timetable. To compare elapsed journey times, the passenger also needs scheduled duration and the size of any delays."
+      },
+      {
+        "id": "en_chart_06",
+        "kind": "text",
+        "prompt": "Monthly calls in a helpline’s first quarter totalled 240 in January, 310 in February and 290 in March. Use the simple past of PEAK. “Calls ___ at 310 in February.” Only the missing word, in lower case.",
+        "answers": [
+          "peaked"
+        ],
+        "ask": "Which heading would extend the claim beyond the period shown?",
+        "options": [
+          "“February was the busiest month of the year for helpline calls”",
+          "“Calls eased in March after a first-quarter high in February”",
+          "“March call volume finished above the January starting point”"
+        ],
+        "why": "The past form is “peaked”. February is the maximum among the three months shown. A claim about the full year also requires data from April through December."
+      }
+    ]
+  },
+  {
+    "id": "en_source",
+    "domain": "en",
+    "target": "en-74",
+    "title": [
+      "Reading claims critically",
+      "Reading claims critically"
+    ],
+    "practice": [
+      "Übe Gesellschaft und Kultur in der Praxisprobe. Vergleiche die Reichweite einer Schlagzeile mit den Aussagen der Quelle.",
+      "Practise society and culture. Compare a headline’s scope with the evidence in the source."
+    ],
+    "variants": [
+      {
+        "id": "en_source_01",
+        "kind": "text",
+        "prompt": "A library asked 80 members of its evening book club about longer opening hours. A draft headline reads “Local residents back later closing”. Copy the single noun in the headline that broadens the group beyond the sample. Keep the original spelling.",
+        "answers": [
+          "residents"
+        ],
+        "ask": "Which extra step would most directly improve coverage of local opinion?",
+        "options": [
+          "Invite households across the district to take part, including people who never use the library.",
+          "Ask a larger number of evening book club members to complete the same questionnaire.",
+          "Repeat the poll across several evening meetings to see how stable members’ views are."
+        ],
+        "why": "“Residents” includes people outside the club. More responses from the same club may describe its members better. Sampling households reaches people with different routines and people who do not currently use the library."
+      },
+      {
+        "id": "en_source_02",
+        "kind": "text",
+        "prompt": "Attendance rose after a gallery offered free workshops. A nearby gallery also closed that month. An editor writes “Free workshops caused the rise in attendance”. Copy the one verb that treats the timing as proof of an effect.",
+        "answers": [
+          "caused"
+        ],
+        "ask": "Which evidence would help separate the two possible explanations?",
+        "options": [
+          "Compare attendance at nearby galleries affected by the closure but offering no new workshops.",
+          "Compare repeat visits before and after the workshops at the gallery that introduced them.",
+          "Compare the attendance of workshop participants with that of other visitors in the same month."
+        ],
+        "why": "“Caused” turns a sequence of events into a causal conclusion. Another gallery exposed to the same closure but without new workshops gives a useful comparison. It would still matter how similar the galleries were beforehand."
+      },
+      {
+        "id": "en_source_03",
+        "kind": "text",
+        "prompt": "A local station reports, “Weekend rehearsals might return if a soundproof room becomes available.” Copy the single modal verb that signals uncertainty. Use the spelling in the quotation.",
+        "answers": [
+          "might"
+        ],
+        "ask": "What can a presenter accurately say about the plan?",
+        "options": [
+          "“A suitable room would open up the possibility of weekend rehearsals.”",
+          "“A suitable room has been found for the return of weekend rehearsals.”",
+          "“Finding a suitable room will bring weekend rehearsals back as planned.”"
+        ],
+        "why": "“Might” marks possibility. The sentence says what would make a return possible. It leaves both the availability of the room and the eventual decision unsettled."
+      },
+      {
+        "id": "en_source_04",
+        "kind": "text",
+        "prompt": "A cycling festival publishes a report prepared by its main sponsor. It describes visitors’ positive comments about that company’s new bike. Copy the noun from the first sentence that identifies a role with a potential conflict of interest.",
+        "answers": [
+          "sponsor"
+        ],
+        "ask": "What should an editor check before judging how representative the comments are?",
+        "options": [
+          "How visitors were selected and whether any critical comments were also collected.",
+          "How many years the company has supported the festival and how many bikes it has sold.",
+          "Which other companies bought advertising space in the published festival guide."
+        ],
+        "why": "A “sponsor” has an interest worth disclosing. That alone does not disprove the comments. The selection of participants and treatment of unfavourable responses directly affect how well the report represents visitors."
+      },
+      {
+        "id": "en_source_05",
+        "kind": "text",
+        "prompt": "Theatre board minutes say, “The director expects ticket prices to fall next spring.” Copy the verb that identifies the claim as a forecast. Type the word as it appears in the source.",
+        "answers": [
+          "expects"
+        ],
+        "ask": "A reader needs to know whether a cheaper ticket can be booked now. What should you check?",
+        "options": [
+          "Current booking prices and the date any approved changes start.",
+          "The director’s forecasting record and the next board meeting date.",
+          "The price range offered during last spring’s opening week."
+        ],
+        "why": "“Expects” attributes a prediction to the director. A present booking decision depends on published prices and effective dates. Previous forecasts may shed light on credibility but do not establish today’s price."
+      },
+      {
+        "id": "en_source_06",
+        "kind": "text",
+        "prompt": "A city brief reports a median journey time of 22 minutes for students attending night classes. A reporter says half the journeys lasted exactly 22 minutes. Copy the single statistical term in the brief that the reporter has misread.",
+        "answers": [
+          "median"
+        ],
+        "ask": "Which correction preserves the information in the brief?",
+        "options": [
+          "“At least half the recorded journeys to night classes took 22 minutes or less.”",
+          "“The sum of all journey times divided by the number of journeys was 22 minutes.”",
+          "“The journey time recorded more often than any other was 22 minutes.”"
+        ],
+        "why": "The “median” is the middle of the ordered observations, or the midpoint of the two central values. At least half the observations are at or below it. An arithmetic average and the most frequent duration answer different questions."
+      }
+    ]
+  },
+  {
+    "id": "en_conditions",
+    "domain": "en",
+    "target": "en-68",
+    "title": [
+      "Travel decisions",
+      "Travel decisions"
+    ],
+    "practice": [
+      "Übe Transport in der Praxisprobe. Vergleiche zwei Wege auf Englisch und prüfe, welche Bedingung die Wahl ändern würde.",
+      "Practise transport. Compare two routes aloud and explain which condition would change your choice."
+    ],
+    "variants": [
+      {
+        "id": "en_conditions_01",
+        "kind": "text",
+        "prompt": "Your team can take the ferry only if the wind drops. Complete the equivalent warning using IF or UNLESS, in lower case. “We can’t take the ferry ___ the wind drops.”",
+        "answers": [
+          "unless"
+        ],
+        "ask": "The wind has dropped, but the operator has yet to confirm sailing. What should the team do?",
+        "options": [
+          "Keep the coach option open until the sailing is confirmed.",
+          "Cancel the coach because the weather condition has been met.",
+          "Book the coach immediately because the wind has fallen."
+        ],
+        "why": "“Unless” means “except if” here. Less wind removes one obstacle. The service still needs the operator’s confirmation, so keeping a fallback available covers the remaining uncertainty."
+      },
+      {
+        "id": "en_conditions_02",
+        "kind": "text",
+        "prompt": "You are planning a station pickup. Use ARRIVE in the present simple to complete the time clause. “I’ll call as soon as the train ___.” Type one lower-case word.",
+        "answers": [
+          "arrives"
+        ],
+        "ask": "A delay makes the timetable unreliable. Which message sticks to the agreement?",
+        "options": [
+          "“I’ll call you when we actually pull in, even if it’s later than planned.”",
+          "“I’ll call you at the printed arrival time so you can meet us on the platform.”",
+          "“I’ll call you once we have left the station and found the taxi rank.”"
+        ],
+        "why": "The singular subject “the train” takes “arrives”. In this future time clause, “as soon as” ties the call to arrival itself. A scheduled time or a later departure from the station would change the agreement."
+      },
+      {
+        "id": "en_conditions_03",
+        "kind": "text",
+        "prompt": "The express stops far from the venue. Its total door-to-door time is still shorter. Fill the gap with DESPITE or ALTHOUGH. “___ the longer walk, the express gets us there sooner.” Start with a capital letter.",
+        "answers": [
+          "Despite"
+        ],
+        "ask": "One passenger can walk for at most five minutes. Which question now matters most?",
+        "options": [
+          "“How long is the walk from the express stop, and is there a shuttle?”",
+          "“How much quicker is the express between the two railway stations?”",
+          "“How much time would we save by buying express tickets in advance?”"
+        ],
+        "why": "“Despite” can be followed by the noun phrase “the longer walk”. “Although” would require a clause here. For a passenger with a walking limit, a shorter overall journey may still be unusable."
+      },
+      {
+        "id": "en_conditions_04",
+        "kind": "text",
+        "prompt": "You missed a connection because the coach departed late. Use LEAVE in the past perfect. “If the coach ___ on time, we would have caught the train.” Enter just the two words in lower case.",
+        "answers": [
+          "had left"
+        ],
+        "ask": "The journey repeats next week. Which change directly reduces the risk from a late coach?",
+        "options": [
+          "Choose an earlier coach to leave a longer transfer window.",
+          "Reserve seats in the first carriage of the connecting train.",
+          "Move the return booking to a quieter time the following day."
+        ],
+        "why": "The past perfect “had left” imagines a different past. For next week, the vulnerability is the short interval between arrival and departure. Earlier travel gives a late coach more room to arrive in time."
+      },
+      {
+        "id": "en_conditions_05",
+        "kind": "text",
+        "prompt": "A train carries bikes only with a reservation. Complete the condition using the -ed form of PROVIDE. “You may bring a bike ___ that you reserve a space.” Enter the one missing word in lower case.",
+        "answers": [
+          "provided"
+        ],
+        "ask": "You have a passenger ticket but no bike booking. Which question best addresses the gap?",
+        "options": [
+          "“Can I reserve a place for my bike on this service separately from my seat?”",
+          "“Can I exchange my passenger ticket for a seat closer to the bike rack?”",
+          "“Can I board early enough to find a free bike rack beside my carriage?”"
+        ],
+        "why": "“Provided that” introduces a condition. A passenger ticket alone does not meet the stated bike reservation requirement. Asking for a separate reservation addresses that requirement directly."
+      },
+      {
+        "id": "en_conditions_06",
+        "kind": "text",
+        "prompt": "A shuttle runs in both wet and dry weather. Choose WHETHER or UNLESS in lower case. “The shuttle runs ___ it rains or not.”",
+        "answers": [
+          "whether"
+        ],
+        "ask": "The operator now warns of a road closure. How should the hotel update guests?",
+        "options": [
+          "“Rain is no problem. We’re checking how the closure affects the route.”",
+          "“Rain does not affect the service. The shuttle will keep its usual route today.”",
+          "“The road may close today. The shuttle now runs only when the weather is dry.”"
+        ],
+        "why": "“Whether … or not” includes both weather conditions. The statement says nothing about road access. Checking the route keeps the weather assurance separate from the new transport problem."
+      }
+    ]
+  },
+  {
+    "id": "bw_inventory",
+    "domain": "bw",
+    "target": "bw-90",
+    "title": [
+      "Lager und Lieferzeit",
+      "Stock and lead times"
+    ],
+    "practice": [
+      "Übe BW 3 in der Praxisprobe. Zeichne einen Zeitstrahl für Verbrauch, Lieferung und Sicherheitsbestand.",
+      "Practise BW 3. Draw a timeline for consumption, delivery and safety stock."
+    ],
+    "variants": [
+      {
+        "id": "bw_inventory_01",
+        "kind": "number",
+        "prompt": [
+          "Eine Druckerei verbraucht je Arbeitstag 26 Rollen Papier. Eine Lieferung braucht sechs Arbeitstage. 30 Rollen sollen als Reserve bleiben. Bei welchem Bestand in Rollen löst sie die Bestellung aus? Nur die Zahl.",
+          "A printer uses 26 paper rolls per working day. Delivery takes six working days. The target reserve is 30 rolls. At what stock level in rolls should the printer reorder? Enter just the number."
+        ],
+        "answers": [
+          "186"
+        ],
+        "ask": [
+          "Die Lieferung kommt einen Arbeitstag später. Was bleibt direkt davor übrig?",
+          "Delivery arrives one working day late. What remains just before it arrives?"
+        ],
+        "options": [
+          [
+            "4 Rollen. Die Reserve fängt den zusätzlichen Tag ab.",
+            "4 rolls. The reserve covers the extra day’s usage."
+          ],
+          [
+            "30 Rollen. Der Bestellzeitpunkt schützt die Reserve.",
+            "30 rolls. The order timing protects the reserve."
+          ],
+          [
+            "26 Rollen. Ein Tag Verbrauch bleibt als Puffer.",
+            "26 rolls. One day’s usage remains as a buffer."
+          ]
+        ],
+        "why": [
+          "Bis zur geplanten Lieferung braucht die Druckerei 6 × 26 = 156 Rollen. Mit 30 Reserve bestellt sie bei 186. In sieben Tagen verbraucht sie 182 Rollen. Es bleiben 4.",
+          "Usage before planned delivery is 6 × 26 = 156 rolls. Adding 30 in reserve gives a reorder point of 186. Seven days consume 182 rolls, leaving 4."
+        ]
+      },
+      {
+        "id": "bw_inventory_02",
+        "kind": "number",
+        "prompt": [
+          "Ein Betrieb bestellt bei 272 Stück. Täglich werden 48 Stück verbraucht. Im Meldebestand sind 32 Stück Reserve enthalten. Für wie viele Verbrauchstage ist die planmäßige Lieferzeit ausgelegt? Nur die Zahl.",
+          "A workshop reorders at 272 units. Daily use is 48 units. The reorder point includes a 32-unit reserve. How many days of use does the planned lead time cover? Enter just the number."
+        ],
+        "answers": [
+          "5"
+        ],
+        "ask": [
+          "Der Verbrauch steigt auf 54 je Tag. Wie bleibt die Reserve bei gleicher Lieferzeit erhalten?",
+          "Usage rises to 54 per day. How can the same reserve be kept for the same lead time?"
+        ],
+        "options": [
+          [
+            "Den Meldebestand auf 302 Stück erhöhen.",
+            "Raise the reorder point to 302 units."
+          ],
+          [
+            "Den Meldebestand auf 278 Stück erhöhen.",
+            "Raise the reorder point to 278 units."
+          ],
+          [
+            "Den Meldebestand auf 270 Stück setzen.",
+            "Set the reorder point at 270 units."
+          ]
+        ],
+        "why": [
+          "Nach Abzug der Reserve bleiben 272 − 32 = 240 Stück für die Lieferzeit. Das reicht für 240 ÷ 48 = 5 Tage. Bei höherem Verbrauch braucht es 5 × 54 + 32 = 302 Stück.",
+          "After reserving 32, there are 272 − 32 = 240 units for the lead time. That covers 240 ÷ 48 = 5 days. Higher usage calls for 5 × 54 + 32 = 302 units."
+        ]
+      },
+      {
+        "id": "bw_inventory_03",
+        "kind": "number",
+        "prompt": [
+          "Eine Cafeteria startet mit 84 Bechern. Vor der Lieferung werden am Montag 18, am Dienstag 32 und am Mittwoch 22 verbraucht. Die Ware kommt erst nach Betriebsschluss am Mittwoch. Wie viele Becher bleiben davor? Nur die Zahl.",
+          "A café starts with 84 cups. It uses 18 on Monday, 32 on Tuesday and 22 on Wednesday. Delivery arrives after closing on Wednesday. How many cups remain just before delivery? Enter just the number."
+        ],
+        "answers": [
+          "12"
+        ],
+        "ask": [
+          "Für eine Gruppe sind am Mittwoch 15 zusätzliche Becher nötig. Welche Lücke entsteht?",
+          "A group needs 15 extra cups on Wednesday. What shortfall does that create?"
+        ],
+        "options": [
+          [
+            "3 Becher fehlen für den Zusatzbedarf der Gruppe.",
+            "3 cups are missing for the additional group."
+          ],
+          [
+            "12 Becher fehlen für den Zusatzbedarf der Gruppe.",
+            "12 cups are missing for the additional group."
+          ],
+          [
+            "15 Becher fehlen für den Zusatzbedarf der Gruppe.",
+            "15 cups are missing for the additional group."
+          ]
+        ],
+        "why": [
+          "84 − 18 − 32 − 22 = 12. Vor einer Lieferung nach Betriebsschluss kann die Gruppe nur diese 12 nutzen. Gegenüber den zusätzlichen 15 fehlen 3 Becher.",
+          "84 − 18 − 32 − 22 = 12. With delivery after closing, only those 12 are available for the group. Against the 15 extra cups needed, the shortfall is 3."
+        ]
+      },
+      {
+        "id": "bw_inventory_04",
+        "kind": "number",
+        "prompt": [
+          "Ein Lager hat 140 Dichtungen. Davon sind 36 für feste Aufträge reserviert und weitere 11 gesperrt. Wie viele Stück stehen jetzt für neue Aufträge zur Verfügung? Nur die Zahl.",
+          "A store holds 140 seals. Of these, 36 are committed to firm orders and a separate 11 are quarantined. How many units are available for new orders now? Enter just the number."
+        ],
+        "answers": [
+          "93"
+        ],
+        "ask": [
+          "Ein Kunde braucht heute 100 Stück, morgen kommen 20. Was ist ohne Umbuchung möglich?",
+          "A customer needs 100 today. Another 20 arrive tomorrow. What is possible as allocated?"
+        ],
+        "options": [
+          [
+            "Heute 93 Stück liefern und die übrigen 7 für morgen vereinbaren.",
+            "Offer 93 units today and agree to send the other 7 tomorrow."
+          ],
+          [
+            "100 heute zusagen und die Reserven morgen auffüllen.",
+            "Promise 100 today and replenish the reserve tomorrow."
+          ],
+          [
+            "Heute 89 Stück anbieten und 11 bis zur Freigabe zurückhalten.",
+            "Offer 89 units today and hold 11 until quarantine ends."
+          ]
+        ],
+        "why": [
+          "Frei sind 140 − 36 − 11 = 93 Stück. Für 100 fehlen heute 7. Die angekündigte Lieferung kann die Lücke morgen schließen, wenn der Kunde einer Teillieferung zustimmt.",
+          "Free stock is 140 − 36 − 11 = 93. Today’s gap is 7. Tomorrow’s delivery can close it if the customer accepts a split shipment."
+        ]
+      },
+      {
+        "id": "bw_inventory_05",
+        "kind": "number",
+        "prompt": [
+          "Ein Ersatzteillager gibt in einem Jahr 4 800 gleichartige Teile aus. Der durchschnittliche Bestand liegt bei 600 Stück. Wie oft schlägt sich der Bestand im Jahr um? Nur die Zahl.",
+          "A parts store issues 4,800 identical units over a year and holds 600 units on average. How many times does inventory turn over that year? Enter just the number."
+        ],
+        "answers": [
+          "8"
+        ],
+        "ask": [
+          "Was gilt bei 360 Tagen, 800 Stück im Mittel und unveränderter Jahresausgabe?",
+          "Using 360 days, what happens at 800 units on average with annual issues unchanged?"
+        ],
+        "options": [
+          [
+            "Die rechnerische Lagerdauer steigt von 45 auf 60 Tage.",
+            "Calculated holding time rises from 45 to 60 days."
+          ],
+          [
+            "Die rechnerische Lagerdauer sinkt von 60 auf 45 Tage.",
+            "Calculated holding time falls from 60 to 45 days."
+          ],
+          [
+            "Die rechnerische Lagerdauer bleibt bei 45 Tagen.",
+            "Calculated holding time stays at 45 days."
+          ]
+        ],
+        "why": [
+          "4 800 ÷ 600 = 8 Umschläge, also 360 ÷ 8 = 45 Tage. Bei 800 Teilen sinkt der Umschlag auf 4 800 ÷ 800 = 6. Die mittlere Lagerdauer steigt auf 360 ÷ 6 = 60 Tage.",
+          "4,800 ÷ 600 = 8 turns, giving 360 ÷ 8 = 45 days. At 800 units the turnover falls to 4,800 ÷ 800 = 6. Average holding time rises to 360 ÷ 6 = 60 days."
+        ]
+      },
+      {
+        "id": "bw_inventory_06",
+        "kind": "number",
+        "prompt": [
+          "Bis zur nächsten Lieferung braucht ein Laden 135 Etiketten und will danach noch 20 übrig haben. 47 sind frei verfügbar. Eine Packung enthält 30 Stück. Wie viele ganze Packungen muss der Laden mindestens sofort dazukaufen? Nur die Zahl.",
+          "A shop needs 135 labels before the next delivery and wants 20 left over. It has 47 available. Each pack contains 30. How many whole packs must it buy now at a minimum? Enter just the number."
+        ],
+        "answers": [
+          "4"
+        ],
+        "ask": [
+          "Wie groß ist der Bestand nach dem Verbrauch im Vergleich zur Zielreserve?",
+          "After using the labels, how does stock compare with the target reserve?"
+        ],
+        "options": [
+          [
+            "Er liegt 12 Stück über der Zielreserve.",
+            "It is 12 units above the reserve target."
+          ],
+          [
+            "Er liegt 18 Stück unter der Zielreserve.",
+            "It is 18 units below the reserve target."
+          ],
+          [
+            "Er liegt 32 Stück über der Zielreserve.",
+            "It is 32 units above the reserve target."
+          ]
+        ],
+        "why": [
+          "135 + 20 − 47 = 108 Etiketten fehlen bis zum Ziel. Drei Packungen ergeben nur 90, vier bringen 120. Es bleiben 47 + 120 − 135 = 32 und damit 12 über der Reserve.",
+          "135 + 20 − 47 = 108 labels are needed to meet the target. Three packs give only 90, four give 120. Stock ends at 47 + 120 − 135 = 32, which is 12 above the reserve."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bw_campaign",
+    "domain": "bw",
+    "target": "bw-91",
+    "title": [
+      "Werbeerfolg messen",
+      "Measuring campaigns"
+    ],
+    "practice": [
+      "Übe BW 4 in der Praxisprobe. Trenne Klicks, Erstkäufe und Ergebnis. Prüfe, welche Kennzahl zum Ziel der Aktion passt.",
+      "Practise BW 4. Separate clicks, first purchases and profit. Identify which measure matches the campaign goal."
+    ],
+    "variants": [
+      {
+        "id": "bw_campaign_01",
+        "kind": "number",
+        "prompt": [
+          "Ein Kino zahlt 360 Euro für eine Kampagne. Über den Link kommen 120 Anfragen und 24 Erstkäufe zustande. Wie viele Euro Werbekosten entfallen auf einen Erstkauf? Nur die Zahl.",
+          "A cinema spends €360 on a campaign. The link generates 120 enquiries and 24 first purchases. How many euros of advertising cost are there per first purchase? Enter just the number."
+        ],
+        "answers": [
+          "15"
+        ],
+        "ask": [
+          "Eine zweite Aktion kostet 240 Euro für 12 Erstkäufe. Was gilt bezogen auf Erstkäufe?",
+          "A second campaign costs €240 for 12 first purchases. How do the acquisition costs compare?"
+        ],
+        "options": [
+          [
+            "Die erste Aktion kostet je Erstkauf 5 Euro weniger.",
+            "The first campaign costs €5 less for each new customer."
+          ],
+          [
+            "Die zweite Aktion kostet je Erstkauf 5 Euro weniger.",
+            "The second campaign costs €5 less for each new customer."
+          ],
+          [
+            "Die erste Aktion kostet je Erstkauf 10 Euro mehr.",
+            "The first campaign costs €10 more for each new customer."
+          ]
+        ],
+        "why": [
+          "360 ÷ 24 = 15 Euro je Erstkauf. Die 120 Anfragen wären die Basis für die Kosten je Anfrage. Die zweite Aktion kommt auf 240 ÷ 12 = 20 Euro je Erstkauf.",
+          "360 ÷ 24 = €15 per first purchase. The 120 enquiries would be the denominator for cost per enquiry. The second campaign costs 240 ÷ 12 = €20 per first purchase."
+        ]
+      },
+      {
+        "id": "bw_campaign_02",
+        "kind": "number",
+        "prompt": [
+          "Ein Laden erzielt mit 18 zusätzlichen Bestellungen je 13 Euro Deckungsbeitrag vor Werbung. Die Aktion kostet 270 Euro. Wie hoch ist das zusätzliche Ergebnis der Aktion in Euro? Nur die Zahl, bei Verlust mit Minuszeichen.",
+          "A shop gets 18 additional orders, each contributing €13 before advertising. The campaign costs €270. What is its incremental result in euros? Enter just the number, with a minus sign for a loss."
+        ],
+        "answers": [
+          "-36"
+        ],
+        "ask": [
+          "Wie viele weitere gleichartige Bestellungen bringen die Aktion mindestens auf null?",
+          "How many more identical orders would bring the campaign to break-even or better?"
+        ],
+        "options": [
+          [
+            "3 weitere Käufe ergeben 3 Euro Überschuss.",
+            "3 more purchases leave a €3 surplus."
+          ],
+          [
+            "2 weitere Käufe ergeben 10 Euro Überschuss.",
+            "2 more purchases leave a €10 surplus."
+          ],
+          [
+            "4 weitere Käufe decken die Werbekosten genau.",
+            "4 more purchases cover the exact cost."
+          ]
+        ],
+        "why": [
+          "18 × 13 − 270 = −36 Euro. Zwei weitere Bestellungen bringen 26 Euro, es fehlen noch 10. Drei bringen 39 Euro. Damit liegt die Aktion 3 Euro über null.",
+          "18 × 13 − 270 = −€36. Two extra orders add €26, leaving a €10 shortfall. Three add €39 and take the campaign €3 above zero."
+        ]
+      },
+      {
+        "id": "bw_campaign_03",
+        "kind": "number",
+        "prompt": [
+          "Ein Newsletter wird 2 000-mal zugestellt. 400 Personen öffnen ihn und 32 davon buchen einen Termin. Wie viel Prozent der Öffnenden buchen? Nur die Zahl.",
+          "A newsletter is delivered to 2,000 people. Of those, 400 open it and 32 of them book an appointment. What percentage of openers book? Enter just the number."
+        ],
+        "answers": [
+          "8"
+        ],
+        "ask": [
+          "Wie hoch ist der Buchungsanteil unter allen Empfängern bei diesen 32 Buchungen?",
+          "What is the booking rate across all recipients for these 32 bookings?"
+        ],
+        "options": [
+          [
+            "1,6 %, bezogen auf 2 000 Zustellungen.",
+            "1.6%, based on 2,000 deliveries."
+          ],
+          [
+            "8 %, bezogen auf die 400 Öffnungen.",
+            "8%, based on the 400 opens."
+          ],
+          [
+            "20 %, bezogen auf den Anteil der Öffnenden.",
+            "20%, based on the proportion who opened it."
+          ]
+        ],
+        "why": [
+          "32 ÷ 400 = 8 % der Öffnenden buchen. Unter allen Empfängern sind es 32 ÷ 2 000 = 1,6 %. 400 ÷ 2 000 = 20 % wäre die Öffnungsquote.",
+          "32 ÷ 400 = 8% of openers book. Among all recipients it is 32 ÷ 2,000 = 1.6%. The 400 ÷ 2,000 = 20% figure is the open rate."
+        ]
+      },
+      {
+        "id": "bw_campaign_04",
+        "kind": "number",
+        "prompt": [
+          "Eine zufällig aufgeteilte Zielgruppe umfasst zweimal 300 Personen. In der Gruppe mit Anzeige kaufen 42 Personen, in der Vergleichsgruppe ohne Anzeige 30. Wie viele mehr kaufen in der ersten Gruppe? Nur die Zahl.",
+          "A random split gives two groups of 300 people each. In the group shown an ad, 42 people buy. In the comparison group without it, 30 buy. How many more people buy in the first group? Enter just the number."
+        ],
+        "answers": [
+          "12"
+        ],
+        "ask": [
+          "Wie drückst du diesen Unterschied zwischen den Kaufquoten aus?",
+          "How do you express this difference in purchase rates?"
+        ],
+        "options": [
+          [
+            "Die Kaufquote ist um 4 Prozentpunkte höher.",
+            "The purchase rate is higher by 4 percentage points."
+          ],
+          [
+            "Die Kaufquote ist um 12 Prozentpunkte höher.",
+            "The purchase rate is higher by 12 percentage points."
+          ],
+          [
+            "Die Kaufquote ist relativ um 4 Prozent höher.",
+            "The relative increase in the purchase rate is 4%."
+          ]
+        ],
+        "why": [
+          "42 − 30 = 12 zusätzliche Käufer im Gruppenvergleich. Die Quoten sind 42 ÷ 300 = 14 % und 30 ÷ 300 = 10 %. Die Differenz beträgt 4 Punkte. Relativ zur Vergleichsgruppe sind es 40 %.",
+          "42 − 30 = 12 more buyers in the group comparison. The rates are 42 ÷ 300 = 14% and 30 ÷ 300 = 10%. The gap is 4 points. Relative to the comparison group it is 40%."
+        ]
+      },
+      {
+        "id": "bw_campaign_05",
+        "kind": "number",
+        "prompt": [
+          "Für ein Konzert gehen 80 Buchungen mit Aktionscode ein. 9 werden storniert. Von den übrigen entfallen 27 auf Stammgäste. Wie viele gültige Buchungen neuer Gäste mit Code bleiben? Nur die Zahl.",
+          "A concert gets 80 bookings with a promo code. Of these, 9 are cancelled. Of the rest, 27 are from returning guests. How many valid promo bookings from new guests remain? Enter just the number."
+        ],
+        "answers": [
+          "44"
+        ],
+        "ask": [
+          "Was fehlt für die Behauptung, alle diese Buchungen seien durch den Code entstanden?",
+          "What is missing from the claim that the code caused all those bookings?"
+        ],
+        "options": [
+          [
+            "Ein Vergleich, wie viele neue Gäste auch ohne Code gebucht hätten.",
+            "An estimate of how many new guests would have booked without a code."
+          ],
+          [
+            "Eine Aufteilung der stornierten Buchungen nach Sitzplatzkategorie.",
+            "A breakdown of the cancelled bookings by seating category."
+          ],
+          [
+            "Eine Liste, an welchen Tagen die Stammgäste ihre Codes eingelöst haben.",
+            "A list of dates when returning guests redeemed their codes."
+          ]
+        ],
+        "why": [
+          "80 − 9 − 27 = 44 gültige Buchungen neuer Gäste mit Code. Die Einlösung zeigt, wer ihn nutzte. Eine vergleichbare Gruppe ohne Angebot könnte zeigen, wie viele auch zum regulären Preis gebucht hätten.",
+          "80 − 9 − 27 = 44 valid promo bookings by new guests. Redemption tells us who used a code. A similar group without the offer could help estimate how many would have booked at the regular price."
+        ]
+      },
+      {
+        "id": "bw_campaign_06",
+        "kind": "number",
+        "prompt": [
+          "Für eine Aktion sind 420 Euro vorgesehen. Je 15 Euro Ausgaben wird im Modell genau ein neuer Gast gewonnen. Wie viele neue Gäste erreicht die Aktion mit dem Budget? Nur die Zahl.",
+          "A campaign has a €420 budget. In the model each €15 spent attracts one new guest. How many new guests does the budget reach? Enter just the number."
+        ],
+        "answers": [
+          "28"
+        ],
+        "ask": [
+          "Nach den ersten 10 Gästen steigt der Preis auf 18 Euro je weiterem Gast. Wie viele sind es nun?",
+          "After the first 10 guests each additional guest costs €18. How many can be reached now?"
+        ],
+        "options": [
+          [
+            "25 insgesamt, davon 15 zum höheren Preis.",
+            "25 in total, including 15 at the higher price."
+          ],
+          [
+            "23 insgesamt, für alle gilt rechnerisch der neue Preis.",
+            "23 in total, counting the new price for everyone."
+          ],
+          [
+            "27 insgesamt, davon 17 zum höheren Preis.",
+            "27 in total, including 17 at the higher price."
+          ]
+        ],
+        "why": [
+          "Bei konstanten Kosten gilt 420 ÷ 15 = 28. Im neuen Modell kosten die ersten 10 Gäste 150 Euro. Die restlichen 270 Euro reichen für weitere 270 ÷ 18 = 15 Gäste. Das sind insgesamt 25.",
+          "At constant cost 420 ÷ 15 = 28. In the new model the first 10 guests cost €150. The remaining €270 covers another 270 ÷ 18 = 15 guests, or 25 in total."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bw_margin",
+    "domain": "bw",
+    "target": "bw-86",
+    "title": [
+      "Kosten und Engpässe",
+      "Costs and bottlenecks"
+    ],
+    "practice": [
+      "Übe RW 3 in der Praxisprobe. Trenne Einzelkosten, Zuschläge und entscheidungsrelevante Kosten für einen Zusatzauftrag.",
+      "Practise RW 3. Distinguish direct costs, overhead rates and the costs that change with an extra order."
+    ],
+    "variants": [
+      {
+        "id": "bw_margin_01",
+        "kind": "number",
+        "prompt": [
+          "Ein Stoffbeutel bringt netto 42 Euro ein. Stoff kostet 14 Euro, variable Näharbeit 9 und die Verpackung 2 Euro je Stück. Wie hoch ist der Stückdeckungsbeitrag in Euro? Nur die Zahl.",
+          "A tote sells for €42 net. Fabric costs €14, variable sewing labour €9 and packaging €2 per unit. What is the contribution per unit in euros? Enter just the number."
+        ],
+        "answers": [
+          "17"
+        ],
+        "ask": [
+          "Bei 510 Euro Fixkosten im Monat und 32 Verkäufen bleibt welches Ergebnis?",
+          "With monthly fixed costs of €510 and 32 sales, what result remains?"
+        ],
+        "options": [
+          [
+            "34 Euro Gewinn nach Abzug der gesamten Fixkosten.",
+            "A profit of €34 after deducting all fixed costs."
+          ],
+          [
+            "544 Euro Gewinn nach Abzug der gesamten Fixkosten.",
+            "A profit of €544 after deducting all fixed costs."
+          ],
+          [
+            "32 Euro Verlust nach Abzug der Fixkosten.",
+            "A loss of €32 after deducting fixed costs."
+          ]
+        ],
+        "why": [
+          "42 − 14 − 9 − 2 = 17 Euro je Beutel. 32 Stück tragen 544 Euro bei. Nach den Fixkosten bleiben 544 − 510 = 34 Euro Gewinn.",
+          "42 − 14 − 9 − 2 = €17 per tote. At 32 units the contribution is €544. After fixed costs, 544 − 510 = €34 profit."
+        ]
+      },
+      {
+        "id": "bw_margin_02",
+        "kind": "number",
+        "prompt": [
+          "Eine Werkstatt verteilt 2 100 Euro Fertigungsgemeinkosten auf Basis von 6 000 Euro Fertigungslöhnen. Zusätzlich gibt es 4 500 Euro Materialkosten. Wie groß ist der Zuschlag auf die Löhne in Prozent? Nur die Zahl.",
+          "A workshop allocates €2,100 production overhead on the basis of €6,000 direct labour. Material costs are €4,500. What is the overhead rate as a percentage of direct labour? Enter just the number."
+        ],
+        "answers": [
+          "35"
+        ],
+        "ask": [
+          "Ein Auftrag enthält 80 Euro Lohn und 120 Euro Material. Wie viel Gemeinkosten trägt er?",
+          "An order uses €80 labour and €120 materials. How much overhead is allocated to it?"
+        ],
+        "options": [
+          [
+            "28 Euro auf Basis der Löhne dieses Auftrags.",
+            "€28 based on the labour cost of this order."
+          ],
+          [
+            "42 Euro auf Basis des Materials dieses Auftrags.",
+            "€42 based on the material cost of this order."
+          ],
+          [
+            "70 Euro auf Basis der gesamten Einzelkosten.",
+            "€70 based on the total direct costs."
+          ]
+        ],
+        "why": [
+          "Der Zuschlag ist 2 100 ÷ 6 000 = 35 %. Die genannte Bezugsgröße sind die Fertigungslöhne. Beim einzelnen Auftrag wird daher nur auf 80 Euro gerechnet. 80 × 0,35 = 28 Euro.",
+          "Overhead is 2,100 ÷ 6,000 = 35%. The specified base is direct labour. Only the €80 labour charge is used on this order. 80 × 0.35 = €28."
+        ]
+      },
+      {
+        "id": "bw_margin_03",
+        "kind": "number",
+        "prompt": [
+          "Ein Laser ist der einzige Engpass. Teil A liefert 18 Euro Deckungsbeitrag und benötigt sechs Laserminuten, Teil B liefert 14 Euro in vier Laserminuten. Wie viele Euro je Engpassminute bringt A? Nur die Zahl.",
+          "A laser is the only bottleneck. Part A contributes €18 in six laser minutes. Part B contributes €14 in four laser minutes. How many euros per bottleneck minute does A contribute? Enter just the number."
+        ],
+        "answers": [
+          "3"
+        ],
+        "ask": [
+          "Für beide besteht genug Nachfrage. Was bringt in 24 freien Minuten den höchsten Beitrag?",
+          "Demand is sufficient for either part. What maximises contribution in 24 free minutes?"
+        ],
+        "options": [
+          [
+            "Sechs Stück B mit zusammen 84 Euro.",
+            "Six units of B, contributing €84 in total."
+          ],
+          [
+            "Vier Stück A mit zusammen 72 Euro.",
+            "Four units of A, contributing €72 in total."
+          ],
+          [
+            "Zwei Stück A und drei B mit 78 Euro.",
+            "Two units of A and three of B, contributing €78."
+          ]
+        ],
+        "why": [
+          "Für A sind es 18 ÷ 6 = 3 Euro je Minute, für B 14 ÷ 4 = 3,50 Euro. B nutzt die knappe Zeit besser. In 24 Minuten passen sechs Stück zu je 14 Euro.",
+          "A contributes 18 ÷ 6 = €3 per minute and B contributes 14 ÷ 4 = €3.50. B uses the scarce time better. Six units at €14 each fit in 24 minutes."
+        ]
+      },
+      {
+        "id": "bw_margin_04",
+        "kind": "number",
+        "prompt": [
+          "Ein Zusatzauftrag füllt freie Kapazität. Für 50 Stück zahlt der Kunde je 19 Euro netto. Variable Kosten liegen bei 14 Euro je Stück, einmaliges Rüsten kostet 100 Euro. Sonst ändert sich nichts. Um wie viele Euro steigt das Ergebnis? Nur die Zahl.",
+          "An extra order uses spare capacity. For 50 units the customer pays €19 net per unit. Variable costs are €14 per unit, with €100 one-off setup and no other changes. By how many euros does profit rise? Enter just the number."
+        ],
+        "answers": [
+          "150"
+        ],
+        "ask": [
+          "Nun verdrängt der Auftrag einen anderen mit 180 Euro Gesamtdeckungsbeitrag. Was folgt?",
+          "Now the order displaces another with a total contribution of €180. What follows?"
+        ],
+        "options": [
+          [
+            "Das Ergebnis liegt 30 Euro unter dem des alten Auftrags.",
+            "The result is €30 lower than for the original order."
+          ],
+          [
+            "Das Ergebnis liegt 70 Euro über dem des alten Auftrags.",
+            "The result is €70 higher than for the original order."
+          ],
+          [
+            "Das Ergebnis liegt 150 Euro über dem des alten Auftrags.",
+            "The result is €150 higher than for the original order."
+          ]
+        ],
+        "why": [
+          "50 × (19 − 14) − 100 = 150 Euro zusätzlicher Beitrag bei freien Kapazitäten. Wird dafür ein Beitrag von 180 Euro aufgegeben, sinkt das Ergebnis im Vergleich um 30 Euro.",
+          "50 × (19 − 14) − 100 = €150 extra contribution with spare capacity. Giving up an alternative contribution of €180 leaves the result €30 lower by comparison."
+        ]
+      },
+      {
+        "id": "bw_margin_05",
+        "kind": "number",
+        "prompt": [
+          "Ein Stand kostet für den Tag 720 Euro. Ein Snack verkauft sich für 8 Euro netto, davon sind 5 Euro variable Kosten. Wie viele Snacks decken die gesamten Kosten gerade? Nur die Zahl.",
+          "A stall costs €720 for the day. A snack sells for €8 net, of which €5 is variable cost. How many snacks exactly cover all costs? Enter just the number."
+        ],
+        "answers": [
+          "240"
+        ],
+        "ask": [
+          "Der Stand schafft höchstens 200 Snacks. Welcher Nettopreis deckt dann bei 200 Stück die Kosten?",
+          "The stall can serve at most 200 snacks. Which net price covers costs at 200 sales?"
+        ],
+        "options": [
+          [
+            "8,60 Euro je Snack.",
+            "€8.60 per snack."
+          ],
+          [
+            "8,20 Euro je Snack.",
+            "€8.20 per snack."
+          ],
+          [
+            "9,60 Euro je Snack.",
+            "€9.60 per snack."
+          ]
+        ],
+        "why": [
+          "Pro Verkauf bleiben 8 − 5 = 3 Euro für den Stand. 720 ÷ 3 = 240. Bei nur 200 Stück muss jedes 720 ÷ 200 = 3,60 Euro zur Deckung beitragen. Mit 5 Euro variablen Kosten ergibt das 8,60 Euro.",
+          "Each sale leaves 8 − 5 = €3 for the stall. 720 ÷ 3 = 240. At just 200 units each must contribute 720 ÷ 200 = €3.60. Including €5 variable costs gives €8.60."
+        ]
+      },
+      {
+        "id": "bw_margin_06",
+        "kind": "number",
+        "prompt": [
+          "Für ein Los fallen 360 Euro feste Rüstkosten und 6 Euro variable Kosten pro Stück an. Es entstehen 120 brauchbare Stück ohne Ausschuss. Welche Kosten pro Stück ergeben sich in Euro? Nur die Zahl.",
+          "One batch involves €360 fixed setup and €6 variable costs per item. It yields 120 usable items with no waste. What is the cost per item in euros? Enter just the number."
+        ],
+        "answers": [
+          "9"
+        ],
+        "ask": [
+          "Bei gleichem Rüstaufwand entstehen 180 Stück. Wie ändern sich die Stückkosten?",
+          "The same setup produces 180 items. How does unit cost change?"
+        ],
+        "options": [
+          [
+            "Sie sinken auf 8 Euro, weil sich der fixe Anteil auf mehr Stück verteilt.",
+            "It falls to €8 as more items share the same fixed setup charge."
+          ],
+          [
+            "Sie sinken auf 6 Euro, weil die Rüstkosten schon gedeckt sind.",
+            "It falls to €6 because the setup is already covered."
+          ],
+          [
+            "Sie bleiben bei 9 Euro, weil die Kosten je Teil unverändert sind.",
+            "It stays at €9 because the per-item expense is unchanged."
+          ]
+        ],
+        "why": [
+          "360 ÷ 120 + 6 = 9 Euro. Bei 180 Stück entfallen 360 ÷ 180 = 2 Euro Rüstkosten auf jedes Stück. Der variable Anteil beträgt weiter 6 Euro, zusammen 8 Euro.",
+          "360 ÷ 120 + 6 = €9. At 180 items setup is 360 ÷ 180 = €2 per item. The variable part remains €6, giving €8 in total."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bw_period",
+    "domain": "bw",
+    "target": "bw-85",
+    "title": [
+      "Aufwand und Ertrag zuordnen",
+      "Matching costs and revenues"
+    ],
+    "practice": [
+      "Übe den Jahresabschluss in RW 2. Zeichne Leistung, Zahlung und Abschlussstichtag auf einer Zeitachse ein.",
+      "Practise closing entries in RW 2. Plot delivery, payment and year-end on a timeline."
+    ],
+    "variants": [
+      {
+        "id": "bw_period_01",
+        "kind": "number",
+        "prompt": [
+          "Eine Werkstatt zahlt am 1. Oktober 1 200 Euro für zwölf gleichwertige Monate Gerätewartung ab Oktober. Wie viele Euro Aufwand entfallen bis zum 31. Dezember auf das laufende Kalenderjahr? Nur die Zahl.",
+          "On 1 October a workshop prepays €1,200 for twelve equal months of maintenance starting in October. How many euros of expense fall in the current calendar year ending 31 December? Enter just the number."
+        ],
+        "answers": [
+          "300"
+        ],
+        "ask": [
+          "Wie behandelst du den Restbetrag am Jahresende im Modell?",
+          "How do you treat the remaining balance at year-end in this model?"
+        ],
+        "options": [
+          [
+            "900 Euro als vorausbezahlten Aufwand für das Folgejahr abgrenzen.",
+            "Carry €900 forward as a prepaid expense for next year."
+          ],
+          [
+            "900 Euro als noch offene Zahlung an die Werkstatt ausweisen.",
+            "Show €900 as an outstanding payment to the workshop."
+          ],
+          [
+            "300 Euro als vorausbezahlten Aufwand für das Folgejahr abgrenzen.",
+            "Carry €300 forward as a prepaid expense for next year."
+          ]
+        ],
+        "why": [
+          "1 200 ÷ 12 = 100 Euro pro Monat. Oktober bis Dezember sind drei Monate, also 300 Euro Aufwand. Die bereits bezahlten 900 Euro für neun spätere Monate werden aktiv abgegrenzt.",
+          "1,200 ÷ 12 = €100 per month. October through December is three months, giving €300 expense. The €900 already paid for the nine later months is a prepaid expense, an asset."
+        ]
+      },
+      {
+        "id": "bw_period_02",
+        "kind": "number",
+        "prompt": [
+          "Eine Sprachschule erhält im Dezember 960 Euro für acht gleich teure Unterrichtseinheiten. Drei finden noch im Dezember statt, der Rest im Jänner. Wie viele Euro des Eingangs gehören als Ertrag ins neue Jahr? Nur die Zahl.",
+          "A language school receives €960 in December for eight equal-price lessons. Three take place in December and the rest in January. How many euros of this receipt belong to next year’s revenue? Enter just the number."
+        ],
+        "answers": [
+          "600"
+        ],
+        "ask": [
+          "Wie unterscheiden sich Zahlungseingang und Ertrag im Dezember?",
+          "How do cash received and revenue differ in December?"
+        ],
+        "options": [
+          [
+            "960 Euro fließen zu, 360 Euro sind bereits verdient.",
+            "The school receives €960 and earns €360."
+          ],
+          [
+            "360 Euro fließen zu, 960 Euro sind bereits verdient.",
+            "The school receives €360 and earns €960."
+          ],
+          [
+            "960 Euro fließen zu, 600 Euro sind bereits verdient.",
+            "The school receives €960 and earns €600."
+          ]
+        ],
+        "why": [
+          "Jede Einheit ist 960 ÷ 8 = 120 Euro wert. Fünf spätere Einheiten ergeben 600 Euro passiv abzugrenzenden Ertrag. Für die drei Dezembertermine sind 360 Euro verdient, obwohl die Schule schon den gesamten Betrag erhielt.",
+          "Each lesson is worth 960 ÷ 8 = €120. Five future lessons give €600 of deferred revenue. Three December lessons earn €360 even though the school has already received the full payment."
+        ]
+      },
+      {
+        "id": "bw_period_03",
+        "kind": "number",
+        "prompt": [
+          "Eine Maschine kostet 14 400 Euro. Im Übungsmodell wird sie linear über sechs Jahre ohne Restwert abgeschrieben. Für das erste Jahr gilt wegen des späten Starts die halbe Jahresabschreibung. Wie viele Euro Abschreibung fallen im ersten Jahr an? Nur die Zahl.",
+          "A machine costs €14,400. The exercise uses straight-line depreciation over six years with zero residual value. Because of the late start, year one takes half the normal annual charge. What is year one’s depreciation in euros? Enter just the number."
+        ],
+        "answers": [
+          "1200"
+        ],
+        "ask": [
+          "Welcher Buchwert bleibt nach einem weiteren vollen Abschreibungsjahr?",
+          "What carrying amount remains after one further full year of depreciation?"
+        ],
+        "options": [
+          [
+            "10 800 Euro nach insgesamt 3 600 Euro Abschreibung.",
+            "€10,800 after €3,600 total depreciation."
+          ],
+          [
+            "12 000 Euro nach insgesamt 2 400 Euro Abschreibung.",
+            "€12,000 after €2,400 total depreciation."
+          ],
+          [
+            "9 600 Euro nach insgesamt 4 800 Euro Abschreibung.",
+            "€9,600 after €4,800 total depreciation."
+          ]
+        ],
+        "why": [
+          "14 400 ÷ 6 = 2 400 Euro für ein volles Jahr. Die Hälfte ergibt 1 200 Euro im ersten Jahr. Nach einem weiteren vollen Jahr verbleiben 14 400 − 1 200 − 2 400 = 10 800 Euro.",
+          "14,400 ÷ 6 = €2,400 for a full year. Half gives €1,200 in year one. After another full year the remaining value is 14,400 − 1,200 − 2,400 = €10,800."
+        ]
+      },
+      {
+        "id": "bw_period_04",
+        "kind": "number",
+        "prompt": [
+          "Ein Betrieb bezieht im Dezember 700 kWh Strom zu 0,60 Euro je kWh. Es gibt keine weiteren Preisbestandteile. Die Rechnung kommt und wird erst im Jänner bezahlt. Wie viele Euro Aufwand gehören in den Dezember? Nur die Zahl.",
+          "A business uses 700 kWh of electricity in December at €0.60 per kWh, with no other charges. The bill arrives and is paid in January. How many euros of expense belong to December? Enter just the number."
+        ],
+        "answers": [
+          "420"
+        ],
+        "ask": [
+          "Der Betrag wurde zum Jahresende vollständig als Schuld erfasst. Was bewirkt die Zahlung?",
+          "The full amount was recorded as a liability at year-end. What does payment do?"
+        ],
+        "options": [
+          [
+            "Das Bankguthaben und die erfasste Schuld sinken um je 420 Euro.",
+            "The bank balance and the recorded liability each fall by €420."
+          ],
+          [
+            "Bankguthaben und Jännerergebnis sinken um je 420 Euro.",
+            "Bank balance and January profit both fall by €420."
+          ],
+          [
+            "Die Schuld sinkt und der Jännerertrag steigt um 420 Euro.",
+            "The liability falls and January revenue rises by €420."
+          ]
+        ],
+        "why": [
+          "700 × 0,60 = 420 Euro für den Verbrauch im Dezember. Die Jahresrechnung enthält den Aufwand und die Schuld bereits. Die Zahlung gleicht im Jänner die Schuld aus. Für denselben Verbrauch entsteht kein zweiter Aufwand.",
+          "700 × 0.60 = €420 relates to December usage. The expense and liability have already been recognised. January’s payment settles the liability. The same usage does not create another expense."
+        ]
+      },
+      {
+        "id": "bw_period_05",
+        "kind": "number",
+        "prompt": [
+          "Zu Jahresbeginn lag Material für 280 Euro im Regal. Im Jahr werden 920 Euro zugekauft. Die Inventur ergibt am Jahresende 450 Euro. Bei unveränderten Preisen und ohne Verluste ist wie viel Material in Euro verbraucht worden? Nur die Zahl.",
+          "Opening material stock was €280. Purchases during the year were €920. The closing count gives €450. With constant prices and no losses, how many euros of materials were used? Enter just the number."
+        ],
+        "answers": [
+          "750"
+        ],
+        "ask": [
+          "Eine übersehene Kiste erhöht den Endbestand um 60 Euro. Was ändert sich?",
+          "A missed box increases closing stock by €60. What changes?"
+        ],
+        "options": [
+          [
+            "Der Verbrauch sinkt auf 690 Euro, der Aufwand fällt geringer aus.",
+            "Usage falls to €690 and the expense for the year drops."
+          ],
+          [
+            "Der Verbrauch steigt auf 810 Euro, der Aufwand erhöht sich.",
+            "Usage rises to €810 and the expense for the year grows."
+          ],
+          [
+            "Der Verbrauch bleibt bei 750 Euro, weil die Einkäufe gleich sind.",
+            "Usage stays at €750 because purchases are unchanged."
+          ]
+        ],
+        "why": [
+          "280 + 920 − 450 = 750 Euro wurden verbraucht. Mit der Kiste liegen noch 510 Euro im Lager. Damit sinkt der Verbrauch auf 280 + 920 − 510 = 690 Euro.",
+          "280 + 920 − 450 = €750 used. With the box, stock remaining is €510. Usage falls to 280 + 920 − 510 = €690."
+        ]
+      },
+      {
+        "id": "bw_period_06",
+        "kind": "number",
+        "prompt": [
+          "Modell ohne Umsatzsteuer. Ein Atelier liefert am 29. Dezember einen fertigen und abgenommenen Auftrag für 800 Euro. Material und Honorar kosten zusammen 320 Euro. Die Kundin zahlt im Jänner. Wie viele Euro trägt der Auftrag zum Dezemberergebnis bei? Nur die Zahl.",
+          "Ignore sales tax in this model. On 29 December a studio delivers a completed, accepted commission for €800. Materials and labour cost €320 in total. The client pays in January. How many euros does the job contribute to December profit? Enter just the number."
+        ],
+        "answers": [
+          "480"
+        ],
+        "ask": [
+          "Welche Position bleibt aus dem Verkauf am 31. Dezember offen?",
+          "What balance from the sale remains open on 31 December?"
+        ],
+        "options": [
+          [
+            "Eine Forderung von 800 Euro gegenüber der Kundin.",
+            "An €800 receivable from the customer."
+          ],
+          [
+            "Eine Forderung von 480 Euro gegenüber der Kundin.",
+            "A €480 receivable from the customer."
+          ],
+          [
+            "Eine Verbindlichkeit von 800 Euro gegenüber der Kundin.",
+            "An €800 liability to the customer."
+          ]
+        ],
+        "why": [
+          "Die Leistung ist im Dezember erbracht. Ertrag minus Aufwand ergibt 800 − 320 = 480 Euro. Die Kundin schuldet den vollen Verkaufspreis von 800 Euro. Die Zahlung im Jänner gleicht die Forderung aus.",
+          "Delivery is complete in December. Revenue less expense gives 800 − 320 = €480. The customer owes the full €800 selling price. January’s receipt settles the receivable."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lv_relative",
+    "domain": "lv",
+    "target": "relative",
+    "title": [
+      "Vietniekvārda locījums",
+      "Vietniekvārda locījums"
+    ],
+    "practice": [
+      "Übe „Vietniekvārds «kurš»“. Löse den Nebensatz heraus und bestimme die Funktion des Pronomens im neuen Satz.",
+      "Practise “Vietniekvārds «kurš»”. Read the relative clause on its own and identify the pronoun’s role."
+    ],
+    "variants": [
+      {
+        "id": "lv_relative_01",
+        "kind": "text",
+        "prompt": "Rediģē ziņu lasītājiem. «Atjaunots izdevums, ___ redaktori savulaik strādāja Liepājā.» Ieraksti tikai vietniekvārda «kurš» trūkstošo formu ar mazo sākumburtu.",
+        "answers": [
+          "kura"
+        ],
+        "ask": "Kā pārveidot teikumu, ja runa ir par vairākiem izdevumiem?",
+        "options": [
+          "Atjaunoti izdevumi, kuru redaktori savulaik strādāja Liepājā.",
+          "Atjaunoti izdevumi, kuri redaktori savulaik strādāja Liepājā.",
+          "Atjaunoti izdevumi, kuriem redaktori savulaik strādāja Liepājā."
+        ],
+        "why": "Tie ir izdevuma redaktori. Piederību izsaka ar ģenitīvu. Vīriešu dzimtes vienskaitlī vajag «kura», bet daudzskaitlī «kuru». Vārds «redaktori» abos teikumos paliek daudzskaitlī."
+      },
+      {
+        "id": "lv_relative_02",
+        "kind": "text",
+        "prompt": "«Pielikumā atradīsiet divus pētījumus, uz ___ autore atsaucas ievadā.» Ieraksti tikai vietniekvārda «kurš» formu ar mazo sākumburtu.",
+        "answers": [
+          "kuriem"
+        ],
+        "ask": "Ja autore atsaucas uz vienu pētījumu, kā jāraksta?",
+        "options": [
+          "Pielikumā atradīsiet pētījumu, uz kuru autore atsaucas ievadā.",
+          "Pielikumā atradīsiet pētījumu, uz kura autore atsaucas ievadā.",
+          "Pielikumā atradīsiet pētījumu, uz kuriem autore atsaucas ievadā."
+        ],
+        "why": "Autore atsaucas uz pētījumiem, tāpēc daudzskaitlī ir «uz kuriem». Vienskaitlī autore atsaucas uz pētījumu. Šajā savienojumā «uz» prasa akuzatīvu, tātad «uz kuru»."
+      },
+      {
+        "id": "lv_relative_03",
+        "kind": "text",
+        "prompt": "«Bibliotekāres, ___ pašvaldība piešķīra stipendijas, dosies pieredzes apmaiņā.» Ieraksti tikai vietniekvārda «kurš» formu ar mazo sākumburtu.",
+        "answers": [
+          "kurām"
+        ],
+        "ask": "Kā mainīsies palīgteikums, ja bibliotekāres pašas piešķīra stipendijas?",
+        "options": [
+          "«kuras piešķīra stipendijas»",
+          "«kurām piešķīra stipendijas»",
+          "«kuru piešķīra stipendijas»"
+        ],
+        "why": "Pašvaldība piešķīra stipendijas kam? Bibliotekārēm. Saņēmēju izsaka datīvā, tāpēc «kurām». Ja bibliotekāres pašas veic darbību, vajadzīgs nominatīvs «kuras»."
+      },
+      {
+        "id": "lv_relative_04",
+        "kind": "text",
+        "prompt": "«Pievienoju protokolu, ___ fiksēti abi priekšlikumi.» Vietniekvārdam jānorāda, kur priekšlikumi fiksēti. Ieraksti tikai atbilstošo «kurš» formu ar mazo sākumburtu.",
+        "answers": [
+          "kurā"
+        ],
+        "ask": "Kā pārveidot teikumu, ja protokolu aizstāj divas vēstules?",
+        "options": [
+          "Pievienoju divas vēstules, kurās fiksēti abi priekšlikumi.",
+          "Pievienoju divas vēstules, kurās fiksētas abi priekšlikumi.",
+          "Pievienoju divas vēstules, kuros fiksēti abi priekšlikumi."
+        ],
+        "why": "Priekšlikumi fiksēti protokolā, tāpēc «kurā». Mainot pamatvārdu uz «vēstules», vajag sieviešu dzimtes daudzskaitļa lokatīvu «kurās». Divdabi «fiksēti» joprojām saskaņo ar vārdu «priekšlikumi»."
+      },
+      {
+        "id": "lv_relative_05",
+        "kind": "text",
+        "prompt": "«Interviju ar pētnieci, ar ___ iepazināmies konferencē, publicēs piektdien.» Ieraksti tikai vietniekvārda «kurš» formu ar mazo sākumburtu.",
+        "answers": [
+          "kuru"
+        ],
+        "ask": "Kā saglabāt domu par iepazīšanos, ja intervētas vairākas pētnieces?",
+        "options": [
+          "«ar kurām iepazināmies konferencē»",
+          "«ar kuras iepazināmies konferencē»",
+          "«ar kuru iepazināmies konferencē»"
+        ],
+        "why": "Mēs iepazināmies ar pētnieci, tātad «ar kuru». Daudzskaitlī sakām «ar pētniecēm». Attiecīgi lietojama sieviešu dzimtes daudzskaitļa forma «ar kurām»."
+      },
+      {
+        "id": "lv_relative_06",
+        "kind": "text",
+        "prompt": "«Aptaujas, ___ pašvaldība rīkoja pavasarī, atklāja atšķirīgas vajadzības.» Ieraksti tikai vietniekvārda «kurš» formu ar mazo sākumburtu.",
+        "answers": [
+          "kuras"
+        ],
+        "ask": "Kurā variantā vietniekvārdam ir tā pati loma palīgteikumā?",
+        "options": [
+          "Pasākumi, kurus pašvaldība rīkoja pavasarī, pulcēja kaimiņus.",
+          "Pasākumi, kuri notika pavasarī, pulcēja daudzus kaimiņus.",
+          "Pasākumi, kuros tikās kaimiņi, notika pavasara nogalē."
+        ],
+        "why": "Pašvaldība rīkoja ko? Aptaujas. Forma «kuras» šeit ir akuzatīvā, lai gan tā sakrīt ar nominatīvu. Vīriešu dzimtes daudzskaitlī atšķirību dzird skaidri. Rīkoja pasākumus, tātad «kurus»."
+      }
+    ]
+  },
+  {
+    "id": "lv_agreement",
+    "domain": "lv",
+    "target": "agreement",
+    "title": [
+      "Divdabis un darītājs",
+      "Divdabis un darītājs"
+    ],
+    "practice": [
+      "Übe „Divdabja saskaņojums“. Bestimme die handelnde Person und lies den Satz mit einer anderen Person noch einmal.",
+      "Practise “Divdabja saskaņojums”. Identify the agent, change who is acting and read the sentence again."
+    ],
+    "variants": [
+      {
+        "id": "lv_agreement_01",
+        "kind": "text",
+        "prompt": "«Redaktore, ___ abas versijas, atzīmēja izlaistos vārdus.» No «salīdzināt» veido daļēji lokāmo divdabi ar -dams, -dama, -dami vai -damas. Raksti tikai trūkstošo vārdu ar mazo sākumburtu.",
+        "answers": [
+          "salīdzinādama"
+        ],
+        "ask": "Kā pārrakstīt teikumu, ja abas darbības veic divas redaktores?",
+        "options": [
+          "Redaktores, salīdzinādamas abas versijas, atzīmēja izlaistos vārdus.",
+          "Redaktores, salīdzinādami abas versijas, atzīmēja izlaistos vārdus.",
+          "Redaktores, salīdzinādama abas versijas, atzīmēja izlaistos vārdus."
+        ],
+        "why": "Versijas salīdzina redaktore. Vienai darītājai atbilst «salīdzinādama». Ja abas darbības veic divas redaktores, divdabi lieto sieviešu dzimtes daudzskaitlī «salīdzinādamas»."
+      },
+      {
+        "id": "lv_agreement_02",
+        "kind": "text",
+        "prompt": "«Abi arhitekti, ___ pagalma plānu, apsprieda ieeju izvietojumu.» Veido no «pētīt» daļēji lokāmo divdabi ar -dams, -dama, -dami vai -damas. Raksti vienu vārdu ar mazo sākumburtu.",
+        "answers": [
+          "pētīdami"
+        ],
+        "ask": "Kā skaidri pateikt, ka plānu pētīja arhitekti, bet ieejas apsprieda iedzīvotāji?",
+        "options": [
+          "Kamēr arhitekti pētīja pagalma plānu, iedzīvotāji apsprieda ieeju izvietojumu.",
+          "Pētīdami arhitektu sagatavoto plānu, iedzīvotāji apsprieda ieeju izvietojumu.",
+          "Arhitekti, pētīdami plānu, ar iedzīvotājiem apsprieda ieeju izvietojumu."
+        ],
+        "why": "Divdabis «pētīdami» saskan ar vārdiem «abi arhitekti». Ja katrai darbībai ir cits darītājs, palīgteikums ar «kamēr» ļauj skaidri nosaukt abus. Pārējos variantos viena grupa veic abas darbības."
+      },
+      {
+        "id": "lv_agreement_03",
+        "kind": "text",
+        "prompt": "«Vēstuli kolēģēm sagatavoja Reinis, ___ franču viesu jautājumus.» Veido no «tulkot» daļēji lokāmo divdabi ar -dams, -dama, -dami vai -damas. Raksti vienu vārdu ar mazo sākumburtu.",
+        "answers": [
+          "tulkodams"
+        ],
+        "ask": "Kura vārda maiņa prasītu mainīt arī divdabja galotni?",
+        "options": [
+          "Vārdu «Reinis» aizstātu ar «Liene».",
+          "Vārdu «kolēģēm» aizstātu ar «vadītājam».",
+          "Vārdu «jautājumus» aizstātu ar «vēstuli»."
+        ],
+        "why": "Gan vēstuli sagatavo, gan jautājumus tulko Reinis, tāpēc «tulkodams». Ja darītāja būtu Liene, rakstītu «tulkodama». Adresāta un tulkojamā teksta maiņa divdabja galotni neietekmē."
+      },
+      {
+        "id": "lv_agreement_04",
+        "kind": "text",
+        "prompt": "«Abas māsas uzņēma fotogrāfijas, ___ tiltu.» No «šķērsot» veido daļēji lokāmo divdabi ar -dams, -dama, -dami vai -damas. Ieraksti tikai trūkstošo vārdu ar mazo sākumburtu.",
+        "answers": [
+          "šķērsodamas"
+        ],
+        "ask": "Kā mainīsies teikums, ja fotogrāfijas uzņem tikai viena no māsām, ejot pāri tiltam?",
+        "options": [
+          "Viena no māsām uzņēma fotogrāfijas, šķērsodama tiltu.",
+          "Viena no māsām uzņēma fotogrāfijas, šķērsodamas tiltu.",
+          "Viena no māsām uzņēma fotogrāfijas, šķērsodami tiltu."
+        ],
+        "why": "Sākumā tiltu šķērso abas māsas, tāpēc «šķērsodamas». Savienojumā «viena no māsām» darītāja ir viena. Vārds «māsām» apzīmē grupu, no kuras viņa izcelta. Rakstām «šķērsodama»."
+      },
+      {
+        "id": "lv_agreement_05",
+        "kind": "text",
+        "prompt": "«Autobusa vadītāja, ___ garām ostai, pamanīja aizvērtos vārtus.» No «braukt» veido daļēji lokāmo divdabi ar -dams, -dama, -dami vai -damas. Raksti vienu vārdu ar mazo sākumburtu.",
+        "answers": [
+          "braukdama"
+        ],
+        "ask": "Kurā variantā gan brauc, gan vārtus pamana pati vadītāja?",
+        "options": [
+          "Braukdama garām ostai, vadītāja pamanīja aizvērtos vārtus.",
+          "Braukdams garām ostai, pasažieris parādīja vadītājai aizvērtos vārtus.",
+          "Kamēr vadītāja brauca garām ostai, pasažieris pamanīja aizvērtos vārtus."
+        ],
+        "why": "Vārds «vadītāja» šeit nosauc vienu sievieti. Formu «braukdama» saskaņo ar viņu. Pārvietojot divdabja teicienu uz sākumu, abas darbības joprojām var attiecināt uz vadītāju."
+      },
+      {
+        "id": "lv_agreement_06",
+        "kind": "text",
+        "prompt": "«Viens no žurnālistiem, ___ par koncertu, citēja diriģenti.» No «rakstīt» veido daļēji lokāmo divdabi ar -dams, -dama, -dami vai -damas. Ieraksti vienu vārdu ar mazo sākumburtu.",
+        "answers": [
+          "rakstīdams"
+        ],
+        "ask": "Kura pārveide saglabā gan darītāju, gan darbību vienlaicīgumu?",
+        "options": [
+          "Kamēr viens no žurnālistiem rakstīja par koncertu, viņš citēja diriģenti.",
+          "Kad visi žurnālisti bija uzrakstījuši par koncertu, viens no viņiem citēja diriģenti.",
+          "Kamēr diriģente rakstīja par koncertu, viens no žurnālistiem viņu citēja."
+        ],
+        "why": "Raksta viens žurnālists. Lai gan blakus ir daudzskaitļa forma «žurnālistiem», vajadzīgs vienskaitlis «rakstīdams». Palīgteikums ar «kamēr» saglabā domu, ka citāts izmantots rakstīšanas laikā."
+      }
+    ]
+  },
+  {
+    "id": "lv_report",
+    "domain": "lv",
+    "target": "reported",
+    "title": [
+      "Avots un atstāstījums",
+      "Avots un atstāstījums"
+    ],
+    "practice": [
+      "Übe „Atstāstījuma izteiksme“. Gib eine Meldung mit Quellenangabe wieder und trenne diese von deiner eigenen Feststellung.",
+      "Practise “Atstāstījuma izteiksme”. Relay a message, name its source and separate it from your own observations."
+    ],
+    "variants": [
+      {
+        "id": "lv_report_01",
+        "kind": "text",
+        "prompt": "«Direktore ziņo, ka pieprasījums pēc vakara kursiem ___.» Pārveido «pieaugt» atstāstījuma izteiksmes vienkāršajā tagadnē. Raksti tikai trūkstošo vārdu ar mazo sākumburtu.",
+        "answers": [
+          "pieaugot"
+        ],
+        "ask": "Kā pārstāstīt šo ziņu, saglabājot avotu un darbības laiku?",
+        "options": [
+          "Pēc direktores teiktā, pieprasījums pēc vakara kursiem pieaugot.",
+          "Pēc direktores teiktā, pieprasījums pēc vakara kursiem pieaugšot.",
+          "Pēc pasniedzēju teiktā, pieprasījums pēc vakara kursiem pieaugot."
+        ],
+        "why": "Tagadnē sakām «pieaug», atstāstījumā «pieaugot». Forma «pieaugšot» izteiktu paredzējumu par nākotni. Avots ir direktore, tāpēc pārstāstā saglabājama atsauce uz viņu."
+      },
+      {
+        "id": "lv_report_02",
+        "kind": "text",
+        "prompt": "«Kaimiņš stāsta, ka koris ___ izbraukuma koncertam.» No «gatavoties» veido atstāstījuma izteiksmes vienkāršo tagadni. Ieraksti tikai trūkstošo vārdu ar mazo sākumburtu.",
+        "answers": [
+          "gatavojoties"
+        ],
+        "ask": "Kurā variantā forma «gatavojoties» izsaka no cita saņemtu ziņu?",
+        "options": [
+          "Diriģents vēsta, ka koris gatavojoties festivālam Rīgā.",
+          "Gatavojoties festivālam, koris mēģina katru vakaru.",
+          "Koris, gatavojoties festivālam, apgūst jaunas dziesmas."
+        ],
+        "why": "Atgriezeniskā forma ir «gatavojoties». Savienojumā «vēsta, ka koris gatavojoties» tā ir palīgteikuma izteicējs. Abos pārējos teikumos šī pati forma ievada divdabja teicienu un raksturo blakusdarbību."
+      },
+      {
+        "id": "lv_report_03",
+        "kind": "text",
+        "prompt": "«Noliktavas pārzinis apgalvo, ka papīra ___ visai nedēļai.» No «pietikt» veido atstāstījuma izteiksmes vienkāršo tagadni. Raksti vienu vārdu ar mazo sākumburtu.",
+        "answers": [
+          "pietiekot"
+        ],
+        "ask": "Tu pats saskaitīji kastes, taču papīra patēriņu nezini. Kurš ieraksts nošķir abus avotus?",
+        "options": [
+          "Saskaitīju desmit kastes. Pārzinis saka, ka papīra pietiekot nedēļai.",
+          "Pārzinis saskaitīja desmit kastes. Es secināju, ka papīra pietiek nedēļai.",
+          "Saskaitīju desmit kastes un pārliecinājos, ka papīra pietiek nedēļai."
+        ],
+        "why": "No «pietiek» veido «pietiekot». Kastu skaits ir paša novērojums, bet vērtējums par krājuma ilgumu nāk no pārziņa. Šo atšķirību parāda gan norāde uz avotu, gan izteiksmes izvēle."
+      },
+      {
+        "id": "lv_report_04",
+        "kind": "text",
+        "prompt": "«Gide skaidro, ka izstādes saturs ___ ik mēnesi.» No «mainīties» veido atstāstījuma izteiksmes vienkāršo tagadni. Ieraksti tikai trūkstošo vārdu ar mazo sākumburtu.",
+        "answers": [
+          "mainoties"
+        ],
+        "ask": "Ko vajag mainīt, ja viena izstāde aizstāta ar vairākām un teikuma priekšmets ir «izstādes»?",
+        "options": [
+          "Gide skaidro, ka izstādes mainoties ik mēnesi.",
+          "Gide skaidro, ka izstādes mainīšoties ik mēnesi.",
+          "Gide skaidro, ka izstādes esot mainījušās ik mēnesi."
+        ],
+        "why": "Tagadnes forma ir «mainās», atstāstījumā «mainoties». Šī forma teikuma priekšmeta skaitļa dēļ nemainās. «Mainīšoties» attiecas uz nākotni, bet «esot mainījušās» norāda uz agrāku darbību."
+      },
+      {
+        "id": "lv_report_05",
+        "kind": "text",
+        "prompt": "«Koordinatore raksta, ka brīvprātīgie ___ braukšanas biļetes.» No «saņemt» veido atstāstījuma izteiksmes vienkāršo tagadni. Raksti tikai trūkstošo vārdu ar mazo sākumburtu.",
+        "answers": [
+          "saņemot"
+        ],
+        "ask": "Kurā atstāstījumā ziņa saglabāta, nemainot saņēmējus un nepievienojot nosacījumu?",
+        "options": [
+          "Kā raksta koordinatore, brīvprātīgie saņemot braukšanas biļetes.",
+          "Kā raksta koordinatore, biļetes saņemot brīvprātīgo vadītāji.",
+          "Kā raksta koordinatore, brīvprātīgie saņemot biļetes pēc dežūras."
+        ],
+        "why": "No «saņem» veido «saņemot». Sākotnējā ziņā saņēmēji ir brīvprātīgie. Biļešu izsniegšanas laiks nav minēts, tāpēc piebilde «pēc dežūras» mainītu ziņas saturu."
+      },
+      {
+        "id": "lv_report_06",
+        "kind": "text",
+        "prompt": "«Organizatore informē, ka sarunas ar muzeju vēl ___.» No «notikt» veido atstāstījuma izteiksmes vienkāršo tagadni. Raksti tikai trūkstošo vārdu ar mazo sākumburtu.",
+        "answers": [
+          "notiekot"
+        ],
+        "ask": "Ko no šīs ziņas var secināt par sarunu iznākumu?",
+        "options": [
+          "Organizatore vēsta par sarunu gaitu. To iznākums vēl nav minēts.",
+          "Organizatore apšauba, vai sarunas ar muzeju vispār ir sākušās.",
+          "Organizatore apliecina, ka muzejs ir piekritis sadarbībai."
+        ],
+        "why": "No tagadnes formas «notiek» veido «notiekot». Tā norāda uz atstāstītu ziņu. Pati izteiksme vēl neliecina, ka avots šaubās. Vārds «vēl» rāda, ka sarunas turpinās, un vienošanās nav apstiprināta."
+      }
+    ]
+  },
+  {
+    "id": "lv_clause",
+    "domain": "lv",
+    "target": "participle",
+    "title": [
+      "Divdabja teiciena robežas",
+      "Divdabja teiciena robežas"
+    ],
+    "practice": [
+      "Übe „Divdabja teiciens“. Markiere alle zum Partizip gehörenden Wörter und prüfe die Grenzen der ganzen Gruppe.",
+      "Practise “Divdabja teiciens”. Identify the words that belong with the participle and check both boundaries of the phrase."
+    ],
+    "variants": [
+      {
+        "id": "lv_clause_01",
+        "kind": "text",
+        "prompt": "«Pārlasot manuskripta pēdējo lapaspusi redaktore pamanīja izlaistu rindu.» Trūkst viena komata. Izraksti tikai vārdu, aiz kura tas jāliek, bez pieturzīmēm.",
+        "answers": [
+          "lapaspusi"
+        ],
+        "ask": "Kā pārvietot divdabja teicienu aiz vārda «redaktore»?",
+        "options": [
+          "Redaktore, pārlasot manuskripta pēdējo lapaspusi, pamanīja izlaistu rindu.",
+          "Redaktore pārlasot manuskripta pēdējo lapaspusi, pamanīja izlaistu rindu.",
+          "Redaktore, pārlasot manuskripta pēdējo lapaspusi pamanīja, izlaistu rindu."
+        ],
+        "why": "Redaktore pārlasa ko? Manuskripta pēdējo lapaspusi. Visa grupa beidzas aiz vārda «lapaspusi». Ja divdabja teiciens atrodas teikuma vidū, to no abām pusēm atdala ar komatiem."
+      },
+      {
+        "id": "lv_clause_02",
+        "kind": "text",
+        "prompt": "«Skatītāji, iznākuši no teātra pārrunāja finālu.» Trūkst viena komata. Ieraksti tikai pēdējo vārdu pirms trūkstošā komata, bez pieturzīmēm.",
+        "answers": [
+          "teātra"
+        ],
+        "ask": "Kura pārveide saglabā domu, ka iznākšana jau bija pabeigta, kad sākās saruna?",
+        "options": [
+          "Kad skatītāji bija iznākuši no teātra, viņi pārrunāja finālu.",
+          "Kamēr skatītāji vēl nāca ārā no teātra, viņi pārrunāja finālu.",
+          "Pirms skatītāji iznāca no teātra, viņi pārrunāja finālu."
+        ],
+        "why": "Divdabja teiciens «iznākuši no teātra» beidzas aiz vārda «teātra». Pagātnes divdabis «iznākuši» šeit norāda uz darbību, kas veikta pirms fināla apspriešanas. Šo secību saglabā «bija iznākuši»."
+      },
+      {
+        "id": "lv_clause_03",
+        "kind": "text",
+        "prompt": "«Mēs mainījām maršrutu ņemot vērā tilta slēgšanu.» Trūkst viena komata. Izraksti tikai vārdu tieši pirms šā komata, bez pieturzīmēm.",
+        "answers": [
+          "maršrutu"
+        ],
+        "ask": "Kurš vārdu savienojums šeit veido visu divdabja teicienu?",
+        "options": [
+          "«ņemot vērā tilta slēgšanu»",
+          "«maršrutu ņemot vērā»",
+          "«ņemot vērā tilta»"
+        ],
+        "why": "Divdabja teiciens atrodas beigās un sākas ar «ņemot». Vērā tiek ņemta tilta slēgšana. Vārds «maršrutu» ir saistīts ar «mainījām», tāpēc komats liekams aiz tā, tieši pirms divdabja."
+      },
+      {
+        "id": "lv_clause_04",
+        "kind": "text",
+        "prompt": "«Māra salocīja vēstuli atvadīdamās no draudzenes, un ielika to somā.» Trūkst viena komata. Izraksti tikai vārdu, aiz kura tas jāliek, bez pieturzīmēm.",
+        "answers": [
+          "vēstuli"
+        ],
+        "ask": "Kāpēc pareizi uzrakstītā teikumā pirms «un» paliek komats?",
+        "options": [
+          "Tas noslēdz divdabja teicienu «atvadīdamās no draudzenes».",
+          "Tas nošķir divus vienlīdzīgus izteicējus, kurus saista viens «un».",
+          "Tas atdala jaunu neatkarīgu teikuma daļu ar citu darbības veicēju."
+        ],
+        "why": "Komats aiz «vēstuli» ievada divdabja teicienu. Komats pirms «un» to noslēdz. Ja šo teicienu izņem, paliek «Māra salocīja vēstuli un ielika to somā». Starp abiem izteicējiem tad komata nav."
+      },
+      {
+        "id": "lv_clause_05",
+        "kind": "text",
+        "prompt": "«Pētot katalogu un salīdzinot piegādes cenu pircējs nepamanīja svarīgu piezīmi.» Trūkst viena komata. Izraksti tikai vārdu pirms trūkstošā komata, bez pieturzīmēm.",
+        "answers": [
+          "cenu"
+        ],
+        "ask": "Kā rakstāmi divi līdzīgi teicieni, ja tos saista viens «un»?",
+        "options": [
+          "Izvērtējot cenu un salīdzinot termiņus, pircējs mainīja lēmumu.",
+          "Izvērtējot cenu, un salīdzinot termiņus, pircējs mainīja lēmumu.",
+          "Izvērtējot cenu un salīdzinot, termiņus pircējs mainīja lēmumu."
+        ],
+        "why": "Abus teicienus saista viens «un». Starp tiem komatu neliek. No pārējā teikuma tos atdala kopā aiz vārda «cenu». Otrajā piemērā «termiņus» pieder pie «salīdzinot», tāpēc komats liekams aiz «termiņus»."
+      },
+      {
+        "id": "lv_clause_06",
+        "kind": "text",
+        "prompt": "«Iepriecināta par labajām ziņām māksliniece piezvanīja skolotājai.» Trūkst viena komata. Izraksti tikai vārdu tieši pirms trūkstošā komata, bez pieturzīmēm.",
+        "answers": [
+          "ziņām"
+        ],
+        "ask": "Kā parādīt, ka ziņas iepriecināja skolotāju un tieši viņa piezvanīja māksliniecei?",
+        "options": [
+          "Iepriecināta par labajām ziņām, skolotāja piezvanīja māksliniecei.",
+          "Iepriecināta par labajām ziņām, māksliniece piezvanīja skolotājai.",
+          "Māksliniece, iepriecināta par labajām ziņām, piezvanīja skolotājai."
+        ],
+        "why": "«Par labajām ziņām» paskaidro divdabi «iepriecināta». Komats liekams aiz «ziņām». Abas personas ir sievietes, tāpēc ar galotni vien nepietiek. Zvanītāju nosauc nominatīvā, zvana saņēmēju datīvā."
+      }
+    ]
+  }
+]

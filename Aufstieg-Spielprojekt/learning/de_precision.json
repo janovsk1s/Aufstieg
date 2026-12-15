@@ -1,0 +1,408 @@
+[
+	{
+		"id": "dp_report",
+		"title": "Indirekte Rede über Vergangenes",
+		"rule": "Für frühere Handlungen steht hier „habe“ oder „sei“ mit dem Partizip II, im Vorgangspassiv mit „worden“. Hat ein Modalverb einen weiteren Infinitiv bei sich, steht der Ersatzinfinitiv wie in „sie habe gehen müssen“.",
+		"model": "Paul sagt: „Ich fuhr nach Graz.“ → Paul sagt, er sei nach Graz gefahren.",
+		"cases": [
+			{
+				"cue": "Gib die Aussage am selben Tag im Konjunktiv I ohne „dass“ wieder. Beginne mit „Mira erklärt, sie“. Rest wortgleich.",
+				"source": "Mira erklärt: „Ich habe die Unterlagen gestern geordnet.“",
+				"answers": ["Mira erklärt, sie habe die Unterlagen gestern geordnet."],
+				"why": "Das Ordnen liegt vor dem Erklären. Zu „sie“ gehört hier „habe“. Das Partizip „geordnet“ bleibt am Schluss."
+			},
+			{
+				"cue": "Wechsle ohne „dass“ in den Konjunktiv I. Beginne mit „Amir berichtet, er“. Lass Zeit und Ort unverändert.",
+				"source": "Amir berichtet: „Ich bin am Freitag in Linz angekommen.“",
+				"answers": ["Amir berichtet, er sei am Freitag in Linz angekommen."],
+				"why": "„Ankommen“ bildet das Perfekt mit „sein“. In der dritten Person Singular wird aus „bin angekommen“ die Form „sei angekommen“."
+			},
+			{
+				"cue": "Setze das Zitat in den Konjunktiv I, ohne „dass“. Beginne mit „Die Leiterin sagte, der Kurs“. Behalte den Rest bei.",
+				"source": "Die Leiterin sagte: „Der Kurs begann im Jänner.“",
+				"answers": ["Die Leiterin sagte, der Kurs habe im Jänner begonnen."],
+				"why": "Der Beginn liegt vor der damaligen Aussage. Auch das Präteritum „begann“ wird hier mit „habe begonnen“ wiedergegeben. „Sagte“ bleibt unverändert."
+			},
+			{
+				"cue": "Bilde indirekte Rede ohne „dass“ im Konjunktiv I. Beginne mit „Pia betont, sie“. Behalte sonst Wortlaut und Reihenfolge bei.",
+				"source": "Pia betont: „Ich rief den Betrieb zweimal an.“",
+				"answers": ["Pia betont, sie habe den Betrieb zweimal angerufen."],
+				"why": "„Anrufen“ ist trennbar. Im Partizip „angerufen“ steht „ge“ zwischen „an“ und „rufen“. Mit „habe“ wird die frühere Handlung wiedergegeben."
+			},
+			{
+				"cue": "Gib das Zitat im Konjunktiv I ohne „dass“ wieder. Beginne mit „Der Obmann meldet, die Sitzung“. Erhalte Passiv und Wortlaut.",
+				"source": "Der Obmann meldet: „Die Sitzung wurde auf Montag verschoben.“",
+				"answers": ["Der Obmann meldet, die Sitzung sei auf Montag verschoben worden."],
+				"why": "Der Vorgang liegt vor der Meldung. Im Passivperfekt stehen „sei“, das Partizip „verschoben“ und die besondere Form „worden“."
+			},
+			{
+				"cue": "Gib das Zitat im Konjunktiv I ohne „dass“ wieder. Beginne mit „Lukas bestätigt, die Führung“. Lass den übrigen Wortlaut stehen.",
+				"source": "Lukas bestätigt: „Die Führung fiel wegen des Regens aus.“",
+				"answers": ["Lukas bestätigt, die Führung sei wegen des Regens ausgefallen."],
+				"why": "„Ausfallen“ bildet das Perfekt mit „sein“. „Sei ausgefallen“ zeigt, dass die Führung schon vor der Bestätigung ausfiel."
+			},
+			{
+				"cue": "Setze die Aussage in den Konjunktiv I ohne „dass“. Beginne mit „Die Zeugin erklärt, sie“. Erhalte „müssen“ und den Rest.",
+				"source": "Die Zeugin erklärt: „Ich musste die Sitzung früher verlassen.“",
+				"answers": ["Die Zeugin erklärt, sie habe die Sitzung früher verlassen müssen."],
+				"why": "Die Pflicht bestand früher. „Habe“ zeigt den Konjunktiv I. Zum Infinitiv „verlassen“ tritt „müssen“ als Ersatzinfinitiv."
+			}
+		]
+	},
+	{
+		"id": "dp_substitute",
+		"title": "Ersatzformen der indirekten Rede",
+		"rule": "Gleicht der Konjunktiv I dem Indikativ, kann der Konjunktiv II die Wiedergabe markieren. Ist auch er mit dem Präteritum identisch, bietet sich „würden“ mit Infinitiv an. Die Aufgabe legt die Zielform fest.",
+		"model": "Die Helfer sagen: „Wir wissen Bescheid.“ → Die Helfer sagen, sie wüssten Bescheid.",
+		"cases": [
+			{
+				"cue": "Gib das Zitat ohne „dass“ im Konjunktiv II wieder. Beginne mit „Die Gäste sagen, sie“. Ohne „würden“, sonst wortgleich.",
+				"source": "Die Gäste sagen: „Wir haben noch eine Frage.“",
+				"answers": ["Die Gäste sagen, sie hätten noch eine Frage."],
+				"why": "„Sie haben“ sieht im Konjunktiv I wie der Indikativ aus. „Hätten“ kennzeichnet die Wiedergabe eindeutig. Die Frage ist zur Zeit des Sprechens noch offen."
+			},
+			{
+				"cue": "Nutze den Konjunktiv II ohne „dass“ und ohne „würden“. Beginne mit „Die Teams erklären, sie“. Sonst nichts ändern.",
+				"source": "Die Teams erklären: „Wir können den Raum teilen.“",
+				"answers": ["Die Teams erklären, sie könnten den Raum teilen."],
+				"why": "„Sie können“ wäre als Konjunktiv I nicht zu erkennen. „Könnten“ markiert hier die indirekte Rede. Der Infinitiv „teilen“ bleibt am Ende."
+			},
+			{
+				"cue": "Bilde indirekte Rede mit „würden“ und Infinitiv, ohne „dass“. Beginne mit „Die Lehrlinge sagen, sie“. Rest wortgleich.",
+				"source": "Die Lehrlinge sagen: „Wir arbeiten am Freitag länger.“",
+				"answers": ["Die Lehrlinge sagen, sie würden am Freitag länger arbeiten."],
+				"why": "„Arbeiten“ gleicht dem Indikativ Präsens, „arbeiteten“ dem Indikativ Präteritum. Die verlangte Form „würden … arbeiten“ umgeht beides."
+			},
+			{
+				"cue": "Gib die Aussage im Konjunktiv II ohne „dass“ und ohne „würden“ wieder. Beginne mit „Beide berichten, sie“. Sonst wortgleich.",
+				"source": "Beide berichten: „Wir nehmen den ersten Zug.“",
+				"answers": ["Beide berichten, sie nähmen den ersten Zug."],
+				"why": "Die Form „nehmen“ ist im Plural mehrdeutig. Beim starken Verb „nehmen“ kennzeichnet der Umlaut in „nähmen“ den Konjunktiv II."
+			},
+			{
+				"cue": "Schreibe indirekt ohne „dass“ und „würden“. Konjunktiv II der Vergangenheit. Beginne mit „Die Zeugen sagen, sie“. Rest gleich.",
+				"source": "Die Zeugen sagen: „Wir haben den Bus noch gesehen.“",
+				"answers": ["Die Zeugen sagen, sie hätten den Bus noch gesehen."],
+				"why": "Das Sehen liegt vor der Aussage. Im Konjunktiv I bliebe „haben“ unverändert. „Hätten … gesehen“ kennzeichnet die Wiedergabe einer vergangenen Handlung."
+			},
+			{
+				"cue": "Bilde indirekte Rede im Konjunktiv II ohne „dass“ und „würden“. Beginne mit „Die Händler sagen, sie“. Rest wortgleich.",
+				"source": "Die Händler sagen: „Wir kommen nur am Samstag zum Markt.“",
+				"answers": ["Die Händler sagen, sie kämen nur am Samstag zum Markt."],
+				"why": "Mit „sie kommen“ ließe sich der Konjunktiv I nicht erkennen. „Kämen“ hat im Unterschied zum Präteritum „kamen“ einen Umlaut."
+			},
+			{
+				"cue": "Bilde indirekte Rede mit „würden“ und Infinitiv ohne „dass“. Beginne mit „Beide erklären, sie“. Behalte den Rest bei.",
+				"source": "Beide erklären: „Wir reichen den Antrag im März ein.“",
+				"answers": ["Beide erklären, sie würden den Antrag im März einreichen."],
+				"why": "„Sie reichen ein“ gleicht dem Indikativ Präsens, „sie reichten ein“ dem Präteritum. Die würde-Form verlangt hier den vollständigen Infinitiv „einreichen“."
+			}
+		]
+	},
+	{
+		"id": "dp_counterfactual",
+		"title": "Was wäre anders gelaufen?",
+		"rule": "Hier liegen Bedingung und Folge in der Vergangenheit. Setze beide in den Konjunktiv II der Vergangenheit. Meist stehen „hätte“ oder „wäre“ und ein Partizip. Bei einem Modalverb mit weiterem Infinitiv stehen zwei Infinitive.",
+		"model": "Wenn der Bus früher abgefahren wäre, hätte ich den Anschluss verpasst.",
+		"cases": [
+			{
+				"cue": "Setze beide Teile in den Konjunktiv II der Vergangenheit. Beginne mit „Wenn Lea“. Behalte Wortlaut und Satzfolge bei.",
+				"source": "Wenn Lea den Bus erreicht, kommt sie pünktlich an.",
+				"answers": ["Wenn Lea den Bus erreicht hätte, wäre sie pünktlich angekommen."],
+				"why": "„Erreichen“ bildet das Perfekt mit „haben“, „ankommen“ mit „sein“. Der Wenn-Satz endet mit „hätte“. Gleich nach dem Beistrich folgt „wäre“."
+			},
+			{
+				"cue": "Formuliere beide Teile als irreale Vergangenheit. Beginne mit „Wenn der Zug“. Verändere nur die Verbformen und ihre Stellung.",
+				"source": "Wenn der Zug später abfährt, verpassen wir den Termin.",
+				"answers": ["Wenn der Zug später abgefahren wäre, hätten wir den Termin verpasst."],
+				"why": "Der Zug „wäre abgefahren“, wir „hätten verpasst“. Im vorangestellten Nebensatz folgt „wäre“ auf „abgefahren“. Das Subjekt „wir“ verlangt „hätten“."
+			},
+			{
+				"cue": "Bilde den Konjunktiv II der Vergangenheit in beiden Teilen. Beginne mit „Wenn ich“. Erhalte „können“ und den übrigen Wortlaut.",
+				"source": "Wenn ich den Plan kenne, kann ich den Fehler erklären.",
+				"answers": ["Wenn ich den Plan gekannt hätte, hätte ich den Fehler erklären können."],
+				"why": "„Kennen“ hat das Partizip „gekannt“. „Können“ steht hier mit einem zweiten Infinitiv. Nach „hätte ich den Fehler“ folgen deshalb „erklären können“."
+			},
+			{
+				"cue": "Beide Teile in die irreale Vergangenheit setzen. Beginne mit „Wenn Nora“. Erhalte das Modalverb. Sonst wortgleich.",
+				"source": "Wenn Nora die Karte verliert, muss sie zu Fuß gehen.",
+				"answers": ["Wenn Nora die Karte verloren hätte, hätte sie zu Fuß gehen müssen."],
+				"why": "Im ersten Teil steht „verloren hätte“. Für die Pflicht in der Vergangenheit brauchst du „hätte“ und die beiden Infinitive „gehen müssen“."
+			},
+			{
+				"cue": "Bilde die irreale Vergangenheit in beiden Teilen. Beginne mit „Wenn Oskar“. Setze „hätte“ vor beide Infinitive. Rest gleich.",
+				"source": "Wenn Oskar die Datei retten kann, bleibt der Entwurf erhalten.",
+				"answers": ["Wenn Oskar die Datei hätte retten können, wäre der Entwurf erhalten geblieben."],
+				"why": "Im Wenn-Satz steht „hätte“ hier vor „retten können“. Der Hauptsatz enthält „wäre … erhalten geblieben“, weil „bleiben“ das Perfekt mit „sein“ bildet."
+			},
+			{
+				"cue": "Setze beide Teile in den Konjunktiv II der Vergangenheit. Beginne mit „Wir“. Erhalte das Modalverb, Satzfolge und Wortlaut.",
+				"source": "Wir können die Ausstellung besuchen, wenn der Zug pünktlich ist.",
+				"answers": ["Wir hätten die Ausstellung besuchen können, wenn der Zug pünktlich gewesen wäre."],
+				"why": "Nach dem finiten „hätten“ stehen am Ende des Hauptsatzes „besuchen können“. Im Wenn-Satz ergibt die Vergangenheitsform von „sein“ die Gruppe „gewesen wäre“."
+			},
+			{
+				"cue": "Bilde die irreale Vergangenheit. Beginne mit „Das Fest“. Setze „hätte“ vor beide Infinitive. Behalte sonst Wortlaut und Folge.",
+				"source": "Das Fest fällt aus, wenn die Gruppe den Saal nicht nutzen darf.",
+				"answers": ["Das Fest wäre ausgefallen, wenn die Gruppe den Saal nicht hätte nutzen dürfen."],
+				"why": "Im Hauptsatz braucht „ausfallen“ die Form „wäre ausgefallen“. Im Wenn-Satz bleiben „nutzen“ und „dürfen“ als Infinitive zusammen. „Nicht“ steht vor „hätte“."
+			}
+		]
+	},
+	{
+		"id": "dp_passive",
+		"title": "Vorgangspassiv mit Modalverben",
+		"rule": "Streiche die handelnde Person. Das Akkusativobjekt wird zum Subjekt. Das Modalverb richtet sich nach ihm. Zum Partizip II tritt „werden“. Ein Dativ bleibt Dativ. Ohne Subjekt steht das Modalverb in der dritten Person Singular.",
+		"model": "Das Team muss die Frist einhalten. → Die Frist muss eingehalten werden.",
+		"cases": [
+			{
+				"cue": "Bilde das Vorgangspassiv ohne Handelnde. Beginne mit „Der Bericht“. Erhalte Zeitform, Modalverb und übrigen Wortlaut.",
+				"source": "Das Team muss den Bericht vor der Sitzung überarbeiten.",
+				"answers": ["Der Bericht muss vor der Sitzung überarbeitet werden."],
+				"why": "Aus „den Bericht“ wird das Subjekt „der Bericht“. Das Modalverb bleibt im Singular. Bei „überarbeiten“ lautet das Partizip „überarbeitet“."
+			},
+			{
+				"cue": "Bilde das Vorgangspassiv ohne Handelnde. Beginne mit „Die Fotos“. Behalte Modalverb, Zeitform und übrige Wortfolge bei.",
+				"source": "Der Verein darf die Fotos erst ab Montag zeigen.",
+				"answers": ["Die Fotos dürfen erst ab Montag gezeigt werden."],
+				"why": "„Die Fotos“ steht im Plural. Deshalb wechselt „darf“ zu „dürfen“. Die zeitliche Einschränkung „erst ab Montag“ bleibt bestehen."
+			},
+			{
+				"cue": "Bilde das Vorgangspassiv ohne Handelnde. Beginne mit „Das Tor“. Nutze „können“ im Präteritum. Behalte den Rest bei.",
+				"source": "Die Mitarbeiter konnten das Tor am Abend schließen.",
+				"answers": ["Das Tor konnte am Abend geschlossen werden."],
+				"why": "Aus dem Plural „konnten“ wird „konnte“, passend zum Subjekt „das Tor“. Das Präteritum zeigt sich am Modalverb. Am Schluss steht „geschlossen werden“."
+			},
+			{
+				"cue": "Nur den weil-Satz ins Vorgangspassiv ohne Handelnde setzen. Beginne mit „Wir warten, weil die Liste“. Rest wortgleich.",
+				"source": "Wir warten, weil die Leitung die Liste noch prüfen muss.",
+				"answers": ["Wir warten, weil die Liste noch geprüft werden muss."],
+				"why": "Im Nebensatz steht das finite Modalverb „muss“ am Schluss. Davor steht der Passivinfinitiv „geprüft werden“. „Noch“ bezieht sich weiter auf die Prüfung."
+			},
+			{
+				"cue": "Bilde das Vorgangspassiv ohne Handelnde. Beginne mit „Den Gästen“. Erhalte Modalverb, Zeitform und übrigen Wortlaut.",
+				"source": "Die Helferinnen können den Gästen am Eingang helfen.",
+				"answers": ["Den Gästen kann am Eingang geholfen werden."],
+				"why": "„Helfen“ verlangt den Dativ. „Den Gästen“ bleibt daher Dativ. Der Satz hat kein Subjekt, also steht „kann“ im Singular, obwohl mehrere Gäste gemeint sind."
+			},
+			{
+				"cue": "Bilde das Vorgangspassiv ohne Handelnde. Beginne mit „Der Antrag und der Beleg“. Lass Zeit, Modalverb und Rest gleich.",
+				"source": "Das Büro soll den Antrag und den Beleg nächste Woche zurückschicken.",
+				"answers": ["Der Antrag und der Beleg sollen nächste Woche zurückgeschickt werden."],
+				"why": "Zwei mit „und“ verbundene Dinge bilden das neue Subjekt. Dazu passt der Plural „sollen“. Beim trennbaren „zurückschicken“ steht „ge“ innerhalb des Partizips."
+			},
+			{
+				"cue": "Setze nur den dass-Satz ins Vorgangspassiv ohne Handelnde. Beginne mit „Lena weiß, dass die Akten“. Rest wortgleich.",
+				"source": "Lena weiß, dass der Verein die Akten vorerst nicht öffnen darf.",
+				"answers": ["Lena weiß, dass die Akten vorerst nicht geöffnet werden dürfen."],
+				"why": "Das Subjekt „die Akten“ verlangt den Plural. Im dass-Satz folgt „dürfen“ ganz am Schluss auf „geöffnet werden“. Die Einschränkung „vorerst nicht“ bleibt erhalten."
+			}
+		]
+	},
+	{
+		"id": "dp_relative",
+		"title": "Relativsätze und Genitiv",
+		"rule": "Das Bezugswort liefert Genus und Zahl. Den Fall bestimmt die Rolle im Relativsatz. „Dessen“ zeigt Zugehörigkeit bei Maskulinum und Neutrum im Singular. Bei Femininum im Singular und im gesamten Plural steht dafür „deren“.",
+		"model": "Der Mann, dem ich danke, leitet den Kurs. „Danken“ verlangt im Relativsatz den Dativ.",
+		"cases": [
+			{
+				"cue": "Ersetze „und“ samt zweitem Hauptsatz durch einen Relativsatz mit einer Form von „der“. Beginn und übrige Wörter bleiben.",
+				"source": "Ich spreche mit dem Techniker und die Schule hat ihn empfohlen.",
+				"answers": ["Ich spreche mit dem Techniker, den die Schule empfohlen hat."],
+				"why": "„Mit“ verlangt im Hauptsatz den Dativ. Im Relativsatz empfiehlt die Schule jemanden. Dafür brauchst du den Akkusativ „den“."
+			},
+			{
+				"cue": "Hänge statt des zweiten Hauptsatzes einen Relativsatz mit einer Form von „die“ an. Lass den Anfang und den Rest wortgleich.",
+				"source": "Wir begrüßen die Gäste und unser Team zeigt ihnen die Werkstatt.",
+				"answers": ["Wir begrüßen die Gäste, denen unser Team die Werkstatt zeigt."],
+				"why": "Das Team zeigt jemandem etwas. Der Empfänger steht im Dativ. Zu den Gästen im Plural gehört deshalb „denen“. Das Gezeigte ist „die Werkstatt“."
+			},
+			{
+				"cue": "Ersetze „und“ samt zweitem Hauptsatz durch einen Relativsatz. Beginne mit „Ich besuche den Betrieb,“ und ersetze „sein“.",
+				"source": "Ich besuche den Betrieb und sein Lehrling hat den Wettbewerb gewonnen.",
+				"answers": ["Ich besuche den Betrieb, dessen Lehrling den Wettbewerb gewonnen hat."],
+				"why": "Der Lehrling gehört zum Betrieb. „Betrieb“ ist männlich und steht im Singular. Das Genitivattribut „dessen“ steht direkt vor „Lehrling“."
+			},
+			{
+				"cue": "Bilde aus dem zweiten Teil einen Relativsatz mit „in“ und einer Form von „der“. Beginne mit „Wir suchen zwei Archive,“.",
+				"source": "Wir suchen zwei Archive und in diesen Archiven lagern alte Fotos.",
+				"answers": ["Wir suchen zwei Archive, in denen alte Fotos lagern."],
+				"why": "Die Fotos lagern an einem Ort. Auf „in“ folgt hier der Dativ. Bei zwei Archiven brauchst du die Pluralform „denen“."
+			},
+			{
+				"cue": "Ersetze den zweiten Hauptsatz durch einen Relativsatz mit Genitiv. Beginne mit „Ich treffe die Autorin,“. Rest wortgleich.",
+				"source": "Ich treffe die Autorin und ich lese gerade ihr zweites Buch.",
+				"answers": ["Ich treffe die Autorin, deren zweites Buch ich gerade lese."],
+				"why": "„Deren“ bezieht sich auf die Autorin. Es ist ein Genitivattribut. „Zweites“ behält die starke Endung, weil vor „Buch“ kein Artikel die Endung trägt."
+			},
+			{
+				"cue": "Bilde einen Relativsatz mit „mit“ und einer Form von „die“. Füge ihn nach „Musikerin“ ein. Hauptsatz mit „ein“ abschließen.",
+				"source": "Wir laden die Musikerin ein und wir haben gestern mit ihr geprobt.",
+				"answers": ["Wir laden die Musikerin, mit der wir gestern geprobt haben, ein."],
+				"why": "Die Präposition „mit“ verlangt den Dativ „der“. Der Relativsatz steht mitten im Hauptsatz. Ein zweiter Beistrich trennt ihn vor dem abschließenden „ein“ ab."
+			},
+			{
+				"cue": "Bilde aus dem zweiten Teil einen Relativsatz mit Genitiv. Beginne mit „Die Stadt fördert zwei Projekte,“. Sonst wortgleich.",
+				"source": "Die Stadt fördert zwei Projekte und ihre Ziele ergänzen einander.",
+				"answers": ["Die Stadt fördert zwei Projekte, deren Ziele einander ergänzen."],
+				"why": "„Deren“ bezieht sich auf mehrere Projekte. Das Genitivattribut steht vor „Ziele“. Das finite Verb „ergänzen“ rückt ans Ende."
+			}
+		]
+	},
+	{
+		"id": "dp_prepositions",
+		"title": "Feste Präpositionen und da-/wo-Formen",
+		"rule": "Die Verbverbindung legt die Präposition fest. Bei Sachen passen oft da- oder wo-Formen. Vor einem Vokal tritt ein r dazwischen. Für Personen nimmst du hier die Präposition mit einem Fragewort oder Personalpronomen. Achte auf den Fall.",
+		"model": "Ich rechne mit Regen. → Womit rechne ich? → Ich rechne damit.",
+		"cases": [
+			{
+				"cue": "Ersetze nur „auf die Bestätigung“ durch ein Pronominaladverb mit „da“. Beginne mit „Wir warten“. Rest wortgleich.",
+				"source": "Wir warten auf die Bestätigung.",
+				"answers": ["Wir warten darauf."],
+				"why": "„Warten auf“ verlangt hier den Akkusativ. „Auf“ beginnt mit einem Vokal. Deshalb steht ein r zwischen „da“ und „auf“."
+			},
+			{
+				"cue": "Frage mit einer wo-Form nach „um einen Aufschub“. Verwende das Präsens und alle übrigen Wörter unverändert.",
+				"source": "Der Verein bittet um einen Aufschub.",
+				"answers": ["Worum bittet der Verein?"],
+				"why": "Die feste Verbindung lautet „um etwas bitten“. Aus „wo“ und „um“ entsteht mit dem eingeschobenen r das Fragewort „worum“. Danach folgt „bittet“."
+			},
+			{
+				"cue": "Ersetze nur „verlässt sich auf“ durch „rechnet mit“. Passe den Fall an. Beginne mit „Das Büro“. Wortfolge beibehalten.",
+				"source": "Das Büro verlässt sich auf einen raschen Rückruf.",
+				"answers": ["Das Büro rechnet mit einem raschen Rückruf."],
+				"why": "„Sich verlassen auf“ verlangt hier den Akkusativ, „rechnen mit“ den Dativ. „Einen“ wird zu „einem“. Die Adjektivendung bleibt bei „raschen“."
+			},
+			{
+				"cue": "Frage nach „der neuen Kollegin“ als Person. Stelle die Präposition an den Anfang, dann das Fragewort. Sonst wortgleich.",
+				"source": "Mira spricht mit der neuen Kollegin.",
+				"answers": ["Mit wem spricht Mira?"],
+				"why": "Bei der Frage nach einer Person bleibt „mit“ selbstständig. Die Präposition verlangt den Dativ „wem“. „Womit“ würde hier nach einer Sache fragen."
+			},
+			{
+				"cue": "Ersetze „für den Erhalt der Bücherei“ durch eine da-Form. Beginne mit „Die Jugendlichen setzen sich“. Rest wortgleich.",
+				"source": "Die Jugendlichen setzen sich für den Erhalt der Bücherei ein.",
+				"answers": ["Die Jugendlichen setzen sich dafür ein."],
+				"why": "„Sich einsetzen für“ hat die Präposition „für“. Sie beginnt mit einem Konsonanten. „Dafür“ steht nach dem Reflexivpronomen, „ein“ bleibt am Schluss."
+			},
+			{
+				"cue": "Frage mit einer wo-Form nach „an der Richtigkeit der Angaben“. Behalte den Rest im Präsens bei.",
+				"source": "Wir zweifeln an der Richtigkeit der Angaben.",
+				"answers": ["Woran zweifeln wir?"],
+				"why": "„Zweifeln an“ verlangt den Dativ. Das Fragewort nimmt die Präposition auf. Vor dem Vokal in „an“ steht das Verbindungs-r."
+			},
+			{
+				"cue": "Frage nach der Kollegin als Person. Stelle Präposition und Fragewort voran, setze „sich“ vor „das Team“. Rest wortgleich.",
+				"source": "Das Team verlässt sich auf die neue Kollegin.",
+				"answers": ["Auf wen verlässt sich das Team?"],
+				"why": "„Sich verlassen auf“ verlangt hier den Akkusativ. Für eine Person brauchst du deshalb „auf wen“. „Worauf“ würde nach einer Sache oder einem Umstand fragen."
+			}
+		]
+	},
+	{
+		"id": "dp_endings",
+		"title": "Adjektive in dichten Nominalgruppen",
+		"rule": "Nach einem bestimmten Artikel stehen schwache Endungen, also -e oder -en. Fehlt die Endung am Artikel wie bei „ein“ oder fehlt der Artikel ganz, zeigt oft das Adjektiv den Fall an. Prüfe jede Wortgruppe für sich.",
+		"model": "Ein klares politisches Ziel hilft. → Das klare politische Ziel hilft. Jetzt trägt „das“ die Kennzeichnung für das Neutrum.",
+		"cases": [
+			{
+				"cue": "Streiche nur „das“ und passe beide Adjektivendungen an. Beginne mit „Die Studie enthält“. Sonst nichts ändern.",
+				"source": "Die Studie enthält das aktuelle statistische Material.",
+				"answers": ["Die Studie enthält aktuelles statistisches Material."],
+				"why": "„Material“ steht im Akkusativ Singular und ist sächlich. Ohne Artikel erhalten „aktuell“ und „statistisch“ hier beide die starke Endung -es."
+			},
+			{
+				"cue": "Füge vor „neue“ den bestimmten Artikel ein. Passe nur die Adjektivendungen an. Beginne mit „Das Team prüft“.",
+				"source": "Das Team prüft neue technische Unterlagen.",
+				"answers": ["Das Team prüft die neuen technischen Unterlagen."],
+				"why": "„Unterlagen“ ist Akkusativ Plural. Nach dem bestimmten Artikel „die“ erhalten beide Adjektive die schwache Endung -en."
+			},
+			{
+				"cue": "Ersetze „Ein“ durch „Der“. Passe die beiden Adjektivendungen an. Halte dich sonst genau an die Vorlage.",
+				"source": "Ein erfahrener technischer Zeichner prüft den Plan.",
+				"answers": ["Der erfahrene technische Zeichner prüft den Plan."],
+				"why": "Im Nominativ Singular zeigt jetzt „der“ die maskuline Form. Aus den starken Endungen -er werden die schwachen Endungen -e."
+			},
+			{
+				"cue": "Streiche „dem“ und passe die beiden Adjektive an. Beginne mit „Die Küche kocht mit“. Lass die übrigen Wörter unverändert.",
+				"source": "Die Küche kocht mit dem frischen österreichischen Gemüse.",
+				"answers": [
+					"Die Küche kocht mit frischem österreichischem Gemüse.",
+					"Die Küche kocht mit frischem österreichischen Gemüse."
+				],
+				"why": "„Mit“ verlangt den Dativ. Bei dieser artikellosen Folge im Neutrum Singular kann nach „frischem“ sowohl „österreichischem“ als auch „österreichischen“ stehen."
+			},
+			{
+				"cue": "Entferne nur den Artikel vor „aktuellen“. Passe beide Endungen an. Beginne mit „Die Auswertung“. Rest wortgleich.",
+				"source": "Die Auswertung der aktuellen regionalen Daten dauert eine Woche.",
+				"answers": ["Die Auswertung aktueller regionaler Daten dauert eine Woche."],
+				"why": "Wessen Auswertung? „Daten“ steht im Genitiv Plural. Ohne „der“ tragen beide Adjektive die starke Endung -er."
+			},
+			{
+				"cue": "Setze vor „gut“ den bestimmten Artikel. Passe nur die nötigen Endungen an. Beginne mit „Der Verein sammelt“.",
+				"source": "Der Verein sammelt gut erhaltenes technisches Gerät.",
+				"answers": ["Der Verein sammelt das gut erhaltene technische Gerät."],
+				"why": "„Das“ trägt die Kennzeichnung für den Akkusativ Singular Neutrum. „Erhaltene“ und „technische“ enden schwach auf -e. „Gut“ beschreibt „erhalten“ und bleibt gleich."
+			},
+			{
+				"cue": "Streiche nur „der“ und passe die beiden Endungen an. Beginne mit „Das Studio arbeitet mit“. Rest wortgleich.",
+				"source": "Das Studio arbeitet mit der neuen digitalen Technik.",
+				"answers": ["Das Studio arbeitet mit neuer digitaler Technik."],
+				"why": "Nach „mit“ steht der Dativ. Im Femininum Singular tragen die beiden Adjektive ohne Artikel die starke Endung -er."
+			}
+		]
+	},
+	{
+		"id": "dp_questions",
+		"title": "Indirekte Fragen und Verbstellung",
+		"rule": "Eine indirekte Frage übernimmt das Fragewort. Bei einer Ja-Nein-Frage leitet „ob“ den Nebensatz ein. In diesen Beispielen steht die finite Verbform am Ende ihres Teilsatzes. Ein Aussagesatz mit indirekter Frage endet mit einem Punkt.",
+		"model": "Beginnst du um acht? → Ich frage, ob du um acht beginnst.",
+		"cases": [
+			{
+				"cue": "Forme die direkte Frage in eine indirekte im Indikativ um. Beginne mit „Nora fragt,“. Behalte sonst alle Wörter bei.",
+				"source": "Nora fragt: „Wann beginnt der Kurs?“",
+				"answers": ["Nora fragt, wann der Kurs beginnt."],
+				"why": "„Wann“ leitet den Fragesatz ein. „Beginnt“ rückt hinter „der Kurs“. Die ganze Äußerung berichtet von einer Frage und endet mit einem Punkt."
+			},
+			{
+				"cue": "Bilde eine indirekte Frage im Indikativ. Beginne mit „Emil möchte wissen,“. Lass außer der nötigen Umstellung alles gleich.",
+				"source": "Emil möchte wissen: „Findet die Probe heute statt?“",
+				"answers": ["Emil möchte wissen, ob die Probe heute stattfindet.", "Emil möchte wissen, ob heute die Probe stattfindet."],
+				"why": "Die direkte Frage erlaubt Ja oder Nein als Antwort. Im ob-Satz steht das trennbare Verb „stattfinden“ als eine Form am Ende."
+			},
+			{
+				"cue": "Bilde eine indirekte Frage im Indikativ. Beginne mit „Die Klasse fragt,“. Behalte Fragewort, Zeitform und übrige Wörter bei.",
+				"source": "Die Klasse fragt: „Weshalb hat sich der Beginn verschoben?“",
+				"answers": [
+					"Die Klasse fragt, weshalb sich der Beginn verschoben hat.",
+					"Die Klasse fragt, weshalb der Beginn sich verschoben hat."
+				],
+				"why": "„Weshalb“ bleibt. Im Perfekt folgt das finite „hat“ auf „verschoben“. Das kurze „sich“ kann hier vor oder nach „der Beginn“ stehen."
+			},
+			{
+				"cue": "Leite mit „Der Lehrling fragt,“ eine indirekte Frage im Indikativ ein. Erhalte das Passiv, das Modalverb und den Wortlaut.",
+				"source": "Der Lehrling fragt: „Bis wann muss das Formular eingereicht werden?“",
+				"answers": ["Der Lehrling fragt, bis wann das Formular eingereicht werden muss."],
+				"why": "Die ganze Fragegruppe „bis wann“ bleibt zusammen. Am Ende steht erst der Passivinfinitiv „eingereicht werden“ und dann das Modalverb „muss“."
+			},
+			{
+				"cue": "Bilde eine indirekte Frage im Indikativ. Beginne mit „Ana möchte wissen,“. Lass den wenn-Satz unverändert am Ende.",
+				"source": "Ana möchte wissen: „Bleibt der Lesesaal offen, wenn die Bibliothek früher schließt?“",
+				"answers": ["Ana möchte wissen, ob der Lesesaal offen bleibt, wenn die Bibliothek früher schließt."],
+				"why": "„Ob“ leitet die Ja-Nein-Frage ein. „Bleibt“ schließt diesen Teil vor dem Beistrich ab. Der eigene wenn-Satz endet mit „schließt“."
+			},
+			{
+				"cue": "Bilde eine indirekte Frage im Indikativ. Beginne mit „Paul fragt,“. Lass den Relativsatz unverändert am Ende.",
+				"source": "Paul fragt: „Wer kennt den Raum, in dem die Gruppe probt?“",
+				"answers": ["Paul fragt, wer den Raum kennt, in dem die Gruppe probt."],
+				"why": "„Wer“ leitet die Frage ein und ist zugleich Subjekt. „Kennt“ rückt hinter „den Raum“. Der anschließende Relativsatz endet weiterhin mit „probt“."
+			},
+			{
+				"cue": "Bilde eine indirekte Frage im Indikativ. Beginne mit „Die Gäste fragen,“. Behalte Wortlaut und Zeitform bei.",
+				"source": "Die Gäste fragen: „Sind die neuen Pläne schon veröffentlicht worden?“",
+				"answers": ["Die Gäste fragen, ob die neuen Pläne schon veröffentlicht worden sind."],
+				"why": "Die Ja-Nein-Frage beginnt im Nebensatz mit „ob“. Im Passivperfekt folgen auf „veröffentlicht“ erst „worden“ und dann das finite Hilfsverb „sind“."
+			}
+		]
+	}
+]

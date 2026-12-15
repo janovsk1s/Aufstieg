@@ -1,5 +1,7 @@
 extends RefCounted
 
+const Trace=preload("res://learning/answer_journal.gd")
+
 ## Transfer practice. It has its own RNG and no access to the race clock,
 ## answer history or score. Values are chosen so every answer is integral.
 const Language=preload("res://i18n/language.gd")
@@ -9,6 +11,7 @@ var random=RandomNumberGenerator.new()
 var problem={}
 var draft=""
 var visible=false
+var options_seen=false
 var picked=-1
 var submitted=""
 var pending=preload("res://tippen.gd").new()
@@ -24,6 +27,7 @@ func open(row,lang=Language.new()):
 		if problem.question!=old:break
 	draft=""
 	visible=false
+	options_seen=false
 	picked=-1
 	submitted=""
 
@@ -159,12 +163,13 @@ func make(row,lang=Language.new()):
 				solution=lang.text("Die Ableitung liefert die momentane Füllrate. V′(t) = %dt + %d. Bei t = %d sind das %d Liter pro Minute.")%[2*z,y,x,numbers[0]]
 	var options=[]
 	for i in 3:options.append(numbers[posmod(i-correct,3)])
-	return {"title":title,"question":question,"unit":unit,"answer":numbers[0],"solution":solution,"reasons":reasons,"right":correct,"options":options}
+	return {"evidence":Trace.instance_id("generator/daily/"+str(kind-1),[mode,x,y,z]),"title":title,"question":question,"unit":unit,"answer":numbers[0],"solution":solution,"reasons":reasons,"right":correct,"options":options}
 
 func render(run):
 	var g=run.g
 	var p=g.box(104,62,1392,776,Color("11141dfc"),g.CLEAR,0)
 	var answered=picked!=-1
+	if not answered:Trace.begin(g,problem.evidence)
 	var ok=picked==problem.right
 	g.box(0,0,9,776,g.GREEN,g.CLEAR,0,p)
 	g.tag(g.loc("Im Alltag     /     ")+g.loc(Math.TRACKS[int(run.way_row().type)]),48,28,817,p,g.GREEN)
@@ -191,7 +196,7 @@ func render(run):
 		g.tag(g.loc("Wähle die passende Antwort"),47,363,1281,p,g.GREEN)
 		for i in 3:
 			var option=g.btn("",47+437*i,413,420,146,choose.bind(run,i),"ghost",23,p,"apply_"+str(i))
-			g.tag(["Q","W","E"][i],21,15,345,option,g.GREEN)
+			g.tag(g.bindings.pick(i),21,15,345,option,g.GREEN)
 			g.txt(str(problem.options[i])+" "+problem.unit,18,41,384,82,42,g.PAPER,"title",option,1)
 		g.btn(g.loc("Selbst eingeben"),684,666,659,71,choices.bind(run,false),"teal",24,p,"apply_type")
 	else:
@@ -208,11 +213,13 @@ func choices(run,show):
 	if picked!=-1:return
 	pending.cancel()
 	visible=show
+	options_seen=options_seen or show
 	run.display()
 
 func choose(run,index):
 	if picked!=-1:return
 	pending.cancel()
+	Trace.mark(run.g,problem.evidence,index==problem.right,null,options_seen,{"instant_mode":true})
 	picked=index
 	submitted=str(problem.options[index]) if index>=0 else draft
 	run.g.play("dash" if picked==problem.right else "think",-4.)

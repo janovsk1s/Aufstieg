@@ -1,0 +1,1227 @@
+{
+  "apply/m1": [
+    "Beispiel mit 2,49 € und 3,60 €. Überschlag 2 + 4 = 6 €, genau 249 + 360 = 609 ct. Erkläre die 9 ct Unterschied.",
+    "Try €2.49 and €3.60. Estimate 2 + 4 = €6. Exact total 249 + 360 = 609 cents. Explain the 9-cent difference."
+  ],
+  "apply/m2": [
+    "Von −3 auf +2 sind es 5 nach rechts. Die Rückbuchung −5 führt genau zum Start zurück.",
+    "From −3 to +2 move five units right. Reversing the deposit moves five left, back to −3."
+  ],
+  "apply/m3": [
+    "17 Stück bei 5 je Packung ergeben 3 volle Packungen und 2 lose. Prüfe 3 · 5 + 2 = 17. Für alles brauchst du 4 Packungen.",
+    "17 items in packs of 5 give 3 full packs and 2 left. Check 3 · 5 + 2 = 17. To pack everything you need 4 packs."
+  ],
+  "apply/m4": [
+    "3/4 l sind sechs Achtelliter. Die Hälfte ergibt 3/8 l, also drei Portionen zu je 1/8 l.",
+    "3/4 litre is six eighths. Half of this is 3/8 litre, so it holds three 1/8-litre servings."
+  ],
+  "apply/m5": [
+    "Vergleiche etwa 2 € für 500 g (4 €/kg) mit 3 € für 1 kg. Wer nur 500 g nutzt, zahlt mit der kleinen Packung 1 € weniger.",
+    "€2 for 500 g costs €4/kg. Compare €3 for 1 kg. If you only use half a kilo, the small pack saves €1."
+  ],
+  "apply/m6": [
+    "Etwa K(m) = 2 + 0,1m in Euro für m Minuten. Bei 0 Minuten 2 €, bei 10 Minuten 3 €. Einheit und Gültigkeit angeben.",
+    "Try C(m) = 2 + 0.1m euros for m minutes. At 0 min pay €2, at 10 min pay €3. State units and valid inputs."
+  ],
+  "apply/m7": [
+    "Die Verbindung wirkt flacher. Die Koordinaten und die Änderung pro Zeiteinheit bleiben gleich. Prüfe die Achsenbeschriftung.",
+    "The line looks flatter. Coordinates and change per unit of time stay the same. Check the axis labels."
+  ],
+  "apply/m8": [
+    "Zwei Reihen mit je zwei Quadraten ergeben vier Flächen. Prüfe (2a)² = 4a².",
+    "Two rows of two squares give four original areas. Check (2a)² = 4a²."
+  ],
+  "apply/m9": [
+    "Für das Band nimm 2(a+b). Die Fläche ist ab, die Diagonale √(a²+b²). Prüfe Länge gegen Flächeneinheit.",
+    "For trim use 2(a+b). Area is ab, diagonal √(a²+b²). Check length versus area units."
+  ],
+  "apply/m10": [
+    "Nenne Zeitraum und Zahl der Fahrten. Fehlen etwa Abendzüge, darfst du deine Auswertung nicht auf diese übertragen.",
+    "State the period and number of journeys. If night trains are missing, your result cannot describe them."
+  ],
+  "apply/0": [
+    "1,5² = 2,25 < 3 < 4 = 2². Beim Spiegeln an 0 kehrt die Ordnung um. Daher −2 < −√3 < −1,5.",
+    "1.5² = 2.25 < 3 < 4 = 2². Reflecting across zero reverses the order. Thus −2 < −√3 < −1.5."
+  ],
+  "apply/1": [
+    "0,00042 m = 4,2 · 10⁻⁴ m. Prüfe den negativen Exponenten durch Rückverschieben des Kommas und behalte die Einheit.",
+    "0.00042 m = 4.2 · 10⁻⁴ m. Check the exponent by moving the decimal point back and keep the unit."
+  ],
+  "apply/2": [
+    "Bei 120 × 80 cm erhältst du 9 600 cm² ÷ 10 000 = 0,96 m². Zweiter Weg 1,2 · 0,8 = 0,96.",
+    "For 120 × 80 cm, divide 9,600 cm² by 10,000 to get 0.96 m². Check 1.2 · 0.8 = 0.96."
+  ],
+  "apply/3": [
+    "Bei 10 € zu dritt fehlen nach dreimal 3,33 € noch 1 ct. Teile etwa in 3,33 €, 3,33 € und 3,34 € auf.",
+    "For €10 between three people, three times €3.33 leaves a cent unpaid. Try €3.33, €3.33 and €3.34."
+  ],
+  "apply/4": [
+    "100 € → 90 € → 81 €. Einmal 20 % ergibt 80 €. Der zweite Nachlass bezieht sich nur noch auf 90 €.",
+    "€100 → €90 → €81. One 20% discount gives €80. The second discount applies only to €90."
+  ],
+  "apply/5": [
+    "Bei 10 Uhr liegt das geschlossene Intervall zwischen 9.56 und 10.04 Uhr. Ohne Frühgrenze bleibt nur t ≤ 10.04 Uhr.",
+    "For 10 am include both 9:56 and 10:04. With no lower bound only arrival at or before 10:04 matters."
+  ],
+  "apply/6": [
+    "Für x ≠ 3 gilt (x+3)(x−3) = x²−9. Gegenprobe (2+4)/2 = 3. Wer nur die 2 kürzt, erhält fälschlich 1+4.",
+    "For x ≠ 3, (x+3)(x−3) = x²−9. Check (2+4)/2 = 3. Cancelling just the 2 would wrongly give 1+4."
+  ],
+  "apply/7": [
+    "Jede Richtung wächst um den Faktor 2. Prüfe mit acht Teilwürfeln in zwei Lagen und mit ∛8 = 2.",
+    "Each dimension doubles. Check with eight small cubes in two layers and with ∛8 = 2."
+  ],
+  "apply/8": [
+    "2⁵ = 32 und 2³ = 8. Von 8 bis 32 sind es zwei Verdopplungen. log₂(32) − log₂(8) = log₂(4) = 2.",
+    "2⁵ = 32 and 2³ = 8. It takes two more doublings. log₂(32) − log₂(8) = log₂(4) = 2."
+  ],
+  "apply/9": [
+    "Dauer = (Rechnung − Grundpreis) ÷ Minutenpreis. Bei 5 € + 0,20 €/min führen 9 € auf 20 min. Prüfe durch Einsetzen.",
+    "Minutes = (total − fixed fee) ÷ rate. At €5 plus €0.20/min a €9 bill gives 20 min. Substitute to check."
+  ],
+  "apply/10": [
+    "Im Zylinder gilt V = πr²h. Nur r verdoppeln gibt 4V. Verdoppelst du auch h, erhältst du 8V.",
+    "For a cylinder V = πr²h. Double r alone to get 4V. Doubling h as well gives 8V."
+  ],
+  "apply/11": [
+    "Aus s = vt folgt für v > 0 die Zeit t = s/v. Halte die Strecke gleich. Dann halbiert doppeltes Tempo die Fahrzeit.",
+    "From s = vt get t = s/v for v > 0. Keep distance fixed. Doubling speed then halves the travel time."
+  ],
+  "apply/12": [
+    "x+y = 6 und 2x+2y = 12 ergeben dieselbe Gerade. Unendlich viele Paare passen. Zeige zwei verschiedene Lösungen.",
+    "x+y = 6 and 2x+2y = 12 give the same line. Infinitely many pairs fit. Show two different solutions."
+  ],
+  "apply/13": [
+    "Beispiel x+y = 5, y+z = 7, x+z = 6. Prüfe x = 2, y = 3, z = 4 in allen drei Zeilen samt Einheit.",
+    "Try x+y = 5, y+z = 7, x+z = 6. Check x = 2, y = 3, z = 4 in all three receipts, including units."
+  ],
+  "apply/14": [
+    "(x−2)² = 4−c. Für c = 3 zwei Lösungen (1 und 3), für c = 4 eine (2), für c = 5 keine reelle Lösung.",
+    "(x−2)² = 4−c. For c = 3 there are two roots (1 and 3), for 4 one root (2), for 5 no real root."
+  ],
+  "apply/15": [
+    "Bei 50−4t und Schwelle 30 ist t = 5. Prüfe 34, 30, 26 bei t = 4, 5, 6 und unterscheide „erreicht“ von „unterschritten“.",
+    "For 50−4t and threshold 30, t = 5. Check 34, 30, 26 at t = 4, 5, 6. Distinguish reaching the threshold from going below it."
+  ],
+  "apply/16": [
+    "Im Gradmaß 30° und 150°. Für 2ˣ = 5 gilt x = ln(5)/ln(2) ≈ 2,322. Prüfe beide Richtungen im jeweiligen Intervall.",
+    "In degree mode 30° and 150°. For 2ˣ = 5 get x = ln(5)/ln(2) ≈ 2.322. Substitute and check the intervals."
+  ],
+  "apply/17": [
+    "Bei Winkel α zur Waagrechten ist die Weglänge s die Hypotenuse. Höhe = s · sin(α), etwa 50 m bei 100 m und 30°.",
+    "With angle α to the horizontal and path s as hypotenuse, rise = s · sin(α). At 100 m and 30° this is 50 m."
+  ],
+  "apply/18": [
+    "Bis 2 h einschließlich 3 €. Bei 3,5 h anteilig 6 €, aufgerundet 7 €. Beim Stufentarif gehört jede volle Stunde zur unteren Stufe.",
+    "Up to and including 2 h pay €3. At 3.5 h pay €6 pro rata or €7 rounded up. Each full hour ends the cheaper step."
+  ],
+  "apply/19": [
+    "Nach rechts geht es abwärts, also ist die Steigung negativ. Sage Messung 3 voraus und vergleiche die Abweichung mit dem Messfehler.",
+    "Downwards to the right means a negative slope. Predict reading 3 and compare its residual to measurement error."
+  ],
+  "apply/20": [
+    "x² ist überall definiert. √x startet bei 0. Bei 1/x ist 0 ausgeschlossen, die zwei Äste nähern sich der y-Achse.",
+    "x² is defined everywhere. √x starts at zero. For 1/x, x = 0 is excluded. Its two branches approach the vertical axis."
+  ],
+  "apply/21": [
+    "Bei a = −1 bleibt die Spitze (3, 8). Bodenbreite 2√8 statt 4. Eine kubische Funktion hat keine solche Achsensymmetrie.",
+    "At a = −1 the peak stays (3, 8). Ground width becomes 2√8 instead of 4. A cubic has no such vertical symmetry."
+  ],
+  "apply/22": [
+    "Berechne (T₂−U)/(T₁−U) mit Umgebung U für jedes Intervall. Ähnliche Werte stützen das Modell. Zugluft kann es stören.",
+    "For ambient U compare (T₂−U)/(T₁−U) across intervals. Similar ratios support the model. A draught may disrupt it."
+  ],
+  "apply/23": [
+    "Prüfe Differenzen und Quotienten der ersten vier Werte. Berichte Messwert 5 minus Prognose mit Vorzeichen und Einheit.",
+    "Check differences and ratios of the first four values. Report observation 5 minus prediction with sign and unit."
+  ],
+  "apply/24": [
+    "Löse −5t²+20t+1 = 0. Der positive Zeitpunkt ist 2+√4,2 ≈ 4,049 s. Die Höhe dort ist bis auf Rundung 0.",
+    "Solve −5t²+20t+1 = 0. The positive time is 2+√4.2 ≈ 4.049 s. Height there is zero up to rounding."
+  ],
+  "apply/25": [
+    "Etwa 5+2x gegen 11+x. Bei x = 6 beide 17. Bei 5 ist der erste, bei 7 der zweite günstiger. Einheiten angeben.",
+    "Compare 5+2x and 11+x. At x = 6 both cost 17. At 5 the first costs less, at 7 the second. Give units."
+  ],
+  "apply/26": [
+    "G = 6x−60−0,002x³. Positive ganze Mengen von 11 bis 48. Prüfe 10 und 49 als äußere Nachbarn und beide inneren Grenzen.",
+    "G = 6x−60−0.002x³. Positive for whole quantities 11 through 48. Check 10 and 49 outside and both inside endpoints."
+  ],
+  "apply/27": [
+    "Am Einheitskreis sind die Höhen 0, 1, 0, −1, 0. Bei 90° und 270° ist cos = 0. Daher ist tan dort undefiniert.",
+    "Unit circle heights are 0, 1, 0, −1, 0. At 90° and 270° cosine is zero, so tangent is undefined."
+  ],
+  "apply/28": [
+    "Beim Sprung um 3 € liegt der rechte Grenzwert 3 € höher. Kein einzelner Punkt verändert die beiden einseitigen Grenzwerte.",
+    "A €3 jump raises the right limit by €3. Changing one point leaves both one-sided limits unchanged."
+  ],
+  "apply/29": [
+    "Für 0, 2, 4 s mit 0, 6, 14 m ergeben sich 3 und 4 m/s. Die mittlere Sekante liefert 3,5 m/s, keinen exakten Momentanwert.",
+    "At 0, 2, 4 s with 0, 6, 14 m the rates are 3 and 4 m/s. The central secant gives 3.5 m/s, an estimate."
+  ],
+  "apply/30": [
+    "Produkt und Kette ergeben eˣ(2x−1)²(2x+5). Bei 0 ist die Ableitung 5, bei 1 ist sie 7e. Verkleinere die Sekantenbreite.",
+    "Product and chain give eˣ(2x−1)²(2x+5). The derivative is 5 at 0 and 7e at 1. Shrink the secant interval."
+  ],
+  "apply/31": [
+    "Vergleiche Höhe und Änderung pro Stunde. Bei einem glatten inneren Maximum ist f′ = 0. Die steilste Stelle maximiert f′.",
+    "Compare height and change per hour. At a smooth interior maximum f′ = 0. The steepest rise maximises f′."
+  ],
+  "apply/32": [
+    "Die Tangenten steigen, werden aber flacher. Im streng ansteigenden, nach unten gekrümmten Beispiel gilt f′ > 0 und f″ < 0.",
+    "The tangents rise but flatten out. For a curve with positive, steadily decreasing slope, sketch f′ > 0 and f″ < 0."
+  ],
+  "apply/33": [
+    "Bei konstant 3 l/min kommen in einer Stunde jeweils 180 l hinzu. Die Differenz der Anfangsstände bleibt ohne Überlauf erhalten.",
+    "At 3 litres/min both gain 180 litres in an hour. Without overflow the initial difference remains."
+  ],
+  "apply/34": [
+    "Etwa 2 l/min für 3 min und 4 l/min für 5 min ergeben 26 l. Nenne die Annahme eines konstanten Werts je Intervall.",
+    "2 litres/min for 3 min and 4 litres/min for 5 min give 26 litres. State the constant-rate assumption in each interval."
+  ],
+  "apply/35": [
+    "Erst 8 l hinein, dann 3 l hinaus. Änderung +5 l, bewegt 11 l. Bei getrennten Phasen addierst du für die Gesamtmenge die Beträge.",
+    "First 8 litres in, then 3 out. Net +5, total moved 11. For separate phases add magnitudes for total volume."
+  ],
+  "apply/36": [
+    "Zug 45 % bzw. 162°, Rad 35 % bzw. 126°, Fuß 20 % bzw. 72°. Der Abstand von vier Gästen entspricht 10 Prozentpunkten.",
+    "Rail 45% or 162°, bikes 35% or 126°, walking 20% or 72°. Four guests represent a 10 percentage point gap."
+  ],
+  "apply/37": [
+    "Beide Mediane sind 5. Mit Hälftenmethode liegen die Boxen bei 3–7 und 4–6. Die zweite Reihe hat das kleinere Maximum (6 statt 8).",
+    "Both medians are 5. Using medians of halves the boxes span 3–7 and 4–6. The second has a lower maximum (6 vs 8)."
+  ],
+  "apply/38": [
+    "Bei fairen unabhängigen Würfeln ergeben sechs von 36 Paaren die 7, nur (1,1) die 2. Die 7 ist sechsmal so wahrscheinlich.",
+    "With fair independent dice six of 36 pairs total 7, only (1,1) totals 2. A 7 is six times as likely."
+  ],
+  "apply/39": [
+    "Beim Start mit 3 roten und 2 blauen Losen ohne Zurücklegen ergibt sich RR 6/20, RB 6/20, BR 6/20, BB 2/20. Summe 1.",
+    "Start with 3 red and 2 blue without replacement. RR 6/20, RB 6/20, BR 6/20, BB 2/20. Total 1."
+  ],
+  "apply/40": [
+    "Binomial mit n = 20, p = 0,2. F(4) − F(1) ≈ 0,56047. Die gemeinsame Störung könnte die Unabhängigkeit verletzen.",
+    "Binomial with n = 20, p = 0.2. F(4) − F(1) ≈ 0.56047. A common disruption could violate independence."
+  ],
+  "apply/41": [
+    "Bei μ = 100 und σ = 5 ergibt sich x ≈ 106,41. F(x) ≈ 0,90. Darüber liegen 10 % der Verteilung.",
+    "With μ = 100 and σ = 5 get x ≈ 106.41. F(x) ≈ 0.90. The upper tail contains 10%."
+  ],
+  "apply/42": [
+    "A∖B liegt nur in A. Das Komplement des Schnitts enthält außerdem „nur B“ und „weder noch“. Lege die Grundmenge fest.",
+    "A∖B lies only in A. The complement of the intersection also includes B only and neither. Define the universe."
+  ],
+  "apply/43": [
+    "3 km ostwärts und 4 km nordwärts ergeben direkt 5 km, gelaufen 7 km. Prüfe Richtung und Summe der beiden Vektoren.",
+    "3 km east and 4 km north give a direct 5 km, walked 7 km. Check direction and the sum of both vectors."
+  ],
+  "apply/44": [
+    "sin β = 0,8. β ≈ 53,13° oder 126,87°. Dann γ ≈ 96,87° bzw. 23,13°. Beide Restwinkel sind positiv.",
+    "sin β = 0.8. β ≈ 53.13° or 126.87°. Then γ ≈ 96.87° or 23.13°. Both remaining angles are positive."
+  ],
+  "apply/45": [
+    "Bei g = 3f werden Höhe, Ableitung und Querschnittsfläche verdreifacht. Die Nullstellen bleiben. Der Neigungswinkel skaliert anders.",
+    "For g = 3f height, derivative and area triple. The zeros stay fixed. Slope angles scale differently."
+  ],
+  "apply/46": [
+    "Für den Startwert A bei Monat 0 gilt nach fünf Schritten A+5d bzw. A(1+p)⁵. Setze p als Dezimalzahl ein.",
+    "Starting with A at month 0, five steps give A+5d or A(1+p)⁵. Express p as a decimal."
+  ],
+  "apply/47": [
+    "Spiegle (0,1) und (1,b) an y=x. Du erhältst (1,0) und (b,1) für b = 10 bzw. b = e. Beim Logarithmus gilt x > 0.",
+    "Reflect (0,1) and (1,b) in y=x to get (1,0) and (b,1) for b = 10 and b = e. For the logarithm x > 0."
+  ],
+  "apply/48": [
+    "Das Original liefert f(x) = x⁴−2x²+2. Verdopplung beider Seiten ändert nichts. Die Kopie nimmt eine unabhängige Bedingung weg.",
+    "Originally f(x) = x⁴−2x²+2. Doubling both sides changes nothing. A copied equation removes one independent condition."
+  ],
+  "apply/49": [
+    "Passe drei Modelle nur an die Trainingspunkte an. Vergleiche die absoluten Fehler beim letzten Punkt. Eine Probe reicht für kein allgemeines Urteil.",
+    "Fit three models only on training points. Compare absolute errors on the last point. One check cannot establish a general winner."
+  ],
+  "apply/50": [
+    "2 oder 6 je zur Hälfte geben E = 4. F springt bei 2 auf 0,5 und bei 6 auf 1. Bei Mindestziel 3 erreicht nur der sichere Fall das Ziel immer.",
+    "2 or 6 with equal probability give E = 4. F steps to 0.5 at 2 and 1 at 6. With a target of 3 only the sure option always meets it."
+  ],
+  "apply/d1": [
+    "„Heute ruft Mara an.“ / „Mara ruft heute an.“ Das erste Satzglied setzt den Schwerpunkt. Das finite Verb bleibt an zweiter Stelle."
+  ],
+  "apply/d2": [
+    "Sie übergibt dem Kollegen (Dativ) den Plan (Akkusativ). Er bedankt sich bei der Leiterin (Dativ) für den Plan (Akkusativ)."
+  ],
+  "apply/51": [
+    "Belege jede Tatsache mit einer hörbaren Stelle. Trenne die Vermutung davon. Die Frage muss genau die fehlende Information klären."
+  ],
+  "apply/52": [
+    "Lass die Person ohne Hinweis Beschluss und Datum wiedergeben. Vergleiche mit deiner Aufnahme und sprich die unklare Stelle neu."
+  ],
+  "apply/53": [
+    "Prüfe wer, wann, wie viele von wie vielen. Deine Überschrift darf nicht von Befragten auf die gesamte Bevölkerung schließen."
+  ],
+  "apply/54": [
+    "Quelle, Zeitraum und Einheit nennen. Vergleiche dieselbe Bezugsgröße. Zeigt die Grafik Anteile, trenne Prozent und Prozentpunkte."
+  ],
+  "apply/55": [
+    "Bleiben Inhalt und Termin gleich? Zeige den Wechsel etwa an Anrede und Bitte („Schick mir …“ gegenüber „Könnten Sie … senden?“)."
+  ],
+  "apply/56": [
+    "Beschreibe erst den sichtbaren Ausschnitt. Zeige, welche Lesart die Überschrift nahelegt und welche deine neue Bildzeile zulässt."
+  ],
+  "apply/64": [
+    "Ordne jedem Auftrag eine Stelle zu. Bei „beurteilen“ brauchst du ein Kriterium und ein begründetes Urteil. Reines Nacherzählen reicht dafür nicht."
+  ],
+  "apply/57": [
+    "Zwei zugeordnete Belege, ein ernsthafter Einwand, ein Kriterium für die Gewichtung und ein daraus abgeleitetes Urteil."
+  ],
+  "apply/58": [
+    "Prüfe These, Beleg und Einwand. Ersetze pauschale Wörter wie „alle“ durch den belegten Umfang. Welcher Titel trifft die Position?"
+  ],
+  "apply/59": [
+    "Artikel mit Titel oder Datum erkennbar? Belege den Widerspruch, benenne Adressat und machbare Änderung. Bleibe sachlich."
+  ],
+  "apply/60": [
+    "Stimmen Appell und beide Gründe beim Gegenüber? Setze vor dem Appell eine Pause und wiederhole ihn in einem kurzen Satz."
+  ],
+  "apply/61": [
+    "Beobachtung, kurzes Zitat, Wirkung im Kontext. Erkläre etwa, welche Alternative eine rhetorische Frage ausblendet."
+  ],
+  "apply/62": [
+    "Markiere pro Lesart Beleg und Gegenbeleg. Begründe, welche Deutung mehr Einzelheiten erklärt. Trenne Sprecher und Verfasser."
+  ],
+  "apply/63": [
+    "Übernimm nur die zwei geforderten Aspekte in eigenen Worten. Erhalte Einschränkungen und Quellenbezug und streiche eigene Wertungen."
+  ],
+  "apply/65": [
+    "Beide Texte im selben Zeitfenster von 300 Minuten. Je Text Aufträge und Wortgrenzen prüfen, dann alle vier Dimensionen im Raster belegen."
+  ],
+  "apply/66": [
+    "Ausgangstext, Auftrag und Folien verbinden. Zitiere im Gespräch die kritisierte Stelle, erkläre deine Entscheidung und biete eine Überarbeitung an."
+  ],
+  "apply/e1": [
+    "A listener should identify the change, one specific shift or incident and one reason the same outcome may not apply elsewhere."
+  ],
+  "apply/e2": [
+    "Does the sketch preserve the units, groups, period and direction? Repeat the sentence containing a value the listener misplaced."
+  ],
+  "apply/67": [
+    "Name a local need, a funding source and who would bear the cost. Explain one trade-off and what you would measure after the trial."
+  ],
+  "apply/68": [
+    "Give both travellers a route and a constraint. Compare total time, including transfers, before and after. Separate estimates from the notice."
+  ],
+  "apply/69": [
+    "Identify audience, channel and success measure. Say what you would drop at half price and why the remaining channel still reaches the audience."
+  ],
+  "apply/70": [
+    "Explain who can see bookings, how staff time is limited and what users without smartphones would change about the shared calendar."
+  ],
+  "apply/71": [
+    "Trace material, production and distribution. Label guesses. State exactly what a supplier record or product label could confirm."
+  ],
+  "apply/72": [
+    "Compare sharing profit and decisions with paying a wage. Tie your choice to one skill, financial constraint or risk in your business."
+  ],
+  "apply/73": [
+    "Apply the same two measures to each route. After the change, revise one comparison and say whether it changes your decision."
+  ],
+  "apply/74": [
+    "Cite the sample or source, offer another reason for the pattern and ask a question that could test both explanations fairly."
+  ],
+  "apply/75": [
+    "For the cup trial compare actual returns to break-even use. A supplier might raise transport. Check a second measure such as water use."
+  ],
+  "apply/76": [
+    "Give the source and date, quote one finding, signal where prediction begins and respond to a plausible counterexample."
+  ],
+  "apply/77": [
+    "Ask the listener to name the supporting detail for each task. Redeliver the weakest link between a figure, a claim and your conclusion."
+  ],
+  "apply/78": [
+    "Restate the objection, confirm your reading and answer that point with one concrete example. Check that the listener now agrees on the meaning."
+  ],
+  "apply/b1": [
+    "Beispiel im März mit Barverkauf 100, Zielverkauf 200 und Kredit 500. Erlös 300, Geldzufluss 600. April bei Zahlungseingang +200 Geld, kein neuer Erlös."
+  ],
+  "apply/b2": [
+    "Zahlung an Lieferanten verringert Bank im Haben. Einzug von 300 € erhöht Bank im Soll, Forderungen sinken im Haben. Kein neuer Ertrag."
+  ],
+  "apply/79": [
+    "Betriebliche Frage, Auftraggeber, erreichbares Ergebnis, Abgrenzung, Datenfreigabe und Termine belegen. Ohne Bestätigung bleibt es ein Entwurf."
+  ],
+  "apply/80": [
+    "Verweise auf Fundstelle und Berechnung. Kann ein Leser das Ergebnis reproduzieren und eine Grenze der Übertragbarkeit benennen?"
+  ],
+  "apply/81": [
+    "Folge drei Verweisen bis zum richtigen Anhang. Addiere alle Protokollstunden neu. Stimmen Summe auf der letzten Seite und Checkliste?"
+  ],
+  "apply/82": [
+    "5 bis 6 Minuten. Zuhörer nennt Empfehlung, zentrale Zahl mit Quelle und eine Grenze. Prüfe, welche Folie seine Antwort stützt."
+  ],
+  "apply/83": [
+    "Ordne jedem Beleg einen Begriff und eine Entscheidung zu. Rechne oder begründe nach der Änderung neu. Prüfe die alten Annahmen."
+  ],
+  "apply/84": [
+    "Einkauf 100 netto + 20 Vorsteuer. Ohne Abzug bleiben 20. Bei 2 % Skonto werden 117,60 gezahlt, 19,60 Vorsteuer bleiben."
+  ],
+  "apply/85": [
+    "Prüfe Nutzungsbeginn, Folgeperiode, Inventurwert und unsichere Verpflichtung einzeln. Zeige je die Rechnung und den Abschlussansatz."
+  ],
+  "apply/86": [
+    "30/70 m² teilen 1 000 € in 300/700 €. Gewinnschwelle = Fixkosten ÷ positiver Stückdeckungsbeitrag. Gleiche Kosten für beide Preise ansetzen."
+  ],
+  "apply/87": [
+    "SV- und Steuerbasis getrennt belegen. Von brutto über die angegebenen Abzüge zum Netto rechnen. Vorschüsse bei der Auszahlung abgleichen."
+  ],
+  "apply/88": [
+    "Prüfe Ware, Menge, Preis und Termin im Wortlaut. Nenne genau eine Abweichung und erbitte schriftliche Klärung vor der Ausführung."
+  ],
+  "apply/89": [
+    "Sind Ziel, Befugnisse, Termin und Rückmeldung klar? Begründe den Spielraum mit Erfahrung, Zeitdruck und Fehlerfolgen."
+  ],
+  "apply/90": [
+    "Vier Meldebestände = Tagesverbrauch × jeweilige Lieferzeit + Reserve. Fracht in den Bezugspreis einrechnen. Vergleiche auch das Ausfallrisiko."
+  ],
+  "apply/91": [
+    "Etwa Familienbox und längeres Abholfenster statt Frühzug-Paket. Begründe beides mit dem Wochenendbedarf. Prüfe Verkäufe und Restmengen."
+  ],
+  "apply/92": [
+    "Beide Zahlungsreihen auf denselben Zeitpunkt abzinsen. Annahme ändern und neu rechnen. Den größten Fehlbetrag aus kumulierten Zahlungen bestimmen."
+  ],
+  "apply/g0": [
+    "Nenne für jede Aussage die Quelle. Beispiel „Die Kundin sagt, die Ware fehle. Den Versand habe ich im System geprüft.“"
+  ],
+  "apply/g1": [
+    "„Er kommt“ wird „er komme“. Bei „sie kommen“ ist die Form gleich, daher etwa „sie kämen“. Kennzeichne den Bericht eindeutig."
+  ],
+  "apply/g2": [
+    "„Hätte ich gebucht, wäre ich gestern gefahren“ und „… wäre ich jetzt dort“. Prüfe Form und Zeitangabe der Folge."
+  ],
+  "apply/g3": [
+    "„Mira prüft die Liste“ und „Die Liste wird von Mira geprüft“. Streiche probeweise die handelnde Person. Welche Information geht verloren?"
+  ],
+  "apply/g4": [
+    "„Der Kollege, dessen Plan gilt, …“ zeigt Zugehörigkeit. „Der Kollege, dem ich helfe, …“ verlangt Dativ durch „helfen“."
+  ],
+  "apply/g5": [
+    "„Worauf wartest du?“ gegenüber „Auf wen wartest du?“ Prüfe bei allen drei Verben feste Präposition und Kasus."
+  ],
+  "apply/g6": [
+    "Etwa „einen erfahrenen Leiter“ und „mit einem erfahrenen Leiter“. Bestimme erst den Fall, dann Artikel und Adjektivendung."
+  ],
+  "apply/g7": [
+    "„Wann kommt er?“ → „Sie fragt, wann er kommt.“ „Kommt er?“ → „Sie fragt, ob er kommt.“ Prüfe Komma und Verb am Ende."
+  ],
+  "apply/g8": [
+    "„Sie prüft sowohl Text als auch Zahlen.“ / „Sie wird sowohl prüfen als auch kürzen.“ Prüfe, ob die verbundenen Teile gleichrangig sind."
+  ],
+  "apply/g9": [
+    "„Obwohl es regnet, gehen wir.“ / „Es regnet. Dennoch gehen wir.“ Der unerwartete Schritt bleibt derselbe. Prüfe die Verbposition."
+  ],
+  "apply/g10": [
+    "„Die Maschine stand. Zuvor war eine Sicherung ausgefallen. Während wir warteten, klingelte das Telefon.“ Prüfe die zeitliche Reihenfolge."
+  ],
+  "apply/g11": [
+    "„Die von Mia verfasste Notiz“ → „die Notiz, die Mia verfasst hat“. Prüfe Zeit, handelnde Person und Bezug des Relativpronomens."
+  ],
+  "apply/g12": [
+    "„Nach Durchführung der Prüfung“ → „Nachdem wir geprüft hatten“. Benenne Handelnde und Zeitpunkt. Welcher Fachausdruck bleibt präziser?"
+  ],
+  "apply/g13": [
+    "„Ich lese, um zu lernen.“ / „Ich lese vor, damit ihr folgen könnt.“ Prüfe bei jedem Ziel, wer handeln soll."
+  ],
+  "apply/g14": [
+    "„Sie plant, früher zu gehen.“ Die Gruppe ist satzwertig. „Sie scheint zu schlafen.“ Hier bilden die Verben gemeinsam das Prädikat."
+  ],
+  "apply/g15": [
+    "„Mia, die das Team leitet, spricht.“ → „Mia, die Teamleiterin, spricht.“ Zwei Kommas bleiben. Prüfe den Verlust an Zeitinformation."
+  ],
+  "apply/v1": [
+    "Atrodi, kas veic darbību un ko dara. Vai ir viens centrs ar vairākiem izteicējiem vai vairākas teikuma daļas? Pamato katru komatu."
+  ],
+  "apply/v2": [
+    "«Anna raksta. Es atbildu Annai. Mēs runājam par Annu.» Pārbaudi jautājumus «kas?», «kam?», «par ko?»."
+  ],
+  "apply/l0": [
+    "«Ja saņemšu ziņu, piezvanīšu rīt.» / «Piezvanīšu rīt, ja saņemšu ziņu.» Abos variantos rīt notiks zvans."
+  ],
+  "apply/l1": [
+    "«Ziņa, kuru gaidījām, pienāca.» Bez palīgteikuma paliek «Ziņa pienāca». Pārbaudi abus komatus."
+  ],
+  "apply/l2": [
+    "«Kad gāju mājās, satiku draugu.» → «Ejot mājās, satiku draugu.» Abas darbības veic viena un tā pati persona."
+  ],
+  "apply/l3": [
+    "«Manuprāt, līs.» / «Varbūt līs.» / «Diemžēl līs.» Pārbaudi, kurš vārds ir iespraudums."
+  ],
+  "apply/l4": [
+    "«Kolēģi, nāciet!» / «Nāciet, kolēģi!» Salīdzini ar «Kolēģi nāk». Pēdējā teikumā nosaukts darītājs."
+  ],
+  "apply/l5": [
+    "«Piedāvājam gan atlaides, gan dāvanas.» / «Mēs gan lasām, gan rakstām.» Saikli liec pirms katra vienlīdzīgā locekļa."
+  ],
+  "apply/l6": [
+    "«Man jālasa ziņojums. Mums jālasa ziņojumi.» Darītājs ir datīvā, lietas nosaukums ir nominatīvā."
+  ],
+  "apply/l7": [
+    "«Ar kolēģi eju līdz stacijai. Bez kolēģiem eju līdz mājām.» Pārbaudi prievārdu saistījumu vienskaitlī un daudzskaitlī."
+  ],
+  "apply/l8": [
+    "«Kavēju, jo lija.» / «Kavēju lietus dēļ.» Komats atdala palīgteikumu. Pirms «dēļ» pārbaudi ģenitīvu."
+  ],
+  "apply/l9": [
+    "«Nopirku jaunu somu. Šajā somā ir kabata. Jaunā soma ir viegla.» Pārbaudi, vai lasītājs pazīst priekšmetu."
+  ],
+  "apply/l10": [
+    "«Anna strādā. Mēs palīdzam Annai. Aicinām Annu ciemos.» Pārbaudi nominatīvu, datīvu un akuzatīvu."
+  ],
+  "apply/l11": [
+    "«Iedams domāju.» / «Iedami runājām.» Salīdzini ar «iedama» un «iedamas». Pieskaņo formu darītājiem."
+  ],
+  "apply/l12": [
+    "«Rēķinu pārbaude» → «Pārbaudu rēķinus.» Vai visos trīs piemēros darbība un tās objekts ir saglabāti?"
+  ],
+  "apply/l13": [
+    "«Rūpīga pārbaude» → «Viņa rūpīgi pārbaudīja.» Pārbaudi, kurš vārds katrā variantā atbild uz jautājumu «kā?»."
+  ],
+  "apply/l14": [
+    "«Pabeigšu darbu.» / «Gribētu pabeigt darbu.» / «Ja būtu laiks, pabeigtu darbu.» Nošķir apņemšanos, vēlmi un nosacījumu."
+  ],
+  "apply/l15": [
+    "«Redzēju …», «Anna teica, ka …», «Tāpēc secinu …». Vai lasītājs saprot, kas redzēts, kas dzirdēts un kas secināts?"
+  ],
+  "apply/l16": [
+    "Katram izteikumam norādi vārdnīcas šķirkli. Salīdzini rakstību un nozīmi ar savu piemēru. Pārbaudi arī kontekstu."
+  ],
+  "apply/l17": [
+    "Maini vārda formu, lai apšaubāmā skaņa būtu skaidrāk dzirdama. Katram vārdam salīdzini sakni un galotni ar vārdnīcu."
+  ],
+  "apply/l18": [
+    "«Es paņēmu savu somu.» → «Viņa paņēma savu somu.» Pārbaudi, kam pieder soma un uz kuru personu attiecas «savu»."
+  ],
+  "apply/l19": [
+    "«Izvēlos izdevīgāko iespēju.» / «Dodu priekšroku izdevīgākajai iespējai.» Salīdzini akuzatīvu ar datīvu un pamato izvēli."
+  ],
+  "mission/de0/follow0": [
+    "Ruhe anerkennen und ruhige Lernabende mit fester Schlusszeit vorschlagen."
+  ],
+  "mission/de0/follow1": [
+    "Ich-Perspektive durch eine sachliche Angabe von Zeit und Zielgruppe ersetzen."
+  ],
+  "mission/de0/follow2": [
+    "Betroffene Gruppe nennen und den umsetzbaren Kompromiss zeigen."
+  ],
+  "mission/de1/follow0": [
+    "„Hängt ab“ bzw. „falls“ benennt die Bedingung für den Test."
+  ],
+  "mission/de1/follow1": [
+    "Behalte fünf von acht und die Raumfrage. Erkläre „Probelauf“ als Test."
+  ],
+  "mission/de1/follow2": [
+    "Der Raum wäre verfügbar. Die fünf Absichten bleiben noch keine Zusagen."
+  ],
+  "mission/de2/follow0": [
+    "Eine faire Schwimmpause zulassen und eine überprüfbare Grenze nennen."
+  ],
+  "mission/de2/follow1": [
+    "Zur selben Uhrzeit freie und ungenutzte Liegen vor und nach der Regel zählen."
+  ],
+  "mission/de2/follow2": [
+    "Pointierte Wertung und eigene Forderung entfernen, Beobachtung beibehalten."
+  ],
+  "mission/de3/follow0": [
+    "Zugang wäre leichter. Kosten für Geräte und Support bleiben zu prüfen."
+  ],
+  "mission/de3/follow1": [
+    "Auswahl und Rücklauf prüfen, bevor man auf die ganze Schule schließt."
+  ],
+  "mission/de3/follow2": [
+    "Ersparnis und Aktualisierung gegen den fehlenden eigenen Zugang abwägen."
+  ],
+  "mission/de4/follow0": [
+    "Druck durch die Schlussfrage könnte überfordern. Belege die Lesart am Text."
+  ],
+  "mission/de4/follow1": [
+    "Eins, zehn, elf veranschaulichen die Steigerung und den nächsten Bedarf."
+  ],
+  "mission/de4/follow2": [
+    "Die Bitte nennt die Handlung. Die offene Frage lädt zur eigenen Antwort ein."
+  ],
+  "mission/de5/follow0": [
+    "Ein Ich eröffnet eine Sicht. Auch diese kann lückenhaft oder unzuverlässig sein."
+  ],
+  "mission/de5/follow1": [
+    "Das Zurückstellen bliebe als Abschluss. Der sichtbare Zweifel entfiele."
+  ],
+  "mission/de5/follow2": [
+    "Der feste Freitag schafft eine Erwartung, gegen die das „Heute“ verstößt."
+  ],
+  "mission/de6/follow0": [
+    "Versuchszeiten begrenzen, Ansprechperson nennen, Lärm danach auswerten."
+  ],
+  "mission/de6/follow1": [
+    "Sorge aufgreifen, Aufsicht und Probezeit vor dem Appell klären."
+  ],
+  "mission/de6/follow2": [
+    "Eine Behauptung setzt die Position gleich, die Frage lädt zum Mitdenken ein."
+  ],
+  "mission/de7/follow0": [
+    "Kennzeichne den Satz mit deinem Urteil und dem Kriterium für die Leitung."
+  ],
+  "mission/de7/follow1": [
+    "Vier Wochen Vorlauf erleichtern Betreuung, sofern spätere Änderungen begrenzt sind."
+  ],
+  "mission/de7/follow2": [
+    "Nenne erst den Plan ohne Urteil, dann die Bewertung samt Maßstab."
+  ],
+  "mission/de8/follow0": [
+    "Aktive Mitglieder in beiden Monaten eindeutig zählen und vergleichen."
+  ],
+  "mission/de8/follow1": [
+    "Begründet kürzen. Zahlen, Vergleichszeitraum und Aussagegrenze müssen bleiben."
+  ],
+  "mission/de8/follow2": [
+    "„Von April bis Mai nahmen die Ausleihen um 45 zu.“ Mitgliederzahl bleibt offen."
+  ],
+  "mission/de9/follow0": [
+    "„Mila schrieb Anna. Mila kommt früher, um das Lager aufzusperren.“"
+  ],
+  "mission/de9/follow1": [
+    "Namen wiederholen, wenn „sie“ auf zwei mögliche Personen verweist."
+  ],
+  "mission/de9/follow2": [
+    "Ohne Infinitivgruppe fehlt der Zweck des früheren Kommens."
+  ],
+  "mission/de10/follow0": [
+    "Kürze Wiederholungen, erhalte Argument und Bezug. Prüfe 270 bis 330 Wörter."
+  ],
+  "mission/de10/follow1": [
+    "Ein zu kurzer Brief ohne Stellungnahme gefährdet die gesamte Klausur."
+  ],
+  "mission/de10/follow2": [
+    "Jedem Operator einen Satz zuordnen und beide Wortbereiche nachprüfen."
+  ],
+  "mission/de11/follow0": [
+    "„Hof im Juli nur bei Bauabschluss. Das Budget fürs Fest ist noch offen.“"
+  ],
+  "mission/de11/follow1": [
+    "Nur die Baubedingung entfällt. Die Finanzierung bleibt ungeklärt."
+  ],
+  "mission/de11/follow2": [
+    "„Hoffest im Juli gesichert“ unterschlägt Baubedingung und offenes Budget."
+  ],
+  "mission/en0/follow0": [
+    "Offer the missing passes by email by 6 pm. Check the address and whether that is soon enough."
+  ],
+  "mission/en0/follow1": [
+    "Confirm the collector’s name, booking and two missing passes before handover."
+  ],
+  "mission/en0/follow2": [
+    "Offer written confirmation that all four places were paid for and no further charge is due."
+  ],
+  "mission/en1/follow0": [
+    "Tomorrow is too late. Explain the free exit today and confirm the tram stop suits them."
+  ],
+  "mission/en1/follow1": [
+    "State the €8 change cost. Check its basis instead of inventing a reason."
+  ],
+  "mission/en1/follow2": [
+    "Ask about walking distance and check access to the early exit before promising it."
+  ],
+  "mission/en2/follow0": [
+    "With props on site, six tickets cost €90 and save €30. Confirm the loan."
+  ],
+  "mission/en2/follow1": [
+    "Train tickets leave €10 for props. Check a free loan or transport within that limit."
+  ],
+  "mission/en2/follow2": [
+    "Recalculate for four tickets plus the other two journeys and moving the props."
+  ],
+  "mission/en3/follow0": [
+    "The post reached 50 once. Check time to sign up and actual attendance before promising seats."
+  ],
+  "mission/en3/follow1": [
+    "Audience interest could affect conversion. Compare the groups before crediting the channel."
+  ],
+  "mission/en3/follow2": [
+    "Randomly split comparable contacts, use the same offer and measure the same time window."
+  ],
+  "mission/en4/follow0": [
+    "Offer a correction window and tell night workers who will amend the record."
+  ],
+  "mission/en4/follow1": [
+    "Respect the objection. A story may identify someone even without a name."
+  ],
+  "mission/en4/follow2": [
+    "Invite speakers to check the draft and agree what may be shared before release."
+  ],
+  "mission/en5/follow0": [
+    "Check which site will print this order. Ask for evidence from that site."
+  ],
+  "mission/en5/follow1": [
+    "Name a local benefit and weigh it against the €80 difference and working conditions."
+  ],
+  "mission/en5/follow2": [
+    "Compare the €80 saving with the impact and likelihood of missing the deadline."
+  ],
+  "mission/en6/follow0": [
+    "Offer a morning or lunch run, or agree on separate sessions with a shared check-in."
+  ],
+  "mission/en6/follow1": [
+    "Set a review date. Use missed sessions, sleep or shift clashes to adjust the plan."
+  ],
+  "mission/en6/follow2": [
+    "Give precise availability, protect the family evening and suggest a workable alternative."
+  ],
+  "mission/en7/follow0": [
+    "Views measure reach. They add no new observations of service quality."
+  ],
+  "mission/en7/follow1": [
+    "Acknowledge the experience, ask what happened and explain the limits of one case."
+  ],
+  "mission/en7/follow2": [
+    "Compare complaints per passenger over similar periods. Raw totals may mislead."
+  ],
+  "mission/en8/follow0": [
+    "Recalculate extra distance and loading time. Count reuse and losses as well."
+  ],
+  "mission/en8/follow1": [
+    "Set a return window based on normal trip times. Track late returns separately."
+  ],
+  "mission/en8/follow2": [
+    "Include washing, manufacture and return travel per delivery, even if they cost less."
+  ],
+  "mission/en9/follow0": [
+    "Acknowledge the impact and check an alternative breakfast or remedy you can authorise."
+  ],
+  "mission/en9/follow1": [
+    "Check the official timetable, document the discrepancy and ask a supervisor to resolve it."
+  ],
+  "mission/en9/follow2": [
+    "State the wrong time, the call back, the updated note and how you will prevent a repeat."
+  ],
+  "mission/en10/follow0": [
+    "Recognise 30 extra repairs while explaining the rate fell by ten percentage points."
+  ],
+  "mission/en10/follow1": [
+    "Check the main reasons repairs fail before choosing parts over tools or training."
+  ],
+  "mission/en10/follow2": [
+    "Say 6 out of 10 last year and 5 out of 10 now, despite 30 more repairs."
+  ],
+  "mission/en11/follow0": [
+    "Ask how much time is needed and propose a second round open to everyone."
+  ],
+  "mission/en11/follow1": [
+    "Agree on a moderator, a speaking order and a way to restore lost time."
+  ],
+  "mission/en11/follow2": [
+    "Offer a deadline and a way to include the written point in the meeting and response."
+  ],
+  "mission/bw0/follow0": [
+    "Etwa für 30 Stück die Lieferzahlung bis nach dem nächsten gesicherten Zufluss stunden."
+  ],
+  "mission/bw0/follow1": [
+    "39 Interessierte reichen für 30 Verkäufe. Es bleiben 620 €, also 30 € zu wenig."
+  ],
+  "mission/bw0/follow2": [
+    "Liquidität vor Fälligkeit melden. Der Rohertrag allein deckt keine Rechnung."
+  ],
+  "mission/bw1/follow0": [
+    "Acht Werktage brauchen 24 Stück. Bei 23 fehlt ohne Ersatz ein Schlauch."
+  ],
+  "mission/bw1/follow1": [
+    "Gleiche Wochentage vergleichen. Verbrauch pro Öffnungstag statt Monatssummen prüfen."
+  ],
+  "mission/bw1/follow2": [
+    "Die Schwelle bestimmt den Zeitpunkt. Lagerplatz, Kosten und Bedarf bestimmen die Menge."
+  ],
+  "mission/bw2/follow0": [
+    "Bedingungen abgleichen und einen gemeinsamen Test mit gleichem Lastprofil vorschlagen."
+  ],
+  "mission/bw2/follow1": [
+    "Kompatibilität und Laufzeit für volle sechs Stunden vor dem Einsatz nachweisen."
+  ],
+  "mission/bw2/follow2": [
+    "Rückmeldefrist setzen und parallel Ersatzgeräte für die drei Ausfälle sichern."
+  ],
+  "mission/bw3/follow0": [
+    "Doppelte Kontakte gesondert kennzeichnen und Teilnahmen nur einmal zählen."
+  ],
+  "mission/bw3/follow1": [
+    "Kosten je neuem Mitglied messen, das etwa nach sechs Monaten noch aktiv ist."
+  ],
+  "mission/bw3/follow2": [
+    "Bei 40 € Zusatzkosten wäre Gleichstand mit 10 € je Teilnahme. Mehr kippt den Vergleich."
+  ],
+  "mission/bw4/follow0": [
+    "Eine eingewiesene dritte Person für 20 Minuten einplanen. Sam bleibt bei der Technik."
+  ],
+  "mission/bw4/follow1": [
+    "Vertretung lässt einen realistischen Probelauf ohne Hilfe gelingen."
+  ],
+  "mission/bw4/follow2": [
+    "Prüfe für jedes Zeitfenster die gleichzeitig nötigen Qualifikationen."
+  ],
+  "mission/bw5/follow0": [
+    "Netto sinkt auf 125 € je Person, zusammen 250 €. Der Aufwand bleibt 370 €."
+  ],
+  "mission/bw5/follow1": [
+    "Insgesamt 40 € Abzüge plus 70 € Zusatzkosten erklären 110 € Unterschied."
+  ],
+  "mission/bw5/follow2": [
+    "Vereinbarung, Zeiten und aktuelle Abrechnungsvorgaben samt Nebenkosten abgleichen."
+  ],
+  "mission/bw6/follow0": [
+    "600 − 450 = 150 € offene Forderung. Der Erlös bleibt 600 €."
+  ],
+  "mission/bw6/follow1": [
+    "Bank 600 € an Leistungserlöse 600 € im steuerfreien Rechenmodell."
+  ],
+  "mission/bw6/follow2": [
+    "Ausgangsrechnung und Kontoauszug über Betrag und Referenz zusammenführen."
+  ],
+  "mission/bw7/follow0": [
+    "Die Schuld und damit die Überweisung betragen brutto 180 €. Die Vorsteuer getrennt führen."
+  ],
+  "mission/bw7/follow1": [
+    "Ohne Abzug zählt im Modell der gesamte Bruttobetrag von 180 € zum Aufwand."
+  ],
+  "mission/bw7/follow2": [
+    "Positionen nach Steuersatz trennen und die jeweiligen Nettobasen prüfen."
+  ],
+  "mission/bw8/follow0": [
+    "Buchwert folgt dem Plan. Zustand und Nachfrage bestimmen den Marktpreis mit."
+  ],
+  "mission/bw8/follow1": [
+    "5 000 ÷ 3 ≈ 1 666,67 € pro vollem Jahr. Rundung im letzten Jahr ausgleichen."
+  ],
+  "mission/bw8/follow2": [
+    "Einsatzstunden, Wartungsdaten und Erfahrungen mit ähnlichen Vitrinen vergleichen."
+  ],
+  "mission/bw9/follow0": [
+    "800 € weniger Erlös senken das alte Ergebnis um 800 €. Die Zahlung bleibt gleich."
+  ],
+  "mission/bw9/follow1": [
+    "Bei abgeschlossener Leistung gehören alle 1 200 € ins alte Jahr. Keine Abgrenzung."
+  ],
+  "mission/bw9/follow2": [
+    "Zeitraum November bis April und gleichmäßige Leistung rechtfertigen 200 € je Monat."
+  ],
+  "mission/bw10/follow0": [
+    "Ohne zusätzliche Miete und bei freier Kapazität bleiben 60 × 2 = 120 € Beitrag."
+  ],
+  "mission/bw10/follow1": [
+    "3 + 140/60 = 5,333… €. Auf 5,34 € aufrunden. Bei 5,33 € fehlen 20 Cent."
+  ],
+  "mission/bw10/follow2": [
+    "Stammkunden könnten den Sonderpreis verlangen. Prüfe die Folgen für den Deckungsbeitrag."
+  ],
+  "mission/bw11/follow0": [
+    "Buchungen mit Zeitprotokollen abgleichen und Überschneidungen prüfen."
+  ],
+  "mission/bw11/follow1": [
+    "1 200 € geteilt durch weniger Stunden erhöht den Satz, etwa 15 € bei 80 Stunden."
+  ],
+  "mission/bw11/follow2": [
+    "Gerätekosten direkt zuordnen und nur gemeinsame Kosten nach Stunden verteilen."
+  ],
+  "mission/bw12/follow0": [
+    "Die Quote beschreibt die Kapitalstruktur. Prüfe verfügbare Mittel am Fälligkeitstag."
+  ],
+  "mission/bw12/follow1": [
+    "Bankstand, offene Posten, Fälligkeiten, Kreditplan und erwartete Einzahlungen prüfen."
+  ],
+  "mission/bw12/follow2": [
+    "15 000 ÷ 33 000 ≈ 45,45 %. Das Ziel wird knapp erreicht."
+  ],
+  "mission/bw13/follow0": [
+    "Nach 5 000 € fehlen bis 9 000 € noch 4 000 € im dritten Jahr."
+  ],
+  "mission/bw13/follow1": [
+    "Zeige, welche Überstunde oder Fremdrechnung tatsächlich entfällt."
+  ],
+  "mission/bw13/follow2": [
+    "Auch spätere Rückflüsse, Laufzeit und Risiko vergleichen, etwa mit dem Kapitalwert."
+  ],
+  "mission/bw14/follow0": [
+    "25 vollständige Fälle ausweisen, fünf fehlende erklären und mögliche Verzerrung prüfen."
+  ],
+  "mission/bw14/follow1": [
+    "Abnahme mit dem Auftraggeber anhand eines messbaren, vorher vereinbarten Ziels."
+  ],
+  "mission/bw14/follow2": [
+    "Zusätzlich Beginn und Ende der aktiven Arbeit erfassen, Unterbrechungen trennen."
+  ],
+  "mission/bw15/follow0": [
+    "Freigegebene Druckdatei und bestätigter Drucktermin bis Ende von Tag 2."
+  ],
+  "mission/bw15/follow1": [
+    "Druck bis Tag 6 bleibt möglich. Ankunft nach einem Fahrtag erst an Tag 7."
+  ],
+  "mission/bw15/follow2": [
+    "Projektleitung früh informieren. 20 € mehr freigeben lassen oder Umfang anpassen."
+  ],
+  "mission/bw16/follow0": [
+    "Beschwerden je 100 Verkäufe bleiben messbar. Der Anteil betroffener Verkäufe ist offen."
+  ],
+  "mission/bw16/follow1": [
+    "Quoten gleicher Produkte vor und nach der Schulung bei gleichem Zeitraum prüfen."
+  ],
+  "mission/bw16/follow2": [
+    "Anonymisierte Summen, Zeiträume und Formel zeigen. 8/100 gegen 6/150 prüfen."
+  ],
+  "mission/bw17/follow0": [
+    "35 × 6 = 210 € decken maximal 210 € zusätzliche Schichtkosten."
+  ],
+  "mission/bw17/follow1": [
+    "Tages- und Wochenmengen mit ähnlichen Tagen vergleichen, frühere Stunden einbeziehen."
+  ],
+  "mission/bw17/follow2": [
+    "Prüfe etwa Arbeitszeit und Zuschläge anhand der geltenden Vereinbarung."
+  ],
+  "mission/bw18/follow0": [
+    "Abgabedatei eindeutig versionieren und Seiten der Druckprobe mit der geprüften PDF vergleichen."
+  ],
+  "mission/bw18/follow1": [
+    "Freigabe, zulässige Daten, Anonymisierung, Zugriff und Löschfrist vorab klären."
+  ],
+  "mission/bw18/follow2": [
+    "Datiertes Tätigkeitsprotokoll mit Auswertungsdatei und Arbeitsschritten abgleichen."
+  ],
+  "talk/talk-1": [
+    "Compare February 31% with July 91% occupancy. Link winter demand to staffing. Summer bookings alone cannot forecast winter sales."
+  ],
+  "follow/talk-1/0": [
+    "Explain how sharing shuttle costs could help a small hotel. Ask about break-even bookings."
+  ],
+  "follow/talk-1/1": [
+    "Ask firms for dated expressions of interest, then compare actual paid bookings."
+  ],
+  "follow/talk-1/2": [
+    "Adapt shuttle or train times and check how guests can stay two nights and return."
+  ],
+  "talk/talk-2": [
+    "Bikes took 58 minutes versus diesel's 76. Check reliability on wet days and capacity before promising delivery by eight."
+  ],
+  "follow/talk-2/0": [
+    "Check load, deadlines and vehicle capacity before splitting routes."
+  ],
+  "follow/talk-2/1": [
+    "Time alone omits energy source, loads and return trips. Compare emissions per delivery."
+  ],
+  "follow/talk-2/2": [
+    "Acknowledge the delay, give a checked time and agree on a fallback."
+  ],
+  "talk/talk-3": [
+    "Compare 41 social orders with 24 fair orders. Compare margin after costs, identify overlapping contacts and track repeat orders."
+  ],
+  "follow/talk-3/0": [
+    "Test whether larger margins or later repeat orders cover the extra cost."
+  ],
+  "follow/talk-3/1": [
+    "Acknowledge the leak, offer a remedy and move order details to a private channel."
+  ],
+  "follow/talk-3/2": [
+    "Link first and repeat orders over equal follow-up windows by channel."
+  ],
+  "talk/talk-4": [
+    "Of 80 forms, 42 mention timing and 19 stairs. Allow overlapping responses. Address people excluded by the current meeting."
+  ],
+  "follow/talk-4/0": [
+    "Consider shared devices and offer a private route accessible offline."
+  ],
+  "follow/talk-4/1": [
+    "People could mention several barriers. The 84 mentions came from 80 forms."
+  ],
+  "follow/talk-4/2": [
+    "Use an explicit criterion, say who remains excluded and plan a second step."
+  ],
+  "talk/talk-5": [
+    "B reports overtime on 47% of orders versus C's 18%. Check late buyer changes and interview privacy before judging conditions."
+  ],
+  "follow/talk-5/0": [
+    "Consider under-reporting and order mix. Check hours and confidential accounts."
+  ],
+  "follow/talk-5/1": [
+    "Compare stock urgency with overtime risk. Give a realistic alternative to rushing."
+  ],
+  "follow/talk-5/2": [
+    "Use an independent interviewer away from supervisors and protect identities."
+  ],
+  "talk/talk-6": [
+    "Repair quality scored 91/100 versus 46 for quote speed. Compare improved booking processes with sharing control and capital."
+  ],
+  "follow/talk-6/0": [
+    "Give a decision such as major borrowing and a reason for joint consent."
+  ],
+  "follow/talk-6/1": [
+    "Test a faster quoting process and track time to quote before buying tools."
+  ],
+  "follow/talk-6/2": [
+    "Specify deliverables, dates, currency and decision authority in a formal document."
+  ],
+  "talk/talk-7": [
+    "Friday completion was 88% versus recordings at 61%. Account for choice and paid time. Measure an actual software task later."
+  ],
+  "follow/talk-7/0": [
+    "Self-selection and protected study time differ. Completion alone misses skill use."
+  ],
+  "follow/talk-7/1": [
+    "Move one practice slot around the shift and set a realistic catch-up point."
+  ],
+  "follow/talk-7/2": [
+    "Offer an anonymised work sample with a task, method and checkable outcome."
+  ],
+  "talk/talk-8": [
+    "Contrast 8,400 clip views with 920 clarification views. Verify the omitted context and include access concerns from visitors."
+  ],
+  "follow/talk-8/0": [
+    "Views indicate exposure. Ask a sample what they understood and believed."
+  ],
+  "follow/talk-8/1": [
+    "Seek consent for paraphrasing and remove identifying details."
+  ],
+  "follow/talk-8/2": [
+    "Compare the audiences reached and offer to distribute a correction alongside the clip."
+  ],
+  "talk/talk-9": [
+    "Within seven days, returns were 48% at the station and 82% at the university. Check reuse, washing and transport per drink."
+  ],
+  "follow/talk-9/0": [
+    "Track returns after 14 days for the same issue cohort and compare both windows."
+  ],
+  "follow/talk-9/1": [
+    "Allocate costs by expected benefits to the chain and station. Propose a trial."
+  ],
+  "follow/talk-9/2": [
+    "State a location, observed return rate and time window. Avoid unsupported green claims."
+  ],
+  "talk/talk-10": [
+    "83% met the interview standard versus 44% on calls. Define a shared task, observable criteria and one week-one support session."
+  ],
+  "follow/talk-10/0": [
+    "Distinguish a core minimum from a trainable skill and set a follow-up check."
+  ],
+  "follow/talk-10/1": [
+    "Acknowledge the frustration, clarify the issue and agree on a next step."
+  ],
+  "follow/talk-10/2": [
+    "Compare observations from real calls after six months under similar workloads."
+  ],
+  "presentation/de/de-paket-1": [
+    "20 von 40 Plätzen buchbar, 96 von 356 Reservierungen ungenutzt. Abgewiesene fehlen. Vier Wochen z. B. Freigabe mit Kulanz testen und Abweisungen zählen."
+  ],
+  "presentation/de/de-paket-1/1": [
+    "Zitiere die Abwägung und ergänze den schwächeren Einwand mit einem konkreten Beispiel."
+  ],
+  "presentation/de/de-paket-1/2": [
+    "Zitiere die Anrede oder eine Zumutung im Brief. Erkläre die Wirkung auf Menschen mit festen Zeiten."
+  ],
+  "presentation/de/de-paket-1/3": [
+    "Würdige den Gleichbehandlungseinwand und nenne in der Neufassung eine überprüfbare Ausnahmeregel."
+  ],
+  "presentation/de/de-paket-2": [
+    "Runde vor Lösung, 14 auf 9 Fehler, größere Etiketten, Paketmenge unbekannt. Vergleiche Fehler je Sendung bei vergleichbaren Bedingungen. Nenne beide Erfahrungen."
+  ],
+  "presentation/de/de-paket-2/1": [
+    "Trenne Quellenbericht und Wertung an einem wörtlichen Beispiel und überarbeite den Satz."
+  ],
+  "presentation/de/de-paket-2/2": [
+    "Verbinde ein Zitat aus der Rede mit der beabsichtigten Wirkung auf skeptische Zuhörer."
+  ],
+  "presentation/de/de-paket-2/3": [
+    "Schlage einen befristeten Test mit Zeitbudget, Rückmeldung und konkretem Appell vor."
+  ],
+  "presentation/de/de-paket-3": [
+    "Zehn Fahrten, eine Minute Gewinn. 74 Sekunden bei 20 Personen ohne Vorwert. „Alle“ verallgemeinert. Wäge Messzeit gegen eine vorzeitige Ausweitung ab."
+  ],
+  "presentation/de/de-paket-3/1": [
+    "Zeige die Textstelle und leite genau eine mögliche Wirkung aus ihrer Form ab."
+  ],
+  "presentation/de/de-paket-3/2": [
+    "Zitiere je einen Bericht und ein Urteil. Markiere das Wort, das den Maßstab erkennen lässt."
+  ],
+  "presentation/de/de-paket-3/3": [
+    "Greife das Hindernis auf und präzisiere eine Maßnahme für barrierefreien Zugang."
+  ],
+  "presentation/de/de-paket-4": [
+    "Drei-Minuten-Fassung ohne Frage und Pause. Deute z. B. Unsicherheit oder Nachdenken als Möglichkeiten. Vorführung und Onlinefreigabe unterscheiden."
+  ],
+  "presentation/de/de-paket-4/1": [
+    "Nenne Beobachtung, eigene Deutung und eine zweite Lesart, die ebenfalls zur Textstelle passt."
+  ],
+  "presentation/de/de-paket-4/2": [
+    "Belege den Übergang von der wiedergegebenen Position zum eigenen Urteil mit zwei Formulierungen."
+  ],
+  "presentation/de/de-paket-4/3": [
+    "Nenne eine überprüfbare Voraussetzung vor Veröffentlichung und begründe, wen sie schützt."
+  ],
+  "hall/E/0/0": [
+    "Restate your actual claim, name the condition and ask whether that resolves the misunderstanding."
+  ],
+  "hall/E/0/1": [
+    "Give a concrete risk, explain how to reduce it and check the listener's understanding."
+  ],
+  "hall/E/0/2": [
+    "Define the source's population and a group it leaves out. Correct your earlier claim."
+  ],
+  "hall/E/0/3": [
+    "Distinguish a target from a commitment and say when a date could be confirmed."
+  ],
+  "hall/E/1/0": [
+    "Name a stakeholder, explain their objection and respond to it."
+  ],
+  "hall/E/1/1": [
+    "Use one specific place or situation in Vienna and connect it to your argument."
+  ],
+  "hall/E/1/2": [
+    "Identify what you would drop, what you would protect and which outcome might change."
+  ],
+  "hall/E/1/3": [
+    "Name a limitation and explain how it narrows your conclusion."
+  ],
+  "hall/E/2/0": [
+    "Compare your proposal and one alternative on the same criterion."
+  ],
+  "hall/E/2/1": [
+    "Acknowledge the objection and offer a trade-off. Ask if it would work."
+  ],
+  "hall/E/2/2": [
+    "Identify an affected group, state a fairness criterion and adapt one action."
+  ],
+  "hall/E/2/3": [
+    "Explain the idea in plain words and check understanding with an example."
+  ],
+  "hall/DM/0/0": [
+    "Zitiere wörtlich, benenne die Aussage und erkläre, wie die Stelle sie stützt."
+  ],
+  "hall/DM/0/1": [
+    "Zeige ein Signal für die Zielgruppe und begründe dessen Wirkung."
+  ],
+  "hall/DM/0/2": [
+    "Zitiere die Mehrdeutigkeit und ersetze sie durch eine genaue Formulierung."
+  ],
+  "hall/DM/0/3": [
+    "Belege, welche zwei Gedanken verbunden sind und was der Übergang leistet."
+  ],
+  "hall/DM/1/0": [
+    "Stütze die zweite Lesart mit einer Textstelle und vergleiche sie mit deiner ersten."
+  ],
+  "hall/DM/1/1": [
+    "Nenne Stelle, Quelle und deinen präziseren Satz. Erhalte Einschränkungen."
+  ],
+  "hall/DM/1/2": [
+    "Nenne eine Behauptung, den fehlenden Beleg und die Folge für dein Urteil."
+  ],
+  "hall/DM/1/3": [
+    "Trenne Befund und Wertung sprachlich und nenne deinen Maßstab."
+  ],
+  "hall/DM/2/0": [
+    "Formuliere neu und begründe die geänderte Wortwahl, ohne den Inhalt zu verändern."
+  ],
+  "hall/DM/2/1": [
+    "Vergleiche alten und neuen Schluss an Zielgruppe und Textsorte."
+  ],
+  "hall/DM/2/2": [
+    "Erhalte alle Aufträge und zentralen Belege. Streiche zuerst Wiederholungen."
+  ],
+  "hall/DM/2/3": [
+    "Zeige am neuen Satz, wie Funktion und Zielgruppe die Wortwahl ändern."
+  ],
+  "hall/BP/0/0": [
+    "Nenne die betriebliche Entscheidung und belege ihren Nutzen mit einem Projektergebnis."
+  ],
+  "hall/BP/0/1": [
+    "Benenne mindestens zwei Beteiligte und ordne Nutzen sowie Aufwand zu."
+  ],
+  "hall/BP/0/2": [
+    "Grenze eigene Arbeit von gelieferten Daten ab. Zeige einen eigenen Arbeitsschritt."
+  ],
+  "hall/BP/0/3": [
+    "Ändere die zentrale Annahme und begründe, ob die Empfehlung kippt."
+  ],
+  "hall/BP/1/0": [
+    "Verfolge eine Zahl von der Folie über die Rechnung zum Originalbeleg."
+  ],
+  "hall/BP/1/1": [
+    "Nenne eine Gegenhypothese und ein Ergebnis, das die beiden unterscheidet."
+  ],
+  "hall/BP/1/2": [
+    "Erläutere Herkunft, Aktualität und Abgleich mit einem zweiten Beleg."
+  ],
+  "hall/BP/1/3": [
+    "Zeige eine Plausibilitätskontrolle und ihre Wirkung auf das Ergebnis."
+  ],
+  "hall/BP/2/0": [
+    "Begründe eine Kürzung mit Aufwand und Nutzen. Benenne das verbleibende Risiko."
+  ],
+  "hall/BP/2/1": [
+    "Nenne einen Schwellenwert oder Befund, der eine andere Entscheidung erfordert."
+  ],
+  "hall/BP/2/2": [
+    "Nenne Kennzahl, Ausgangswert, Ziel, Messzeitpunkt und Zuständigkeit."
+  ],
+  "hall/BP/2/3": [
+    "Begrenze die Aussage und nenne Daten, die für eine stärkere Aussage fehlen."
+  ],
+  "hall/BM/0/0": [
+    "Maschinen an Lieferverbindlichkeiten 600 €, dann Lieferverbindlichkeiten an Bank 600 €. Erst Bilanzverlängerung, dann Verkürzung."
+  ],
+  "hall/BM/0/1": [
+    "6 000 ÷ 3 = 2 000 € Aufwand je vollem Jahr. Anschaffung und Abschreibung haben getrennte Geldwirkungen."
+  ],
+  "hall/BM/0/2": [
+    "12 − 7 = 5 € Beitrag je Stück. 400 ÷ 5 = 80 Stück decken die Kosten. Bei 81 bleiben 5 € Gewinn."
+  ],
+  "hall/BM/0/3": [
+    "Beispiel mit 150 € brutto, 20 € Abzügen und 35 € Zusatzkosten. 130 € netto, 185 € Aufwand."
+  ],
+  "hall/BM/1/0": [
+    "Bestellung, Lieferschein und Lieferung abgleichen. Abweichung dokumentieren und zeitnah mit dem Lieferanten klären."
+  ],
+  "hall/BM/1/1": [
+    "Priorisiere Fristen, benenne Vertretung mit Befugnissen und überprüfe die Übergabe."
+  ],
+  "hall/BM/1/2": [
+    "Vergleiche Rabatt mit Kapitalbindung, Platzkosten und Wertverlustrisiko."
+  ],
+  "hall/BM/1/3": [
+    "Vergleiche Kosten je zusätzlichem Kauf und den Beitrag nach Werbekosten bei vergleichbaren Zielgruppen."
+  ],
+  "hall/BM/2/0": [
+    "Bei gleichem Stückbeitrag sinkt der Gesamtbeitrag um 20 %. Vergleiche Zahlungseingänge mit festen Raten."
+  ],
+  "hall/BM/2/1": [
+    "Etwa 1 000 € reine Tilgung senken Bank und Schuld, ohne Aufwand. Zinsen getrennt behandeln."
+  ],
+  "hall/BM/2/2": [
+    "Prüfe variable Kosten, Kapazität, Deckungsbeitrag und längerfristige Kostendeckung."
+  ],
+  "hall/BM/2/3": [
+    "Rechne Zahlungsplan und Wirtschaftlichkeit neu. Prüfe Finanzierung, Alternativen und Preisgrenze."
+  ],
+  "essay/de_note/change": [
+    "Die Obfrau erklärt am Dienstag, sie habe die Absage nicht selbst verschickt. Trenne Entscheiden und Versenden. Lass den tatsächlichen Versandweg offen."
+  ],
+  "essay/de_handover/change": [
+    "„Wäre die Liste früher geöffnet worden …“ passt zur neuen Ursache. Die Öffnung muss vor dem Wechsel bestätigt werden. Vermeide eine Schuldzuweisung."
+  ],
+  "essay/de_build/change": [
+    "Nenne für die verhinderte Familie einen schriftlichen Weg samt Termin. Mache im Relativsatz deutlich, wessen Stellungnahme fehlt."
+  ],
+  "essay/de_inquiry/change": [
+    "„Könnten Sie mir mitteilen, wie hoch der Zuschuss für den ersten Präsenztag ist?“ Der Umfang ist noch offen. Prüfe Fragezeichen und Verbposition."
+  ],
+  "essay/de_arguments/change": [
+    "84 Besuche stammen von 23 Menschen. Trenne Reichweite von Mehrfachnutzung und prüfe, ob die zusätzlichen Dienstkosten dein Urteil ändern."
+  ],
+  "essay/de_timeline/change": [
+    "Nenne das andere Formular ausdrücklich. Der Eingang der Beschwerden nach der Veröffentlichung belegt keinen Zusammenhang. Prüfe die Zeitformen."
+  ],
+  "essay/de_public/change": [
+    "Biete Abgabe vor Ort oder Übermittlung an. Prüfe beide Wege und streiche jedes Versprechen einer automatischen Empfangsbestätigung."
+  ],
+  "essay/de_edit/change": [
+    "Nenne Saal C und den unveränderten Termin am 21. Jänner um 18 Uhr. Bestehende Anmeldungen bleiben gültig. Prüfe die Abgrenzung des Einschubs."
+  ]
+}

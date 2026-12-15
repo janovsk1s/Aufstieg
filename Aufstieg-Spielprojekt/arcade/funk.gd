@@ -1,9 +1,11 @@
 extends RefCounted
 
+const Trace=preload("res://learning/answer_journal.gd")
+
 ## Each call contains two branching exchanges followed by one utterance
 ## the player reconstructs. The caller responds specifically to each choice.
 ## The text is always available, even without an English voice on the system.
-const Geo=preload("res://sprint/geo.gd")
+const Geo=preload("res://sprint/parts.gd")
 const Rig=preload("res://arcade/buehne.gd")
 var g
 var world
@@ -19,6 +21,11 @@ var pulse=.0
 var note=""
 var reveal_text=true
 var compose=false
+var compose_labels=[]
+var compare_button
+var reply_buttons=[]
+var instruction
+var compose_button
 var dial
 
 func setup(game):
@@ -43,13 +50,15 @@ func build(b):
 	v.plate(Vector3(0,81,1),Vector3(427,486,23),19,Rig.INK)
 	v.plate(Vector3(0,-242,0),Vector3(420,151,23),15,Rig.BLUE)
 	for side in [-1,1]:
+		for edge in [-1,1]:
+			v.screw(Vector3(side*218.,edge*317.,4.),7.)
+			v.screw(Vector3(side*193.,-241.+edge*57.,11.8),6.)
 		v.rod(Vector3(side*247,-13,-31),Vector3(side*247,270,-31),20,Rig.INK,12)
 		v.rod(Vector3(side*247,48,-31),Vector3(side*247,222,-31),21,Rig.ORANGE,12)
 		v.rod(Vector3(side*159,337,-51),Vector3(side*161,432,-51),10,Rig.INK,10,6)
 		for j in 9:
 			v.box(Vector3(side*223.,-93.+j*44.,6.),Vector3(9.,19.,8.),Rig.GUNMETAL)
-	for j in 4:
-		v.box(Vector3(-86.,-222.-14.*j,18),Vector3(169.,7.,6.),Rig.INK)
+	v.grille(Vector3(-86.,-242.,15.),169.,71.,7)
 	var meter:=Vector3(50.,-233.,17.)
 	v.rod(meter,meter+Vector3.BACK*14.,30.,Rig.INK,24)
 	led.hoop(meter+Vector3.BACK*15.,Vector3.RIGHT,Vector3.UP,26.,2.8,4.,Rig.CYAN,22)
@@ -61,6 +70,9 @@ func build(b):
 	small.deploy(needle,b.neon,false)
 	var pos:=Vector3(134.,-232.,16.)
 	v.rod(pos,pos+Vector3.BACK*22.,44.,Rig.INK,24)
+	for j in 21:
+		var b0:=Basis(Vector3.BACK,PI*(j-10)*.071)
+		v.box(pos+b0.y*51.,Vector3(1.85,8. if j%5==0 else 4.,3.),Rig.SHELL,b0)
 	dial=Node3D.new()
 	anchor.add_child(dial)
 	dial.position=pos+Vector3.BACK*24.
@@ -167,12 +179,33 @@ func transcript():
 func toggle_compose():
 	profile.speak_first=not profile.speak_first
 	compose=profile.speak_first
-	g.save_game()
-	display()
+	g.delay_save()
+	paint_choices()
 
 func show_options():
 	compose=false
-	display()
+	paint_choices()
+
+# Both states keep their controls. Only the visible buttons belong to
+# the keyboard map, so free recall never exposes the hidden alternatives.
+func paint_choices():
+	if not is_instance_valid(compose_button) or not is_instance_valid(compare_button):return
+	instruction.text="Antworte zuerst laut. Du entscheidest, wann du vergleichst." if compose else "Antwort wählen    /    "+g.bindings.labels(1)
+	g.button_state(compose_button,"teal" if profile.speak_first else "ghost")
+	compose_button.get_child(0).text="Erst frei sprechen   ·   "+("Ein" if profile.speak_first else "Aus")
+	for label in compose_labels:label.visible=compose
+	var move_focus=compare_button.has_focus() and not compose
+	compare_button.visible=compose
+	if compose:g.hooks.compare=compare_button
+	else:g.hooks.erase("compare")
+	for i in reply_buttons.size():
+		var b=reply_buttons[i]
+		var key="reply"+str(i)
+		move_focus=move_focus or (compose and b.has_focus())
+		b.visible=not compose
+		if compose:g.hooks.erase(key)
+		else:g.hooks[key]=b
+	if move_focus:g.keys.select(compare_button if compose else reply_buttons[0])
 
 func refresh(play_voice=false):
 	silence()
@@ -184,7 +217,11 @@ func refresh(play_voice=false):
 	if play_voice and profile.auto_voice and voice_available():
 		say(inbound() if call.follow=="" else call.follow,true)
 
+func call_id():
+	return "call/%d/%d"%[int(profile.index),int(call.turn)]
+
 func display():
+	if call and int(call.turn)<3:Trace.begin(g,call_id())
 	g.page("run")
 	world.tick(.0)
 	g.btn("‹   "+g.nav_title(g.mode_origin),39,34,214,65,g.go.bind(g.mode_origin),"dark",22,null,"back")
@@ -228,29 +265,34 @@ func display():
 	else:assembly(p)
 
 func replies(p):
+	compose_labels=[]
+	reply_buttons=[]
+	compose_button=null
+	compare_button=null
 	if call.follow!="":
 		g.txt(row[1]+"   /   "+call.follow,34,308,857,86,22,g.RED,"strong",p)
 	else:
-		g.txt("Antworte zuerst laut. Du entscheidest, wann du vergleichst." if compose else "Wähle deine Antwort mit Q, W oder E.",34,309,545,82,21,g.MUTED,"body",p)
-		g.btn("Erst frei sprechen   ·   "+("Ein" if profile.speak_first else "Aus"),594,323,295,58,toggle_compose,"teal" if profile.speak_first else "ghost",20,p,"compose")
-		if compose:
-			g.txt("DU BIST DRAN",32,400,850,91,65,g.ACC.en,"race",p)
-			g.txt("Formuliere deine eigene Antwort auf Englisch. Du brauchst kein Mikrofon. Es wird nichts aufgenommen.",36,491,839,97,24,g.PAPER,"body",p)
-			g.btn("Antworten vergleichen    /    Leertaste    ›",34,607,856,71,show_options,"gold",24,p,"compare")
-			return
+		instruction=g.txt("Antworte zuerst laut. Du entscheidest, wann du vergleichst." if compose else "Antwort wählen    /    "+g.bindings.labels(1),34,309,545,82,21,g.MUTED,"body",p)
+		compose_button=g.btn("Erst frei sprechen   ·   "+("Ein" if profile.speak_first else "Aus"),594,323,295,58,toggle_compose,"teal" if profile.speak_first else "ghost",20,p,"compose")
+		compose_labels.append(g.txt("DU BIST DRAN",32,400,850,91,65,g.ACC.en,"race",p))
+		compose_labels.append(g.txt("Formuliere deine eigene Antwort auf Englisch. Du brauchst kein Mikrofon. Es wird nichts aufgenommen.",36,491,839,97,24,g.PAPER,"body",p))
+		compare_button=g.btn("Antworten vergleichen    /    Leertaste    ›",34,607,856,71,show_options,"gold",24,p,"compare")
 	for i in 3:
 		var variant=int(call.order[i])
 		var text=row[4][variant][(1 if variant==0 else 0)+2*int(call.turn)]
 		var disabled=variant in call.tried
 		var b=g.btn("",33,404+i*92,857,79,reply.bind(i),"off" if disabled else "ghost",24,p,"reply"+str(i))
 		var cap=g.box(13,14,54,49,g.BORDER if disabled else g.ACC.en,g.CLEAR,0,b)
-		g.txt(g.LETTERS[i],0,-1,54,48,27,g.INK,"title",cap,1)
+		g.txt(g.bindings.pick(i),0,-1,54,48,27,g.INK,"title",cap,1)
 		g.txt(text,85,5,754,68,24,g.MUTED if disabled else g.PAPER,"strong",b)
+		reply_buttons.append(b)
+	if call.follow=="":paint_choices()
 
 func reply(index):
 	if call.turn>=2 or compose:return
 	var value=int(call.order[index])
 	if value in call.tried:return
+	Trace.mark(g,call_id(),value==0,null,not call.tried.is_empty(),{"first":call.tried.is_empty(),"choice":value})
 	if value==0:
 		g.timing.finish("hit" if call.tried.is_empty() else "miss")
 		call.turns.append(call.tried.size()==0)
@@ -283,7 +325,7 @@ func assembly(p):
 	if note!="":instruction=note
 	elif call.hint:instruction="Beginne mit „"+row[5][0]+"“. Achte auf die Wortstellung."
 	g.txt(instruction,36,305,858,53,21,g.RED if note!="" else g.ACC.en,"strong",p)
-	var text=sentence() if length>0 else "Q W E   /   A S      Satzteile in der richtigen Reihenfolge wählen"
+	var text=sentence() if length>0 else g.bindings.labels(1)+"   /   A S      Satzteile in der richtigen Reihenfolge wählen"
 	var entry=g.box(35,365,855,86,g.PAPER,g.CLEAR,1,p)
 	g.txt(text,14,4,822,77,25,g.INK,"strong",entry)
 	for i in 5:
@@ -292,7 +334,7 @@ func assembly(p):
 		var x=33+(i%3)*289
 		var y=463+int(i/3)*68
 		var b=g.btn("",x,y,279,60,add.bind(i),"off" if used or length==4 else "ghost",22,p,"part"+str(i))
-		g.txt(g.LETTERS[i],8,0,33,58,21,g.ACC.en,"strong",b,1)
+		g.txt(g.bindings.pick(i),8,0,33,58,21,g.ACC.en,"strong",b,1)
 		g.txt(chunk(k),46,4,225,53,22,g.MUTED if used else g.PAPER,"strong",b)
 	g.btn("Zurück   /   ⌫",611,531,279,60,undo,"ghost" if length>0 else "off",20,p,"undo")
 	g.btn("Tipp",34,613,175,67,hint,"ghost" if not call.hint else "off",21,p,"hint")
@@ -329,6 +371,7 @@ func hint():
 
 func transmit():
 	if call.turn!=2 or call.built.size()!=4:return
+	Trace.mark(g,call_id(),call.built==[0,1,2,3],null,call.hint,{"first":not call.get("assembly_error",false)})
 	if call.built!=[0,1,2,3]:
 		call.errors=int(call.errors)+1
 		call.hint=true

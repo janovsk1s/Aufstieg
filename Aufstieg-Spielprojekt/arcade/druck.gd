@@ -1,8 +1,10 @@
 extends RefCounted
 
+const Trace=preload("res://learning/answer_journal.gd")
+
 ## Proofreading on a rolling proof. Words are real focusable controls. The
 ## printed sheet, press, rollers, motors and feed are three-dimensional.
-const Geo=preload("res://sprint/geo.gd")
+const Geo=preload("res://sprint/parts.gd")
 const Rig=preload("res://arcade/buehne.gd")
 var g
 var world
@@ -59,6 +61,7 @@ func build(b):
 			if j%4==0:led.box(p+Vector3.BACK*4.,Vector3(22,9,3),Rig.GREEN)
 		for v in [-1,1]:
 			var p:=at+Vector3(0,316.*v,23.)
+			base.grille(Vector3(side*462.,v*204.,-7.),12.,92.,9)
 			base.plate(p,Vector3(73.,84.,51.),14,Rig.ORANGE)
 			base.rod(p+Vector3.BACK*23.,p+Vector3.BACK*38.,24.,Rig.INK,18)
 			base.rod(p+Vector3.BACK*39.,p+Vector3.BACK*46.,15.,Rig.SHELL,6)
@@ -73,6 +76,10 @@ func build(b):
 		var casing:=Geo.new()
 		casing.rod(Vector3(-422,0,0),Vector3(422,0,0),29.,Rig.GUNMETAL,32)
 		casing.rod(Vector3(-384,0,0),Vector3(384,0,0),30.,Rig.SHELL,36)
+		for end in [-1,1]:
+			for j in 4:
+				var x:float=end*(387.+j*3.1)
+				casing.rod(Vector3(x,0,0),Vector3(x+1.6,0,0),29.8,Rig.INK,32)
 		for j in 6:
 			var x:=float(j-3)*128.
 			casing.rod(Vector3(x,0,0),Vector3(x+2,0,0),30.6,Rig.INK,26)
@@ -226,12 +233,13 @@ func editor():
 	g.txt(row[1],26,60,452,136,24,g.PAPER,"strong",p)
 	g.line(26,214,449,p)
 	if selected!=-1:
+		Trace.begin(g,"press/%d/%d"%[int(profile.index),selected])
 		var options=row[3][selected]
 		g.txt("Ersetze „"+tokens[targets[selected]]+"“",24,231,453,67,30,g.PAPER,"title",p)
 		for j in 3:
 			var t=options[int(order[j])]
-			g.btn(g.LETTERS[j]+"     "+t,27,306+j*71,446,61,correct.bind(j),"ghost",23,p,"choice"+str(j))
-		g.txt(reply if reply!="" else "Wähle mit Q, W oder E.",25,519,446,77,21,tone if reply!="" else g.MUTED,"body",p)
+			g.btn(g.bindings.pick(j)+"     "+t,27,306+j*71,446,61,correct.bind(j),"ghost",23,p,"choice"+str(j))
+		g.txt(reply if reply!="" else "Auswahl    /    "+g.bindings.labels(1),25,519,446,77,21,tone if reply!="" else g.MUTED,"body",p)
 		g.btn("Andere Stelle wählen",27,620,446,61,cancel,"dark",22,p,"cancel")
 		return
 	var fixed=draft.fixed.size()
@@ -272,6 +280,7 @@ func select_word(index):
 func correct(index):
 	if selected<0 or state!="read":return
 	var actual=int(order[index])
+	Trace.mark(g,"press/%d/%d"%[int(profile.index),selected],actual==0,null,selected in draft.help,{"choice":actual})
 	if actual!=0:
 		draft.slips=int(draft.slips)+1
 		tone=g.RED

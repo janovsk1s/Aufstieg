@@ -169,5 +169,5 @@ func generate(pattern,state,library):
 		vars=values(pattern.id,x,y,z)
 		if not recent.any(func(n):return float(n)==float(vars.key)):break
 	var page=int(state.get("attempts",0))%2
-	return {"id":pattern.id,"catalogue":pattern.catalogue,"kind":"short","follow":true,"key":vars.key,
+	return {"id":pattern.id,"catalogue":pattern.catalogue,"kind":"short","follow":true,"page":page,"key":vars.key,
 		"de":render(pattern.de,vars,page,false),"en":render(pattern.en,vars,page,true)}

@@ -231,6 +231,7 @@ func resume_test():
 	test.verify(g.s.sprint.history[-1].guess,"Geraten nach Neustart")
 	key(KEY_ESCAPE)
 	test.ck("exit_run")
+	test.ck("train_menu")
 	test.ck("study")
 	test.ck("history")
 	await test.shot("journal")

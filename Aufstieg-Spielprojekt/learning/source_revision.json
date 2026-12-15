@@ -1,0 +1,82 @@
+[
+  {
+    "id": "de-paket-1/0",
+    "skill": "D.6.2",
+    "excerpt": "Für die ersten sechs Monate meldet die Schule 960 Besuche von 230 Personen.",
+    "weak": "Mit 960 Teilnehmenden in einem halben Jahr hat das Angebot schon einen großen Teil des Bezirks erreicht.",
+    "task": "Berichtige den Schluss zur Reichweite. Was sagen die beiden Zahlen, und welche Angabe fehlt?",
+    "model": "Die Schule zählte 960 Besuche von 230 Personen. Welcher Anteil der Bezirksbevölkerung erreicht wurde, bleibt ohne deren Gesamtzahl und die Wohnorte der Gäste offen.",
+    "why": "Mehrere Besuche können von derselben Person stammen. Für eine Aussage über Reichweite brauchst du außerdem eine Vergleichsgröße.",
+    "apply": "Prüfe in deiner Erörterung eine Zahl. Benenne Einheit und Bezugsgruppe."
+  },
+  {
+    "id": "de-paket-1/1",
+    "skill": "D.6.5",
+    "excerpt": "Eine Verkäuferin schrieb uns, sie dürfe während ihrer Schicht nicht zum Handy greifen.",
+    "weak": "Die Kolumne übersieht die Schichtarbeit und fordert eine völlig unfaire Vergabe.",
+    "task": "Die Kolumne erwähnt die Verkäuferin. Antworte direkt auf das Argument, gute Planung reiche aus, und schlage eine Regel vor.",
+    "model": "Sie nennen selbst die Verkäuferin, die während der Schicht kein Handy nutzen darf. Auch gute Planung hilft ihr um zehn Uhr wenig. Ein ganzer Anmeldetag mit anschließender Auslosung gäbe auch ihr eine Chance.",
+    "why": "Die pauschale Kritik verfehlt das Argument. Das Gegenbeispiel stammt aus der Kolumne selbst und erklärt, wem eine andere Vergabe hilft.",
+    "apply": "Stelle vor deinem Einwand die stärkste Begründung der Gegenseite richtig dar."
+  },
+  {
+    "id": "de-paket-2/0",
+    "skill": "D.10.2",
+    "excerpt": "Im ersten Vierteljahr haben 34 Personen mindestens eine Lernstunde im Kalender eingetragen. Nur sechs von ihnen arbeiten in der Produktion.",
+    "weak": "Nur sechs Prozent der Produktion wollen sich weiterbilden. Die Firmenleitung muss dringend handeln.",
+    "task": "Sprich deine Kolleginnen und Kollegen an. Formuliere aus den Buchungen eine faire Frage statt einer Behauptung über Motivation.",
+    "model": "Liebe Kolleginnen und Kollegen, von 34 Beschäftigten mit einem Kalendereintrag arbeiten sechs in der Produktion. Wer von euch kann sich mittwochs überhaupt von der Linie lösen?",
+    "why": "Sechs ist eine Anzahl. Die Größe der Produktionsbelegschaft fehlt. Ein Kalendereintrag misst außerdem weder Motivation noch Lernerfolg.",
+    "apply": "Lies deinen Appell laut vor. Wird klar, wen du um welche Handlung bittest?"
+  },
+  {
+    "id": "de-paket-2/1",
+    "skill": "D.13.2",
+    "excerpt": "Vier Wochen nach dem Training sollten die eingearbeiteten Personen eine leicht veränderte Aufgabe lösen. Bei drei der vier Tätigkeiten gelang das ohne Hilfe.",
+    "weak": "Das Training ist meines Erachtens ein voller Erfolg, denn es senkt die Zahl der Ausfälle.",
+    "task": "Fasse die Beobachtung bei drei der vier Tätigkeiten in eigenen Worten zusammen. Halte die Grenze der Auswertung fest.",
+    "model": "Vier Wochen später gelang bei drei von vier Tätigkeiten eine abgewandelte Aufgabe ohne Hilfe. Ob das Training Ausfälle reduziert, bleibt offen.",
+    "why": "Die Zusammenfassung trennt Beobachtung und mögliche Folge. Das eigene Urteil entfällt. Unterscheide auch Tätigkeiten und Personen.",
+    "apply": "Suche in deiner Zusammenfassung ein wertendes Wort. Streiche es oder ordne es ausdrücklich einer Quelle zu."
+  },
+  {
+    "id": "de-paket-3/0",
+    "skill": "D.6.6",
+    "excerpt": "Er ist hell. Er ist breit. Er ist leer.",
+    "weak": "Die Autorin verwendet drei kurze Sätze, damit der Text besser klingt.",
+    "task": "Erkläre die Wirkung des letzten Satzes im Zusammenhang mit den beiden davor. Zitiere knapp.",
+    "model": "Auf die Vorteile „hell“ und „breit“ folgt im selben Satzmuster „leer“. Der letzte Satz lässt die angepriesene Zeitersparnis fragwürdig erscheinen, weil der Durchgang zumindest bei diesem Besuch ungenutzt wirkt.",
+    "why": "Eine Analyse verbindet ein sprachliches Merkmal mit einem Beleg und einer im Kontext plausiblen Wirkung. Gefälliger Klang allein erklärt die Wendung kaum.",
+    "apply": "Ergänze bei einem Stilmittel in deinem Text die Wirkung genau an dieser Stelle."
+  },
+  {
+    "id": "de-paket-3/1",
+    "skill": "D.6.3",
+    "excerpt": "Zwischen halb acht und acht hielten dort im Mittel 86 Autos. Im Mittel hielten pro Morgen elf Fahrzeuge in zweiter Reihe. Wie viele Kinder insgesamt mit dem Auto zur Schule kamen, wurde nicht erhoben.",
+    "weak": "86 Kinder kamen morgens mit dem Auto. Verschwindet der Verkehr vor dem Tor, ist der Versuch geglückt.",
+    "task": "Beziehe Stellung und formuliere eine überprüfbare Erfolgskontrolle. Beachte, was die 86 tatsächlich bezeichnen.",
+    "model": "Ich befürworte den Versuch. Gezählt wurden im Schnitt 86 Autos pro Morgen, die Kinderzahl ist unbekannt. Die Stadt sollte vor und während des Versuchs auch in der Querstraße gefährliche Haltevorgänge zählen.",
+    "why": "Die Zahl beschreibt Fahrzeuge. Ein zweiter Messort zeigt, ob sich das Problem nur verlagert. So wird die Meinung anhand eines Kriteriums prüfbar.",
+    "apply": "Prüfe, welche Beobachtung deine eigene Empfehlung ins Wanken bringen würde."
+  },
+  {
+    "id": "de-paket-4/0",
+    "skill": "D.8.1",
+    "excerpt": "Ich nahm den weißen Zettel von der Schublade und klebte ihn auf das Glas. Dann holte ich einen Stift.",
+    "weak": "Am Schluss beschließt die Autorin, das Geschäft weiterzuführen. Das sagt der weiße Zettel.",
+    "task": "Trenne Erzählstimme und Autorin. Begründe eine mögliche Lesart von „Eins noch“ mit dem letzten Handgriff.",
+    "model": "Die Ich-Figur holt noch einen Stift. Vielleicht will sie einen letzten Auftrag beschriften. Was sie schreiben wird, bleibt offen. „Eins noch“ kann auch einen Aufschub des Abschieds meinen.",
+    "why": "Das Holen des Stifts ist beobachtbar. Eine Geschäftsentscheidung wäre eine Deutung, die der Text nicht absichert. Der offene Schluss lässt mehrere Lesarten zu.",
+    "apply": "Markiere in deiner Interpretation einen Übergang vom Textbeleg zur Deutung."
+  },
+  {
+    "id": "de-paket-4/1",
+    "skill": "D.9.3",
+    "excerpt": "Am liebsten würde ich alle Beiträge sofort auf der Webseite des Museums sehen.",
+    "weak": "Das Museum will jedes Bild sofort ins Netz stellen. Dagegen sollten wir entschlossen protestieren.",
+    "task": "Wessen Wunsch ist die sofortige Veröffentlichung? Antworte der Verfasserin und begründe einen konkreten Vorschlag an das Museum.",
+    "model": "Sie wünschen sich die Bilder sofort im Netz. Das Museum überlässt die Entscheidung den Einreichenden. Ich schlage eine Vorschau für die Abgebildeten vor, damit auch sie vor einer Veröffentlichung Einwände äußern können.",
+    "why": "Der Wunsch der Verfasserin und die Regel des Museums gehören zu verschiedenen Stimmen. Eine eigene Empfehlung sollte erkennen lassen, wessen Interessen sie berücksichtigt.",
+    "apply": "Prüfe in deinem Brief, wem du eine Forderung zuschreibst und wen dein Vorschlag schützt."
+  }
+]

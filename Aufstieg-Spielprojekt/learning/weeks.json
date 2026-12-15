@@ -1,0 +1,1962 @@
+{
+  "topics": [
+    {
+      "label": [
+        "Zahlengerade",
+        "Number line"
+      ],
+      "task": "Zwei negative Brüche und eine Wurzel auf einer Achse anordnen.",
+      "skill": "M.3.1.1"
+    },
+    {
+      "label": [
+        "Zehnerpotenzen",
+        "Powers of ten"
+      ],
+      "task": "Eine Messung in Gleitkomma umrechnen und zurückprüfen.",
+      "skill": "M.3.1.2"
+    },
+    {
+      "label": [
+        "Einheiten",
+        "Units"
+      ],
+      "task": "Drei Größen umrechnen und bei einer Fläche die Einheit prüfen.",
+      "skill": "M.3.1.3"
+    },
+    {
+      "label": [
+        "Überschlag",
+        "Estimation"
+      ],
+      "task": "Vor einer Rechnung eine obere und untere Grenze nennen.",
+      "skill": "M.3.1.2"
+    },
+    {
+      "label": [
+        "Prozent, Promille",
+        "Percentages"
+      ],
+      "task": "Grundwert und Änderung an einer Rechnung unterscheiden.",
+      "skill": "M.3.1.4"
+    },
+    {
+      "label": [
+        "Beträge",
+        "Absolute values"
+      ],
+      "task": "Zwei gleich weit vom Ziel entfernte Werte markieren.",
+      "skill": "M.3.1.1"
+    },
+    {
+      "label": [
+        "Termumformung",
+        "Expression changes"
+      ],
+      "task": "Ausmultiplizieren und mit einem Zahlenpaar prüfen.",
+      "skill": "M.3.2.1"
+    },
+    {
+      "label": [
+        "Potenzen und Wurzeln",
+        "Powers and roots"
+      ],
+      "task": "Wurzel als Potenz schreiben und den erlaubten Bereich nennen.",
+      "skill": "M.3.2.1"
+    },
+    {
+      "label": [
+        "Logarithmen",
+        "Logarithms"
+      ],
+      "task": "Ein Produkt logarithmieren und die Umkehrung prüfen.",
+      "skill": "M.3.2.1"
+    },
+    {
+      "label": [
+        "Gleichungen",
+        "Linear equations"
+      ],
+      "task": "Eine Rechnung als Gleichung formulieren und die Probe machen.",
+      "skill": "M.3.2.2"
+    },
+    {
+      "label": [
+        "Geometrie",
+        "Geometry"
+      ],
+      "task": "Volumen neu berechnen, wenn sich nur der Radius ändert.",
+      "skill": "M.3.2.4"
+    },
+    {
+      "label": [
+        "Formeln",
+        "Formulae"
+      ],
+      "task": "Eine Größe isolieren und eine Abhängigkeit begründen.",
+      "skill": "M.3.2.1"
+    },
+    {
+      "label": [
+        "Zwei Unbekannte",
+        "Two unknowns"
+      ],
+      "task": "Zwei Mengenbedingungen aufstellen und die Lösung prüfen.",
+      "skill": "M.3.2.3"
+    },
+    {
+      "label": [
+        "Lineare Systeme",
+        "Linear systems"
+      ],
+      "task": "Bedingungen in Gleichungen übersetzen und Eingaben belegen.",
+      "skill": "M.3.2.3"
+    },
+    {
+      "label": [
+        "Quadratische Gleichung",
+        "Quadratic equation"
+      ],
+      "task": "Beide Lösungen bestimmen und ihre Bedeutung erklären.",
+      "skill": "M.3.2.2"
+    },
+    {
+      "label": [
+        "Exponentialgleichung",
+        "Exponential equation"
+      ],
+      "task": "Zeit bis zu einem Grenzwert berechnen und rückprüfen.",
+      "skill": "M.3.3.1"
+    },
+    {
+      "label": [
+        "Lösen am Gerät",
+        "Solver input"
+      ],
+      "task": "Eingabe, Bereich und Plausibilität einer Lösung dokumentieren.",
+      "skill": "M.3.3.3"
+    },
+    {
+      "label": [
+        "Rechtwinkliges Dreieck",
+        "Right triangles"
+      ],
+      "task": "Ein Höhenproblem skizzieren und die Winkelfunktion begründen.",
+      "skill": "M.3.2.4"
+    },
+    {
+      "label": [
+        "Definitionsbereich",
+        "Function domain"
+      ],
+      "task": "Den Rechenbereich vom sachlich möglichen Bereich trennen.",
+      "skill": "M.3.3.1"
+    },
+    {
+      "label": [
+        "Lineare Funktionen",
+        "Linear functions"
+      ],
+      "task": "Aus zwei Punkten Steigung und Achsenabschnitt mit Einheit finden.",
+      "skill": "M.3.3.2"
+    },
+    {
+      "label": [
+        "Potenzfunktionen",
+        "Power functions"
+      ],
+      "task": "Eine Wurzelfunktion skizzieren und den Startpunkt begründen.",
+      "skill": "M.3.3.1"
+    },
+    {
+      "label": [
+        "Polynome",
+        "Polynomials"
+      ],
+      "task": "Am Graphen Grad und Vorzeichen des Leitkoeffizienten prüfen.",
+      "skill": "M.3.3.3"
+    },
+    {
+      "label": [
+        "Exponentielle Modelle",
+        "Exponential models"
+      ],
+      "task": "Wachstumsfaktor erklären und eine Vorhersage rückprüfen.",
+      "skill": "M.3.3.1"
+    },
+    {
+      "label": [
+        "Modellwahl",
+        "Model selection"
+      ],
+      "task": "Differenzen und Quotienten vergleichen. Modellwahl begründen.",
+      "skill": "M.3.3.1"
+    },
+    {
+      "label": [
+        "Nullstellen",
+        "Roots"
+      ],
+      "task": "Nullstellen finden und eine unbrauchbare Lösung begründen.",
+      "skill": "M.3.3.3"
+    },
+    {
+      "label": [
+        "Schnittpunkte",
+        "Intersections"
+      ],
+      "task": "Zwei Tarife vergleichen und den günstigeren Bereich nennen.",
+      "skill": "M.3.3.3"
+    },
+    {
+      "label": [
+        "Kosten und Gewinn",
+        "Costs and profit"
+      ],
+      "task": "Gewinn aus Erlös und Kosten bilden. Gewinnzone begründen.",
+      "skill": "M.3.3.1"
+    },
+    {
+      "label": [
+        "Winkelfunktionen",
+        "Trigonometry"
+      ],
+      "task": "Periode und Amplitude aus einem Diagramm ablesen.",
+      "skill": "M.3.3.1"
+    },
+    {
+      "label": [
+        "Grenzwerte",
+        "Limits"
+      ],
+      "task": "Den Funktionswert von beiden Seiten annähern. Grenze deuten.",
+      "skill": "M.3.4.2"
+    },
+    {
+      "label": [
+        "Änderungsraten",
+        "Rates of change"
+      ],
+      "task": "Mittlere und momentane Rate mit Vorzeichen und Einheit erklären.",
+      "skill": "M.3.4.3"
+    },
+    {
+      "label": [
+        "Ableitungsregeln",
+        "Derivative rules"
+      ],
+      "task": "Ein Produkt ableiten und einen Wert numerisch kontrollieren.",
+      "skill": "M.3.4.4"
+    },
+    {
+      "label": [
+        "Kurvendiskussion",
+        "Curve analysis"
+      ],
+      "task": "Eine Extremstelle und den Vorzeichenwechsel nachweisen.",
+      "skill": "M.3.4.4"
+    },
+    {
+      "label": [
+        "Ableitungsgraph",
+        "Derivative graphs"
+      ],
+      "task": "Zwei Graphen zuordnen und zwei Merkmale begründen.",
+      "skill": "M.3.4.5"
+    },
+    {
+      "label": [
+        "Stammfunktionen",
+        "Antiderivatives"
+      ],
+      "task": "Eine Stammfunktion durch Ableiten prüfen. Konstante erklären.",
+      "skill": "M.3.4.5"
+    },
+    {
+      "label": [
+        "Produktsummen",
+        "Riemann sums"
+      ],
+      "task": "Zwei Rechtecksummen vergleichen und den Grenzfall deuten.",
+      "skill": "M.3.4.5"
+    },
+    {
+      "label": [
+        "Integrale",
+        "Integrals"
+      ],
+      "task": "Vorzeichenwechsel prüfen und Nettoänderung von Fläche trennen.",
+      "skill": "M.3.4.6"
+    },
+    {
+      "label": [
+        "Diagramme",
+        "Charts"
+      ],
+      "task": "Bezugsgröße und Achsen prüfen. Eine Aussage mit Daten belegen.",
+      "skill": "M.3.5.1"
+    },
+    {
+      "label": [
+        "Streuung und Boxplot",
+        "Spread and box plots"
+      ],
+      "task": "Quartile bestimmen und die Wirkung eines Ausreißers erklären.",
+      "skill": "M.3.5.1"
+    },
+    {
+      "label": [
+        "Zufallsexperiment",
+        "Random trials"
+      ],
+      "task": "Günstige Fälle zählen und die Gleichverteilung prüfen.",
+      "skill": "M.3.5.3"
+    },
+    {
+      "label": [
+        "Baumdiagramme",
+        "Probability trees"
+      ],
+      "task": "Einen Baum ohne Zurücklegen zeichnen. Gegenereignis prüfen.",
+      "skill": "M.3.5.3"
+    },
+    {
+      "label": [
+        "Binomialverteilung",
+        "Binomial model"
+      ],
+      "task": "Intervall und Gegenereignis mit Eingabe und Grenzen prüfen.",
+      "skill": "M.3.5.4"
+    },
+    {
+      "label": [
+        "Normalverteilung",
+        "Normal model"
+      ],
+      "task": "Fläche markieren, Quantil berechnen und Einheit nennen.",
+      "skill": "M.3.5.4"
+    },
+    {
+      "label": [
+        "Venn-Diagramm",
+        "Venn diagram"
+      ],
+      "task": "Eine Menge schraffieren und die Randzahlen kontrollieren.",
+      "skill": "M.3.1.1"
+    },
+    {
+      "label": [
+        "Vektoren",
+        "Vectors"
+      ],
+      "task": "Ein Skalarprodukt rechnen und das Ergebnis geometrisch deuten.",
+      "skill": "M.3.2.5"
+    },
+    {
+      "label": [
+        "Allgemeines Dreieck",
+        "General triangles"
+      ],
+      "task": "Den passenden Satz wählen und eine zweite Lösung prüfen.",
+      "skill": "M.3.2.4"
+    },
+    {
+      "label": [
+        "Polynommodell",
+        "Polynomial models"
+      ],
+      "task": "Ein Modell hohen Grades an Randwerten und Einheiten prüfen.",
+      "skill": "M.3.3.1"
+    },
+    {
+      "label": [
+        "Folgen",
+        "Sequences"
+      ],
+      "task": "Rekursiv und explizit rechnen. Das erste Glied kontrollieren.",
+      "skill": "M.3.4.1"
+    },
+    {
+      "label": [
+        "Logarithmusfunktion",
+        "Log functions"
+      ],
+      "task": "Aus einer Exponentialfunktion die Umkehrung gewinnen.",
+      "skill": "M.3.3.4"
+    },
+    {
+      "label": [
+        "Modellbedingungen",
+        "Model constraints"
+      ],
+      "task": "Punkt und Steigung in Gleichungen übersetzen. Lösung prüfen.",
+      "skill": "M.3.4.4"
+    },
+    {
+      "label": [
+        "Regression",
+        "Regression"
+      ],
+      "task": "Regressionsgerade und r am Gerät dokumentieren. Eine Grenze erläutern.",
+      "skill": "M.3.5.2"
+    },
+    {
+      "label": [
+        "Diskrete Verteilung",
+        "Discrete variables"
+      ],
+      "task": "Erwartungswert bilden. Danach eine Wahrscheinlichkeit ändern.",
+      "skill": "M.3.5.4"
+    },
+    {
+      "label": [
+        "Aktives Zuhören",
+        "Listening"
+      ],
+      "task": "Eine Aussage paraphrasieren und eine Rückfrage stellen.",
+      "skill": "D.1.5"
+    },
+    {
+      "label": [
+        "Gespräch",
+        "Discussion"
+      ],
+      "task": "Einen Einwand aufnehmen und mit einem Textbeleg beantworten.",
+      "skill": "D.3.2"
+    },
+    {
+      "label": [
+        "Quellenlesen",
+        "Source reading"
+      ],
+      "task": "These und Beleg mit T und B im Quellentext kennzeichnen.",
+      "skill": "D.6.2"
+    },
+    {
+      "label": [
+        "Adressat und Zweck",
+        "Purpose"
+      ],
+      "task": "Zwei Einleitungen für verschiedene Adressaten schreiben.",
+      "skill": "D.10.1"
+    },
+    {
+      "label": [
+        "Satzbau und Normen",
+        "Language accuracy"
+      ],
+      "task": "Zwei eigene Sätze korrigieren und die Regel erklären.",
+      "skill": "D.14.2"
+    },
+    {
+      "label": [
+        "Perspektiven",
+        "Perspectives"
+      ],
+      "task": "Zwei Blickwinkel aus einem Quellentext gegenüberstellen.",
+      "skill": "D.9.3"
+    },
+    {
+      "label": [
+        "Erörterung",
+        "Argumentative essay"
+      ],
+      "task": "Pro, Gegenargument und begründete Abwägung ausformulieren.",
+      "skill": "D.10.1"
+    },
+    {
+      "label": [
+        "Kommentar",
+        "Commentary"
+      ],
+      "task": "Eine klare Position mit Beleg und Gegenargument verfassen.",
+      "skill": "D.10.2"
+    },
+    {
+      "label": [
+        "Leserbrief",
+        "Letter to the editor"
+      ],
+      "task": "Auf den Artikel Bezug nehmen und eine Forderung begründen.",
+      "skill": "D.10.2"
+    },
+    {
+      "label": [
+        "Meinungsrede",
+        "Persuasive speech"
+      ],
+      "task": "Anrede, Einwand und Appell für dieselbe Zielgruppe schreiben.",
+      "skill": "D.10.2"
+    },
+    {
+      "label": [
+        "Textanalyse",
+        "Text analysis"
+      ],
+      "task": "Sprachmittel mit Fundstelle und Wirkung verknüpfen.",
+      "skill": "D.6.6"
+    },
+    {
+      "label": [
+        "Textinterpretation",
+        "Interpretation"
+      ],
+      "task": "Eine Deutung mit zwei passenden Textstellen absichern.",
+      "skill": "D.8.1"
+    },
+    {
+      "label": [
+        "Zusammenfassung",
+        "Summary"
+      ],
+      "task": "Drei Kernaussagen neutral und in eigenen Worten wiedergeben.",
+      "skill": "D.12.2"
+    },
+    {
+      "label": [
+        "Operatoren",
+        "Task verbs"
+      ],
+      "task": "Für jeden Arbeitsauftrag eine passende Textstelle markieren.",
+      "skill": "D.6.2"
+    },
+    {
+      "label": [
+        "Aufbau und Umfang",
+        "Structure and length"
+      ],
+      "task": "Absätze und Wortbudgets für beide Texte vorab verteilen.",
+      "skill": "D.12.2"
+    },
+    {
+      "label": [
+        "Klausurgespräch",
+        "Oral defence"
+      ],
+      "task": "Eine eigene Passage erklären und auf Nachfrage verbessern.",
+      "skill": "D.4.3"
+    },
+    {
+      "label": [
+        "Tourismus",
+        "Tourism"
+      ],
+      "task": "Compare two destinations and answer a customer objection.",
+      "skill": "E.3.6"
+    },
+    {
+      "label": [
+        "Transport",
+        "Transport"
+      ],
+      "task": "Defend a route, then respond to a change in cost or time.",
+      "skill": "E.4.2"
+    },
+    {
+      "label": [
+        "Marketing",
+        "Marketing"
+      ],
+      "task": "Pitch a campaign and explain how you would measure results.",
+      "skill": "E.4.6"
+    },
+    {
+      "label": [
+        "Menschenrechte",
+        "Human rights"
+      ],
+      "task": "Explain a conflict and challenge one position politely.",
+      "skill": "E.3.3"
+    },
+    {
+      "label": [
+        "Weltwirtschaft",
+        "Global economy"
+      ],
+      "task": "Use two sources to discuss a supply disruption.",
+      "skill": "E.4.4"
+    },
+    {
+      "label": [
+        "Unternehmen",
+        "Companies"
+      ],
+      "task": "Explain a business choice and justify one trade-off.",
+      "skill": "E.4.3"
+    },
+    {
+      "label": [
+        "Erfahrungen",
+        "Personal experience"
+      ],
+      "task": "Describe a change and give a specific example.",
+      "skill": "E.4.5"
+    },
+    {
+      "label": [
+        "Gesellschaft",
+        "Society and culture"
+      ],
+      "task": "Discuss two perspectives and ask for clarification.",
+      "skill": "E.3.1"
+    },
+    {
+      "label": [
+        "Umwelt und Wirtschaft",
+        "Environment"
+      ],
+      "task": "Weigh costs against one environmental benefit.",
+      "skill": "E.4.2"
+    },
+    {
+      "label": [
+        "Arbeitswelt",
+        "Work"
+      ],
+      "task": "Give a specific interview answer and handle a follow-up.",
+      "skill": "E.3.11"
+    },
+    {
+      "label": [
+        "B2-Monolog",
+        "B2 monologue"
+      ],
+      "task": "Speak for four minutes from a fresh chart and take a position.",
+      "skill": "E.4.1"
+    },
+    {
+      "label": [
+        "B2-Interaktion",
+        "B2 interaction"
+      ],
+      "task": "Clarify a proposal, negotiate and agree on a next step.",
+      "skill": "E.3.2"
+    },
+    {
+      "label": [
+        "Projekthandbuch",
+        "Project handbook"
+      ],
+      "task": "Auftrag, Datenzugang und nächsten Meilenstein schriftlich klären.",
+      "skill": "B.3.10.4"
+    },
+    {
+      "label": [
+        "Projektarbeit",
+        "Project report"
+      ],
+      "task": "Eine Behauptung durch Quelle und Betriebsdaten prüfen.",
+      "skill": "B.3.10.4"
+    },
+    {
+      "label": [
+        "Abgabe",
+        "Submission"
+      ],
+      "task": "Belege, Seitenverweise und Summe der Arbeitsstunden prüfen.",
+      "skill": "B.3.10.4"
+    },
+    {
+      "label": [
+        "Präsentation",
+        "Presentation"
+      ],
+      "task": "In fünf bis sechs Minuten Methode, Ergebnis und Grenze zeigen.",
+      "skill": "B.3.10.4"
+    },
+    {
+      "label": [
+        "Fachgespräch",
+        "Subject interview"
+      ],
+      "task": "Eine Frage aus RW und eine aus BW laut am eigenen Fall lösen.",
+      "skill": "B.3.10.4"
+    },
+    {
+      "label": [
+        "Buchungssätze",
+        "Journal entries"
+      ],
+      "task": "Rechnung und Skonto buchen. Steuerkorrektur kontrollieren.",
+      "skill": "B.3.10.6"
+    },
+    {
+      "label": [
+        "Jahresabschluss",
+        "Annual accounts"
+      ],
+      "task": "Zwei Abschlussbuchungen mit Auswirkung auf Gewinn erklären.",
+      "skill": "B.3.10.6"
+    },
+    {
+      "label": [
+        "Kostenrechnung",
+        "Costing"
+      ],
+      "task": "Deckungsbeitrag berechnen. Eine Preisannahme ändern.",
+      "skill": "B.3.10.6"
+    },
+    {
+      "label": [
+        "Personalverrechnung",
+        "Payroll"
+      ],
+      "task": "Brutto, Abzüge und Auszahlung am anonymen Beleg erklären.",
+      "skill": "B.3.10.5"
+    },
+    {
+      "label": [
+        "Kaufvertrag",
+        "Contracts"
+      ],
+      "task": "Die Leistung und den strittigen Vertragspunkt benennen.",
+      "skill": "B.3.10.2"
+    },
+    {
+      "label": [
+        "Management",
+        "Management"
+      ],
+      "task": "Zwei Führungsentscheidungen am selben Fall vergleichen.",
+      "skill": "B.3.10.4"
+    },
+    {
+      "label": [
+        "Einkauf und Lager",
+        "Purchasing and stock"
+      ],
+      "task": "Meldebestand berechnen und eine längere Lieferzeit prüfen.",
+      "skill": "B.3.10.3"
+    },
+    {
+      "label": [
+        "Marketingmix",
+        "Marketing mix"
+      ],
+      "task": "Zielgruppe und Maßnahme mit einer Kennzahl verbinden.",
+      "skill": "B.3.10.3"
+    },
+    {
+      "label": [
+        "Finanzierung",
+        "Finance"
+      ],
+      "task": "Zwei Finanzierungen samt Kosten und Liquiditätsrisiko vergleichen.",
+      "skill": "B.3.10.7"
+    }
+  ],
+  "calendar": [
+    {
+      "monday": "2026-12-14",
+      "event": [
+        "20.12. · Mathe 2025-05 · 08.30–13.00, Teil A + P",
+        "20 Dec · Maths 2025-05 · 08.30–13.00, A + P"
+      ],
+      "action": [
+        "Zulassung prüfen, Betrieb und Fragestellung skizzieren. Bitte um eine Zweitkorrektur. Am Folgetag Punkte und fehlende Ansätze markieren.",
+        "Check admission. Outline a company question. Request a second mark. Record point losses and missing working the next day."
+      ],
+      "picks": {
+        "ma": [
+          50,
+          37,
+          19
+        ],
+        "de": [
+          64,
+          61,
+          55
+        ],
+        "en": [
+          77,
+          78,
+          76
+        ],
+        "bw": [
+          79,
+          86,
+          90
+        ]
+      }
+    },
+    {
+      "monday": "2026-12-21",
+      "event": [
+        "27.12. · Deutsch 2025-05 · 08.30–13.30, beide Texte",
+        "27 Dec · German 2025-05 · 08.30–13.30, both texts"
+      ],
+      "action": [
+        "Mathefehler mit neuen Zahlen lösen. Partner für das Klausurgespräch finden. Beide Texte nach acht Rasterfeldern beurteilen lassen.",
+        "Redo missed maths with new values. Find a discussion partner. Have the two texts assessed on all eight rubric entries."
+      ],
+      "picks": {
+        "ma": [
+          40,
+          39,
+          22
+        ],
+        "de": [
+          65,
+          64,
+          58
+        ],
+        "en": [
+          78,
+          77,
+          69
+        ],
+        "bw": [
+          79,
+          84,
+          90
+        ]
+      }
+    },
+    {
+      "monday": "2026-12-28",
+      "event": [
+        "30.12. · Deutsch mündlich · 03.01. · Englisch B2",
+        "30 Dec · German oral · 3 Jan · English B2"
+      ],
+      "action": [
+        "Nur mit Gegenüber an zwei freien Tagen. Klausur verteidigen. Für Englisch zwei Themen ziehen, 30 Minuten vorbereiten, vier sprechen, dann Dialog.",
+        "Use two different free days with a partner. Defend your paper. Draw two English topics, prepare for 30 minutes, talk for four, then discuss."
+      ],
+      "picks": {
+        "ma": [
+          41,
+          49,
+          35
+        ],
+        "de": [
+          66,
+          52,
+          55
+        ],
+        "en": [
+          77,
+          78,
+          75
+        ],
+        "bw": [
+          79,
+          84,
+          92
+        ]
+      }
+    },
+    {
+      "monday": "2027-01-04",
+      "event": [
+        "04.01. · BWRW-Vorprüfung · 05.01. · Ersatztermin",
+        "4 Jan · BWRW preflight · 5 Jan · spare day"
+      ],
+      "action": [
+        "Ohne genehmigte Arbeit nur den Entwurf prüfen. Auftrag, Datenzugang und Projektgrenzen klären. Zulassung jetzt klären, falls noch offen.",
+        "Review the proposal only until approved. Check scope, data access, and limits. Resolve outstanding admission paperwork now."
+      ],
+      "picks": {
+        "ma": [
+          37,
+          40,
+          29
+        ],
+        "de": [
+          57,
+          63,
+          55
+        ],
+        "en": [
+          77,
+          78,
+          68
+        ],
+        "bw": [
+          79,
+          86,
+          92
+        ]
+      }
+    },
+    {
+      "monday": "2027-01-11",
+      "event": [
+        "Keine Vollprobe · zwei neue Aufgaben ohne Hilfe",
+        "No full mock · two new unaided problems"
+      ],
+      "action": [
+        "Mit Taschenrechner lösen, Eingabe und Interpretation aufschreiben. Projektstruktur mit Arbeitspaketen, Kosten und Meilensteinen entwerfen.",
+        "Record calculator input and interpretation. Draft project work packages, costs and milestones."
+      ],
+      "picks": {
+        "ma": [
+          43,
+          44,
+          31
+        ],
+        "de": [
+          61,
+          58,
+          54
+        ],
+        "en": [
+          73,
+          77,
+          78
+        ],
+        "bw": [
+          79,
+          88,
+          87
+        ]
+      }
+    },
+    {
+      "monday": "2027-01-18",
+      "event": [
+        "24.01. · Englisch mit Partner · 30 + 4 Minuten, Dialog",
+        "24 Jan · English with a partner · 30 + 4 minutes, dialogue"
+      ],
+      "action": [
+        "Artikel plus Grafik vorlegen lassen. Eine spontane Rückfrage erneut beantworten. Den Nutzen des Projekts mit einem messbaren Kriterium belegen.",
+        "Use an unseen article and chart. Give a better answer to one unexpected question. Define one measurable project outcome."
+      ],
+      "picks": {
+        "ma": [
+          22,
+          16,
+          13
+        ],
+        "de": [
+          62,
+          55,
+          64
+        ],
+        "en": [
+          77,
+          78,
+          70
+        ],
+        "bw": [
+          79,
+          85,
+          91
+        ]
+      }
+    },
+    {
+      "monday": "2027-01-25",
+      "event": [
+        "31.01. · Mathe 2025-09 · 270 Minuten",
+        "31 Jan · Maths 2025-09 · 270 minutes"
+      ],
+      "action": [
+        "A und P am Stück. Notiere getrennt fachliche Fehler und fehlende Begründungen. Betriebsdaten nur anonymisiert außerhalb des Spiels ablegen.",
+        "Complete A and P together. Separate content errors from missing working. Keep anonymised employer material outside FLUX."
+      ],
+      "picks": {
+        "ma": [
+          40,
+          32,
+          17
+        ],
+        "de": [
+          57,
+          61,
+          63
+        ],
+        "en": [
+          75,
+          77,
+          78
+        ],
+        "bw": [
+          79,
+          86,
+          88
+        ]
+      }
+    },
+    {
+      "monday": "2027-02-01",
+      "event": [
+        "07.02. · Deutsch 2025-09 · 300 Minuten",
+        "7 Feb · German 2025-09 · 300 minutes"
+      ],
+      "action": [
+        "Vor dem Start alle drei Pakete verdeckt halten. Aufbau und Sprache beider Texte nachprüfen. Handbuchentwurf mit Betrieb abstimmen.",
+        "Cover all three packages before starting. Check structure and language across both texts. Review the handbook with the company."
+      ],
+      "picks": {
+        "ma": [
+          39,
+          41,
+          35
+        ],
+        "de": [
+          64,
+          65,
+          55
+        ],
+        "en": [
+          78,
+          77,
+          67
+        ],
+        "bw": [
+          79,
+          90,
+          84
+        ]
+      }
+    },
+    {
+      "monday": "2027-02-08",
+      "event": [
+        "14.02. · Deutsch mündlich · Anmeldung vorbereiten",
+        "14 Feb · German oral · prepare registration"
+      ],
+      "action": [
+        "Neue Quelle und Folien, dann eine eigene Passage verbessern. Zulassungsbescheid, Fachwahl, Projektzugang und Ergebnisse vor der Anmeldung prüfen.",
+        "Use a fresh source and slides. Revise your own passage. Check admission, subject choices, company access and results before registering."
+      ],
+      "picks": {
+        "ma": [
+          46,
+          48,
+          43
+        ],
+        "de": [
+          66,
+          53,
+          52
+        ],
+        "en": [
+          77,
+          78,
+          72
+        ],
+        "bw": [
+          79,
+          86,
+          92
+        ]
+      }
+    },
+    {
+      "monday": "2027-02-15",
+      "event": [
+        "15.02. · Anmeldung öffnet · 21.02. · Englisch B2",
+        "15 Feb · registration opens · 21 Feb · English B2"
+      ],
+      "action": [
+        "Persönliche Termine eintragen. Anmeldetag plus 21 Tage für das Handbuch markieren. Mit Partner eine Alternative aushandeln und begründen.",
+        "Record confirmed dates. Mark the handbook deadline 21 days after registration. Negotiate and justify an alternative with a partner."
+      ],
+      "picks": {
+        "ma": [
+          37,
+          49,
+          40
+        ],
+        "de": [
+          55,
+          59,
+          63
+        ],
+        "en": [
+          78,
+          77,
+          71
+        ],
+        "bw": [
+          79,
+          87,
+          90
+        ]
+      }
+    },
+    {
+      "monday": "2027-02-22",
+      "event": [
+        "Keine Vollprobe · Handbuch möglichst früh einreichen",
+        "No full mock · submit the handbook early if possible"
+      ],
+      "action": [
+        "Auftrag, Kontext, Umfeld, Struktur, Meilensteine, Kosten und Protokoll prüfen. Eine schwache Matheaufgabe mit verändertem Modell neu lösen.",
+        "Check scope, context, stakeholders, work packages, milestones, cost and activity log. Change the model for one missed maths problem."
+      ],
+      "picks": {
+        "ma": [
+          50,
+          13,
+          31
+        ],
+        "de": [
+          57,
+          60,
+          55
+        ],
+        "en": [
+          74,
+          77,
+          78
+        ],
+        "bw": [
+          79,
+          84,
+          92
+        ]
+      }
+    },
+    {
+      "monday": "2027-03-01",
+      "event": [
+        "05.03. · Anmeldeschluss · 07.03. · Mathe 2025-01",
+        "5 Mar · registration closes · 7 Mar · Maths 2025-01"
+      ],
+      "action": [
+        "Buchung und Zahlungsbestätigung kontrollieren. 270 Minuten am Stück, danach die drei teuersten Punktverluste nacharbeiten. Handbuchfrist prüfen.",
+        "Verify booking and payment. Sit a full 270 minutes. Revisit the three biggest point losses. Check the actual handbook deadline."
+      ],
+      "picks": {
+        "ma": [
+          40,
+          19,
+          43
+        ],
+        "de": [
+          64,
+          61,
+          58
+        ],
+        "en": [
+          76,
+          77,
+          78
+        ],
+        "bw": [
+          79,
+          85,
+          88
+        ]
+      }
+    },
+    {
+      "monday": "2027-03-08",
+      "event": [
+        "08.03. · Handbuch bei Anmeldung 15.02. · 14.03. · Deutsch",
+        "8 Mar · handbook if registered 15 Feb · 14 Mar · German"
+      ],
+      "action": [
+        "Deutsch 2025-01 in 300 Minuten bearbeiten. Zweitlesung organisieren. Handbuchfrist nach dem tatsächlichen Anmeldedatum berechnen.",
+        "Take German 2025-01 in 300 minutes. Arrange a second reader. Use your actual registration date for the handbook deadline."
+      ],
+      "picks": {
+        "ma": [
+          39,
+          41,
+          30
+        ],
+        "de": [
+          65,
+          54,
+          55
+        ],
+        "en": [
+          69,
+          77,
+          78
+        ],
+        "bw": [
+          79,
+          86,
+          91
+        ]
+      }
+    },
+    {
+      "monday": "2027-03-15",
+      "event": [
+        "21.03. · Englisch B2 · 30 + 4 Minuten, Dialog",
+        "21 Mar · English B2 · 30 + 4 minutes, dialogue"
+      ],
+      "action": [
+        "Auf unerwartete Einwände reagieren. Freigabe und Rückfragen zum Handbuch klären. Erst mit Freigabe die betriebliche Auswertung beginnen.",
+        "Respond to unexpected objections. Check approval and address comments. Begin company analysis once approved."
+      ],
+      "picks": {
+        "ma": [
+          22,
+          24,
+          31
+        ],
+        "de": [
+          66,
+          52,
+          64
+        ],
+        "en": [
+          77,
+          78,
+          68
+        ],
+        "bw": [
+          80,
+          84,
+          90
+        ]
+      }
+    },
+    {
+      "monday": "2027-03-22",
+      "event": [
+        "26.03. · Handbuch bei Anmeldung 05.03. · 28.03. · Deutsch",
+        "26 Mar · handbook if registered 5 Mar · 28 Mar · German"
+      ],
+      "action": [
+        "Mündliche Probe zu deiner letzten Klausur. Theorie mit Praxisdaten verbinden. Bei ausständiger Freigabe den Abgabeplan direkt mit VBS klären.",
+        "Discuss your last German paper. Link theory and practice data. If approval is pending, check the hand-in plan directly with VBS."
+      ],
+      "picks": {
+        "ma": [
+          40,
+          37,
+          49
+        ],
+        "de": [
+          66,
+          55,
+          52
+        ],
+        "en": [
+          74,
+          78,
+          77
+        ],
+        "bw": [
+          80,
+          86,
+          92
+        ]
+      }
+    },
+    {
+      "monday": "2027-03-29",
+      "event": [
+        "Keine Vollprobe · Rechenwege und Projekt prüfen",
+        "No full mock · audit working and project"
+      ],
+      "action": [
+        "Drei verlorene Punkte mit neuen Aufgaben erneut prüfen. Datenquellen, Rechenwege, Grenzen und den Zeitaufwand im Projekt dokumentieren.",
+        "Retest three lost marks on different tasks. Document project sources, calculations, limitations and time spent."
+      ],
+      "picks": {
+        "ma": [
+          45,
+          35,
+          44
+        ],
+        "de": [
+          57,
+          61,
+          59
+        ],
+        "en": [
+          70,
+          77,
+          78
+        ],
+        "bw": [
+          80,
+          85,
+          88
+        ]
+      }
+    },
+    {
+      "monday": "2027-04-05",
+      "event": [
+        "11.04. · BWRW-Fachgespräch, falls freigegeben",
+        "11 Apr · BWRW discussion if approved"
+      ],
+      "action": [
+        "Mit Partner einen neuen Fall aus RW und BW erläutern und eine Annahme ändern. Ohne Freigabe nur üben. Eine vollständige Projektfassung anstreben.",
+        "Explain a fresh accounting and business case with a partner, then change an assumption. Practise only while pending. Aim for a full draft."
+      ],
+      "picks": {
+        "ma": [
+          43,
+          44,
+          46
+        ],
+        "de": [
+          64,
+          63,
+          55
+        ],
+        "en": [
+          76,
+          77,
+          78
+        ],
+        "bw": [
+          83,
+          84,
+          92
+        ]
+      }
+    },
+    {
+      "monday": "2027-04-12",
+      "event": [
+        "18.04. · Mathe 2024-09 · 270 Minuten",
+        "18 Apr · Maths 2024-09 · 270 minutes"
+      ],
+      "action": [
+        "Letzter geplanter Komplettlauf. Geräteprotokolle prüfen und zusätzlich zwei-aus-fünf üben. Projektentwurf gegenlesen lassen.",
+        "Final planned full paper. Check method records and separately practise two-of-five choices. Have the project draft reviewed."
+      ],
+      "picks": {
+        "ma": [
+          41,
+          37,
+          29
+        ],
+        "de": [
+          58,
+          54,
+          55
+        ],
+        "en": [
+          72,
+          77,
+          78
+        ],
+        "bw": [
+          81,
+          86,
+          90
+        ]
+      }
+    },
+    {
+      "monday": "2027-04-19",
+      "event": [
+        "25.04. · Deutsch 2024-09 · 300 Minuten",
+        "25 Apr · German 2024-09 · 300 minutes"
+      ],
+      "action": [
+        "Beide Texte, dann externe Rasterkorrektur. BWRW nur bei vollständiger Arbeit als Projektprobe erfassen. Abgabeunterlagen und Scan prüfen.",
+        "Complete both texts and request external marking. Log only a complete BWRW paper as project evidence. Check submission and scan."
+      ],
+      "picks": {
+        "ma": [
+          40,
+          31,
+          35
+        ],
+        "de": [
+          65,
+          61,
+          55
+        ],
+        "en": [
+          71,
+          77,
+          78
+        ],
+        "bw": [
+          81,
+          85,
+          92
+        ]
+      }
+    },
+    {
+      "monday": "2027-04-26",
+      "event": [
+        "Keine Vollprobe · BWRW abgabefertig machen",
+        "No full mock · prepare the final BWRW submission"
+      ],
+      "action": [
+        "Einreichform, Unterschriften, Anhänge, Stundensumme und Abgabetermin prüfen. Kurz zwei Textanfänge und eine dokumentierte Rechnung wiederholen.",
+        "Check submission format, signatures, appendices, logged hours and deadline. Review two openings and one documented calculation."
+      ],
+      "picks": {
+        "ma": [
+          50,
+          49,
+          17
+        ],
+        "de": [
+          64,
+          59,
+          55
+        ],
+        "en": [
+          77,
+          78,
+          75
+        ],
+        "bw": [
+          81,
+          84,
+          88
+        ]
+      }
+    },
+    {
+      "monday": "2027-05-03",
+      "event": [
+        "03.05. · BWRW-Abgabe · 05.05. · Deutsch, 08.30",
+        "3 May · project hand-in · 5 May · German, 08.30"
+      ],
+      "action": [
+        "VBS-Termine persönlich bestätigen. Keine lange Probe. Für Mathe Geräte und Unterlagen prüfen und eine frühere Fehlerquelle erklären.",
+        "Confirm personal appointments with VBS. No long mock. Check maths equipment and explain one previous error."
+      ],
+      "picks": {
+        "ma": [
+          40,
+          43,
+          31
+        ],
+        "de": [
+          64,
+          65,
+          55
+        ],
+        "en": [
+          77,
+          78,
+          76
+        ],
+        "bw": [
+          81,
+          90,
+          86
+        ]
+      }
+    },
+    {
+      "monday": "2027-05-10",
+      "event": [
+        "10.05. · Mathe, 08.30 · 16.05. · Englisch B2",
+        "10 May · Maths, 08.30 · 16 May · English B2"
+      ],
+      "action": [
+        "Keine Zusatzprobe vor der Klausur. Für Juni mit Partner frei sprechen. Termin der Projektpräsentation und des Gesprächs bei VBS prüfen.",
+        "No extra mock before the paper. Speak freely with a partner for June. Confirm the project presentation and discussion dates with VBS."
+      ],
+      "picks": {
+        "ma": [
+          41,
+          49,
+          35
+        ],
+        "de": [
+          66,
+          52,
+          55
+        ],
+        "en": [
+          77,
+          78,
+          69
+        ],
+        "bw": [
+          82,
+          85,
+          92
+        ]
+      }
+    },
+    {
+      "monday": "2027-05-17",
+      "event": [
+        "23.05. · BWRW-Präsentation mit Gegenüber",
+        "23 May · BWRW presentation with a partner"
+      ],
+      "action": [
+        "Eigene Arbeit in fünf bis sechs Minuten präsentieren. Belege zeigen, Grenzen erklären und Rückfragen beantworten. Nur mit echter Arbeit werten.",
+        "Present your own project in five to six minutes. Show evidence, explain limitations and respond. Count only real project work."
+      ],
+      "picks": {
+        "ma": [
+          40,
+          37,
+          31
+        ],
+        "de": [
+          66,
+          52,
+          64
+        ],
+        "en": [
+          70,
+          77,
+          78
+        ],
+        "bw": [
+          82,
+          86,
+          90
+        ]
+      }
+    },
+    {
+      "monday": "2027-05-24",
+      "event": [
+        "30.05. · Deutsch mündlich · Juni-Termine prüfen",
+        "30 May · German oral · confirm June dates"
+      ],
+      "action": [
+        "Folien und Vortrag zu einer neuen Quelle, dann die eigene Klausur verteidigen. Bei Bedarf Kompensationsprüfung für 1. oder 2. Juni klären.",
+        "Present a fresh source with slides, then defend your paper. Check 1 or 2 June for maths compensation if needed."
+      ],
+      "picks": {
+        "ma": [
+          39,
+          41,
+          17
+        ],
+        "de": [
+          66,
+          55,
+          52
+        ],
+        "en": [
+          76,
+          77,
+          78
+        ],
+        "bw": [
+          83,
+          84,
+          92
+        ]
+      }
+    },
+    {
+      "monday": "2027-05-31",
+      "event": [
+        "31.05. · Übergabe an Juni · 06.06. · Englisch B2",
+        "31 May · June handover · 6 Jun · English B2"
+      ],
+      "action": [
+        "Deutsch mündlich 10.–30.06. Englisch vorläufig 19.06. BWRW-Projekttermine offen. Für jede offene Prüfung eine Rückfrage mit Belegen beantworten.",
+        "German oral window 10–30 June. English provisionally 19 June. Project dates unknown. Answer one follow-up per outstanding exam with evidence."
+      ],
+      "picks": {
+        "ma": [
+          50,
+          49,
+          44
+        ],
+        "de": [
+          66,
+          64,
+          55
+        ],
+        "en": [
+          77,
+          78,
+          72
+        ],
+        "bw": [
+          83,
+          86,
+          88
+        ]
+      }
+    }
+  ],
+  "links": {
+    "2024-05": [
+      13,
+      13,
+      39,
+      39,
+      17,
+      17,
+      4,
+      41,
+      41,
+      29,
+      1,
+      41,
+      40,
+      11,
+      37,
+      10,
+      12,
+      22,
+      15,
+      22,
+      26,
+      29,
+      29,
+      21,
+      4,
+      42,
+      42,
+      46,
+      46,
+      46,
+      42,
+      42,
+      49,
+      49,
+      44,
+      44,
+      44,
+      43,
+      43,
+      43,
+      43,
+      43
+    ],
+    "2024-09": [
+      12,
+      12,
+      13,
+      21,
+      17,
+      10,
+      11,
+      4,
+      37,
+      40,
+      40,
+      39,
+      39,
+      29,
+      2,
+      4,
+      19,
+      19,
+      31,
+      29,
+      32,
+      22,
+      15,
+      41,
+      42,
+      38,
+      42,
+      39,
+      50,
+      50,
+      44,
+      44,
+      43,
+      43,
+      43,
+      43,
+      49,
+      49,
+      46,
+      46,
+      46,
+      11
+    ],
+    "2025-01": [
+      37,
+      36,
+      41,
+      41,
+      21,
+      13,
+      35,
+      31,
+      24,
+      17,
+      10,
+      40,
+      4,
+      29,
+      17,
+      17,
+      2,
+      19,
+      9,
+      35,
+      37,
+      22,
+      15,
+      1,
+      42,
+      42,
+      42,
+      46,
+      46,
+      46,
+      38,
+      50,
+      44,
+      44,
+      44,
+      49,
+      49,
+      49,
+      43,
+      43,
+      43,
+      43
+    ],
+    "2025-05": [
+      41,
+      41,
+      41,
+      12,
+      39,
+      39,
+      17,
+      17,
+      19,
+      19,
+      30,
+      31,
+      35,
+      37,
+      31,
+      22,
+      15,
+      22,
+      23,
+      22,
+      2,
+      10,
+      17,
+      11,
+      42,
+      42,
+      42,
+      49,
+      4,
+      39,
+      50,
+      43,
+      43,
+      43,
+      43,
+      44,
+      44,
+      46,
+      46,
+      46,
+      42,
+      44
+    ],
+    "2025-09": [
+      39,
+      39,
+      40,
+      40,
+      21,
+      35,
+      4,
+      19,
+      7,
+      29,
+      31,
+      13,
+      27,
+      17,
+      2,
+      19,
+      19,
+      4,
+      1,
+      22,
+      37,
+      22,
+      29,
+      16,
+      46,
+      46,
+      46,
+      50,
+      50,
+      49,
+      49,
+      42,
+      42,
+      42,
+      36,
+      4,
+      44,
+      44,
+      44,
+      43,
+      43,
+      43
+    ],
+    "2026-05": [
+      22,
+      15,
+      32,
+      22,
+      22,
+      40,
+      40,
+      39,
+      39,
+      35,
+      21,
+      31,
+      4,
+      17,
+      3,
+      19,
+      37,
+      37,
+      13,
+      37,
+      19,
+      35,
+      19,
+      10,
+      46,
+      46,
+      46,
+      42,
+      42,
+      41,
+      41,
+      47,
+      4,
+      2,
+      42,
+      17,
+      43,
+      43,
+      44,
+      44,
+      49,
+      14
+    ],
+    "2026-09": [
+      13,
+      21,
+      21,
+      35,
+      35,
+      29,
+      41,
+      41,
+      1,
+      4,
+      22,
+      22,
+      38,
+      40,
+      29,
+      29,
+      19,
+      21,
+      32,
+      13,
+      17,
+      17,
+      37,
+      37,
+      43,
+      43,
+      43,
+      43,
+      39,
+      50,
+      50,
+      42,
+      42,
+      42,
+      49,
+      49,
+      2,
+      46,
+      46,
+      46,
+      17,
+      17
+    ],
+    "2026-01": [
+      19,
+      14,
+      31,
+      37,
+      10,
+      35,
+      39,
+      39,
+      36,
+      13,
+      40,
+      35,
+      10,
+      17,
+      41,
+      41,
+      41,
+      15,
+      11,
+      11,
+      4,
+      19,
+      4,
+      31,
+      46,
+      46,
+      46,
+      46,
+      42,
+      42,
+      42,
+      44,
+      17,
+      48,
+      17,
+      44,
+      49,
+      19,
+      44,
+      43,
+      43,
+      43
+    ]
+  },
+  "flags": {
+    "DM": [
+      66,
+      61,
+      52
+    ],
+    "E": [
+      77,
+      78,
+      77
+    ],
+    "B": [
+      79,
+      80,
+      81
+    ],
+    "BP": [
+      82,
+      82,
+      82
+    ],
+    "BM": [
+      83,
+      83,
+      83
+    ]
+  },
+  "rubric": [
+    64,
+    65,
+    54,
+    55
+  ]
+}

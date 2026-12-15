@@ -1,5 +1,9 @@
 extends RefCounted
 
+const Trace=preload("res://learning/answer_journal.gd")
+
+const Constraints=preload("res://learning/constraints.gd")
+const Venn=preload("res://learning/venn.gd")
 const KINDS=["open","short","plot","pick","two","gaps","pair"]
 const TITLES=["Offene Rechnung","Ergänzen","Konstruieren","1 aus 5","2 aus 5","Lückentext","2 zu 4"]
 const HOTKEYS=[KEY_Q,KEY_W,KEY_E,KEY_R,KEY_T]
@@ -26,6 +30,7 @@ var method=""
 var seconds=0.
 var error
 var timer
+var venn_prompt
 
 func open(studio):
 	owner=weakref(studio)
@@ -44,6 +49,7 @@ func label(kind):
 	return g.loc(TITLES[KINDS.find(kind)])
 
 func select_kind(kind):
+	if "answer_log" in g:g.answer_log.clear()
 	selected=kind
 	german=false
 	stage="select"
@@ -68,8 +74,13 @@ func select_kind(kind):
 		g.txt(text_of(r)[0],20,41,632,39,24,g.PAPER,"strong",tile)
 		g.txt(hub.label(r.id),680,19,168,51,20,g.MUTED,"strong",tile,2)
 		g.glyph("chev",865,33,19,21,g.PAPER,tile)
-	g.txt(g.loc("Die App prüft die Eingabe. Vergleiche deinen Lösungsweg selbst mit dem Beispiel. Die Aufgaben sind kein vollständiger Prüfungssatz."),32,570,907,97,22,g.MUTED,"body",right)
+	g.btn("F3    /    Paper exercises   ›" if g.english else "F3    /    Aufgaben mit Schlüssel   ›",28,580,528,80,hub.work_pages.open.bind(hub),"teal",22,right,"paper_work")
+	g.btn("F4    /    Paired cases   ›" if g.english else "F4    /    Fallpaare   ›",580,580,358,80,paired,"teal",22,right,"paper_pairs")
 	if g.keys.keyboard:g.keys.select(g.hooks["format_"+kind])
+
+func paired():
+	var avoid=int(row.catalogue) if row.has("form") else -1
+	start(hub.paper.pick(hub,avoid))
 
 func mixed():
 	# A random tie order keeps the format unpredictable, but a due exercise
@@ -102,6 +113,11 @@ func start(item):
 	marked=false
 	show()
 
+func trace_id():
+	if row.has("form"):return "paper-drill/"+row.id
+	if row.get("follow",false):return Trace.instance_id("variant/"+row.id+"/"+str(int(row.get("page",0))),row.de[1])
+	return "math/"+row.id
+
 func show():
 	var words=text_of(row)
 	hub.header(words[0],g.loc("Mathematik")+"   /   "+label(selected),back)
@@ -109,6 +125,10 @@ func show():
 	g.box(0,0,653,6,g.SUN,g.CLEAR,0,p)
 	var term=g.lang.original_rows[int(row.catalogue)].topic if german else g.syllabus[int(row.catalogue)].topic
 	if row.get("follow",false) and stage=="answer":term=g.loc("Sprint   /   Mit anderen Zahlen lösen")
+	if row.has("form") and stage=="answer":
+		term="Paper practice   /   Choose a method" if g.english else "Papieraufgabe   /   Methode wählen"
+	if row.get("diagram",false) and stage=="answer":
+		term="Paper practice   /   Diagram" if g.english and not german else "Papieraufgabe   /   Diagramm"
 	g.tag(term,30,30,593,p)
 	g.txt(words[1],30,88,593,270,29,g.PAPER,"strong",p)
 	g.line(29,381,594,p)
@@ -117,18 +137,28 @@ func show():
 	refresh_time()
 	if stage=="answer":
 		var tip=g.loc("Schreibe zuerst deinen Ansatz auf. Gib erst ab, wenn du deine Antwort geprüft hast.")
-		if selected=="plot":tip=g.loc("Klicke ins Raster oder bewege das Kreuz mit den Pfeiltasten. Leertaste markiert den Punkt. Enter prüft.")
+		if row.get("diagram",false):
+			tip=("Click a region or press 1–8. Backspace undoes your last placement." if selected=="short" else "Click or use 1–8 to mark a region. Select it again to remove it. Include all matching regions.") if g.english and not german else ("Klicke ins Diagramm oder drücke 1–8. Die Rücktaste nimmt die letzte Eingabe zurück." if selected=="short" else "Klicke oder drücke 1–8 zum Markieren. Erneut wählen zum Entfernen. Erfasse alle passenden Bereiche.")
+		elif selected=="plot":tip=g.loc("Klicke ins Raster oder bewege das Kreuz mit den Pfeiltasten. Leertaste markiert den Punkt. Enter prüft.")
 		if selected=="two":tip=g.loc("Kreuze genau zwei Aussagen an. Ein erneuter Druck hebt die Auswahl auf.")
 		if selected=="open":tip=g.loc("Schreibe Ansatz, Geräteeingabe und Begründung auf. Die App prüft nur die Zahl. Abgabe mit Strg + Enter.")
-		g.txt(tip,31,499,586,149,23,g.MUTED,"body",p)
+		if row.get("track")=="model":
+			tip="Write each condition directly. Don’t solve the system or combine different rows. Ctrl + Enter checks all three." if g.english and not german else "Schreibe jede Bedingung direkt als Gleichung. Löse das System nicht und kombiniere keine Zeilen. Strg + Enter prüft alle drei."
+		g.txt(tip,31,480,586,122,22,g.MUTED,"body",p)
+		Trace.confidence(g,trace_id(),30,615,588,57,p)
 	else:
 		g.tag(g.loc("Deine Eingabe"),29,481,590,p,g.GREEN)
-		g.txt(response_text(words),30,525,590,133,22,g.PAPER,"body",p)
+		if row.get("track")=="model":
+			var entered=g.field(29,523,594,148,"",method,p,true)
+			entered.editable=false
+		else:g.txt(response_text(words),30,525,590,133,22,g.PAPER,"body",p)
 	var right=g.box(728,155,821,698,Color("191d25"),g.CLEAR,3)
 	if stage=="solution":
 		solution(words,right)
 		return
-	if selected in ["open","short"]:
+	if row.get("track")=="model":Constraints.draw(self,right)
+	elif row.get("diagram",false):diagram(right,false)
+	elif selected in ["open","short"]:
 		numbers(words,right)
 	elif selected=="plot":plot(right)
 	else:options(words,right)
@@ -170,6 +200,46 @@ func numbers(words,p):
 	f.text_submitted.connect(func(_value):finish(false))
 	if selected=="open":g.txt(words[3],461,412,310,78,25,g.PAPER,"strong",p)
 	g.edits[0].grab_focus()
+
+func diagram(p,solved):
+	graph=Venn.new()
+	p.add_child(graph)
+	graph.setup(g,selected=="short",row.key if solved else choices,solved)
+	if solved:
+		graph.position=Vector2(110,72)
+		graph.scale=Vector2(.79,.79)
+	else:
+		graph.position=Vector2(32,64)
+		graph.region_pressed.connect(choose_region)
+		venn_prompt=g.txt("",34,6,555,52,22,g.GREEN,"strong",p)
+		g.btn("Undo" if g.english and not german else "Zurücknehmen",593,7,193,45,undo_region,"ghost",19,p,"venn_undo")
+		refresh_prompt()
+
+func undo_region():
+	if stage=="answer" and choices:
+		choices.pop_back()
+		clear_error()
+		refresh_prompt()
+
+func refresh_prompt():
+	var en=g.english and not german
+	if selected=="short":
+		if choices.size()==4:
+			venn_prompt.text="All four placed. Check and submit." if en else "Alle vier eingetragen. Prüfen und abgeben."
+		else:
+			venn_prompt.text=("Place %s   /   1–8" if en else "%s eintragen   /   1–8")%"PQRS"[choices.size()]
+	else:
+		venn_prompt.text=("Mark the set   /   %d selected" if en else "Menge markieren   /   %d ausgewählt")%choices.size()
+	graph.queue_redraw()
+
+func choose_region(n):
+	if stage!="answer" or n<1 or n>8:return
+	clear_error()
+	if selected=="short":
+		if choices.size()<4:choices.append(n)
+	elif n in choices:choices.erase(n)
+	else:choices.append(n)
+	refresh_prompt()
 
 func plot(p):
 	graph=g.btn("",31,20,755,498,mark_cursor,"dark",22,p,"graph")
@@ -245,6 +315,10 @@ func pick(line,i):
 	if g.keys.keyboard:g.keys.select(g.hooks["opt%d_%d"%[line,i]])
 
 func response_text(words):
+	if row.get("diagram",false):
+		var entries=[]
+		for i in choices.size():entries.append(("PQRS"[i]+" → " if selected=="short" else "")+str(choices[i]))
+		return "    ".join(entries) if entries else "—"
 	if selected in ["open","short"]:return answer if answer!="" else "—"
 	if selected=="plot":return "(%d | %d)"%[cursor.x,cursor.y] if marked else "—"
 	var lines=[]
@@ -254,6 +328,16 @@ func response_text(words):
 	return "\n".join(lines) if lines else "—"
 
 static func grade(item,typed,selection):
+	if item.get("track")=="model":
+		var missing=Constraints.check(item,typed)
+		return missing!=null and missing.is_empty()
+	if item.get("diagram",false):
+		var got=selection.duplicate()
+		if item.kind=="plot":got.sort()
+		if got.size()!=item.key.size():return false
+		for i in got.size():
+			if int(got[i])!=int(item.key[i]):return false
+		return true
 	if item.kind in ["short","open"]:
 		return preload("res://sprint/gedaechtnis.gd").matches_number(typed,item.key)
 	if selection.size()!=item.key.size():return false
@@ -263,10 +347,24 @@ static func grade(item,typed,selection):
 		if int(chosen[i])!=int(item.key[i]):return false
 	return true
 
+func matches_pattern():
+	if result!="miss" or not row.get("diagnostic",{}):return false
+	var numeric=g.LEARN.numeric(answer)
+	return numeric!=null and absf(float(numeric)-float(row.diagnostic.value))<0.0000001
+
 func finish(reveal):
 	if stage!="answer":return
 	if not reveal:
-		if selected in ["open","short"]:
+		if row.get("track")=="model":
+			if Constraints.check(row,method)==null:
+				error.text="Enter three linear equations on separate lines using "+row.variables+"." if g.english and not german else "Gib drei lineare Gleichungen mit "+row.variables+" ein, eine pro Zeile."
+				return
+			answer=method
+		elif row.get("diagram",false):
+			if choices.is_empty() or (selected=="short" and choices.size()!=4):
+				error.text=("Place all four people." if selected=="short" else "Select a region.") if g.english else ("Trage alle vier Personen ein." if selected=="short" else "Markiere einen Bereich.")
+				return
+		elif selected in ["open","short"]:
 			if g.LEARN.numeric(answer)==null or "e" in answer.to_lower() or not answer.strip_edges().right(1).is_valid_int():
 				error.text=g.loc("Gib eine vollständige Zahl ein.")
 				return
@@ -285,12 +383,31 @@ func finish(reveal):
 	result="shown" if reveal else ("hit" if grade(row,answer,choices) else "miss")
 	var details={"work":not method.strip_edges().is_empty(),"bridge":bridged}
 	if row.get("follow",false):details.merge({"follow":true,"expected":row.key})
-	hub.record(row.id,result,"en" if g.english and not german else "de",seconds,details)
+	var language="en" if g.english and not german else "de"
+	var meta={"kind":"reveal" if reveal else "answer","language":language,"work":details.work,
+		"bridge":bridged,"catalogue":int(row.catalogue)}
+	var record_id=row.id
+	if row.has("form"):
+		meta.stage=int(row.form)
+		if result=="miss":meta.pattern=matches_pattern()
+		record_id=hub.paper.key(row.get("track",row.catalogue),row.form)
+	Trace.mark(g,trace_id(),null if reveal else result=="hit",seconds,reveal or bridged,meta)
+	hub.record(record_id,result,language,seconds,details)
 	show()
 
 func solution(words,p):
+	if row.get("track")=="model":
+		Constraints.solution(self,words,p)
+		return
 	var title=g.loc("Musterlösung") if result=="shown" else (g.loc("Eingabe richtig") if result=="hit" else g.loc("Noch einmal prüfen"))
 	var color=g.GREEN if result=="hit" else (g.SUN if result=="shown" else g.RED)
+	if row.get("diagram",false):
+		g.txt(title,31,7,470,59,35,color,"title",p)
+		if result!="shown":g.txt(g.loc("Musterlösung"),508,7,282,59,22,g.GREEN,"strong",p,2)
+		diagram(p,true)
+		g.txt(words[2],34,444,746,141,23,g.PAPER,"body",p)
+		next_controls(p)
+		return
 	g.txt(title,31,20,734,74,40,color,"title",p)
 	var right=[]
 	if selected=="plot":
@@ -299,7 +416,11 @@ func solution(words,p):
 		right.append(g.decimal(str(float(row.key)).trim_suffix(".0")))
 	else:
 		for i in row.key.size():right.append(option(words,i,int(row.key[i])))
-	g.txt("\n".join(right),32,106,752,111,25,g.PAPER,"strong",p)
+	if matches_pattern():
+		g.txt(right[0],32,106,170,111,25,g.PAPER,"strong",p)
+		var question=row.diagnostic.en if g.english and not german else row.diagnostic.de
+		g.txt(question,210,101,575,118,22,g.GOLD,"body",p)
+	else:g.txt("\n".join(right),32,106,752,111,25,g.PAPER,"strong",p)
 	g.line(33,230,746,p)
 	g.txt(words[2],33,248,747,190,24,g.PAPER,"body",p)
 	if selected=="open" and not method.is_empty():
@@ -308,18 +429,30 @@ func solution(words,p):
 		work.editable=false
 	else:
 		g.txt(g.loc("Vergleiche den Rechenweg. Kein Prüfungspunkt und keine Bewertung deiner Begründung."),33,452,743,108,21,g.MUTED,"body",p)
+	next_controls(p)
+
+func next_controls(p):
 	if row.get("follow",false):
 		g.btn(g.loc("Neue Zahlen   ›"),30,603,304,68,hub.retry.bind(row.id),"ghost",22,p,"new_values")
 		g.btn(g.loc("Zurück zu Heute   ›"),351,603,435,68,back,"gold",23,p,"math_next")
 		if g.keys.keyboard:g.keys.select(g.hooks.math_next)
 		return
 	g.btn(g.loc("Formate"),30,603,304,68,back,"ghost",22,p,"formats")
-	g.btn(g.loc("Nächste Aufgabe   ›"),351,603,435,68,mixed,"gold",23,p,"math_next")
+	if row.has("form"):
+		g.btn("Next case   ›" if g.english else "Nächster Fall   ›",351,603,435,68,paired,"gold",23,p,"math_next")
+	else:g.btn(g.loc("Nächste Aufgabe   ›"),351,603,435,68,mixed,"gold",23,p,"math_next")
 	if g.keys.keyboard:g.keys.select(g.hooks.math_next)
 
 func input(e):
-	if not (e is InputEventKey and e.pressed) or stage=="select":return false
+	if not (e is InputEventKey and e.pressed):return false
 	var code=e.keycode
+	if stage=="select":
+		if code==KEY_F3 and not e.alt_pressed:
+			if not e.echo:hub.work_pages.open(hub)
+			return true
+		if code!=KEY_F4 or e.alt_pressed:return false
+		if not e.echo:paired()
+		return true
 	if g.english and code==KEY_F7:
 		if not e.echo:switch_terms()
 		return true
@@ -327,6 +460,15 @@ func input(e):
 	if code in [KEY_ENTER,KEY_KP_ENTER] and (e.ctrl_pressed or (selected=="plot" and g.keys.owner()==graph)):
 		if not e.echo:finish(false)
 		return true
+	if row.get("diagram",false):
+		var n=Venn.digit(code)
+		if n>0:
+			if not e.echo:choose_region(n)
+			return true
+		if code==KEY_BACKSPACE:
+			if not e.echo:undo_region()
+			return true
+		return false
 	if selected=="plot" and g.keys.owner()==graph:
 		var moves={KEY_LEFT:Vector2i.LEFT,KEY_RIGHT:Vector2i.RIGHT,KEY_DOWN:Vector2i.DOWN,KEY_UP:Vector2i.UP}
 		if code in moves:

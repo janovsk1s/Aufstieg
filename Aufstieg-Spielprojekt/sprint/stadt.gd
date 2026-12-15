@@ -3,10 +3,10 @@ extends Node3D
 ## Wien, 2091. The city is authored in metres. Only the small interactive pieces
 ## move at runtime. Cranes, railings and the facades share batched block meshes.
 const Geo=preload("res://sprint/geo.gd")
+const Parts=preload("res://sprint/parts.gd")
 const Track=preload("res://sprint/kurs.gd")
 const SkyFX=preload("res://sprint/himmel.gdshader")
-const RoadFX=preload("res://sprint/bahn.gdshader")
-const BodyFX=preload("res://sprint/keramik.gdshader")
+const Finish=preload("res://art/surface/finish.gd")
 const BLACK=Color("141c2b")
 const STEEL=Color("414e60")
 const BONE=Color("eeeede")
@@ -23,12 +23,16 @@ const SPORT=preload("res://art/fonts/BarlowCondensed-BlackItalic.ttf")
 var language
 var cam:Camera3D
 var sunlight:DirectionalLight3D
+var skylight:DirectionalLight3D
 var env:Environment
 var sky_mat:ShaderMaterial
 var solid:ShaderMaterial
+var signals:ShaderMaterial
+var paving:={}
 var glass:StandardMaterial3D
 var windows_mat:ShaderMaterial
 var district=preload("res://sprint/viertel.gd").new()
+var foliage=preload("res://sprint/laub.gd").new()
 var neon:StandardMaterial3D
 var backdrop:StandardMaterial3D
 var rng:=RandomNumberGenerator.new()
@@ -47,6 +51,11 @@ var obstacle_meshes:={}
 var day_mode:=0
 var city_time:=0.
 var city_blocks:=[]
+# Road, signals, gates and scenery have separate roots. A landscape
+# switch changes only the surroundings, including during an Endless loop.
+var landscape=preload("res://sprint/landschaft.gd").new()
+var season=preload("res://sprint/jahreszeit.gd").new()
+var skyline_root:Node3D
 var looping=false
 var sprint_finish:Node3D
 var sprint_skyline:MeshInstance3D
@@ -59,8 +68,13 @@ var fox=preload("res://sprint/fuchs.gd").new()
 var world_built_ms:=0
 
 func make_materials():
-	solid=ShaderMaterial.new()
-	solid.shader=BodyFX
+	solid=Finish.enamel()
+	signals=solid.duplicate()
+	signals.set_shader_parameter("equipment",1.)
+	signals.set_shader_parameter("safety_paint",1.)
+	signals.set_shader_parameter("fill",.18)
+	for color in Track.ACCENT:
+		paving[color]=Finish.road(color)
 	windows_mat=ShaderMaterial.new()
 	windows_mat.shader=preload("res://sprint/fenster.gdshader")
 	district.setup(self)
@@ -103,8 +117,12 @@ func setup():
 	env.fog_density=.0029
 	env.fog_sky_affect=.0
 	env.adjustment_enabled=true
-	env.adjustment_saturation=1.12
-	env.adjustment_contrast=1.1
+	env.adjustment_saturation=1.02
+	env.adjustment_contrast=1.045
+	env.glow_enabled=true
+	env.glow_hdr_threshold=.83
+	env.glow_hdr_scale=1.24
+	env.glow_intensity=.24
 	env.fog_aerial_perspective=.18
 	env.fog_sun_scatter=.0
 	cam.environment=env
@@ -124,6 +142,13 @@ func setup():
 	sunlight.shadow_opacity=.85
 	sunlight.light_angular_distance=.42
 	add_child(sunlight)
+	# Diffuse bounce from the open sky keeps painted signals legible
+	# in the bridge shadow without another shadow map.
+	skylight=DirectionalLight3D.new()
+	skylight.rotation_degrees=Vector3(-36.,-29.,0.)
+	skylight.light_specular=.14
+	skylight.light_energy=.34
+	add_child(skylight)
 	route_root=Node3D.new()
 	add_child(route_root)
 	create_items()
@@ -137,15 +162,14 @@ func setup():
 ## Set lighting only at the start of a run. Reuse city and shadow resources.
 func light_mode(index:int):
 	day_mode=index
-	env.fog_density=.0029
-	env.adjustment_saturation=1.12
+	env.fog_density=[.00214,.00268,.00252][index]
+	env.adjustment_saturation=1.02
 	sky_mat.set_shader_parameter("eclipse",0.)
 	sky_mat.set_shader_parameter("solar_axis",Vector3(.26,.285,-1.))
-	windows_mat.set_shader_parameter("night",[.0,.22,.85][index])
 	var tone=[
-		["005cc5","ffe6b7","fffaf1","fb3800","adc7f4","ffeedb","aac7df",.34,.74,.03],
-		["51429a","ffd8ac","ffa388","fff66b","c6b8fc","ffc08c","f0c1ba",.51,.86,.06],
-		["08113c","4273aa","3564bd","afffff","788df6","80d0ff","3556a2",.46,.60,.09]
+		["063973","ffebc5","e1f2ff","ff641e","b3d4ff","ffe1b3","88b5d5",.49,.78,.036],
+		["372b76","ffb675","ff8361","fffbb1","b3aeed","ffb486","e1a49d",.46,.86,.045],
+		["070e2f","5279a9","2e5387","c7fbff","7c9dde","94ccff","2c477f",.42,.51,.061]
 	][index]
 	for i in 4:
 		sky_mat.set_shader_parameter(["zenith","horizon","cumulus","disc"][i],Color(tone[i]))
@@ -155,7 +179,28 @@ func light_mode(index:int):
 	env.ambient_light_energy=tone[7]
 	sunlight.light_energy=tone[8]
 	solid.set_shader_parameter("fill",tone[9])
-	sunlight.rotation_degrees=Vector3([-49.,-29.,-41.][index],[-39.,51.,-65.][index],0)
+	sunlight.rotation_degrees=Vector3([-32.,-21.,-41.][index],[148.,145.,-65.][index],0)
+	surface_light(tone,[.28,.47,.86][index],[.0,.22,.85][index])
+
+func surface_light(tone:Array,damp:float,night:float):
+	landscape.light(self,tone,night)
+	sky_mat.set_shader_parameter("night",night)
+	skylight.light_color=Color("bddbff").lerp(Color(tone[4]),.54)
+	skylight.light_energy=lerpf(.36,.14,night)
+	env.glow_intensity=lerpf(.24,.48,night)
+	for mat in [solid,signals,district.prints]:
+		mat.set_shader_parameter("bounce",Color(tone[6]))
+		mat.set_shader_parameter("night",night)
+	if runner and runner.fabric:runner.fabric.set_shader_parameter("bounce",Color(tone[6]))
+	for mat in paving.values()+[windows_mat]:
+		mat.set_shader_parameter("haze",Color(tone[1]))
+		mat.set_shader_parameter("sky",Color(tone[0]))
+		mat.set_shader_parameter("sun",Color(tone[3]))
+		mat.set_shader_parameter("solar_axis",sky_mat.get_shader_parameter("solar_axis"))
+		mat.set_shader_parameter("night",night)
+		if mat!=windows_mat:
+			mat.set_shader_parameter("wetness",damp)
+			mat.set_shader_parameter("region",landscape.index)
 
 func build_block(i:int):
 	var start:=Time.get_ticks_msec()
@@ -163,13 +208,14 @@ func build_block(i:int):
 		setup()
 		rng.seed=18002091
 		leaf_rng.seed=2724
+		skyline_root=landscape.city_group(self)
 		skyline()
 	var part:=Node3D.new()
 	part.name="Wien_%02d"%i
 	add_child(part)
 	city_blocks.append(part)
 	road(part,i)
-	architecture(part,i)
+	architecture(landscape.city_group(part),i)
 	if i<Track.STAGES:
 		make_gate(part,i)
 	else:
@@ -252,22 +298,34 @@ func road(part:Node3D,i:int,color_index:=-1):
 			if d%6==0:
 				glows.beam(p-x1*side*.108+Vector3.UP*.86,p.lerp(q,.49)-x1*side*.108+Vector3.UP*.86,.062,.105,LIME)
 			if d%24==0 and d<end-17:
-				trim.plate(p+Vector3.UP*1.25,Vector3(.46,2.52,.47),.098,accent,Track.basis(d))
-				trim.box(p+Vector3.UP*2.48,Vector3(.49,.16,.50),BLACK)
-				glows.box(p+Vector3.UP*2.63,Vector3(.38,.15,.36),WHITE)
-				for k in 3:
-					trim.box(p+Vector3.UP*(1.56+k*.18)+Track.basis(d).z*.245,Vector3(.36,.08,.048),WHITE,Track.basis(d))
+				rail_light(trim,glows,p,Track.basis(d),side,accent)
 		if d%24==0:
 			trim.rod(a-Vector3.UP*42.,a-Vector3.UP*1.,1.8,BONE,10,2.45)
 			trim.rod(a-Vector3.UP*6.,a-Vector3.UP*3.2,2.58,accent,10)
 		if d%48==0 and d<end-27:
 			lamps(trim,glows,d,(-1 if d%96==0 else 1))
-	var asphalt:=ShaderMaterial.new()
-	asphalt.shader=RoadFX
-	asphalt.set_shader_parameter("side_color",accent)
-	deck.deploy(part,asphalt)
+	deck.deploy(part,paving[accent])
 	trim.deploy(part,solid)
 	glows.deploy(part,neon,false)
+
+func rail_light(g,l,p:Vector3,b:Basis,side:int,accent:Color):
+	# Flush access hatch facing the track, three retroreflectors facing
+	# the runner. Everything shares the rail's two material batches.
+	var inside:Vector3=-b.x*side
+	g.plate(p+b.y*1.25,Vector3(.46,2.52,.47),.098,accent,b)
+	g.box(p+b.y*.2,Vector3(.51,.39,.56),BLACK,b)
+	g.box(p+b.y*.42,Vector3(.48,.054,.51),STEEL,b)
+	g.box(p+b.y*2.41,Vector3(.49,.19,.52),BLACK,b)
+	l.box(p+b.y*2.55,Vector3(.45,.1,.464),WHITE,b)
+	g.box(p+b.y*2.63,Vector3(.48,.074,.50),STEEL,b)
+	var hatch:=p+inside*.233+b.y*1.66
+	g.box(hatch,Vector3(.037,1.22,.342),BLACK,b)
+	g.box(hatch+inside*.021,Vector3(.025,1.1,.28),accent.darkened(.29),b)
+	g.box(hatch+inside*.037-b.z*.084,Vector3(.021,.936,.034),STEEL,b)
+	for k in 3:
+		g.box(p+b.y*(1.56+k*.18)+b.z*.244,Vector3(.35,.071,.036),WHITE,b)
+		g.box(hatch+inside*.042+b.z*.041+b.y*(.207+k*.108),Vector3(.022,.048,.118),BLACK,b)
+	g.box(hatch+inside*.041-b.y*.37,Vector3(.023,.085,.194),BONE,b)
 
 func lamps(g,l,d:float,side:int):
 	var p:=Track.pos(d,6.45*side,-.58)
@@ -285,6 +343,7 @@ func lamps(g,l,d:float,side:int):
 func skyline():
 	var g:=Geo.new()
 	var far:=Geo.new()
+	var panes:=Geo.new()
 	var horizon:=Geo.new()
 	var river:=Geo.new()
 	river.box(Vector3(0,-31,-540),Vector3(3100,1.3,3000),Color("2a95b5"))
@@ -296,7 +355,7 @@ func skyline():
 			var height:=rng.randf_range(15.,102.)
 			var z:=rng.randf_range(10.,32.)
 			var color:Color=[Color("90a5b2"),Color("cfdadd"),Color("556783"),Color("778799"),Color("bad3e6")][rng.randi()%5]
-			far.box(center+Vector3.UP*(height-32.)*.5,Vector3(w,height+32.,z),color)
+			panes.box(center+Vector3.UP*(height-32.)*.5,Vector3(w,height+32.,z),color)
 			for k in range(0,int(height),4):
 				far.box(center+Vector3.UP*k,Vector3(w+.4,.77,z+.4),ICE if j%2==0 else STEEL)
 			if j%2==0:
@@ -311,11 +370,12 @@ func skyline():
 		for j in 22:
 			var a:=Vector3(side*385,-40,-120.*j+460.)
 			far.rod(a,a+Vector3(21,110+rng.randf()*64.,30.),150.,Color("496693"),7,4.)
-	g.deploy(self,solid,false)
-	far.deploy(self,backdrop,false)
+	g.deploy(skyline_root,solid,false)
+	far.deploy(skyline_root,backdrop,false)
+	panes.deploy(skyline_root,windows_mat,false)
 	# These distant silhouettes close the sprint skyline. FLUX runs through it.
-	sprint_skyline=horizon.deploy(self,backdrop,false)
-	river.deploy(self,glass,false)
+	sprint_skyline=horizon.deploy(skyline_root,backdrop,false)
+	river.deploy(skyline_root,glass,false)
 	donauturm(Vector3(-40,-31,-166),1.0)
 	donauturm(Vector3(56,-31,-918),1.31)
 	wheel(Vector3(46,-6,-355),33.5)
@@ -345,13 +405,13 @@ func donauturm(p:Vector3,s:float):
 		g.rod(p+(100.*Vector3.UP+v*7.26)*s,p+(Vector3.UP*104.+v*7.76)*s,.10*s,BLACK,5)
 		n.rod(p+(101.5*Vector3.UP+v*7.5)*s,p+(Vector3.UP*103.25+v*7.72)*s,.06*s,TEAL,5)
 	n.rod(p+Vector3.UP*157.*s,p+Vector3.UP*158.*s,.51*s,RED,6)
-	g.deploy(self,solid,false)
-	n.deploy(self,neon,false)
+	g.deploy(skyline_root,solid,false)
+	n.deploy(skyline_root,neon,false)
 
 func wheel(p:Vector3,r:float):
 	var frame:=Geo.new()
 	var spin:=Node3D.new()
-	add_child(spin)
+	skyline_root.add_child(spin)
 	spin.position=p
 	var face:=Node3D.new()
 	spin.add_child(face)
@@ -390,14 +450,14 @@ func wheel(p:Vector3,r:float):
 		n.position=v*r
 		face.add_child(n)
 		cabins.append(n)
-	frame.deploy(self,solid,false)
+	frame.deploy(skyline_root,solid,false)
 	disk.deploy(face,solid,false)
 	bulbs.deploy(face,neon,false)
 	rotors.append([face,cabins])
 
 func metro(p:Vector3,angle:float):
 	var bridge:=Node3D.new()
-	add_child(bridge)
+	skyline_root.add_child(bridge)
 	bridge.transform=Transform3D(Basis(Vector3.UP,angle),p)
 	var g:=Geo.new()
 	g.box(Vector3.ZERO,Vector3(420,1.85,5.7),BONE)
@@ -410,22 +470,45 @@ func metro(p:Vector3,angle:float):
 			g.beam(Vector3(x,-6,0),Vector3(x+7.*side,-.84,0),1.5,3.91,BONE,Vector3.BACK)
 	for k in range(-48,49):
 		g.box(Vector3(k*4.,1.,2.75),Vector3(.24,.57,.53),BLACK)
+	# Cable trays below the platform edge, including the return side.
+	for side in [-1,1]:
+		g.box(Vector3(0,.66,side*2.89),Vector3(420,.116,.16),STEEL)
+		g.box(Vector3(0,.53,side*2.90),Vector3(420,.052,.09),BLACK)
 	g.deploy(bridge,solid)
 	var car:=Geo.new()
 	var lighting:=Geo.new()
 	for j in 4:
 		var x:=(float(j)-1.5)*14.
+		if j>0:
+			car.box(Vector3(x-7.,1.61,0),Vector3(.94,2.59,2.78),BLACK)
+			for rib in [-1,1]:
+				car.box(Vector3(x-7.+rib*.08,1.61,0),Vector3(.073,2.72,2.89),STEEL)
 		car.plate(Vector3(x,1.7,0),Vector3(13.71,3.13,3.52),.61,RED)
 		car.plate(Vector3(x,1.73,0),Vector3(13.74,2.4,3.58),.48,BONE)
 		car.plate(Vector3(x,1.94,0),Vector3(13.77,1.38,3.61),.38,BLACK)
+		car.box(Vector3(x,.23,0),Vector3(12.58,.36,3.58),BLACK)
 		car.box(Vector3(x,3.28,0),Vector3(9.2,.37,2.41),STEEL)
-		for k in 6:
-			var dx:=x+(k-2.5)*2.
-			car.box(Vector3(dx,1.96,0),Vector3(1.81,1.23,3.65),GLASS)
-			lighting.box(Vector3(dx,2.47,0),Vector3(1.69,.062,3.7),Color("ffd68e"))
+		car.box(Vector3(x,3.46,0),Vector3(8.76,.11,2.52),BONE)
+		# The door wells and the window band are separate, so the seals
+		# stay continuous across the red and ivory livery.
+		for k in 5:
+			var dx:=x+(k-2.)*1.45
+			car.plate(Vector3(dx,1.96,0),Vector3(1.34,1.12,3.66),.091,GLASS)
+			car.box(Vector3(dx,2.295,0),Vector3(1.31,.335,3.682),Color("496581"))
+			car.box(Vector3(dx,1.58,0),Vector3(1.31,.165,3.68),Color("162b47"))
+			car.box(Vector3(dx+.277,1.96,0),Vector3(.053,1.12,3.69),STEEL)
+			lighting.box(Vector3(dx,2.47,0),Vector3(1.21,.059,3.706),Color("ffd68e") if (k+j)%3 else Color("b8e4ff"))
 		for side in [-1,1]:
-			car.box(Vector3(x+side*4.2,1.58,0),Vector3(1.37,2.65,3.76),RED)
-			car.box(Vector3(x+side*4.2,1.83,0),Vector3(.92,1.44,3.83),GLASS)
+			var door:float=x+side*4.54
+			car.plate(Vector3(door,1.58,0),Vector3(1.74,2.73,3.712),.12,BLACK)
+			car.plate(Vector3(door,1.58,0),Vector3(1.62,2.6,3.747),.09,RED)
+			car.box(Vector3(door,1.58,0),Vector3(.059,2.6,3.768),BLACK)
+			for leaf in [-1,1]:
+				car.plate(Vector3(door+leaf*.36,1.92,0),Vector3(.5,1.24,3.793),.09,GLASS)
+			car.plate(Vector3(x+side*6.02,1.96,0),Vector3(.97,1.12,3.66),.144,GLASS)
+			car.box(Vector3(door,.36,0),Vector3(1.63,.085,3.79),STEEL)
+			for rib in 5:
+				car.box(Vector3(x+side*(2.64+rib*.27),3.347,0),Vector3(.118,.132,2.47),BLACK)
 	var train:=Node3D.new()
 	bridge.add_child(train)
 	car.deploy(train,solid)
@@ -473,6 +556,7 @@ func architecture(part:Node3D,i:int):
 	if i<5:
 		balloon(part,Track.center(seg+151.)+Vector3((-1 if i%2 else 1)*13.2,15,-26.),i)
 	district.build(part,i,g,lights)
+	foliage.finish(part)
 	g.deploy(part,solid)
 	windows.deploy(part,windows_mat)
 	lights.deploy(part,neon,false)
@@ -540,34 +624,11 @@ func pipes(g,l,p:Vector3,side:int,tint:Color):
 		g.box(root+Vector3(2.*side,1.65,0),Vector3(4.4,.74,1.4),STEEL)
 
 func grove(g,center:Vector3,r:float,hue:Color):
-	# A broken silhouette with distinct upper and lower leaves instead of
-	# concentric rings of identical foliage on every tree.
-	var top:=center+Vector3(.16,.97,-.19)*r
-	var bottom:=center+Vector3(-.12,-.69,.06)*r
-	var ring:=[]
-	var lower:=[]
-	for i in 8:
-		var a:=TAU*i/8.
-		var dir:=Vector3(cos(a),0.,sin(a))
-		var u:=dir*leaf_rng.randf_range(.85,1.18)+Vector3.UP*leaf_rng.randf_range(-.13,.37)
-		ring.append(center+u*r)
-		lower.append(center+(u*.76-Vector3.UP*.43)*r)
-	for i in 8:
-		var k:=(i+1)%8
-		var col:=hue.lerp(Color("caf45c"),leaf_rng.randf_range(0.,.26))
-		g.tri(ring[i],top,ring[k],col)
-		g.quad(ring[i],ring[k],lower[k],lower[i],hue.darkened(leaf_rng.randf_range(.14,.37)))
-		g.tri(lower[i],lower[k],bottom,hue.darkened(.41))
-	for k in 26:
-		var a:=TAU*leaf_rng.randf()
-		var up:=leaf_rng.randf_range(-.44,1.06)
-		var vec:=Vector3(cos(a),up,sin(a)).normalized()
-		var at:=center+vec*r*leaf_rng.randf_range(.74,1.29)
-		var l:=Vector3(-sin(a),.18,cos(a))*leaf_rng.randf_range(.085,.24)*r
-		var tip:=at+(vec+Vector3.UP*.31)*r*leaf_rng.randf_range(.18,.37)
-		var value:=hue.lerp(Color("e4f48a"),leaf_rng.randf_range(.0,.32)) if up>.1 else hue.darkened(.12)
-		g.tri(at-l,at+l,tip,value)
-		g.tri(at+l,at-l,tip,value)
+	foliage.crown(center,r,hue,leaf_rng)
+	for i in 4:
+		var a:=i*1.571+.54
+		var twig:=Vector3(cos(a)*.56,.33+sin(a)*.25,sin(a)*.56)
+		g.rod(center,center+twig*r,r*.048,Color("48312a"),5,r*.018)
 
 func terrace(g,w,l,p:Vector3,side:int,i:int):
 	var at:=p+Vector3.UP*(3.3 if i%2 else 4.9)
@@ -662,12 +723,18 @@ func station(part,g,l,i:int):
 			g.beam(q,q-b.x*side*1.7+b.y*1.46,.75,.91,color,b.z)
 			g.beam(q-b.y*4.1,q-b.y*1.2,.97,1.02,BLACK,b.z)
 			l.beam(q-b.x*side*.51-b.y*4.0,q-b.x*side*.51-b.y*1.3,.14,.31,LIME,b.z)
+			for height in [1.2,4.1]:
+				g.box(q-b.y*height,Vector3(1.13,.14,1.09),STEEL,b)
+			for k in 4:
+				g.box(q-b.y*(1.62+k*.173)+b.z*.504,Vector3(.632,.073,.04),STEEL,b)
+			g.box(q-b.y*3.69+b.z*.502,Vector3(.54,.158,.062),tint,b)
 			if j<12:
 				g.beam(q+b.y,Track.pos(d+6.,side*7.32,7.92),1.35,1.31,STEEL)
 		g.box(at+b.y*8.4,Vector3(12.1,.69,.97),color,b)
 		if j<12 and i==2:
 			g.box(at+b.y*8.95-b.z*3.,Vector3(13.45,.42,6.54),STEEL,b)
-		l.box(at+b.y*8.035,Vector3(8.67,.074,.41),Color("fff2cc"),b)
+		g.box(at+b.y*8.032,Vector3(9.08,.129,.711),BLACK,b)
+		l.box(at+b.y*7.947,Vector3(8.67,.069,.41),Color("fff2cc"),b)
 		if j==0:
 			g.plate(at+b.y*8.33,Vector3(14.86,2.14,1.04),.27,BLACK,b)
 			lettering(part,["","","NORDBAHNHOF","","RINGSTRASSE"][i],at+b.y*8.3+b.z*.537,1.06,WHITE,b,true)
@@ -676,7 +743,7 @@ func make_gate(part:Node3D,i:int):
 	var d:float=(i+1)*Track.LENGTH
 	var p:=Track.center(d)
 	var accent:Color=Track.ACCENT[i]
-	var g:=Geo.new()
+	var g:=Parts.new()
 	var n:=Geo.new()
 	var gate:=Node3D.new()
 	part.add_child(gate)
@@ -694,13 +761,19 @@ func make_gate(part:Node3D,i:int):
 		n.box(Vector3(x,2.77,.71),Vector3(.077,1.36,.06),WHITE)
 		for a in 3:
 			g.box(Vector3(x,.55-.13*a,.762),Vector3(.27,.055,.05),BONE)
+		g.grille(Vector3(x,1.98,.705),.215,.39,6)
+		for h in [-1,1]:
+			g.screw(Vector3(x+h*.14,3.8,.748),.041)
+			g.screw(Vector3(x+h*.163,1.055,.753),.031)
+		g.plate(Vector3(x,3.11,.708),Vector3(.177,.19,.085),.036,BLACK)
+		n.box(Vector3(x,3.13,.755),Vector3(.077,.067,.013),accent)
 	var tabs:=[]
 	for lane in [-1,0,1]:
 		var location:=Vector3(lane*Track.LANE,0.,0.)
 		var t:=Node3D.new()
 		gate.add_child(t)
 		t.position=location
-		var stripe:=Geo.new()
+		var stripe:=Parts.new()
 		var leds:=Geo.new()
 		for h in [-1,1]:
 			var foot:=Vector3(h*1.52,0,.68)
@@ -712,7 +785,10 @@ func make_gate(part:Node3D,i:int):
 			leds.beam(top,Vector3(0,4.06,.68),.124,.12,WHITE)
 		var bar=leds.deploy(t,neon,false)
 		stripe.plate(Vector3(0,4.73,.69),Vector3(2.84,.94,.13),.125,BONE)
-		stripe.deploy(t,solid,false)
+		for side in [-1,1]:
+			stripe.screw(Vector3(1.284*side,4.73,.757),.049)
+			stripe.grille(Vector3(.94*side,5.27,.641),.56,.116,3)
+		stripe.deploy(t,signals,false)
 		var digit=lettering(t,["Q","W","E"][lane+1],Vector3(0,4.71,.78),.635,BLACK,Basis.IDENTITY,true)
 		var mat=neon.duplicate()
 		bar.material_override=mat
@@ -721,7 +797,7 @@ func make_gate(part:Node3D,i:int):
 		g.plate(Vector3(h*6.,3.63,0.),Vector3(.86,7.96,1.12),.23,accent)
 		for j in 5:
 			n.box(Vector3(h*6.,5.8+j*.31,.58),Vector3(.57,.14,.08),WHITE)
-	g.deploy(gate,solid)
+	g.deploy(gate,signals)
 	n.deploy(gate,neon,false)
 	gates.append(tabs)
 	select_gate(i,-1)
@@ -771,10 +847,12 @@ func create_items():
 	coin.plate(Vector3.ZERO,Vector3(.24,.24,.188),.043,LIME,Basis(Vector3.BACK,PI/4))
 	for dir in [-1,1]:
 		coin.box(Vector3(.392*dir,0,0),Vector3(.049,.22,.179),WHITE)
-	cell_mesh=coin.mesh(neon)
+	var power=ShaderMaterial.new()
+	power.shader=preload("res://sprint/ladung.gdshader")
+	cell_mesh=coin.mesh(power)
 	for what in [Track.HIGH,Track.LOW,Track.WALL,Track.RAMP]:
 		for span in [1,3]:
-			var g:=Geo.new()
+			var g:=Parts.new()
 			var n:=Geo.new()
 			var size:float=span*3.5-.25
 			if what==Track.LOW:
@@ -785,7 +863,12 @@ func create_items():
 					var x:float=(k-(span-1)*.5)*Track.LANE
 					g.plate(Vector3(x,.56,.52),Vector3(1.71,.74,.15),.13,BLACK)
 					chevron(n,Vector3(x,.402,.62),.65,1.,WHITE)
+					g.grille(Vector3(x,.368,.597),.37,.121,3)
 					for side in [-1,1]:
+						g.screw(Vector3(x+.744*side,.36,.598),.044)
+						g.screw(Vector3(x+.744*side,.735,.598),.044)
+						g.plate(Vector3(x+1.333*side,.146,.478),Vector3(.43,.213,.14),.049,STEEL)
+						n.box(Vector3(x+1.33*side,.846,.536),Vector3(.327,.044,.016),ORANGE)
 						for r in 3:
 							var p:=Vector3(x+(1.02+r*.225)*side,.413,.556)
 							n.beam(p,p+Vector3(-.13*side,.36,0),.09,.112,BONE)
@@ -798,6 +881,11 @@ func create_items():
 				for k in span:
 					var x:float=(k-(span-1)*.5)*Track.LANE
 					g.plate(Vector3(x,2.096,.76),Vector3(2.76,1.55,.16),.14,BLACK)
+					for side in [-1,1]:
+						g.grille(Vector3(x+1.124*side,2.121,.845),.19,.47,7)
+						g.plate(Vector3(x+side*.96,3.135,.725),Vector3(.47,.146,.079),.031,STEEL)
+						for h in [-1,1]:
+							g.screw(Vector3(x+side*1.193,2.096+.58*h,.843),.057)
 					for r in 2:chevron(n,Vector3(x,2.68-.45*r,.875),.935,-1.,WHITE)
 				n.box(Vector3(0,1.2,.78),Vector3(size-.23,.16,.07),Color("64feff"))
 			elif what==Track.WALL:
@@ -806,6 +894,10 @@ func create_items():
 				g.plate(Vector3(0,1.91,.78),Vector3(2.56,2.91,.26),.23,BLACK)
 				for side in [-1,1]:
 					n.beam(Vector3(side*.81,1.12,.93),Vector3(-side*.81,2.74,.93),.1,.24,ORANGE)
+					g.grille(Vector3(0.,1.912+side*1.176,.915),1.22,.19,4)
+					for h in [-1,1]:
+						g.screw(Vector3(side*1.07,1.9+h*1.22,.913),.063)
+						g.plate(Vector3(side*1.245,1.9+h*1.65,.716),Vector3(.57,.232,.124),.034,STEEL)
 					for j in 6:
 						n.box(Vector3(side*1.444,.47+.52*j,.791),Vector3(.123,.274,.093),WHITE)
 				for j in [0,1]:
@@ -819,7 +911,7 @@ func create_items():
 						n.beam(pt,pt+Vector3(side*1.25,0,.97),.33,.038,LIME)
 				for side in [-1,1]:
 					n.box(Vector3(side*1.57,.14,0),Vector3(.12,.068,5.2),WHITE)
-			obstacle_meshes[what*10+span]=[g.mesh(solid),n.mesh(neon)]
+			obstacle_meshes[what*10+span]=[g.mesh(signals),n.mesh(neon)]
 
 func put_obstacle(parent:Node3D,kind:int,span:int,d:float,lane:int):
 	var n:=Node3D.new()
@@ -883,6 +975,7 @@ func append_layout(layout:Array):
 
 func tick(delta:float,move:bool):
 	if move:city_time+=delta
+	season.tick(self,move)
 	district.update(current_pos,move)
 	for item in trains:
 		item[0].position=Vector3((fposmod(city_time*27.+item[2],240.)-120.)*(1 if item[1] else -1),1.27,0)

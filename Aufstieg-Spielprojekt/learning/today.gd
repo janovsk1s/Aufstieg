@@ -2,7 +2,13 @@ extends RefCounted
 
 ## Route to a concrete existing task. The sources keep their own scores.
 const Evidence=preload("res://learning/practice_log.gd")
+const Sets=preload("res://learning/recall_set.gd")
+const Decisions=preload("res://learning/decisions.gd")
 const Budget=preload("res://learning/budget.gd")
+const Tracker=preload("res://learning/retention.gd")
+const Grammar=preload("res://learning/grammar_practice.gd")
+const Field=preload("res://learning/fieldwork.gd")
+const Returns=preload("res://aurora/returns.gd")
 var g
 var origin="home"
 
@@ -25,6 +31,26 @@ func mixed():
 	g.go("drills")
 	g.studio.choose("mix")
 
+func call_back(index):
+	g.go("aurora")
+	g.aurora.post.open(index,true)
+
+# Offer one optional visit on a later day, after due academic work. Keep
+# the last three flights in the log and surface the oldest unfinished one.
+func offer_return(tasks):
+	var info=g.s.get("aurora",{})
+	if not info is Dictionary or not Returns.available(info):return
+	for i in range(info.charts.size()-1,-1,-1):
+		var chart=info.charts[i]
+		if g.dnum(chart.day)>=g.stamp:continue
+		var left=Returns.STATIONS-Returns.total(chart)
+		if left<=0:continue
+		var title="Rückruf    /    Neue Lage, gleiche Aufgabe"
+		if g.english:title="Return call    /    Same skill, new situation"
+		var caption="AURORA    /    "+("Constellation" if g.english else "Sternbild")+"    %d / 5"%(5-left)
+		add(tasks,caption,title,call_back.bind(i))
+		break
+
 func workshop(i):
 	g.go("blitz")
 	if g.s.blitz.round.is_empty():g.blitz_start(i,i)
@@ -41,12 +67,70 @@ func flight(track,level):
 		g.save_game()
 	controller.action("start")
 
+func resume_language(index=-1):
+	g.go("latvian")
+	if index<0:g.latvian.start()
+	else:g.latvian.writer.pick(index)
+
+func resume_cases(notes):
+	g.go("decisions")
+	if notes:g.decisions.journal()
+	else:g.decisions.start()
+
+func extra_practice(tasks):
+	# A personal target only appears after the learner has used it.
+	var lv=g.s.get("lv",{})
+	if lv:
+		var state=Sets.summary(lv,g.stamp)
+		if lv.get("pending",{}) or state.due>0:
+			var title=g.loc("Fortsetzen") if lv.get("pending",{}) else g.loc("%d Regeln fällig")%state.due
+			add(tasks,"Latviešu valoda    /    "+title,"Izlabo teikumu",resume_language)
+		if lv.get("writing",{}):
+			var texts=g.latvian.texts
+			if texts.is_empty():texts=JSON.parse_string(FileAccess.get_file_as_string("res://learning/latvian_writing.json"))
+			var pick=-1
+			var date=-1
+			for i in texts.size():
+				var draft=lv.writing.get(texts[i].id,{})
+				if draft.get("text","")!="" and draft.get("text","")!=draft.get("proof","") and draft.day>date:
+					pick=i
+					date=draft.day
+			if pick>=0:add(tasks,"Latviešu valoda    /    "+g.loc("Entwurf fortsetzen"),texts[pick].title,resume_language.bind(pick))
+	var ds=g.s.get("decisions",{})
+	if ds:
+		var count=Decisions.outstanding(ds,g.stamp)
+		if count:add(tasks,g.loc("Alltagsversuch    /    %d offen")%count,g.loc("Ergebnis festhalten"),resume_cases.bind(true))
+		var state=Sets.summary(ds,g.stamp)
+		if ds.get("pending",{}) or state.due>0:
+			add(tasks,g.loc("Entscheiden"),g.loc("Fall fortsetzen") if ds.get("pending",{}) else g.loc("Neuer Fall zur gleichen Regel"),resume_cases.bind(false))
+
 func items():
 	g.studio.setup(g)
 	var tasks=[]
 	var exam=g.hall_running()
 	if not exam.is_empty():
 		add(tasks,g.loc("Prüfsaal   /   Fortsetzen"),g.loc(g.H_NAME[exam]),start_exam.bind(exam))
+	# Offer fresh checks before ordinary revision, so the learner can try
+	# them without seeing a related solution first.
+	for job in Tracker.queue(g.s,g.stamp):
+		var why=("Checks    /    "+Tracker.phase_name(job.phase,g.english))
+		if job.pending:why+=("    ·    Resume" if g.english else "    ·    Weiter")
+		add(tasks,why,Tracker.title(job.domain,g.english),g.checks.launch.bind(g,job.domain))
+	if g.s.get("academy",{}).get("items",{}):
+		g.academy.setup(g)
+		var due_lessons=g.academy.book.due()
+		if due_lessons:
+			var caption=("Academy    /    %d due" if g.english else "Academy    /    %d fällig")%due_lessons.size()
+			add(tasks,caption,g.academy.book.title(due_lessons[0]),g.academy.direct.bind(g,due_lessons[0],"today"))
+	var de=Grammar.count(g.s,g.stamp)
+	if de.paused or de.due:
+		var why="C1–C2    /    "+("Grammar" if g.english else "Grammatik")
+		var title=("Continue rewriting" if g.english else "Umformungen fortsetzen") if de.paused else (("%d structures due" if g.english else "%d Strukturen fällig")%de.due)
+		if de.checks and not de.paused:title=("%d fresh sentence checks" if g.english else "%d neue Satzproben")%de.checks
+		add(tasks,why,title,g.go.bind("grammar"))
+	var field=Field.summary(g.s,g.stamp)
+	if field.due>0:
+		add(tasks,"Fieldwork" if g.english else "Praxiseinsatz","Compare your prediction with the outcome" if g.english else "Vorhersage mit dem Ergebnis vergleichen",g.go.bind("fieldwork"))
 	for slot in g.timing.profile.saved:
 		if g.timing.valid_saved(slot):
 			add(tasks,g.loc("Zurückgestellt   /   Entwurf"),g.timing.display_title(slot),g.timing.open_saved.bind(slot))
@@ -82,6 +166,13 @@ func items():
 	var practice=g.studio.pending()
 	if practice:
 		add(tasks,g.loc("Prüfungstraining   /   %d fällig")%practice.size(),g.studio.title(practice[0]),g.studio.retry.bind(practice[0]))
+	var new_case=g.studio.paper.recent_miss(g.studio) if not exam else ""
+	if new_case:
+		var why="Maths   /   Check a recent miss" if g.english else "Mathematik   /   Letzten Fehler prüfen"
+		var target="Different problem with working" if g.english else "Andere Aufgabe mit Rechenweg"
+		add(tasks,why,target,g.studio.retry.bind(new_case))
+	offer_return(tasks)
+	extra_practice(tasks)
 	var cases=g.candidates()
 	for id in cases:
 		if id in g.s.sessions or g.due(id):
@@ -135,11 +226,13 @@ func items():
 		add(tasks,g.loc("Wochenziel   /   Praxisprobe"),selected.topic,g.praxis.open_from_today.bind(selected,false))
 	if not cases.is_empty() and not g.due(cases[0]) and cases[0] not in g.s.sessions:
 		add(tasks,g.loc("Nächster Stadtfall"),g.cards[cases[0]].title,g.enter.bind(cases[0]))
-	add(tasks,g.loc("BRP   /   Auf Papier oder laut"),g.loc("Prüfungsformate trainieren"),g.go.bind("drills"))
+	if not new_case:add(tasks,g.loc("BRP   /   Auf Papier oder laut"),g.loc("Prüfungsformate trainieren"),g.go.bind("drills"))
 	return tasks
 
 func display():
 	g.layout_header(g.loc("HEUTE"),g.loc("Ein nächster Schritt aus deinen Entwürfen, Fehlern und fälligen Aufgaben."),origin)
+	g.btn("A    /    Checks",392,38,280,66,g.go.bind("checks"),"ghost",22,null,"checks")
+	g.btn("V    /    "+("Progress" if g.english else "Fortschritt"),692,38,331,66,g.go.bind("progress"),"teal",22,null,"progress")
 	var tasks=items()
 	var stats=Evidence.summary(g)
 	var due=Evidence.due(g).size()

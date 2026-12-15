@@ -1,5 +1,7 @@
 extends RefCounted
 
+const Trace=preload("res://learning/answer_journal.gd")
+
 ## Each catalogue row opens a sprint prompt without options and a different,
 ## unscored follow-up. Neither revealing a model nor typing a number can
 ## earn a seal, change sprint scores or certify exam readiness.
@@ -35,6 +37,8 @@ var pending=preload("res://tippen.gd").new()
 var mode_btn
 var mode_tip
 var transcript=false
+var transcript_seen=false
+var instant_used=false
 var question_label
 
 func setup(owner):
@@ -74,6 +78,8 @@ func begin(changed,delayed=false):
 		drafts.erase(draft_key())
 		drafts.erase(draft_key()+"-work")
 	transcript=false
+	transcript_seen=false
+	instant_used=false
 	revealed=false
 	ticking=false
 	elapsed=0.
@@ -90,7 +96,7 @@ func back():
 	pending.cancel()
 	ticking=false
 	if returning:
-		g.go("today")
+		g.go("academy" if return_key=="academy" else "today")
 		return
 	g.go("course")
 	if g.keys.keyboard and g.hooks.has(return_key):g.keys.select(g.hooks[return_key])
@@ -172,11 +178,19 @@ func save_draft():
 func draft_saved():
 	return draft_key() in g.s.get("practice_notes",{})
 
+func trace_id():
+	return "practice/"+row.id+("/1" if second else "/0")
+
 func activity(outcome):
-	if not attempt.is_empty():return
 	var lang="en" if (g.english and row.f=="ma" and not german_prompt) or row.f=="en" else "de"
 	var work=not str(drafts.get(draft_key()+"-work","")).strip_edges().is_empty()
-	attempt=Evidence.record(g,row.id,second,outcome,lang,review and clean_start and not bridged,elapsed,work)
+	var ok=null if expected==null else outcome in ["number","auto"]
+	var retry=not attempt.is_empty()
+	var kind="reveal" if outcome=="shown" else ("open" if ok==null else ("correction" if retry else "answer"))
+	Trace.mark(g,trace_id(),ok,null,retry or bridged or not clean_start or outcome=="shown" or transcript_seen,
+		{"kind":kind,"review":review,"automatic":outcome=="auto","instant_mode":instant_used or (expected!=null and not review and auto_number),"work":work,"bridge":bridged,"language":lang})
+	if retry:return
+	attempt=Evidence.record(g,row.id,second,outcome,lang,review and clean_start and not bridged and not transcript_seen,elapsed,work)
 	g.save_game()
 
 func listening_text():
@@ -189,6 +203,7 @@ func listening_task():
 
 func toggle_transcript():
 	transcript=not transcript
+	transcript_seen=transcript_seen or transcript
 	question_label.text=listening_task()
 	g.hooks.transcript.text=g.loc("F6    Text ausblenden") if transcript else g.loc("F6    Text zeigen")
 	field.grab_focus()
@@ -224,6 +239,7 @@ func show_page():
 	for i in 2:g.box(810+83*i,36,73,7,g.ACC[f] if i==0 or second else g.BORDER,g.CLEAR,2,p)
 	g.txt(g.lang.original_rows[int(row.id.get_slice("-",1))].topic if german_prompt else row.topic,38,64,934,73,37,g.PAPER,"title",p)
 	g.line(40,147,932,p)
+	if row.id=="de-51" and not g.hooks.has("transcript") and not revealed:transcript_seen=true
 	var question=listening_task() if g.hooks.has("transcript") else prompt()
 	question_label=g.txt(question,41,167,932,173 if not revealed else 152,29 if not revealed else 25,g.PAPER,"strong",p)
 	if revealed:show_solution(p)
@@ -245,11 +261,13 @@ func switch_mode():
 func refresh_mode():
 	var en=g.english or row.f=="en"
 	mode_btn.text="F6    "+(("Auto" if en else "Automatisch") if auto_number else ("Enter only" if en else "Nur Enter"))
-	mode_tip.text=("Correct numbers count after a short pause." if en else "Die richtige Zahl zählt nach kurzer Tipppause.") if auto_number else ("Press Enter when your answer is complete." if en else "Bestätige deine Eingabe mit Enter.")
+	mode_tip.text=("Auto-check practice. Press F6 before typing for a measured attempt." if en else "Automatik zum Üben. Für die Messung vor dem Tippen F6 drücken.") if auto_number else ("Press Enter when your answer is complete." if en else "Bestätige deine Eingabe mit Enter.")
+	if not auto_number and instant_used:mode_tip.text="Auto-check was active. This attempt stays practice." if en else "Automatik war aktiv. Dieser Versuch bleibt eine Übung."
 	mode_btn.tooltip_text="Switch between automatic and manual submission" if en else "Zwischen automatischer Abgabe und Enter wechseln"
 
 func show_task(p):
 	var numerical=expected!=null
+	Trace.begin(g,trace_id())
 	var en=g.english or row.f=="en"
 	var caption=("Result   /   Number only" if en else "Ergebnis   /   Zahl ohne Einheit") if numerical else ("Your answer   /   Notes or sentences" if en else "Deine Antwort   /   Text oder Stichwörter")
 	g.tag(caption,42,363,894,p)
@@ -263,6 +281,7 @@ func show_task(p):
 		else:refresh_mode()
 		working=g.field(42,515,927,99,"Explain your reasoning in English before entering the number." if row.f=="en" else g.loc("Platz für deinen Rechenweg, bevor du die Zahl eingibst"),drafts.get(draft_key()+"-work",""),p,true)
 		working.text_changed.connect(save_work)
+		if attempt.is_empty():Trace.confidence(g,trace_id(),32,393,490,65,null,field)
 		field.text_changed.connect(edit_number)
 	else:
 		field=g.field(42,408,929,204,"Speak or write first …" if row.f=="en" or g.english else g.loc("Antworte zuerst selbst …"),note,p,true)
@@ -299,6 +318,7 @@ func edit_number(value):
 	remember()
 	alert.text=input_tip()
 	alert.add_theme_color_override("font_color",g.MUTED)
+	if not review and auto_number and not value.strip_edges().is_empty():instant_used=true
 	pending.arm(value,not review and auto_number and Learn.matches_number(value,expected),elapsed,pending.PRACTICE)
 
 func edit_text():
@@ -326,6 +346,7 @@ func compare():
 		alert.text="Enter the number only. You can use a comma or a decimal point." if row.f=="en" or g.english else "Gib nur die Zahl ein. Komma oder Punkt ist möglich."
 	else:
 		activity("miss")
+		Trace.begin(g,trace_id())
 		var msg=""
 		if not second:
 			msg=g.memory.diagnosis({"id":pair.id,"variant":int(pair.variant),"typed":true,"answer":note},true)

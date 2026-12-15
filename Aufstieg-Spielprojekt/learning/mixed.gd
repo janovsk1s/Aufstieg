@@ -1,5 +1,7 @@
 extends RefCounted
 
+const Trace=preload("res://learning/answer_journal.gd")
+
 ## Seven generated applications, one for each Ring Flight skill. No course
 ## label or feedback until all seven decisions have been committed.
 const Flight=preload("res://arcade/rechnen.gd")
@@ -152,6 +154,8 @@ func ask():
 	stage="answer"
 	var i=int(current.pos)
 	var item=question(current.rows[i],form,lang)
+	var r=current.rows[i]
+	Trace.begin(g,Trace.instance_id("mixed/%d/%d"%[int(r.skill)-1,form],r.args))
 	hub.header(g.loc("ALLTAGSCHECK"),"%s    /    %02d   /   07"%[lang.to_upper(),i+1],pause)
 	for j in SIZE:g.box(52+214*j,155,201,7,g.SUN if j==i else g.GREEN if j<i else g.BORDER,g.CLEAR,0)
 	var p=g.box(50,198,1498,395,Color("20242c"),g.CLEAR,3)
@@ -194,6 +198,7 @@ func submit(skip):
 	r.answer=null if skip else n
 	r.correct=not skip and abs(n-r.key)<.00001
 	r.seconds=current.elapsed
+	Trace.mark(g,Trace.instance_id("mixed/%d/%d"%[int(r.skill)-1,form],r.args),r.correct,r.seconds,false,{"kind":"skip" if skip else "answer","language":lang})
 	current.pos=int(current.pos)+1
 	current.elapsed=0.
 	current.erase("draft")

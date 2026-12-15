@@ -250,6 +250,9 @@ func blitz_display(q):
 		view.clue=loc(q.clue)
 	return view
 
+func blitz_id(q):
+	return Journal.instance_id("generator/blitz/"+str(int(q.i)),[int(q.level),q.v])
+
 func blitz_play():
 	var r = s.blitz.round
 	var q = r.q
@@ -257,6 +260,7 @@ func blitz_play():
 	var i = int(q.i)
 	var n = r.history.size()
 	var done = q.solved or q.shown
+	if not done:Journal.begin(self,blitz_id(q))
 	no_anim = true
 	page("bw" if i>=6 else "ma", .23)
 	top(loc("Blitzrunde   /   ")+loc(BLITZ_NAMES[i]))
@@ -483,6 +487,7 @@ func blitz_submit(edit):
 		setmsg(loc("Gib eine Zahl bis 999999 ohne Einheit ein, zum Beispiel −12,5."))
 		return
 	var z = raw.to_float()
+	Journal.mark(self,blitz_id(q),abs(z-q.answer)<.000001,null,q.help,{"first":q.tries.is_empty(),"instant_mode":true})
 	q.tries.append(z)
 	q.draft = edit.text
 	if abs(z-q.answer)<.000001:
@@ -503,6 +508,7 @@ func blitz_submit(edit):
 func blitz_reveal():
 	var q = s.blitz.round.q
 	if not q.help or q.solved or q.shown: return
+	Journal.mark(self,blitz_id(q),false,null,true,{"kind":"reveal"})
 	q.shown = true
 	q.help = true
 	blitz_mark()

@@ -1,0 +1,2309 @@
+[
+	{
+		"id": "m1",
+		"prev": [],
+		"aliases": "beginner start arithmetic place value stellenwert addieren plus minus addition subtraction dezimal komma decimal grundlagen",
+		"de": [
+			"Zahlen lesen und zerlegen",
+			"Was bedeuten die Stellen auf einem Preisschild?",
+			"Jede Stelle links ist zehnmal so viel wert wie ihre Nachbarin rechts. Das Komma trennt ganze Einheiten von Zehnteln und Hundertsteln. Beim Addieren legst du gleich große Teile zusammen. Beim Subtrahieren fragst du, was übrig bleibt oder wie viel fehlt.",
+			"12,35 = 10 + 2 + 3/10 + 5/100",
+			"Denke in Münzen. Zehn 1-Cent-Stücke kannst du gegen ein 10-Cent-Stück tauschen. Der Betrag bleibt gleich. Genau das passiert beim Übertrag.",
+			"2,5 € sind 2,50 €, also mehr als 2,09 €. Zähle keine Ziffern, vergleiche gleich große Teile."
+		],
+		"ex_de": [
+			"Was bleibt von 20 €, wenn du 7,85 € ausgibst?",
+			"Stelle beide Beträge in Cent dar. Aus 20,00 € werden 2 000 Cent, aus 7,85 € werden 785 Cent.",
+			"Zieh erst 800 ab. Es bleiben 1 200. Du hast 15 zu viel abgezogen, gib sie wieder dazu.",
+			"1 215 Cent sind 12,15 €. Probe durch Addieren. 12,15 + 7,85 = 20,00.",
+			"Nimm eine Rechnung mit zwei Beträgen. Schätze zuerst in ganzen Euro und prüfe dann die genaue Summe in Cent."
+		],
+		"en": [
+			"Place value and change",
+			"What does each digit on a price tag mean?",
+			"Each place is worth ten times the place to its right. The decimal point separates whole units from tenths and hundredths. Addition combines pieces of the same size. Subtraction asks what remains or how big the gap is.",
+			"12.35 = 10 + 2 + 3/10 + 5/100",
+			"Think in coins. You can trade ten one-cent coins for one ten-cent coin. Nothing happens to the total. That exchange is what carrying a digit means.",
+			"€2.5 means €2.50, more than €2.09. Compare pieces of the same size rather than counting digits."
+		],
+		"ex_en": [
+			"How much of €20 remains after you spend €7.85?",
+			"Write both amounts in cents. €20.00 is 2,000 cents and €7.85 is 785 cents.",
+			"Take away 800 first to get 1,200. You took away 15 too many, so add 15 back.",
+			"1,215 cents is €12.15. Check by adding €12.15 and €7.85 to recover €20.00.",
+			"Find two prices on a receipt. Estimate the total in whole euros and then check it in cents."
+		]
+	},
+	{
+		"id": "m2",
+		"prev": [
+			"m1"
+		],
+		"aliases": "negative minus minus vorzeichen sign signed zahlenstrahl schulden zahlengerade difference change",
+		"de": [
+			"Minus und Richtung",
+			"Warum kann eine Änderung negativ sein?",
+			"Stell dir eine gerade Skala mit null in der Mitte vor. Rechts werden die Zahlen größer, links kleiner. Das Vorzeichen zeigt, wo ein Wert liegt. Bei einer Änderung zeigt es, in welche Richtung du gehst. Ein Minus vor einer Klammer kehrt die Richtung des ganzen Inhalts um.",
+			"Änderung = Endwert − Anfangswert",
+			"Eine Fahrt vom 3. Stock ins 1. Untergeschoß endet bei −1. Die Fahrt selbst geht vier Stockwerke abwärts. Ort und Bewegung sind verschiedene Angaben.",
+			"Bei −2 − (−5) nimmst du einen negativen Wert weg. Das ist −2 + 5 = 3."
+		],
+		"ex_de": [
+			"Die Temperatur steigt von −4 °C auf 2 °C. Wie stark?",
+			"Markiere −4 als Start und +2 als Ziel. Der Pfeil zeigt nach rechts. Das Ergebnis muss positiv sein.",
+			"Von −4 bis 0 sind es vier Schritte. Von 0 bis 2 sind es zwei weitere.",
+			"2 − (−4) = 2 + 4 = 6. Die Temperatur ist um 6 Grad gestiegen. Umgekehrt wäre die Änderung −6.",
+			"Zeichne zwei Kontostände mit verschiedenem Vorzeichen auf eine Linie. Beschrifte den Pfeil für eine Einzahlung und den für die Rückbuchung."
+		],
+		"en": [
+			"Negative numbers and direction",
+			"Why can a change have a minus sign?",
+			"Imagine a straight scale with zero in the middle. Numbers grow to the right and shrink to the left. The sign of a value shows which side it is on. The sign of a change shows which way you move. A minus in front of brackets reverses the sign of the whole quantity.",
+			"Change = final value − initial value",
+			"A lift from floor 3 to basement −1 ends at −1. Its movement was four floors down. The destination and the movement are two different numbers.",
+			"In −2 − (−5) you remove a negative value. That gives −2 + 5 = 3."
+		],
+		"ex_en": [
+			"The temperature rises from −4°C to 2°C. By how much?",
+			"Mark −4 as the start and +2 as the end. Your arrow points right. Expect a positive change.",
+			"It takes four steps from −4 to 0 and two more from 0 to 2.",
+			"2 − (−4) = 2 + 4 = 6. The rise is 6 degrees. In reverse the change would be −6.",
+			"Plot two account balances on opposite sides of zero. Label the arrow for a deposit and the arrow for reversing it."
+		]
+	},
+	{
+		"id": "m3",
+		"prev": [
+			"m1"
+		],
+		"aliases": "mal geteilt malreihen division multiplication multiply divide quotient reihenfolge punkt vor strich order of operations klammern",
+		"de": [
+			"Mal, geteilt und Reihenfolge",
+			"Wie viele ganze Gruppen passen in einen Vorrat?",
+			"Ein Produkt zählt gleich große Gruppen. Division kann die Größe einer Gruppe oder die Anzahl der Gruppen suchen. Rechne in Klammern zuerst, dann Potenzen, dann mal und geteilt, dann plus und minus. Bei gleicher Stufe geh von links nach rechts.",
+			"Gruppen × Stück pro Gruppe = Gesamtzahl",
+			"Lege 12 Punkte in drei Reihen zu je vier. Dreh das Blatt. Du siehst vier Reihen zu je drei. Die Zahl der Punkte hat sich nicht geändert.",
+			"24 ÷ 4 × 2 = 12. Erst die Klammer in 24 ÷ (4 × 2) macht daraus 3."
+		],
+		"ex_de": [
+			"Aus 38 Flaschen legst du zwei zur Seite. Wie viele Sechserkisten füllst du?",
+			"Von den 38 kannst du nur 38 − 2 = 36 Flaschen verteilen. Setze dafür eine Klammer.",
+			"Rechne (38 − 2) ÷ 6 = 36 ÷ 6. Frage, wie oft die 6 in die 36 passt.",
+			"Du füllst sechs Kisten. 6 × 6 + 2 = 38 enthält auch die Reserve.",
+			"Schätze bei einem echten Vorrat die Zahl ganzer Packungen. Erkläre, was mit einem Rest geschehen muss."
+		],
+		"en": [
+			"Groups and order of operations",
+			"How many complete groups fit in a supply?",
+			"A product counts equal groups. Division can find either the size of one group or how many groups there are. Work inside brackets first, then powers, multiplication and division, then addition and subtraction. Work left to right at the same level.",
+			"Groups × items in each = total",
+			"Arrange 12 dots in three rows of four. Turn the page a quarter turn. Now there are four rows of three. No dots have appeared or disappeared.",
+			"24 ÷ 4 × 2 = 12. It takes brackets in 24 ÷ (4 × 2) to make the answer 3."
+		],
+		"ex_en": [
+			"You put two of 38 bottles aside. How many six-bottle crates can you fill?",
+			"Only 38 − 2 = 36 bottles are available. Put brackets around that quantity.",
+			"Calculate (38 − 2) ÷ 6 = 36 ÷ 6. Ask how many times 6 fits into 36.",
+			"Six full crates. The check 6 × 6 + 2 = 38 accounts for the reserve as well.",
+			"Use a real supply to estimate how many complete packs you could make. Explain what you would do with a remainder."
+		]
+	},
+	{
+		"id": "m4",
+		"prev": [
+			"m3"
+		],
+		"aliases": "bruch brüche fraction nenner zähler kehrwert erweitern kürzen reciprocal numerator denominator",
+		"de": [
+			"Brüche verstehen",
+			"Wie addierst du ein Halb und ein Drittel?",
+			"Der Nenner unten teilt ein Ganzes in gleich große Stücke. Der Zähler oben sagt, wie viele du hast. Nur gleich große Stücke lassen sich direkt zählen. Multiplizierst du beide Zahlen mit derselben Zahl ungleich null, wird jedes Stück kleiner oder größer, der Anteil bleibt gleich.",
+			"a/b + c/d = (ad + bc)/(bd) für b,d ≠ 0",
+			"Ein halbes Blatt in drei Streifen geteilt liefert drei Sechstel des ganzen Blatts. Ein Drittel in zwei Streifen liefert zwei Sechstel. Jetzt passt das Raster.",
+			"Beim Multiplizieren rechnest du oben mal oben, unten mal unten. Beim Teilen durch einen Bruch ungleich null multiplizierst du mit seinem Kehrwert."
+		],
+		"ex_de": [
+			"Ein halber und ein drittel Liter kommen in eine Flasche. Passt das in 1 Liter?",
+			"Suche eine Teilung, die sowohl 2 als auch 3 enthält. Sechstel reichen.",
+			"1/2 = 3/6 und 1/3 = 2/6. Addiere die Zähler. Die Stückgröße bleibt ein Sechstel.",
+			"5/6 Liter passen hinein. 1/6 Liter bleibt frei. 2/5 wäre sogar weniger als der erste Teil allein.",
+			"Markiere 3/4 l im Messbecher. Halbiere die Menge. Wie viele Portionen zu je 1/8 l passen in diese Hälfte?"
+		],
+		"en": [
+			"Fractions as equal pieces",
+			"How do you add a half and a third?",
+			"The bottom number, the denominator, splits one whole into equal pieces. The numerator on top counts the pieces you have. Only equal-sized pieces can be counted together. Multiplying top and bottom by the same nonzero number keeps the value unchanged.",
+			"a/b + c/d = (ad + bc)/(bd), b,d ≠ 0",
+			"Cut half a sheet into three strips. Each is one sixth of the original. Cut a third into two strips. Those are sixths too. Now you can count all five together.",
+			"To multiply fractions, multiply across the tops and across the bottoms. To divide by a nonzero fraction, flip that fraction and multiply."
+		],
+		"ex_en": [
+			"Will half a litre plus one third of a litre fit into a one-litre bottle?",
+			"Find a division that works for both 2 and 3. Six equal parts will do.",
+			"1/2 = 3/6 and 1/3 = 2/6. Add the numerators. The piece size stays one sixth.",
+			"5/6 of a litre fits. There is 1/6 left to fill. An answer of 2/5 would be less than the first pour alone.",
+			"Mark 3/4 litre on a jug. Halve it. How many 1/8-litre servings fit into that half?"
+		]
+	},
+	{
+		"id": "m5",
+		"prev": [
+			"m4"
+		],
+		"aliases": "direkt indirekt proportional verhältnis dreisatz einheitspreis unit rate ratio proportion vergleich",
+		"de": [
+			"Auf eine Einheit zurückrechnen",
+			"Welches Angebot ist pro Stück günstiger?",
+			"Ein Verhältnis vergleicht zwei Mengen durch Teilen. Ein Preis pro Stück sagt, wie viel genau eine Einheit kostet. Bleibt dieser Preis gleich, sind Menge und Gesamtpreis direkt proportional. Doppelte Menge kostet dann doppelt so viel.",
+			"Einheitspreis = Preis ÷ Menge",
+			"Frag nach der Einheit des Ergebnisses. Euro durch Kilogramm ergibt Euro je Kilogramm. Kilogramm durch Euro würde zeigen, wie viel Ware du für einen Euro bekommst.",
+			"Bei fixer Grundgebühr verändert sich der Durchschnittspreis. Bei fester Arbeitsmenge können doppelt so viele gleich schnelle Kräfte die Zeit halbieren."
+		],
+		"ex_de": [
+			"Drei Hefte kosten 7,50 €, fünf kosten 12 €. Welches Paket ist je Heft günstiger?",
+			"Verwende in beiden Fällen dieselbe Vergleichsgröße. Gesucht sind Euro je Heft.",
+			"Das kleine Paket kostet 7,50 ÷ 3 = 2,50 € je Heft. Das große kostet 12 ÷ 5 = 2,40 € je Heft.",
+			"Beim großen Paket sparst du 10 Cent je Heft. Brauchst du nur drei, ist der gesamte Einkauf damit trotzdem teurer.",
+			"Vergleiche zwei Packungsgrößen im Laden. Nenne neben dem Einheitspreis auch eine Bedingung, unter der das kleinere Paket sinnvoller ist."
+		],
+		"en": [
+			"Rates and proportions",
+			"Which offer costs less per item?",
+			"A ratio compares quantities by division. A unit price tells you the cost of exactly one item. If the unit price stays constant, quantity and total price are directly proportional. Doubling the quantity doubles the total.",
+			"Unit price = price ÷ quantity",
+			"Check the units of the answer. Euros divided by kilograms gives euros per kilogram. Kilograms divided by euros tells you how much one euro buys.",
+			"A fixed fee changes the average cost. For a fixed amount of work, twice as many equally productive people may halve the time."
+		],
+		"ex_en": [
+			"Three notebooks cost €7.50. Five cost €12. Which pack costs less per book?",
+			"Use the same comparison for both offers. You want euros per notebook.",
+			"The smaller pack costs 7.50 ÷ 3 = €2.50 each. The larger costs 12 ÷ 5 = €2.40 each.",
+			"You save ten cents per book in the larger pack. If you only need three, buying the larger pack still costs more in total.",
+			"Compare two pack sizes in a shop. Give the unit prices and a reason why you might prefer the smaller pack."
+		]
+	},
+	{
+		"id": "m6",
+		"prev": [
+			"m2",
+			"m3"
+		],
+		"aliases": "algebra variable x substitution einsetzen gleichheitszeichen gleichung term balance",
+		"de": [
+			"Buchstaben im Rechenweg",
+			"Was bedeutet das x in einer Rechnung?",
+			"Eine Variable ist ein Platz für einen Wert. In einem Term steht derselbe Buchstabe überall für denselben Wert. 3x ist die Kurzform für 3 × x. Ein Gleichheitszeichen behauptet, dass links und rechts derselbe Wert steht.",
+			"3x + 2 = x + x + x + 2",
+			"Stell dir drei gleich befüllte, undurchsichtige Schachteln und zwei lose Münzen vor. Mit x Münzen je Schachtel zählst du 3x + 2 Münzen.",
+			"3x und 2 lassen sich ohne Kenntnis von x nicht zusammenfassen. 3x und 2x dagegen ergeben 5x."
+		],
+		"ex_de": [
+			"Für eine Lieferung kostet jedes Paket 3 € plus einmalig 2 €. Was kosten vier Pakete?",
+			"Wähle x als Anzahl der Pakete. Die feste Gebühr kommt nur einmal dazu. Der Preis ist 3x + 2.",
+			"Ersetze x durch 4. Du erhältst 3 × 4 + 2 = 12 + 2.",
+			"Das sind 14 €. Bei fünf Paketen wären es 17 €. Ein zusätzliches Paket ändert den Preis also um 3 €.",
+			"Beschreibe eine Gebühr aus deinem Alltag mit einem Buchstaben und prüfe deinen Term an zwei verschiedenen Werten."
+		],
+		"en": [
+			"Reading algebra",
+			"What does the x in a calculation stand for?",
+			"A variable is a place for a value. The same letter stands for the same value throughout one expression. 3x is short for 3 × x. An equals sign makes a claim that both sides have the same value.",
+			"3x + 2 = x + x + x + 2",
+			"Picture three identical sealed boxes of coins and two loose coins. If there are x coins in each box, you own 3x + 2 coins.",
+			"3x and 2 cannot be combined into one term without knowing x. In contrast, 3x and 2x add up to 5x."
+		],
+		"ex_en": [
+			"A delivery costs €3 per parcel plus one €2 fee. What do four parcels cost?",
+			"Let x count parcels. The single fee is added once. The price is 3x + 2.",
+			"Replace x with 4. You get 3 × 4 + 2 = 12 + 2.",
+			"That is €14. Five parcels would cost €17. An extra parcel therefore changes the price by €3.",
+			"Describe a fee from your own life using a letter. Check the expression at two different values."
+		]
+	},
+	{
+		"id": "m7",
+		"prev": [
+			"m2"
+		],
+		"aliases": "koordinaten ursprung achsen graph ablesen axes coordinates graph x y diagramm",
+		"de": [
+			"Einen Graphen lesen",
+			"Was verrät ein einziger Punkt?",
+			"Eine waagrechte Achse zeigt den ersten Wert x, eine senkrechte den zweiten Wert y. Ihr Schnitt bei (0, 0) heißt Ursprung. Lies vor jeder Rechnung Einheit und Schrittweite beider Achsen. Ein Punkt verbindet zwei zusammengehörige Angaben.",
+			"P(x, y) → erst waagrecht, dann senkrecht",
+			"Eine Ortsangabe im Kino braucht Reihe und Sitz. Am Messgerät brauchst du Zeitpunkt und Messwert. Vertauschst du die Reihenfolge, landest du woanders.",
+			"Ein Kästchen kann auf den beiden Achsen Verschiedenes bedeuten. Die Steilheit auf dem Bildschirm hängt auch vom Maßstab ab."
+		],
+		"ex_de": [
+			"Nach zwei Minuten zeigt eine Sonde 6 °C, nach fünf Minuten 3 °C. Welche Richtung siehst du?",
+			"Schreibe die Zeit unter die waagrechte Achse und die Temperatur neben die senkrechte. Setze die Punkte (2, 6) und (5, 3).",
+			"Gehe von links nach rechts. Von Minute 2 bis Minute 5 gehst du drei Minuten vorwärts. Der zweite Messpunkt liegt tiefer.",
+			"Der Wert sinkt um drei Grad. Wie er sich dazwischen verändert hat, weißt du aus den beiden Messungen allein noch nicht.",
+			"Zeichne zwei Messpunkte. Strecke nur die Zeitachse. Erkläre, was am Bild und was an den Messwerten passiert."
+		],
+		"en": [
+			"Reading a graph",
+			"What can one point tell you?",
+			"The horizontal axis shows the first value x. The vertical axis shows the second value y. The point (0, 0) is called the origin. Read both units and tick intervals first. A point connects two values that belong together.",
+			"P(x, y) → across first, then vertically",
+			"A cinema ticket needs both a row and a seat number. A measurement needs both a time and a reading. Switching the order takes you somewhere else.",
+			"A square can mean different things on the two axes. The apparent steepness also depends on the scale."
+		],
+		"ex_en": [
+			"A probe reads 6°C at minute two and 3°C at minute five. Which way does it go?",
+			"Label the horizontal axis time and the vertical axis temperature. Plot (2, 6) and (5, 3).",
+			"Read left to right. From minute 2 to minute 5 you move three minutes forward. The second point is lower.",
+			"The temperature has fallen by three degrees. The two measurements alone do not tell you what happened in between.",
+			"Plot two measurements. Stretch just the time axis. Explain what happens to the picture and to the measurements."
+		]
+	},
+	{
+		"id": "m8",
+		"prev": [
+			"m3",
+			"m2"
+		],
+		"aliases": "potenz exponent quadrat quadratwurzel kubik square root power exponent basis",
+		"de": [
+			"Potenzen und Wurzeln",
+			"Was bedeutet die kleine Zahl oben?",
+			"Bei einer positiven ganzen Hochzahl sagt der Exponent, wie oft die Basis als Faktor vorkommt. Die Quadratwurzel einer nichtnegativen Zahl liefert die nichtnegative Seitenlänge des passenden Quadrats. Daher ist das Wurzelziehen eine Umkehrung des Quadrierens für nichtnegative Zahlen.",
+			"3² = 3 × 3 = 9    und    √9 = 3",
+			"Lege ein Quadrat aus drei Reihen mit je drei Platten. Kennst du die neun Platten, suchst du beim Wurzelziehen die Zahl der Platten entlang einer Kante.",
+			"(−3)² ist 9. Bei −3² gilt die Hochzahl nur für die 3 und das Ergebnis ist −9. Die Gleichung x² = 9 erlaubt ±3, das Zeichen √9 meint nur 3."
+		],
+		"ex_de": [
+			"Eine quadratische Wand hat 16 m² Fläche. Wie lang ist eine Kante?",
+			"Bei einer Seitenlänge s ist die Fläche s × s. Gesucht ist also eine Länge s mit s² = 16.",
+			"Da 4 × 4 = 16, ist √16 = 4. Prüfe die Einheit. Die Wurzel aus m² ist m.",
+			"Die Kante ist 4 m lang. −4 erfüllt die Zahlengleichung ebenfalls, ist aber keine passende Länge.",
+			"Zeichne ein Quadrat mit doppelter Seitenlänge. Zähle, wie viele ursprüngliche Quadrate hineinpassen."
+		],
+		"en": [
+			"Powers and roots",
+			"What does the small raised number mean?",
+			"For a positive whole exponent, the exponent tells you how many times the base appears as a factor. A square root gives the nonnegative side length of the matching square. Taking a square root therefore undoes squaring for nonnegative inputs.",
+			"3² = 3 × 3 = 9    and    √9 = 3",
+			"Lay three rows of three tiles to make a square. If you know there are nine tiles, a square root gives the number along one edge.",
+			"(−3)² is 9. In −3² the exponent applies only to 3, giving −9. The equation x² = 9 allows ±3, but √9 means only 3."
+		],
+		"ex_en": [
+			"A square wall has area 16 m². How long is one edge?",
+			"For side length s the area is s × s. We want a length s such that s² = 16.",
+			"Since 4 × 4 = 16, √16 = 4. Check the unit. The square root of m² is m.",
+			"An edge is 4 m. The number −4 solves the equation too, but cannot represent this length.",
+			"Draw a square with twice the side length. Count how many original squares fit inside it."
+		]
+	},
+	{
+		"id": "m9",
+		"prev": [
+			"m8"
+		],
+		"aliases": "winkel geometrie fläche umfang rechteck dreieck kreis pi pythagoras rechtwinklig angles triangles rectangle circle radius",
+		"de": [
+			"Formen und rechte Winkel",
+			"Was wird gemessen, wenn du aus einem Plan eine Länge berechnest?",
+			"Ein Winkel misst eine Drehung. Eine Vierteldrehung sind 90°, ein rechter Winkel. Der Umfang misst den Weg um eine Figur. Die Fläche zählt Einheitsquadrate darin. Ein Rechteck mit Seiten a und b hat Fläche ab. Eine Diagonale teilt es in zwei gleich große rechtwinkelige Dreiecke.",
+			"Rechter Winkel gegenüber c → a² + b² = c²",
+			"Baue auf den drei Seiten je ein Quadrat. Beim rechtwinkeligen Dreieck sind die beiden kleineren Flächen zusammen genau so groß wie die größte. Die längste Seite c heißt Hypotenuse.",
+			"Die Formel gilt nur bei einem rechten Winkel. Eine Fläche hat Quadrateinheiten, eine Länge einfache Einheiten."
+		],
+		"ex_de": [
+			"Wie lang ist die Diagonale eines 3 m breiten und 4 m langen Zimmers mit rechten Winkeln?",
+			"Zeichne den Grundriss und die Diagonale c. Die beiden Wände treffen sich im rechten Winkel, gegenüber liegt c.",
+			"Quadriere die Längen der Wände und addiere. 3² + 4² = 9 + 16 = 25.",
+			"Ziehe die Wurzel. c = √25 = 5 m. Das ist länger als jede Wand und kürzer als der Weg um die Ecke.",
+			"Bestimme an einem rechteckigen Tisch Umfang, Fläche und Diagonale. Sag, welche Angabe du für Kantenband brauchst."
+		],
+		"en": [
+			"Shapes and right angles",
+			"Which measurement do you need when reading a plan?",
+			"An angle measures a turn. A quarter turn is 90°, a right angle. Perimeter measures the way around a shape. Area counts unit squares inside. A rectangle with sides a and b has area ab. A diagonal divides it into two equal right triangles.",
+			"With the right angle opposite c, a² + b² = c²",
+			"Build a square on each side. In a right triangle, the areas of the two smaller squares add up to the largest one. The longest side c is called the hypotenuse.",
+			"This formula requires a right angle. Area uses square units. Length uses single units."
+		],
+		"ex_en": [
+			"What is the diagonal of a rectangular room 3 m wide and 4 m long?",
+			"Draw the room and the diagonal c. The walls meet at a right angle opposite c.",
+			"Square the wall lengths and add. 3² + 4² = 9 + 16 = 25.",
+			"Take the square root. c = √25 = 5 m. That exceeds each wall but is shorter than going round the corner.",
+			"Measure the perimeter, area and diagonal of a rectangular table. Which tells you the amount of edge trim to buy?"
+		]
+	},
+	{
+		"id": "m10",
+		"prev": [
+			"m5"
+		],
+		"aliases": "daten stichprobe statistik häufigkeit chance zufall wahrscheinlichkeit sample population statistics base rate",
+		"de": [
+			"Von Beobachtungen zu Anteilen",
+			"Was steckt hinter einer Trefferquote?",
+			"Eine Beobachtung ist ein einzelner erfasster Fall. Die Grundgesamtheit enthält alle Fälle, über die du etwas sagen willst. Meist untersuchst du nur einen Ausschnitt, die Stichprobe. Zähle zuerst die Fälle, die deine Bedingung erfüllen. Teile dann durch alle vergleichbaren Fälle.",
+			"Anteil = passende Fälle ÷ alle betrachteten Fälle",
+			"Der Nenner ist die Tür zur Gruppe. Wer durfte hineinkommen? Eine Umfrage nur unter Stammkunden beantwortet eine andere Frage als eine Umfrage vor dem Laden.",
+			"Auch eine große Stichprobe kann einseitig ausgewählt sein. Ein beobachteter Anteil allein erklärt keine Ursache."
+		],
+		"ex_de": [
+			"An einem Morgen sind 3 von 12 Bussen spät. Am Abend sind es 4 von 20. Wann ist der Anteil größer?",
+			"Lege fest, was „spät“ bedeutet, und nutze in beiden Gruppen denselben Grenzwert. Zähle jede Fahrt einmal.",
+			"Morgens sind es 3/12 = 1/4 = 25 %. Abends sind es 4/20 = 1/5 = 20 %.",
+			"Morgens ist der Anteil höher, obwohl abends mehr verspätete Fahrten gezählt wurden. Ein einziger Tag belegt keinen dauerhaften Unterschied.",
+			"Notiere eine Woche lang eigene Fahrten und Verzögerungen. Welche Verbindungen kommen in deiner Auswahl gar nicht vor?"
+		],
+		"en": [
+			"From observations to shares",
+			"What sits behind a success rate?",
+			"An observation is one recorded case. The population is the whole group you want to understand. You usually observe a smaller group, the sample. First count the cases that meet your condition. Then divide by the number of comparable observations.",
+			"Share = matching cases ÷ all cases considered",
+			"The denominator is the door into the group. Who could come in? Surveying only repeat customers answers a different question from surveying passers-by outside the shop.",
+			"Even a large sample can be biased. A measured share alone does not establish a cause."
+		],
+		"ex_en": [
+			"Three of 12 morning buses are late. Four of 20 evening buses are late. Which share is higher?",
+			"Decide what counts as late and use the same threshold for both groups. Count each journey once.",
+			"In the morning 3/12 = 1/4 = 25%. In the evening 4/20 = 1/5 = 20%.",
+			"The morning share is higher even though more late journeys were counted in the evening. One day cannot establish a lasting difference.",
+			"Record your own journeys and delays over a week. Which services did your sample leave out?"
+		]
+	},
+	{
+		"id": "0",
+		"prev": [
+			"m4",
+			"m8"
+		],
+		"aliases": "zahlengerade natürliche zahlen rational irrational sqrt negative number line",
+		"de": [
+			"Welche Zahlen gehören zusammen?",
+			"Wie ordnest du eine Wurzel ein, ohne ihren genauen Wert zu kennen?",
+			"Zahlenmengen sortieren Zahlen nach ihren Eigenschaften. Die natürlichen Zahlen zählen Dinge. Hier schließen wir 0 ein. Ganze Zahlen ergänzen die negativen ganzen Werte. Rational heißt als Bruch ganzer Zahlen mit Nenner ungleich null darstellbar. Reelle Zahlen füllen die ganze Zahlengerade.",
+			"ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ    ·    √2 ist reell und irrational.",
+			"Ein ganzer Wert passt auch in eine größere Schachtel. −3 ist ganz und zugleich rational, denn −3 = −3/1. Ein endlicher oder periodischer Dezimalbruch ist rational.",
+			"Eine Wurzel ist nicht automatisch irrational. √25 ist 5. Die Wurzel einer positiven ganzen Zahl, die keine Quadratzahl ist, ist irrational."
+		],
+		"ex_de": [
+			"Zwischen welchen ganzen Zahlen liegt −√7?",
+			"Finde Quadratzahlen auf beiden Seiten der 7. Es gilt 2² = 4 < 7 < 9 = 3².",
+			"Damit liegt √7 zwischen 2 und 3. Das Minus spiegelt den Punkt am Nullpunkt und kehrt die Reihenfolge um.",
+			"−3 < −√7 < −2. Die Zahl ist reell und irrational. Der Rechnerwert −2,646 ist eine gerundete Näherung.",
+			"Markiere −1,5, −√3 und −2 auf einer Linie. Erkläre die Reihenfolge ohne gerundete Rechnerwerte."
+		],
+		"en": [
+			"Number sets and the number line",
+			"Can you place a root without knowing its exact decimal value?",
+			"Number sets group numbers by properties. Natural numbers count things. Here we include zero. Integers add negative whole numbers. Rational numbers can be written as a ratio of integers with a nonzero denominator. Real numbers fill the entire number line.",
+			"ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ    ·    √2 is real and irrational.",
+			"A whole number fits in larger boxes too. −3 is an integer and also rational because −3 = −3/1. A terminating or repeating decimal is rational.",
+			"A root need not be irrational. √25 is 5. The square root of a positive integer that is not a perfect square is irrational."
+		],
+		"ex_en": [
+			"Which two integers surround −√7?",
+			"Find perfect squares on either side of 7. We have 2² = 4 < 7 < 9 = 3².",
+			"So √7 lies between 2 and 3. The minus reflects that point across zero and reverses the order.",
+			"−3 < −√7 < −2. It is real and irrational. The calculator display −2.646 is a rounded approximation.",
+			"Mark −1.5, −√3 and −2 on a line. Justify the order without using rounded calculator values."
+		]
+	},
+	{
+		"id": "1",
+		"prev": [
+			"m8",
+			"m1"
+		],
+		"aliases": "gleitkomma festkomma wissenschaftliche notation scientific E zehnerpotenz",
+		"de": [
+			"Sehr große und kleine Zahlen",
+			"Wie liest du 3,2E−5 auf einem Display?",
+			"Eine Zehnerpotenz verschiebt den Stellenwert. Bei 10³ multiplizierst du dreimal mit 10, bei 10⁻³ teilst du dreimal durch 10. Die wissenschaftliche Darstellung trennt die aussagekräftigen Ziffern von der Größenordnung.",
+			"x = a × 10ⁿ    ·    für x ≠ 0 gilt 1 ≤ Betrag von a < 10.",
+			"Denk an einen Zoom. Verschiebst du das Komma im Vorfaktor eine Stelle nach rechts, muss der Zehnerexponent um eins sinken, damit derselbe Wert entsteht.",
+			"Das Vorzeichen vor a entscheidet, ob die Zahl negativ ist. Ein negativer Exponent macht den Betrag kleiner."
+		],
+		"ex_de": [
+			"Schreibe −0,00047 in wissenschaftlicher Form.",
+			"Lass das Minus vorne und verschiebe das Komma um vier Stellen nach rechts bis zu −4,7.",
+			"Der neue Vorfaktor ist 10 000-mal so groß im Betrag. Gleiche mit 10⁻⁴ aus.",
+			"−4,7 × 10⁻⁴. Die Probe −4,7 ÷ 10 000 gibt wieder −0,00047.",
+			"Nimm eine Messung mit vielen Nullen und notiere beide Schreibweisen. Schätze zuerst, ob der Betrag größer als 1 ist."
+		],
+		"en": [
+			"Scientific notation",
+			"How do you read 3.2E−5 on a display?",
+			"A power of ten shifts place value. For 10³ multiply by ten three times. For 10⁻³ divide by ten three times. Scientific notation separates the significant digits from the order of magnitude.",
+			"x = a × 10ⁿ    ·    for x ≠ 0 the magnitude of a is at least 1 and below 10.",
+			"Think of a zoom lens. Move the decimal point in the first factor one place right and lower the exponent by one to keep the value unchanged.",
+			"The sign of a decides whether the number is negative. A negative exponent makes the magnitude smaller."
+		],
+		"ex_en": [
+			"Write −0.00047 in scientific notation.",
+			"Keep the leading minus. Move the decimal point four places right until you reach −4.7.",
+			"The new factor has 10,000 times the original magnitude. Compensate with 10⁻⁴.",
+			"−4.7 × 10⁻⁴. Check that −4.7 ÷ 10,000 takes you back to −0.00047.",
+			"Take a measurement with many zeros and write it both ways. First predict whether its magnitude exceeds one."
+		]
+	},
+	{
+		"id": "2",
+		"prev": [
+			"1",
+			"m5",
+			"m9"
+		],
+		"aliases": "SI nano mikro milli centi kilo mega giga tera liter m² km/h m/s umrechnen dimensions conversions",
+		"de": [
+			"Mit Einheiten rechnen",
+			"Warum sind 2 m² gleich 20 000 cm²?",
+			"Eine Vorsilbe ersetzt einen Faktor. Nano bedeutet 10⁻⁹, Mikro 10⁻⁶, Milli 10⁻³, Zenti 10⁻². Kilo, Mega, Giga und Tera stehen für 10³, 10⁶, 10⁹ und 10¹². Multipliziere mit einer Darstellung von 1, in der die alte Einheit wegfällt.",
+			"1 m = 100 cm    ·    1 m² = 100² cm²    ·    1 m³ = 1 000 l",
+			"Ein Quadrat von einem Meter Seitenlänge hat 100 Reihen zu je 100 Zentimeterquadraten. Bei einem Würfel kommt eine dritte Richtung hinzu.",
+			"Bei einem Bruch wie km/h änderst du oben die Strecke und unten die Zeit. Kontrolliere, welche Einheit nach dem Kürzen bleibt."
+		],
+		"ex_de": [
+			"Ein Rad fährt 18 km/h. Wie viele Meter legt es pro Sekunde zurück?",
+			"Schreibe 18 km in Metern. Mit 1 000 m pro km erhältst du 18 000 m.",
+			"Eine Stunde entspricht 60 × 60 = 3 600 Sekunden. In dieser Zeit werden 18 000 m zurückgelegt.",
+			"18 000 m ÷ 3 600 s = 5 m/s. Zurück geht es mit dem Faktor 3,6.",
+			"Miss Länge und Breite einer Tischplatte in Zentimetern. Ermittle ihre Fläche in m² auf zwei verschiedenen Wegen."
+		],
+		"en": [
+			"Calculating with units",
+			"Why does 2 m² equal 20,000 cm²?",
+			"A prefix stands for a factor. Nano means 10⁻⁹, micro 10⁻⁶, milli 10⁻³ and centi 10⁻². Kilo, mega, giga and tera stand for 10³, 10⁶, 10⁹ and 10¹². Multiply by a ratio equal to one so the old unit cancels.",
+			"1 m = 100 cm    ·    1 m² = 100² cm²    ·    1 m³ = 1,000 litres",
+			"A square one metre wide has 100 rows of 100 one-centimetre squares. A cube has a third direction as well.",
+			"For a ratio such as km/h convert the distance above the line and the time below. Check which unit survives."
+		],
+		"ex_en": [
+			"A bicycle travels at 18 km/h. How many metres does it cover per second?",
+			"Write 18 km in metres. At 1,000 m per km that gives 18,000 m.",
+			"One hour lasts 60 × 60 = 3,600 seconds. The bicycle covers 18,000 m in that time.",
+			"18,000 m ÷ 3,600 s = 5 m/s. To go back multiply by 3.6.",
+			"Measure the length and width of a table in centimetres. Find its area in square metres by two different routes."
+		]
+	},
+	{
+		"id": "3",
+		"prev": [
+			"m1",
+			"m3"
+		],
+		"aliases": "schätzen überschlag runden kaufmännisch rounding estimation precision stellen",
+		"de": [
+			"Genau genug rechnen",
+			"Wann ist Aufrunden wichtiger als der nächste Zahlenwert?",
+			"Ein Überschlag nutzt bequeme Nachbarwerte und prüft die Größenordnung. Für die Endrechnung behältst du die genauen Werte bis zum Schluss. Beim kaufmännischen Runden entscheidet die erste wegfallende Ziffer. Bei 5 bis 9 erhöhst du den Betrag an der letzten behaltenen Stelle.",
+			"2,345 → 2,35    ·    −2,345 → −2,35 auf Hundertstel",
+			"Runde eine positive Größe einmal nach unten und einmal nach oben. Die beiden Ergebnisse können einen Bereich festlegen, in dem deine Antwort liegen muss.",
+			"Bei ganzen Packungen entscheidet der Zweck. Ein kleiner Restbedarf verlangt oft eine zusätzliche Packung."
+		],
+		"ex_de": [
+			"83 Personen reisen in Kleinbussen mit je acht Plätzen. Wie viele Busse brauchst du?",
+			"80 ÷ 8 = 10. Die zusätzlichen drei Personen brauchen ebenfalls einen Platz.",
+			"83 ÷ 8 = 10,375. Auf die nächste ganze Zahl gerundet wäre das 10.",
+			"Du brauchst 11 Busse. Zehn bieten nur 80 Plätze, elf bieten 88. Die Kapazitätsbedingung entscheidet.",
+			"Berechne den Preis pro Person einer gemeinsamen Rechnung. Prüfe, ob die gerundeten Anteile zusammen den Gesamtbetrag ergeben."
+		],
+		"en": [
+			"Estimation and rounding",
+			"When should you round up instead of rounding to the nearest number?",
+			"An estimate uses convenient nearby numbers to check scale. Keep full precision until the final calculation. In commercial rounding look at the first discarded digit. For digits 5 through 9, increase the magnitude at the last retained place.",
+			"2.345 → 2.35    ·    −2.345 → −2.35 to two decimal places",
+			"Round a positive quantity down and up separately. These values can give you a range that your answer must fit inside.",
+			"For whole packs the purpose decides. Even a small remaining need may require one additional pack."
+		],
+		"ex_en": [
+			"83 people travel in vans with eight seats each. How many vans are needed?",
+			"80 ÷ 8 = 10. The extra three people also need seats.",
+			"83 ÷ 8 = 10.375. Rounding to the nearest whole number would give 10.",
+			"You need 11 vans. Ten offer only 80 seats. Eleven offer 88. The capacity requirement decides.",
+			"Split a bill between several people. Check whether the individual rounded amounts add up to the exact total."
+		]
+	},
+	{
+		"id": "4",
+		"prev": [
+			"m5",
+			"m6"
+		],
+		"aliases": "prozent promille prozentpunkte rabatt netto brutto percent percentage points discount base value grundwert",
+		"de": [
+			"Prozent, Promille und Bezugswert",
+			"Wieso hebt ein Plus von 20 % ein Minus von 20 % nicht auf?",
+			"Prozent heißt je hundert, Promille je tausend. Bestimme zuerst, welche Menge gerade 100 % ist. Bei einer Änderung um p % multiplizierst du den alten Wert mit 1 + p/100. Für eine Senkung setzt du ein negatives p ein. Rückwärts teilst du durch den Faktor, solange er nicht null ist.",
+			"Wert = Grundwert × Anteil    ·    5 ‰ = 0,5 % = 0,005",
+			"Zehn Prozent eines Kuchens sind ein Stück von zehn. Wird der Kuchen kleiner, wird auch die nächste Zehntelportion kleiner.",
+			"Von 20 % auf 25 % sind fünf Prozentpunkte. Bezogen auf die alten 20 % ist der Anteil um 25 % gewachsen."
+		],
+		"ex_de": [
+			"Eine Jacke kostet nach 20 % Rabatt 64 €. Was war der alte Preis?",
+			"Die 64 € sind der Rest nach Abzug. Sie entsprechen 100 % − 20 % = 80 % des ursprünglichen Preises.",
+			"0,8 × alter Preis = 64 €. Teile beide Seiten durch 0,8. Der alte Preis war 80 €.",
+			"Prüfe 80 × 0,8 = 64. Dagegen ergibt 64 × 1,2 nur 76,80 €, weil sich die Basis geändert hat.",
+			"Vergleiche zwei aufeinanderfolgende Rabatte von 10 % mit einem Rabatt von 20 %. Begründe die Differenz an einem selbst gewählten Preis."
+		],
+		"en": [
+			"Percentages and the base value",
+			"Why does a rise of 20% fail to reverse a fall of 20%?",
+			"Percent means per hundred. Per mille means per thousand. Identify the amount that represents 100% at each step. A change of p% multiplies the old value by 1 + p/100. Use a negative p for a fall. Work backwards by dividing by the factor if it is nonzero.",
+			"Amount = base × share    ·    5‰ = 0.5% = 0.005",
+			"Ten percent of a cake is one slice out of ten. If the cake gets smaller, the next tenth is a smaller piece too.",
+			"Going from 20% to 25% is five percentage points. Relative to the original 20%, the share has grown by 25%."
+		],
+		"ex_en": [
+			"A jacket costs €64 after a 20% discount. What was its old price?",
+			"The €64 is what remains. That is 100% − 20% = 80% of the original price.",
+			"0.8 × old price = €64. Divide both sides by 0.8. The original price was €80.",
+			"Check 80 × 0.8 = 64. In contrast 64 × 1.2 gives only €76.80 because the base has changed.",
+			"Compare two successive discounts of 10% with one of 20%. Explain the difference using a price of your own."
+		]
+	},
+	{
+		"id": "5",
+		"prev": [
+			"m2"
+		],
+		"aliases": "abstand betrag absolutbetrag absolute value tolerance deviation ",
+		"de": [
+			"Der Abstand zählt",
+			"Wie prüfst du eine Toleranz in beide Richtungen?",
+			"Der Betrag ist der Abstand einer Zahl von null. Er ist immer nichtnegativ. Um den Abstand zweier Zahlen zu bestimmen, verschiebst du zuerst den Vergleichswert auf null. Dazu bildest du die Differenz. Ihr Betrag misst die Entfernung.",
+			"abs(x − a) ≤ r bedeutet a − r ≤ x ≤ a + r für r ≥ 0.",
+			"Stell dich auf den Sollwert a. Ein Schritt nach links und ein Schritt nach rechts bringen dich gleich weit vom Ziel weg. Für die Richtung brauchst du die ursprüngliche Differenz.",
+			"abs(x − a) ist im Allgemeinen etwas anderes als abs(x) − abs(a). Bilde zuerst die Differenz."
+		],
+		"ex_de": [
+			"Ein Bauteil soll 40 mm lang sein. Erlaubt sind 0,3 mm Abweichung. Sind 39,8 mm zulässig?",
+			"Bilde Istwert minus Sollwert. 39,8 − 40 = −0,2 mm. Das Teil ist kürzer.",
+			"Für die Toleranz zählt die Größe der Abweichung. abs(−0,2) = 0,2 mm.",
+			"0,2 ≤ 0,3. Das Teil liegt im erlaubten Bereich von 39,7 bis 40,3 mm einschließlich der Grenzen.",
+			"Markiere bei einer Sollzeit beide Grenzen für eine Abweichung von höchstens vier Minuten. Was ändert sich, wenn frühes Eintreffen immer erlaubt ist?"
+		],
+		"en": [
+			"Absolute value and distance",
+			"How can one test cover deviations in either direction?",
+			"Absolute value is the distance from zero. It is always nonnegative. For the distance between two numbers, first shift the reference value to zero by subtracting it. Take the absolute value of the difference.",
+			"abs(x − a) ≤ r means a − r ≤ x ≤ a + r for r ≥ 0.",
+			"Stand on the target a. One step left and one step right take you equally far away. Recover the direction by looking at the original signed difference.",
+			"abs(x − a) generally differs from abs(x) − abs(a). Take the difference first."
+		],
+		"ex_en": [
+			"A part should be 40 mm long. Its tolerance is 0.3 mm. Is 39.8 mm acceptable?",
+			"Subtract the target from the measurement. 39.8 − 40 = −0.2 mm. The part is shorter.",
+			"The size of the difference is what matters here. abs(−0.2) = 0.2 mm.",
+			"0.2 ≤ 0.3. The part is within the allowed range of 39.7 to 40.3 mm including both endpoints.",
+			"Mark the limits of an appointment time with at most four minutes of deviation. What changes if early arrival is always allowed?"
+		]
+	},
+	{
+		"id": "6",
+		"prev": [
+			"m6",
+			"m4"
+		],
+		"aliases": "ausklammern umformen bruchterm kürzen algebra factorise simplify distributivgesetz",
+		"de": [
+			"Terme zerlegen und kürzen",
+			"Wie vereinfachst du einen Bruch mit Buchstaben sicher?",
+			"Ein Term ist eine Rechenvorschrift. Ausmultiplizieren verteilt einen Faktor auf alle Summanden. Beim Ausklammern suchst du umgekehrt den gemeinsamen Faktor. Kürzen teilt den gesamten Zähler und den gesamten Nenner durch dieselbe Zahl ungleich null.",
+			"a(b + c) = ab + ac    ·    Nenner ≠ 0",
+			"Packe sechs rote und neun blaue Stifte in drei gleiche Sätze. Jeder enthält zwei rote und drei blaue. 6x + 9y und 3(2x + 3y) zählen dieselbe Menge.",
+			"Du darfst nur gemeinsame Faktoren kürzen. Eine Lücke im ursprünglichen Definitionsbereich bleibt nach dem Kürzen bestehen."
+		],
+		"ex_de": [
+			"Vereinfache (x² − 9)/(x − 3). Für welche x gilt dein Ergebnis?",
+			"Prüfe zuerst den Nenner. Bei x = 3 wäre er null. Schließe 3 aus.",
+			"Nutze die Differenz zweier Quadrate. (x − 3)(x + 3) ergibt x² − 9, weil sich die mittleren Terme aufheben.",
+			"Kürze den Faktor x − 3. Es bleibt x + 3 für x ≠ 3. Bei x = 5 liefern beide Formen 8.",
+			"Multipliziere deine vereinfachte Form mit dem ursprünglichen Nenner. Zeige an einem anderen Bruch, warum sich Summanden nicht einzeln kürzen lassen."
+		],
+		"en": [
+			"Factoring and cancelling",
+			"How can you simplify a fraction containing letters safely?",
+			"An expression is a recipe for calculation. Expanding distributes a factor across every term in a sum. Factoring reverses this by finding a common multiplier. Cancelling divides the entire numerator and denominator by the same nonzero quantity.",
+			"a(b + c) = ab + ac    ·    denominator ≠ 0",
+			"Pack six red and nine blue pens into three identical sets. Each has two red and three blue. Both 6x + 9y and 3(2x + 3y) count the same value.",
+			"Only common factors can cancel. A value excluded by the original denominator stays excluded."
+		],
+		"ex_en": [
+			"Simplify (x² − 9)/(x − 3). For which x is your result valid?",
+			"Check the denominator. At x = 3 it would be zero. Exclude 3.",
+			"Use the difference of two squares. (x − 3)(x + 3) expands to x² − 9 because the middle terms cancel.",
+			"Cancel the factor x − 3. This leaves x + 3 for x ≠ 3. At x = 5 both versions give 8.",
+			"Multiply the simplified expression by the original denominator. Show on another fraction why individual terms in a sum cannot cancel."
+		]
+	},
+	{
+		"id": "7",
+		"prev": [
+			"m8",
+			"m4"
+		],
+		"aliases": "exponenten wurzeln potenzgesetze powers roots index laws",
+		"de": [
+			"Potenzen zusammenfassen",
+			"Was bedeutet ein negativer oder gebrochener Exponent?",
+			"Beim Multiplizieren gleicher Basen addierst du die Anzahlen der Faktoren. Beim Dividieren ziehst du sie ab. Eine Potenz von einer Potenz multipliziert die Exponenten. Bei positiven Basen steht der Nenner eines Bruches im Exponenten für die Wurzel und der Zähler für die Potenz.",
+			"a⁰ = 1, a⁻ⁿ = 1/aⁿ, a^(m/n) = (ⁿ√a)ᵐ für a > 0, n > 0 ganz",
+			"Gehe in der Reihe 8, 4, 2, 1, 1/2 jeweils eine Zweierpotenz zurück. Der nächste Schritt unter dem Exponenten 0 ist eine Division durch 2.",
+			"2³ + 2² ist 8 + 4 = 12. Die Hochzahlen addierst du bei 2³ × 2² = 2⁵. Bei geraden Wurzeln muss der Radikand im Reellen nichtnegativ sein."
+		],
+		"ex_de": [
+			"Wie groß ist 27^(−2/3)?",
+			"Der Nenner 3 verlangt die dritte Wurzel. Die Zahl, deren dritte Potenz 27 ist, lautet 3.",
+			"Der Zähler 2 verlangt Quadrieren. 3² = 9.",
+			"Das Minus im Exponenten verlangt den Kehrwert. Das Ergebnis ist 1/9. Die Probe 27^(2/3) × 1/9 = 1 passt.",
+			"Erkläre mit einem Würfel, warum die Kantenlänge bei achtfachem Volumen nur doppelt so groß wird."
+		],
+		"en": [
+			"Combining powers",
+			"What does a negative or fractional exponent mean?",
+			"Multiplying powers with the same base adds the counts of factors. Dividing subtracts them. Raising a power to a power multiplies the exponents. For a positive base, the denominator of a fractional exponent tells you the root and the numerator tells you the power.",
+			"a⁰ = 1, a⁻ⁿ = 1/aⁿ, a^(m/n) = (ⁿ√a)ᵐ for a > 0, positive integer n",
+			"Move backwards through powers of two. The sequence 8, 4, 2, 1, 1/2 divides by two at every step, even below exponent zero.",
+			"2³ + 2² is 8 + 4 = 12. Add the exponents in 2³ × 2² = 2⁵. Real even roots require nonnegative inputs."
+		],
+		"ex_en": [
+			"Find 27^(−2/3).",
+			"The denominator 3 calls for a cube root. The number whose cube is 27 is 3.",
+			"The numerator 2 calls for squaring. 3² = 9.",
+			"The minus in the exponent takes the reciprocal. The answer is 1/9. Check 27^(2/3) × 1/9 = 1.",
+			"Explain with a cube why multiplying its volume by eight only doubles its side length."
+		]
+	},
+	{
+		"id": "8",
+		"prev": [
+			"7"
+		],
+		"aliases": "log log2 log10 ln logaritmus logarithm rules basis e",
+		"de": [
+			"Logarithmen als Frage",
+			"Welche Hochzahl führt zum gesuchten Wert?",
+			"Ein Logarithmus sucht den Exponenten. log₂(8) fragt, welche Hochzahl die 2 zur 8 macht. Weil 2³ = 8, ist die Antwort 3. Die Basis b muss positiv und ungleich 1 sein. Die Zahl im Logarithmus muss positiv sein. ln verwendet die Basis e ≈ 2,718.",
+			"log(uv) = log u + log v    ·    log(u/v) = log u − log v    ·    log(uʳ) = r log u",
+			"Bei einer Verdopplung zählt der Zweierlogarithmus einen Schritt mehr. Multiplikation von Werten wird zur Addition ihrer Schrittzahlen. Alle Logarithmen einer solchen Rechnung brauchen dieselbe Basis.",
+			"Für eine Summe gibt es diese Zerlegung nicht. log₂(4 + 4) = 3, aber log₂(4) + log₂(4) = 4."
+		],
+		"ex_de": [
+			"Berechne log₂(8²/4), ohne zuerst 8 zu quadrieren.",
+			"Ein Quotient wird zur Differenz. Schreibe log₂(8²) − log₂(4).",
+			"Die Potenzregel holt die 2 nach vorne. Das ergibt 2 × log₂(8) − log₂(4) = 2 × 3 − 2.",
+			"Das Ergebnis ist 4. Prüfe mit der Umkehrung. 2⁴ = 16 und 8²/4 = 16.",
+			"Zähle die Verdopplungen von 1 auf 32. Erkläre damit log₂(32) − log₂(8)."
+		],
+		"en": [
+			"A logarithm asks a question",
+			"Which exponent produces the target value?",
+			"A logarithm finds an exponent. log₂(8) asks what power turns 2 into 8. Since 2³ = 8 the answer is 3. The base b must be positive and different from one. The input must be positive. The natural logarithm ln uses the base e ≈ 2.718.",
+			"log(uv) = log u + log v    ·    log(u/v) = log u − log v    ·    log(uʳ) = r log u",
+			"Each doubling adds one step to a base-two logarithm. Multiplying values adds their step counts. Use the same base throughout each identity.",
+			"The rule does not split a sum. log₂(4 + 4) = 3 but log₂(4) + log₂(4) = 4."
+		],
+		"ex_en": [
+			"Find log₂(8²/4) without squaring 8 first.",
+			"A quotient becomes a difference. Write log₂(8²) − log₂(4).",
+			"The power rule brings 2 out front. You get 2 × log₂(8) − log₂(4) = 2 × 3 − 2.",
+			"The answer is 4. Check by reversing it. 2⁴ = 16 and 8²/4 = 16.",
+			"Count doublings from 1 to 32. Explain log₂(32) − log₂(8) using that count."
+		]
+	},
+	{
+		"id": "9",
+		"prev": [
+			"m6",
+			"m5"
+		],
+		"aliases": "auflösen unbekannte x linear gleichung umkehren solving equations",
+		"de": [
+			"Eine Gleichung lösen",
+			"Wie holst du die unbekannte Zahl aus einer Rechnung heraus?",
+			"Eine Gleichung verbindet zwei gleich große Ausdrücke. Um die gesuchte Zahl allein zu bekommen, machst du die Rechenschritte in umgekehrter Reihenfolge rückgängig. Addiere oder subtrahiere auf beiden Seiten dasselbe. Beim Multiplizieren oder Dividieren muss der gemeinsame Faktor ungleich null sein.",
+			"ax + b = c    →    x = (c − b)/a für a ≠ 0",
+			"Denk an eine Waage. Nimmst du links zwei Kilogramm herunter, musst du rechts ebenso viel entfernen, damit die Waage im Gleichgewicht bleibt.",
+			"Bei 0 × x = 0 passt jede reelle Zahl. Bei 0 × x = 4 passt keine. Eine Division durch null löst keinen der Fälle."
+		],
+		"ex_de": [
+			"Ein Radverleih verlangt 6 € Grundpreis und 4 € je Stunde. Die Rechnung beträgt 30 €. Wie lange warst du unterwegs?",
+			"Setze x für Stunden. 6 + 4x = 30. Subtrahiere zuerst 6 auf beiden Seiten.",
+			"Nun steht 4x = 24. Teile beide Seiten durch 4. Das ergibt x = 6.",
+			"Sechs Stunden ergeben 6 € + 4 €/h × 6 h = 30 €. Die Probe prüft Rechnung und Einheit.",
+			"Erfinde einen Tarif mit Grundpreis und Minutenpreis. Lass jemanden aus dem Endbetrag die Dauer bestimmen und prüfe das Ergebnis."
+		],
+		"en": [
+			"Solving a linear equation",
+			"How do you recover the hidden number in a calculation?",
+			"An equation connects two equal expressions. Isolate the unknown by undoing operations in reverse order. Add or subtract the same quantity on both sides. If you multiply or divide both sides, use a nonzero factor.",
+			"ax + b = c    →    x = (c − b)/a when a ≠ 0",
+			"Imagine a balanced scale. If you remove two kilograms on the left, remove two kilograms on the right to preserve the balance.",
+			"Every real number satisfies 0 × x = 0. None satisfies 0 × x = 4. Dividing by zero cannot resolve either case."
+		],
+		"ex_en": [
+			"A bike rental costs €6 plus €4 per hour. The receipt is €30. How long did you ride?",
+			"Let x count hours. Write 6 + 4x = 30. Subtract 6 on both sides first.",
+			"This leaves 4x = 24. Divide both sides by 4 to get x = 6.",
+			"Six hours give €6 + €4/h × 6 h = €30. This checks both the calculation and the unit.",
+			"Invent a tariff with a fixed fee and a charge per minute. Ask someone to recover the duration from the total and check their answer."
+		]
+	},
+	{
+		"id": "10",
+		"prev": [
+			"m9",
+			"2"
+		],
+		"aliases": "geometrie kreis radius ähnlich ähnlichkeit flächen volumen prisma zylinder pyramide kegel kugel sphere cone circle volume area",
+		"de": [
+			"Vom Grundriss zum Volumen",
+			"Wie viel passt hinein, wenn sich der Maßstab ändert?",
+			"Ähnliche Figuren haben gleiche Winkel und einen gemeinsamen Längenfaktor k. Flächen wachsen mit k², Volumina mit k³. Ein Kreis mit Radius r hat Umfang 2πr und Fläche πr². Prisma und Zylinder stapeln die Grundfläche G bis zur senkrechten Höhe h. Pyramide und Kegel füllen davon ein Drittel.",
+			"Prisma Gh    ·    Kegel Gh/3    ·    Kugel 4πr³/3 und Oberfläche 4πr²",
+			"Eine schiefe Schnittkante ist keine Stapelhöhe. Stell dir waagrechte Scheiben vor. Im Zylinder sind sie gleich groß, im Kegel werden sie nach oben immer kleiner.",
+			"Setze bei einem angegebenen Durchmesser d den Radius d/2 ein. Ein doppelter Radius vervierfacht die Grundfläche."
+		],
+		"ex_de": [
+			"Ein Kegel hat 6 cm Durchmesser und 8 cm Höhe. Wie groß ist sein Volumen?",
+			"Halbiere den Durchmesser. Der Radius beträgt 3 cm. Die Grundfläche ist π × 3² = 9π cm².",
+			"Ein Zylinder mit gleicher Grundfläche und Höhe hätte 9π × 8 = 72π cm³.",
+			"Nimm ein Drittel. 24π cm³ sind rund 75,4 cm³ oder 75,4 ml.",
+			"Skizziere einen Zylinder. Vergleiche die Volumina bei doppeltem Radius und gleicher Höhe sowie bei Verdopplung aller Längen."
+		],
+		"en": [
+			"From a footprint to volume",
+			"How does capacity change with scale?",
+			"Similar shapes have equal corresponding angles and one length factor k. Areas scale by k² and volumes by k³. A circle of radius r has circumference 2πr and area πr². A prism or cylinder stacks base area G to perpendicular height h. A pyramid or cone fills a third of that volume.",
+			"Prism Gh    ·    cone Gh/3    ·    sphere 4πr³/3 with surface 4πr²",
+			"Picture horizontal slices. In a cylinder they stay the same size, while in a cone they shrink towards the tip. Use the perpendicular height rather than the sloping edge.",
+			"Given diameter d, use radius d/2. Doubling a radius multiplies the base area by four."
+		],
+		"ex_en": [
+			"A cone is 6 cm across and 8 cm tall. What is its volume?",
+			"Halve the diameter. Its radius is 3 cm. The base covers π × 3² = 9π cm².",
+			"A cylinder with that base and height holds 9π × 8 = 72π cm³.",
+			"Take one third. 24π cm³ is about 75.4 cm³ or 75.4 ml.",
+			"Sketch a cylinder. Compare the volume after doubling the radius alone with the volume after doubling all lengths."
+		]
+	},
+	{
+		"id": "11",
+		"prev": [
+			"9",
+			"7"
+		],
+		"aliases": "formel umstellen abhängigkeit umgekehrt proportional inverse variation rearrange formula",
+		"de": [
+			"Formeln umstellen",
+			"Was ändert sich, wenn eine Größe doppelt so groß wird?",
+			"Eine Formel ist eine Gleichung mit mehreren Größen. Markiere zuerst die gesuchte Größe. Behandle alle anderen wie bekannte Zahlen. Löse nach der gesuchten Größe auf, prüfe die Einheiten und ändere für einen Vergleich nur eine Einflussgröße.",
+			"v = s/t    →    s = vt    →    t = s/v bei v ≠ 0",
+			"Ein Weg von 120 km bleibt gleich, egal wie schnell du fährst. Wenn pro Stunde doppelt so viele Kilometer wegfallen, bleiben halb so viele Stunden.",
+			"Eine Aussage wie „doppelt so schnell“ sagt erst bei festgehaltener Strecke etwas über die Fahrzeit. Prüfe bei Wurzeln, welches Vorzeichen sinnvoll ist."
+		],
+		"ex_de": [
+			"Wie verändert sich die Höhe eines Zylinders bei festem Volumen, wenn sich sein Radius verdoppelt?",
+			"Beginne mit V = πr²h. Um h allein zu erhalten, teile bei r > 0 durch πr².",
+			"h = V/(πr²). Die Einheit ist m³/m² = m. Ersetze r durch 2r.",
+			"Die neue Höhe ist V/(4πr²) = h/4. Die vierfache Grundfläche braucht nur ein Viertel der Höhe.",
+			"Stelle eine Formel aus deinem Alltag um und dokumentiere, welche Größe du beim Vergleich konstant hältst."
+		],
+		"en": [
+			"Rearranging formulas",
+			"What changes when one quantity doubles?",
+			"A formula is an equation with several quantities. Mark the one you want. Treat the others as known numbers. Isolate the target, check the units and change just one input at a time for a comparison.",
+			"v = s/t    →    s = vt    →    t = s/v for v ≠ 0",
+			"A 120 km journey stays the same distance at any speed. Cover twice as many kilometres each hour and you need half as many hours.",
+			"A claim about twice the speed determines time only if distance is fixed. When taking roots check which sign makes sense."
+		],
+		"ex_en": [
+			"With volume fixed, what happens to the height of a cylinder when its radius doubles?",
+			"Start with V = πr²h. For r > 0 divide by πr² to isolate h.",
+			"h = V/(πr²). The unit is m³/m² = m. Replace r with 2r.",
+			"The new height is V/(4πr²) = h/4. Four times the footprint requires one quarter of the height.",
+			"Rearrange a formula from everyday life. Document which quantity you keep constant when comparing values."
+		]
+	},
+	{
+		"id": "14",
+		"prev": [
+			"6",
+			"9",
+			"m8"
+		],
+		"aliases": "mitternachtsformel quadratische gleichung diskriminante quadratic solutions abc formel roots",
+		"de": [
+			"Quadratische Gleichungen",
+			"Warum kann eine Rechnung zwei richtige Antworten haben?",
+			"Bringe alle Terme auf eine Seite. In ax² + bx + c = 0 muss a ungleich null sein. Die Diskriminante D = b² − 4ac steht unter der Wurzel. Ist sie positiv, gibt es zwei reelle Lösungen. Bei null fallen sie zusammen. Ein negatives D lässt keine reelle Lösung zu.",
+			"x = (−b ± √D)/(2a)",
+			"Eine Parabel kann die waagrechte Achse zweimal schneiden, sie einmal berühren oder ganz verfehlen. Genau diese drei Situationen erkennt die Diskriminante.",
+			"Klammern gelten für den gesamten Zähler und den gesamten Nenner. Prüfe beide Vorzeichen und danach den erlaubten Bereich."
+		],
+		"ex_de": [
+			"Ein rechteckiges Schild ist 3 cm länger als breit. Bei 40 cm² Fläche ist welche Breite möglich?",
+			"Setze x für die Breite in cm. x(x + 3) = 40 führt zu x² + 3x − 40 = 0.",
+			"D = 3² − 4 × 1 × (−40) = 169. Die Wurzel ist 13. Also x = (−3 ± 13)/2.",
+			"Die Lösungen sind 5 und −8. Nur 5 cm ist eine Breite. Die Länge ist 8 cm und 5 × 8 = 40.",
+			"Verändere in x² − 4x + c = 0 nur c. Finde je einen Wert für zwei, eine und keine reelle Lösung."
+		],
+		"en": [
+			"Quadratic equations",
+			"How can one calculation have two correct answers?",
+			"Move all terms to one side. In ax² + bx + c = 0, a must be nonzero. The discriminant D = b² − 4ac sits under the square root. Positive D gives two real solutions. At zero they coincide. Negative D gives no real solutions.",
+			"x = (−b ± √D)/(2a)",
+			"A parabola may cross the horizontal axis twice, touch it once or miss it altogether. The discriminant recognises exactly these situations.",
+			"Keep the whole numerator and denominator in brackets. Check both signs and then apply the allowed domain."
+		],
+		"ex_en": [
+			"A rectangular sign is 3 cm longer than it is wide. Its area is 40 cm². What width is possible?",
+			"Let x be width in cm. x(x + 3) = 40 leads to x² + 3x − 40 = 0.",
+			"D = 3² − 4 × 1 × (−40) = 169. Its square root is 13. Thus x = (−3 ± 13)/2.",
+			"The solutions are 5 and −8. Only 5 cm works as a width. Length is 8 cm and 5 × 8 = 40.",
+			"In x² − 4x + c = 0 vary only c. Find a value for each of two, one and no real solutions."
+		]
+	},
+	{
+		"id": "15",
+		"prev": [
+			"8",
+			"9"
+		],
+		"aliases": "exponentialgleichung zerfall halbwertszeit exponential equations decay doubling",
+		"de": [
+			"Zeit im Exponenten finden",
+			"Wann erreicht ein schrumpfender Bestand eine feste Grenze?",
+			"Bei einer festen prozentualen Änderung multiplizierst du in jedem Zeitschritt mit demselben Faktor q. Nach t Schritten steht q hoch t. Teile zuerst durch den positiven Anfangswert. Ein Logarithmus holt t aus dem Exponenten. Der Faktor muss positiv und verschieden von 1 sein.",
+			"A × qᵗ = B   →   t = ln(B/A) ÷ ln(q) bei B > 0",
+			"Ein Logarithmus zählt Multiplikationsschritte. Für q zwischen 0 und 1 ist ln(q) negativ. Auch ln(B/A) ist bei einer Abnahme negativ. Der Quotient ist positiv.",
+			"10 % Abnahme entspricht q = 0,9. Prüfe, ob nach einer genauen Zeit oder der ersten ganzen Periode gefragt ist."
+		],
+		"ex_de": [
+			"Ein Speicher enthält 800 Einheiten und verliert täglich 20 %. Wann bleiben 400 übrig?",
+			"Setze 800 × 0,8ᵗ = 400. Teile durch 800. Gesucht ist 0,8ᵗ = 0,5.",
+			"Logarithmiere beide Seiten. t = ln(0,5)/ln(0,8) ≈ 3,11 Tage in einem stetigen Modell.",
+			"Nach drei ganzen Tagen bleiben 409,6, nach vier 327,68. Bei einer täglichen Kontrolle ist Tag 4 der erste unter 400.",
+			"Wähle eine eigene Schwelle für einen sinkenden Lagerbestand und prüfe sie mit einer Tabelle auf beiden Seiten des errechneten Zeitpunkts."
+		],
+		"en": [
+			"Solving for time in an exponent",
+			"When does a shrinking stock reach a threshold?",
+			"For a fixed percentage change you multiply by the same factor q each period. After t periods the factor is q to the power t. Divide by the positive starting amount first. A logarithm brings t down from the exponent. The factor must be positive and different from one.",
+			"A × qᵗ = B   →   t = ln(B/A) ÷ ln(q) for B > 0",
+			"A logarithm counts multiplication steps. For q between 0 and 1, ln(q) is negative. During decay ln(B/A) is also negative. Their quotient is positive.",
+			"A 10% fall gives q = 0.9. Check whether you need an exact time or the first whole period."
+		],
+		"ex_en": [
+			"A store holds 800 units and loses 20% each day. When will 400 remain?",
+			"Set 800 × 0.8ᵗ = 400. Divide by 800. You need 0.8ᵗ = 0.5.",
+			"Take logarithms on both sides. t = ln(0.5)/ln(0.8) ≈ 3.11 days in a continuous model.",
+			"After three whole days 409.6 remain, after four 327.68. With daily checks, day 4 is the first below 400.",
+			"Pick a threshold for a shrinking stock. Make a table on either side of the calculated time to check it."
+		]
+	},
+	{
+		"id": "17",
+		"prev": [
+			"m9",
+			"m5"
+		],
+		"aliases": "trigonometrie sin cos tan arctan dreieck hypotenuse kathete right triangle angle slope",
+		"de": [
+			"Winkel aus Seiten lesen",
+			"Welche zwei Seiten brauchst du für einen Neigungswinkel?",
+			"Die Hypotenuse ist die Seite gegenüber dem rechten Winkel. Wähle einen der beiden spitzen Winkel. Die gegenüberliegende Kathete heißt Gegenkathete G. Die andere heißt Ankathete A. Verhältnisse dieser Seiten bleiben bei gleichem Winkel auch in einem größeren Dreieck gleich.",
+			"sin α = G/H    ·    cos α = A/H    ·    tan α = G/A",
+			"Denke an eine Rampe. Der Sinus vergleicht Höhe und Rampenlänge, der Tangens Höhe und waagrechten Boden. Die Umkehrfunktionen liefern zu einem Verhältnis den Winkel.",
+			"Eine Steigung von 100 % bedeutet ein Verhältnis von 1 und damit 45°. Prüfe für Winkel in Grad die Einstellung DEG."
+		],
+		"ex_de": [
+			"Eine Rampe steigt auf 4 m waagrechter Strecke um 1 m. Wie groß ist der Winkel zum Boden?",
+			"Markiere den Winkel am Fuß. Die Höhe 1 m liegt ihm gegenüber. Die 4 m liegen an ihm an.",
+			"tan α = 1/4 = 0,25. Verwende die Umkehrfunktion arctan im Gradmodus.",
+			"α ≈ 14,04°. Prüfe tan(14,04°) ≈ 0,25. Bei einer schrägen Länge von 4 m bräuchtest du stattdessen den Sinus.",
+			"Skizziere einen Weg mit bekannter Länge entlang des Hangs. Erkläre, wie du aus Winkel und Länge den Höhenunterschied berechnest."
+		],
+		"en": [
+			"Angles from side lengths",
+			"Which two sides give you the angle of a slope?",
+			"The hypotenuse H is opposite the right angle. Choose either acute angle. The side facing it is called opposite O. The remaining shorter side is adjacent A. These side ratios stay the same when you enlarge a triangle without changing its angles.",
+			"sin α = O/H    ·    cos α = A/H    ·    tan α = O/A",
+			"Think of a ramp. Sine compares height with ramp length. Tangent compares height with horizontal distance. The inverse functions turn ratios back into angles.",
+			"A 100% slope is a ratio of one and therefore an angle of 45°. For degrees check the DEG setting."
+		],
+		"ex_en": [
+			"A ramp rises 1 m over a horizontal distance of 4 m. What is its angle to the ground?",
+			"Mark the angle at the foot. The 1 m height is opposite it. The 4 m side is adjacent.",
+			"tan α = 1/4 = 0.25. Use the inverse tangent, arctan, in degree mode.",
+			"α ≈ 14.04°. Check tan(14.04°) ≈ 0.25. Had 4 m been the slope length you would have needed sine instead.",
+			"Sketch a path with a known length along a slope. Explain how to calculate the rise from the angle and path length."
+		]
+	},
+	{
+		"id": "18",
+		"prev": [
+			"m6",
+			"m7"
+		],
+		"aliases": "funktion definitionsbereich wertebereich abschnittsweise mapping input output piecewise domain range f(x)",
+		"de": [
+			"Eine Eingabe, eine Ausgabe",
+			"Wann beschreibt eine Zuordnung eine Funktion?",
+			"Eine Funktion ordnet jedem erlaubten Eingangswert genau einen Ausgangswert zu. f(3) meint die Ausgabe für die Eingabe 3. Der Definitionsbereich enthält die erlaubten Eingaben. Die tatsächlich erreichten Ausgaben bilden den Wertebereich. Verschiedene Eingaben dürfen dieselbe Ausgabe haben.",
+			"x → f(x)    ·    pro erlaubtem x genau ein y",
+			"Schicke eine senkrechte Linie über den Graphen. Schneidet sie ihn an zwei verschiedenen Höhen, liefert ein x zwei Ergebnisse. Dann ist y keine Funktion von x.",
+			"Ein Nenner darf nicht null sein. Unter einer reellen Quadratwurzel darf nichts Negatives stehen. Im Alltag beschränken auch Zeit, Kapazität und ganze Stücke die Eingabe."
+		],
+		"ex_de": [
+			"Die ersten zwei Stunden Parken kosten zusammen 3 €, danach 2 € je weiterer Stunde anteilig. Was kosten 3,5 Stunden?",
+			"Im Modell gilt für 0 < t ≤ 2 der Preis 3. Für t > 2 gilt 3 + 2(t − 2). Bei t = 0 setzen wir den Preis 0.",
+			"3,5 liegt im zweiten bezahlten Abschnitt. Nur 1,5 Stunden fallen zusätzlich an.",
+			"3 + 2 × 1,5 = 6 €. Am Übergang bei zwei Stunden stimmen beide bezahlten Ausdrücke überein.",
+			"Zeichne den Tarif. Markiere für jede Grenze den gültigen Punkt und vergleiche mit einer Abrechnung je angefangener Stunde."
+		],
+		"en": [
+			"One input, one output",
+			"When is a rule a function?",
+			"A function assigns exactly one output to each allowed input. f(3) means the output for input 3. The domain contains the allowed inputs. The range is the set of outputs actually reached. Different inputs may share the same output.",
+			"x → f(x)    ·    exactly one y for every allowed x",
+			"Slide a vertical line over a graph. If it hits the graph at two heights, one x would produce two results. Then y is not a function of x.",
+			"A denominator cannot be zero. A real square root cannot have a negative input. Time, capacity and whole items can also restrict the domain."
+		],
+		"ex_en": [
+			"Parking costs €3 for up to two hours, then €2 per extra hour charged proportionally. What is the price for 3.5 hours?",
+			"The price for 0 < t ≤ 2 is 3. For t > 2 it is 3 + 2(t − 2). Set the price at t = 0 to zero.",
+			"3.5 belongs to the second paid interval. Only 1.5 hours are extra.",
+			"3 + 2 × 1.5 = €6. At two hours the two paid expressions agree.",
+			"Plot the tariff. Mark the included point at each boundary. Compare a tariff that bills each extra hour started."
+		]
+	},
+	{
+		"id": "19",
+		"prev": [
+			"18",
+			"m5"
+		],
+		"aliases": "steigung negative steigung gerade y achse schnittpunkt linear slope gradient intercept y=mx+b minus eins -1 gefälle",
+		"de": [
+			"Geraden und ihre Steigung",
+			"Wie liest du Richtung und Startwert aus zwei Punkten?",
+			"Bei einer linearen Funktion ändert sich y bei gleichen Schritten in x immer um gleich viel. Das Dreieck Δ bedeutet Änderung. Teile die senkrechte Änderung durch die waagrechte. Das ergibt die Änderung pro Einheit. In Österreich heißen Steigung und Achsenabschnitt oft k und d.",
+			"y = kx + d    ·    k = (y₂ − y₁)/(x₂ − x₁)    ·    d = y₁ − kx₁",
+			"Gehe von links nach rechts. Für jeden Schritt nach rechts gehst du bei k = −1 einen Schritt hinunter. d ist die Höhe bei x = 0, auch wenn dort kein Messpunkt liegt.",
+			"Subtrahiere in beiden Zeilen in derselben Reihenfolge. Bei gleichem x und verschiedenen Höhen ist die Gerade senkrecht. Dann gibt es keine endliche Steigung."
+		],
+		"ex_de": [
+			"Ein Zeiger steht bei Minute 2 auf 42° und bei Minute 5 auf 39°. Finde die Gerade durch beide Punkte.",
+			"Markiere (2, 42) und (5, 39). Gehe 5 − 2 = 3 Minuten nach rechts. Die Höhenänderung ist 39 − 42 = −3 Grad.",
+			"Verteile die Änderung auf drei Minuten. k = −3/3 = −1 Grad je Minute. Setze den ersten Punkt ein. 42 = −1 × 2 + d.",
+			"d = 44, also y = −x + 44. Prüfe bei Minute 5. −5 + 44 = 39. Mit +1 als Steigung wäre der Wert gestiegen.",
+			"Zeichne zwei Messpunkte eines fallenden Werts. Begründe das Vorzeichen ohne Formel und prüfe mit einer dritten Messung, ob ein lineares Modell passt."
+		],
+		"en": [
+			"Lines and their slope",
+			"How can two points reveal a direction and a starting value?",
+			"In a linear function equal steps in x always produce equal changes in y. The triangle Δ means change. Divide the vertical change by the horizontal change to get change per unit. Austrian tasks often use k for slope and d for intercept.",
+			"y = kx + d    ·    k = (y₂ − y₁)/(x₂ − x₁)    ·    d = y₁ − kx₁",
+			"Walk left to right. When k = −1 each step right takes you one step down. The intercept d is the height at x = 0 even if you have no measurement there.",
+			"Subtract in the same order in both differences. Equal x values with different heights give a vertical line with no finite slope."
+		],
+		"ex_en": [
+			"A dial reads 42° at minute 2 and 39° at minute 5. Find the line through both points.",
+			"Plot (2, 42) and (5, 39). Move right by 5 − 2 = 3 minutes. The vertical change is 39 − 42 = −3 degrees.",
+			"Spread the change across three minutes. k = −3/3 = −1 degree per minute. Insert the first point. 42 = −1 × 2 + d.",
+			"d = 44, so y = −x + 44. Check at minute 5. −5 + 44 = 39. A slope of +1 would have made the value rise.",
+			"Plot two measurements of a falling quantity. Predict the sign without a formula. Use a third measurement to test the linear model."
+		]
+	},
+	{
+		"id": "12",
+		"prev": [
+			"19"
+		],
+		"aliases": "linear gleichungssystem zwei unbekannte lgs elimination substitution simultaneous lines equations two variables",
+		"de": [
+			"Zwei Bedingungen, zwei Unbekannte",
+			"Wann legen zwei Hinweise eine eindeutige Lösung fest?",
+			"Jede lineare Gleichung in zwei Variablen mit mindestens einem Koeffizienten ungleich null beschreibt eine Gerade. Eine gemeinsame Lösung liegt auf beiden Geraden. Schneiden sie sich einmal, ist die Lösung eindeutig. Verschiedene parallele Geraden treffen sich nie. Deckungsgleiche Geraden teilen alle Punkte.",
+			"Einsetzen ersetzt eine Unbekannte. Subtrahieren kann sie beseitigen.",
+			"Zwei Hinweise auf einer Karte können einen Ort markieren. Zeigen beide auf dieselbe Straße, fehlt noch die Hausnummer. Widersprechen sie sich, gibt es keinen passenden Ort.",
+			"Prüfe beide Bedingungen. Die Summe der Ticketzahlen allein bestimmt die Einnahmen nicht."
+		],
+		"ex_de": [
+			"Zehn Karten zu 5 € oder 8 € bringen 68 €. Wie viele teure Karten sind dabei?",
+			"Sei x die Zahl günstiger und y die Zahl teurer Karten. Dann x + y = 10 und 5x + 8y = 68.",
+			"Multipliziere die erste Gleichung mit 5 und ziehe sie von der zweiten ab. Es bleibt 3y = 18, also y = 6.",
+			"x = 10 − 6 = 4. Prüfe 4 + 6 = 10 und 4 × 5 + 6 × 8 = 68.",
+			"Erfinde einen zweiten Hinweis, der nur das Doppelte des ersten aussagt. Zeige im Graphen, was fehlt."
+		],
+		"en": [
+			"Two equations, two unknowns",
+			"When do two clues identify a unique answer?",
+			"Each linear equation in two variables with at least one nonzero coefficient describes a line. A shared solution lies on both lines. One crossing means a unique answer. Distinct parallel lines never meet. Coincident lines share every point.",
+			"Substitution replaces a variable. Subtraction can eliminate one.",
+			"Two clues on a map may identify a location. If both only name the same street you still need a house number. Contradictory clues leave no possible address.",
+			"Check both conditions. A total number of tickets alone cannot determine the revenue."
+		],
+		"ex_en": [
+			"Ten tickets costing €5 or €8 raise €68. How many are the expensive kind?",
+			"Let x count cheap tickets and y expensive ones. Write x + y = 10 and 5x + 8y = 68.",
+			"Multiply the first equation by 5 and subtract it from the second. This leaves 3y = 18, so y = 6.",
+			"x = 10 − 6 = 4. Check 4 + 6 = 10 and 4 × 5 + 6 × 8 = 68.",
+			"Invent a second clue that merely doubles the first. Show on a graph what information is missing."
+		]
+	},
+	{
+		"id": "13",
+		"prev": [
+			"12"
+		],
+		"aliases": "matrix lgs gauß gaußverfahren drei unbekannte CAS technology simultaneous three variables",
+		"de": [
+			"Drei Größen aus Messdaten",
+			"Wie machst du aus einer Tabelle ein Gleichungssystem?",
+			"Gib jeder unbekannten Größe einen Namen und eine Einheit. Jede Beobachtung liefert eine Zeile. Gleiche Variablen stehen untereinander. Für eine eindeutige Lösung mit drei Unbekannten brauchst du drei unabhängige lineare Bedingungen und ein widerspruchsfreies System.",
+			"Eine Zeile [a b c ∣ d] steht für ax + by + cz = d.",
+			"Stell dir drei verschlossene Kisten vor. Einzeln darfst du sie nicht wiegen. Durch geschickte Kombinationen und Differenzen kannst du die Gewichte trotzdem trennen.",
+			"Drei Zeilen können dieselbe Information wiederholen. Halte Gleichungen, Lösungsbefehl und Ergebnis fest. Prüfe das Resultat auch auf sinnvolle Vorzeichen."
+		],
+		"ex_de": [
+			"Drei Paarwägungen ergeben x+y=9, y+z=11 und x+z=12 kg. Welche Massen haben die Kisten?",
+			"Übergib dem Gleichungslöser die drei Gleichungen als ein System mit der Variablenliste x,y,z. Notiere auch die Zuordnung der Kisten.",
+			"Kontrolliere ohne Gerät. Die Summe aller Zeilen ist 2(x+y+z)=32. Zusammen wiegen die Kisten 16 kg.",
+			"Ziehe jeweils die fehlende Paarung ab. x=16−11=5, y=16−12=4, z=16−9=7. Alle drei Paarsummen stimmen.",
+			"Erzeuge ein eigenes Beispiel mit drei Warenpreisen und drei Kassenbons. Speichere die Eingabe am Gerät und prüfe jede Zeile."
+		],
+		"en": [
+			"Three unknowns from observations",
+			"How can you turn a table into simultaneous equations?",
+			"Give each unknown a name and a unit. Each observation supplies one row. Keep the same variable in each column. A unique solution for three unknowns requires three independent linear conditions and a consistent system.",
+			"A row [a b c ∣ d] stands for ax + by + cz = d.",
+			"Picture three sealed boxes. You can only weigh them in pairs. Differences between carefully chosen weighings still let you recover individual weights.",
+			"Three rows can repeat the same information. Record the equations, the solver operation and the result. Check whether the signs make sense."
+		],
+		"ex_en": [
+			"Pairs of boxes weigh x+y=9, y+z=11 and x+z=12 kg. What does each box weigh?",
+			"Enter all three equations together in a simultaneous equation solver with variables x,y,z. Record which box is which.",
+			"Check independently. Adding the rows gives 2(x+y+z)=32. Together the boxes weigh 16 kg.",
+			"Subtract the other pair each time. x=16−11=5, y=16−12=4, z=16−9=7. All three pair sums check out.",
+			"Make up three receipts using three products. Save your solver input and verify each receipt."
+		]
+	},
+	{
+		"id": "20",
+		"prev": [
+			"18",
+			"7"
+		],
+		"aliases": "potenzfunktion wurzelfunktion polstelle symmetrie gerade ungerade exponential reciprocal power function roots asymptote",
+		"de": [
+			"Die Form von Potenzfunktionen",
+			"Warum sieht 1/x ganz anders aus als x²?",
+			"Bei xⁿ steht die Variable in der Basis. Positive gerade ganze Exponenten liefern für x und −x denselben Wert. Positive ungerade ganze Exponenten wechseln dabei das Vorzeichen. Bei negativen ganzen Exponenten steht eine Potenz im Nenner. Null fällt als Eingabe weg.",
+			"x⁻¹ = 1/x    ·    √x = x^(1/2) für x ≥ 0",
+			"Ein Quadrat passt zu einer Fläche, eine Wurzel zur Rückrechnung auf die Seite. Bei f(x)=1/x verteilt sich eine feste Menge auf immer mehr Teile. Der Anteil nähert sich null, erreicht sie aber nie.",
+			"Bei √(−x) muss −x ≥ 0 sein. Also ist x ≤ 0 erlaubt. Ein Minus unter der Wurzel ist etwas anderes als eines davor."
+		],
+		"ex_de": [
+			"Vergleiche f(x)=x², g(x)=1/x und h(x)=√x bei x = −2, 0 und 2.",
+			"Für f erhältst du 4, 0, 4. Die beiden äußeren Punkte spiegeln sich an der y-Achse.",
+			"Für g erhältst du −0,5, keinen Wert und 0,5. Bei 0 liegt eine Polstelle. Von links und rechts wachsen die Beträge unbegrenzt.",
+			"Für h gibt es bei −2 keinen reellen Wert. Bei 0 ist h=0, bei 2 ist h≈1,414. Der Wertebereich beginnt bei null.",
+			"Skizziere jede Kurve und markiere, wo dein Stift absetzen muss. Begründe, warum eine Verbindung durch den Ursprung bei 1/x falsch wäre."
+		],
+		"en": [
+			"Shapes of power functions",
+			"Why does 1/x look so different from x²?",
+			"For xⁿ the variable is the base. Positive even integer powers give the same value at x and −x. Positive odd integer powers change sign. A negative integer exponent puts a power in the denominator, excluding zero as an input.",
+			"x⁻¹ = 1/x    ·    √x = x^(1/2) for x ≥ 0",
+			"A square models area. A square root recovers a side length. With f(x)=1/x you divide a fixed amount into more pieces. Each share approaches zero without ever reaching it.",
+			"For √(−x) the condition is −x ≥ 0, so x ≤ 0. A minus under a root differs from a minus outside it."
+		],
+		"ex_en": [
+			"Compare f(x)=x², g(x)=1/x and h(x)=√x at x = −2, 0 and 2.",
+			"For f the values are 4, 0, 4. The outer two points reflect across the vertical axis.",
+			"For g the results are −0.5, undefined and 0.5. Zero is a vertical asymptote. From both sides the magnitudes grow without bound.",
+			"For h there is no real value at −2. At 0 we get 0 and at 2 about 1.414. The range starts at zero.",
+			"Sketch all three graphs. Mark where you must lift your pen. Explain why joining the branches of 1/x through the origin is wrong."
+		]
+	},
+	{
+		"id": "21",
+		"prev": [
+			"14",
+			"18"
+		],
+		"aliases": "polynom parabel scheitelpunkt symmetrie verschiebung quadratisch cubic parabola vertex polynomial",
+		"de": [
+			"Polynome und ihre Form",
+			"Was verrät die Schreibweise einer Parabel?",
+			"Ein Polynom ist eine Summe von Vielfachen nichtnegativer ganzer Potenzen von x. Die höchste vorkommende Potenz mit einem Koeffizienten ungleich null gibt den Grad an. Für sehr große Beträge von x prägt dieser Term das Verhalten. Eine Parabel hat Grad zwei.",
+			"f(x)=a(x−h)²+k    ·    Scheitel (h,k)    ·    a ≠ 0",
+			"Stell dir eine Schüssel vor. h verschiebt sie seitlich, k in der Höhe. Ein größerer Betrag von a macht sie schmaler. Bei negativem a öffnet sie sich nach unten.",
+			"In (x + 3)² liegt das Zentrum bei −3. Setze den Klammerinhalt gleich null, statt das Vorzeichen zu raten."
+		],
+		"ex_de": [
+			"Ein Bogen hat die Höhe f(x)=−2(x−3)²+8 in Metern. Wo trifft er den Boden?",
+			"Das Quadrat ist nie negativ. Die größte Höhe ist deshalb 8 bei x=3. Die Form ist symmetrisch um x=3.",
+			"Am Boden gilt f(x)=0. Also (x−3)²=4. Beide Wurzeln führen zu x−3=±2.",
+			"Die Punkte liegen bei x=1 und x=5. Der Bogen ist vier Meter breit. Außerhalb beschreibt die Formel den sichtbaren Bogen nicht.",
+			"Halbiere bei f(x) = −2(x−3)²+8 den Betrag von −2. Vergleiche Höhe, Bodenbreite und Symmetrie mit der alten Kurve und die Symmetrie mit x³."
+		],
+		"en": [
+			"Polynomials and shape",
+			"What can the form of a parabola tell you?",
+			"A polynomial adds multiples of nonnegative integer powers of x. The highest exponent with a nonzero coefficient gives its degree. At very large magnitudes of x, this leading term shapes the ends. A parabola has degree two.",
+			"f(x)=a(x−h)²+k    ·    vertex (h,k)    ·    a ≠ 0",
+			"Imagine a bowl. The value h shifts it sideways, k shifts it vertically. A larger magnitude of a narrows it. Negative a turns it upside down.",
+			"In (x + 3)² the centre is at −3. Set the bracket equal to zero to find the sign."
+		],
+		"ex_en": [
+			"An arch has height f(x)=−2(x−3)²+8 metres. Where does it meet the ground?",
+			"A square cannot be negative. The greatest height is therefore 8 at x=3. The arch is symmetric about x=3.",
+			"At ground level f(x)=0. Thus (x−3)²=4. Use both square roots to get x−3=±2.",
+			"The feet are at x=1 and x=5. The arch spans four metres. Outside this interval the formula no longer represents the visible arch.",
+			"In f(x) = −2(x−3)²+8 halve only the magnitude of −2. Compare peak height, ground width and symmetry. Compare symmetry with x³."
+		]
+	},
+	{
+		"id": "22",
+		"prev": [
+			"4",
+			"15",
+			"18"
+		],
+		"aliases": "exponentialfunktion e euler wachstum halbwertszeit verdoppelung exp asymptote exponential growth decay shift",
+		"de": [
+			"Wachstum und Halbwertszeit",
+			"Was halbiert sich bei einer Abkühlung wirklich?",
+			"Jeder gleich lange Zeitschritt multipliziert den Abstand zum Grundniveau c mit q. Bei 0 < q < 1 schrumpft der Abstand, bei q > 1 wächst er. Die Anfangshöhe ist c + A. Dieselbe Funktion lässt sich mit der natürlichen Basis e schreiben, denn qᵗ = e^(t ln q).",
+			"f(t) = c + A qᵗ    ·    Halbwertszeit ln(0,5)/ln(q) bei 0 < q < 1",
+			"Stell dir ein Getränk im Zimmer vor. Das Modell verkleinert die Differenz zur Raumtemperatur, die als waagrechte Grenzlinie bleibt. Bei Wachstum ersetzt ln(2) im Zähler die Halbierung durch Verdopplung.",
+			"Bei c ≠ 0 sind die Quotienten aufeinanderfolgender Funktionswerte meist verschieden. Ziehe zuerst c ab."
+		],
+		"ex_de": [
+			"Tee kühlt gemäß T(t)=20+60 × 0,5^(t/10) ab. t ist in Minuten. Wie warm ist er nach 20 Minuten?",
+			"Am Anfang ist T(0)=20+60=80 °C. Der Abstand zum Zimmer beträgt 60 Grad.",
+			"Alle zehn Minuten halbiert sich dieser Abstand. Nach 20 Minuten bleiben 60 × 0,5² = 15 Grad.",
+			"Addiere das Grundniveau wieder dazu. T(20)=35 °C. Im Modell nähert sich der Tee von oben 20 °C.",
+			"Miss die Temperatur eines Getränks in gleichen Abständen. Vergleiche die Quotienten der Abstände zur Umgebung und nenne eine Störgröße."
+		],
+		"en": [
+			"Growth and half-life",
+			"What actually halves during cooling?",
+			"Each equal time step multiplies the distance from a baseline c by q. For 0 < q < 1 the distance shrinks. For q > 1 it grows. The starting height is c + A. The same function can use the natural base e since qᵗ = e^(t ln q).",
+			"f(t) = c + A qᵗ    ·    half-life ln(0.5)/ln(q) for 0 < q < 1",
+			"Picture a drink in a room. The model reduces its difference from room temperature, a horizontal limiting line. For growth, use ln(2) in the numerator to find the doubling time.",
+			"With c ≠ 0 the ratios of consecutive outputs usually differ. Subtract c first."
+		],
+		"ex_en": [
+			"Tea cools according to T(t)=20+60 × 0.5^(t/10), with t in minutes. What is its temperature after 20 minutes?",
+			"Initially T(0)=20+60=80°C. The tea is 60 degrees warmer than the room.",
+			"That gap halves every ten minutes. After 20 minutes the gap is 60 × 0.5² = 15 degrees.",
+			"Add the baseline back. T(20)=35°C. The model approaches 20°C from above.",
+			"Measure a drink at equal time intervals. Compare the ratios of differences from room temperature and name one source of disturbance."
+		]
+	},
+	{
+		"id": "23",
+		"prev": [
+			"19",
+			"22"
+		],
+		"aliases": "modellvergleich linear exponentiell modellieren quotient differenz arithmetic geometric growth",
+		"de": [
+			"Das passende Modell wählen",
+			"Kommt stets gleich viel dazu oder stets derselbe Anteil?",
+			"Untersuche Messpunkte in gleichen Zeitabständen. Bei einer linearen Folge sind die Differenzen gleich. Bei rein exponentiellem Verlauf sind die Quotienten gleich, sofern du durch keinen Nullwert teilst. Messfehler führen zu kleinen Abweichungen. Prüfe deshalb auch neue Daten.",
+			"Linear → y₂ − y₁    ·    exponentiell ohne Verschiebung → y₂ ÷ y₁",
+			"Bei festem Stundenlohn addiert jede Stunde denselben Betrag. Bei prozentualem Wachstum bezieht sich die nächste Änderung auf den inzwischen erreichten Stand.",
+			"Kurze Ausschnitte können fast gerade wirken. Ein gutes Modell innerhalb einer Woche rechtfertigt keine Vorhersage für zehn Jahre."
+		],
+		"ex_de": [
+			"Vier Monatswerte lauten 100, 120, 144 und 173. Welches Modell erscheint plausibler?",
+			"Die Zuwächse sind 20, 24 und 29. Sie steigen systematisch.",
+			"Die Quotienten sind 1,20, 1,20 und rund 1,201. Der letzte Wert passt zu gerundeten 172,8.",
+			"Ein Modell 100 × 1,2ᵗ mit t=0 beim ersten Monat passt gut. Prüfe den nächsten Monat, bevor du es weiterverwendest.",
+			"Nutze fünf Messwerte in gleichen Zeitabständen. Wähle mit vier Werten ein Modell. Prüfe am fünften und beschreibe den Fehler."
+		],
+		"en": [
+			"Choosing a model",
+			"Does each step add the same amount or the same share?",
+			"Use observations at equally spaced times. A linear pattern has constant differences. A pure exponential pattern has constant ratios when the denominators are nonzero. Measurements may have small errors. Test the model on new data too.",
+			"Linear → y₂ − y₁    ·    unshifted exponential → y₂ ÷ y₁",
+			"With a fixed hourly wage each hour adds the same amount. With percentage growth each change depends on the new total reached so far.",
+			"A short section of a curve may look straight. A good fit over a week cannot justify a prediction ten years ahead."
+		],
+		"ex_en": [
+			"Four monthly readings are 100, 120, 144 and 173. Which model seems more plausible?",
+			"The increases are 20, 24 and 29. They grow systematically.",
+			"The ratios are 1.20, 1.20 and about 1.201. The last reading fits a rounded value of 172.8.",
+			"A model 100 × 1.2ᵗ with t=0 at the first reading fits well. Check the next month before relying on it.",
+			"Use five equally spaced readings. Choose a model with the first four, then check on the fifth and describe the error."
+		]
+	},
+	{
+		"id": "24",
+		"prev": [
+			"21",
+			"19"
+		],
+		"aliases": "nullstelle wurzel graph gleichung x achse zero root crossing",
+		"de": [
+			"Nullstellen deuten",
+			"Wann erreicht ein Modell den Wert null?",
+			"Eine Nullstelle ist eine erlaubte Eingabe x mit f(x)=0. Im Graphen liegt dort der Punkt (x,0). Bei Produkten setzt du die einzelnen Faktoren gleich null. Bei komplizierten Funktionen suchst du am Gerät im passenden Bereich. Prüfe das Ergebnis in der Ausgangsfunktion.",
+			"Nullstelle x₀    ↔    f(x₀)=0",
+			"Die x-Achse ist eine Messlatte für den Wert null. Bei einer Höhe kann das der Boden sein, bei einem Gewinn die Grenze zwischen Verlust und Überschuss.",
+			"Ein Graph kann die Achse berühren, ohne die Seite zu wechseln. Die Höhe f(0) an der y-Achse ist eine andere Frage."
+		],
+		"ex_de": [
+			"Ein Ball hat im Modell die Höhe h(t)=−5t²+20t Meter. Wann ist er nach dem Start am Boden?",
+			"Setze h(t)=0 und klammere aus. t(−5t+20)=0.",
+			"Der erste Faktor gibt t=0. Der zweite liefert −5t+20=0 und damit t=4.",
+			"Beide erfüllen die Gleichung. Gefragt ist die Rückkehr nach dem Start. Sie liegt bei 4 s. Teile nicht vorzeitig durch t, sonst verschwindet der Startpunkt.",
+			"Verschiebe die Anfangshöhe des Balls um einen Meter nach oben. Finde die neue positive Nullstelle am Gerät und prüfe sie durch Einsetzen."
+		],
+		"en": [
+			"Interpreting roots",
+			"When does a model reach zero?",
+			"A root is an allowed input x with f(x)=0. On the graph it gives the point (x,0). For products set each factor equal to zero. For complex functions search the relevant interval with a tool. Substitute the result back into the original function.",
+			"Root x₀    ↔    f(x₀)=0",
+			"The horizontal axis measures a value of zero. For height that could be the ground. For profit it could mark the boundary between loss and surplus.",
+			"A graph can touch the axis without switching sides. Finding the vertical intercept f(0) asks a different question."
+		],
+		"ex_en": [
+			"A ball has model height h(t)=−5t²+20t metres. When is it back on the ground after launch?",
+			"Set h(t)=0 and factor. This gives t(−5t+20)=0.",
+			"The first factor gives t=0. The second gives −5t+20=0 and therefore t=4.",
+			"Both satisfy the equation. The return after launch occurs at 4 s. Dividing by t at the outset would have lost the starting point.",
+			"Raise the starting height by a metre. Use a tool to find the new positive root and check it by substitution."
+		]
+	},
+	{
+		"id": "25",
+		"prev": [
+			"24",
+			"12"
+		],
+		"aliases": "schnittpunkt graphen gleichsetzen intersection simultaneous break even",
+		"de": [
+			"Wo zwei Verläufe gleich sind",
+			"An welchen Stellen zeigen zwei Modelle denselben Wert?",
+			"Am Schnittpunkt gehören dieselbe Eingabe und dieselbe Ausgabe zu beiden Graphen. Setze die Formeln gleich. Verschiebe alles auf eine Seite. Die Nullstellen der Differenz liefern die x-Werte. Setze sie in eine der ursprünglichen Funktionen ein, um die y-Werte zu erhalten.",
+			"f(x)=g(x)    ↔    f(x)−g(x)=0",
+			"Vergleiche zwei Höhen entlang desselben Weges. Solange die Differenz positiv ist, liegt der erste Weg höher. Bei null sind beide gleich hoch. Erst bei einem Vorzeichenwechsel tauschen sie ihre Reihenfolge.",
+			"Ein x-Wert allein ist noch kein Punkt. Vergleiche nur Funktionen mit passenden Einheiten und einem gemeinsamen Definitionsbereich."
+		],
+		"ex_de": [
+			"Wo schneiden sich f(x)=x² und g(x)=8−x² für x ≥ 0?",
+			"Setze x²=8−x². Durch Addieren von x² erhältst du 2x²=8.",
+			"x²=4 liefert −2 und 2. Die Einschränkung x ≥ 0 lässt nur 2 zu.",
+			"f(2)=4 und g(2)=8−4=4. Der gesuchte Punkt ist (2,4). Ohne Einschränkung käme (−2,4) dazu.",
+			"Vergleiche zwei Tarife mit unterschiedlichen Grundgebühren. Prüfe die Kosten knapp vor und nach dem Schnittpunkt, bevor du eine Empfehlung gibst."
+		],
+		"en": [
+			"Where two graphs meet",
+			"When do two models show the same value?",
+			"At an intersection both graphs share the same input and output. Set their formulas equal. Move everything to one side. The roots of the difference give the x values. Substitute into an original function to get the y values.",
+			"f(x)=g(x)    ↔    f(x)−g(x)=0",
+			"Compare two elevations at the same distance. While the difference is positive the first is higher. At zero they are level. Only a change in sign swaps the order.",
+			"An x value alone is not a point. Compare functions with compatible units and a common domain."
+		],
+		"ex_en": [
+			"Where do f(x)=x² and g(x)=8−x² intersect for x ≥ 0?",
+			"Set x²=8−x². Adding x² gives 2x²=8.",
+			"x²=4 gives −2 and 2. The restriction x ≥ 0 allows only 2.",
+			"f(2)=4 and g(2)=8−4=4. The required point is (2,4). Without the restriction there would also be (−2,4).",
+			"Compare two tariffs with different base fees. Check the price on either side of the intersection before making a recommendation."
+		]
+	},
+	{
+		"id": "26",
+		"prev": [
+			"25",
+			"22"
+		],
+		"aliases": "kosten gewinn erlös preis zinseszins break even profit revenue costs compound interest",
+		"de": [
+			"Aus Mengen werden Entscheidungen",
+			"Wann deckt ein Auftrag seine Kosten?",
+			"Kosten K(x) beschreiben den Aufwand für x Stück. Der Erlös E(x) ist verkaufte Menge mal Stückpreis. Der Gewinn G ist die Differenz. Fixkosten fallen auch bei x=0 an. Mengenabhängige Kosten können etwa bei Überstunden schneller steigen. Beschränke das Modell auf sinnvolle Mengen.",
+			"G(x)=E(x)−K(x)    ·    Zinseszins mit festem Zinssatz p % ergibt K₀(1+p/100)ⁿ.",
+			"Bei Gewinnen ziehst du zwei Beträge für dieselbe Menge voneinander ab. Beim Zinseszins bildet der neue Betrag die Basis der nächsten Periode. 100 € werden bei 2 % jährlich in zwei Jahren zu 104,04 € ohne weitere Zahlungen.",
+			"Ein positiver Umsatz allein bedeutet keinen Gewinn. Ein Polynom kann außerhalb der Kapazität völlig unrealistische Werte liefern."
+		],
+		"ex_de": [
+			"Bei 20 verkauften Stück und 9 € je Stück gilt K(x)=60+3x+0,002x³ in Euro. Bleibt ein Gewinn?",
+			"Berechne zuerst den Erlös bei x=20. E(20)=9 × 20 = 180 €.",
+			"Setze dieselbe Menge in die Kosten ein. K(20)=60+60+0,002 × 8 000 = 136 €.",
+			"G(20)=180−136=44 €. Die Kosten sind gedeckt. Ob 20 die beste Menge ist, klärt ein Vergleich mit anderen zulässigen Mengen.",
+			"Zeichne Kosten und Erlös für 0 bis 50 Stück. Finde den Gewinnbereich und prüfe eine ganze Menge an jeder Grenze."
+		],
+		"en": [
+			"Modelling costs and returns",
+			"When does an order cover its costs?",
+			"Cost K(x) measures the expense of making x units. Revenue E(x) is units sold times unit price. Profit G is the difference. Fixed costs remain at x=0. Costs may rise more rapidly at high output because of overtime. Restrict a model to feasible quantities.",
+			"G(x)=E(x)−K(x)    ·    with fixed interest p% the balance after n periods is K₀(1+p/100)ⁿ.",
+			"Profit compares two amounts at the same output. With compound interest each new balance is the base for the next period. €100 at 2% annually becomes €104.04 in two years without other payments.",
+			"Positive revenue alone does not mean profit. A polynomial outside capacity limits can give unrealistic results."
+		],
+		"ex_en": [
+			"You sell 20 units at €9 each. Costs in euros are K(x)=60+3x+0.002x³. Is there a profit?",
+			"Start with revenue at x=20. E(20)=9 × 20 = €180.",
+			"Use the same volume in the cost formula. K(20)=60+60+0.002 × 8,000 = €136.",
+			"G(20)=180−136=€44. Costs are covered. To decide whether 20 is best, compare other feasible volumes.",
+			"Plot costs and revenue from 0 to 50 units. Find the profitable interval and check a whole quantity near each boundary."
+		]
+	},
+	{
+		"id": "27",
+		"prev": [
+			"17",
+			"18"
+		],
+		"aliases": "einheitskreis bogenmaß grad radian pi trigonometrie sinus kosinus tangens sin cos tan unit circle",
+		"de": [
+			"Vom Kreis zur Welle",
+			"Wie wird eine Drehung zur Sinuskurve?",
+			"Setze einen Zeiger der Länge 1 im Ursprung an. Beginne rechts und drehe gegen den Uhrzeigersinn. Die x-Koordinate der Spitze ist cos α, die y-Koordinate sin α. Ein Umlauf hat 360° oder 2π im Bogenmaß. Im Einheitskreis ist das Bogenmaß die zurückgelegte Bogenlänge.",
+			"Bogenmaß = Grad × π/180    ·    tan α = sin α / cos α für cos α ≠ 0",
+			"Verfolge nur die Höhe der Spitze. Sie steigt von 0 auf 1, geht durch 0 zu −1 und kehrt zurück. Die horizontale Position folgt derselben Welle um eine Vierteldrehung versetzt.",
+			"Bei 90° und 270° ist cos α = 0. Der Tangens hat dort Polstellen. Sinus und Kosinus wiederholen sich nach 2π, der Tangens nach π."
+		],
+		"ex_de": [
+			"Wo liegt der Zeiger bei 150° und wie groß ist der Winkel im Bogenmaß?",
+			"150 × π/180 = 5π/6. Der Zeiger liegt links oben, 30° vor der negativen x-Achse.",
+			"Die Höhe ist sin 30° = 1/2. Die x-Koordinate ist −cos 30° = −√3/2.",
+			"Die Spitze liegt bei (−√3/2, 1/2). Die Quadratsumme ist 3/4 + 1/4 = 1. Der Tangens ist negativ.",
+			"Zeichne eine volle Umdrehung in Viertelschritten und übertrage die Höhen in einen Graphen. Kennzeichne die Stellen, an denen der Tangens ausfällt."
+		],
+		"en": [
+			"From a circle to a wave",
+			"How does rotation produce a sine wave?",
+			"Put a pointer of length one at the origin. Start on the right and rotate anticlockwise. The tip has horizontal coordinate cos α and vertical coordinate sin α. One turn is 360° or 2π radians. On a unit circle the angle in radians equals the arc length travelled.",
+			"Radians = degrees × π/180    ·    tan α = sin α / cos α for cos α ≠ 0",
+			"Track only the height. It rises from 0 to 1, falls through 0 to −1 and returns to 0. The horizontal position follows the same wave shifted by a quarter turn.",
+			"At 90° and 270° cosine is zero. Tangent has vertical asymptotes there. Sine and cosine repeat after 2π, tangent after π."
+		],
+		"ex_en": [
+			"Where is the tip at 150° and what is this angle in radians?",
+			"150 × π/180 = 5π/6. The pointer is in the upper left, 30° short of the negative horizontal axis.",
+			"Its height is sin 30° = 1/2. Its horizontal coordinate is −cos 30° = −√3/2.",
+			"The tip is at (−√3/2, 1/2). The squared coordinates add to 3/4 + 1/4 = 1. Tangent is negative.",
+			"Draw a full turn in quarter steps and plot the heights on a graph. Mark the places where tangent is undefined."
+		]
+	},
+	{
+		"id": "16",
+		"prev": [
+			"24",
+			"27"
+		],
+		"aliases": "technologie Rechner CAS GeoGebra intervall numerisch solver technology roots",
+		"de": [
+			"Alle Lösungen am Gerät finden",
+			"Wie vermeidest du, dass ein einzelner Treffer weitere Lösungen verdeckt?",
+			"Schreibe f(x) = g(x) als h(x) = f(x) − g(x) = 0. Begrenze das Intervall mit der Fragestellung. Zeichne h und prüfe Randpunkte, Vorzeichenwechsel und Berührungen. Nutze anschließend eine passende Gleichungs- oder Nullstellensuche und prüfe jeden Kandidaten in der Originalgleichung.",
+			"Dokumentiere Modell, Intervall, Werkzeug, Eingabe, Werte und Deutung.",
+			"Die Grafik ist ein Suchplan. Ein numerischer Startwert findet oft nur einen Treffer. Zoome, variiere Startwerte und begründe mit der Form der Funktion, ob weitere Lösungen möglich sind.",
+			"Eine senkrechte Polstelle kann wie ein Nulldurchgang aussehen. Eine doppelte Nullstelle kann ohne Vorzeichenwechsel bleiben. Prüfe auch Grad- und Bogenmaß."
+		],
+		"ex_de": [
+			"Löse x³ − 4x = 0 im Intervall [−3, 3]. Ein numerischer Lauf liefert nur x = 2.",
+			"Definiere h(x)=x³−4x und zeichne sie auf [−3,3]. Suche auch links und in der Mitte. Notiere die drei vermuteten Schnittstellen.",
+			"Rechne zur Kontrolle h(x)=x(x−2)(x+2). Ein Produkt ist null, sobald ein Faktor null ist.",
+			"−2, 0 und 2 liegen im Intervall und erfüllen die Gleichung. Die vollständige Zerlegung schließt weitere Lösungen aus.",
+			"Bestimme am Gerät alle Lösungen von sin(x)=0,5 auf [0°,360°] und von 2^x=5 auf [0,4]. Dokumentiere Modus und Probe."
+		],
+		"en": [
+			"Finding all solutions with a tool",
+			"How do you stop one answer hiding other solutions?",
+			"Turn f(x) = g(x) into h(x) = f(x) − g(x) = 0. Set the interval from the question. Plot h and check endpoints, sign changes and points where it just touches the axis. Then use an equation or root solver and substitute each candidate into the original equation.",
+			"Record model, interval, tool, input, solutions and interpretation.",
+			"The graph is a search map. One starting value may find just one root. Zoom, vary starting values and use the shape of the function to argue whether others are possible.",
+			"A vertical asymptote can look like a crossing. A double root may have no sign change. Also check degrees versus radians."
+		],
+		"ex_en": [
+			"Solve x³ − 4x = 0 on [−3, 3]. A first numerical run finds only x = 2.",
+			"Define h(x)=x³−4x and plot it on [−3,3]. Search on the left and in the middle as well. Record all three suspected crossings.",
+			"Verify by factoring h(x)=x(x−2)(x+2). A product is zero when any factor is zero.",
+			"−2, 0 and 2 lie in the interval and satisfy the equation. The full factorisation rules out more solutions.",
+			"Use a tool to solve sin(x)=0.5 on [0°,360°] and 2^x=5 on [0,4]. Record the angle mode and your checks."
+		]
+	},
+	{
+		"id": "28",
+		"prev": [
+			"18",
+			"6"
+		],
+		"aliases": "grenzwert limes stetigkeit sprung lücke limit continuity discontinuity loch",
+		"de": [
+			"Annähern und Ankommen",
+			"Kann eine Kurve auf einen Wert zulaufen, der gar nicht eingezeichnet ist?",
+			"Ein Grenzwert beschreibt, wohin sich die Ausgaben bewegen, wenn die Eingaben einer Stelle immer näher kommen. Prüfe getrennt von links und rechts. Erst wenn beide gegen dieselbe endliche Zahl laufen, gibt es dort diesen zweiseitigen Grenzwert. Für Stetigkeit muss zusätzlich der Funktionswert existieren und gleich sein.",
+			"Stetig bei a    ↔    linker Grenzwert = rechter Grenzwert = f(a) im Inneren des Bereichs",
+			"Zwei Wege können am selben Ort enden, obwohl genau dort eine Planke fehlt. Eine passende Planke schließt die Lücke. Verschiedene Endhöhen ergeben dagegen einen Sprung.",
+			"Direktes Einsetzen mit Ergebnis 0/0 entscheidet nichts. Vereinfache den Term für benachbarte Werte oder begründe das Verhalten anders."
+		],
+		"ex_de": [
+			"Was geschieht mit f(x)=(x²−1)/(x−1), wenn x gegen 1 geht?",
+			"Für x=1 ist der Nenner null. Für x≠1 zerlege x²−1 in (x−1)(x+1) und kürze.",
+			"Nahe 1 gilt f(x)=x+1. Bei 0,99 erhältst du 1,99, bei 1,01 erhältst du 2,01. Von beiden Seiten geht es zu 2.",
+			"Der Grenzwert ist 2. Die ursprüngliche Funktion hat dort eine Lücke. Die Ergänzung f(1)=2 macht sie stetig.",
+			"Zeichne einen Tarif mit einer einmaligen Zusatzgebühr ab einer Schwelle. Vergleiche beide Grenzwerte und erkläre, ob ein einziger geänderter Punkt reicht."
+		],
+		"en": [
+			"Approaching a limit",
+			"Can a curve approach a value that is missing from the graph?",
+			"A limit describes where the outputs are heading as inputs get arbitrarily close to a point. Check from the left and the right. A finite two-sided limit requires both sides to approach the same finite value. Continuity also requires the function to exist there and take that value.",
+			"At an interior point a, continuity means left limit = right limit = f(a).",
+			"Two paths can approach the same spot even if one plank is missing there. The right plank fills the gap. If the two ends are at different heights there is a jump instead.",
+			"Substitution yielding 0/0 settles nothing. Simplify the expression at nearby inputs or find another argument for the behaviour."
+		],
+		"ex_en": [
+			"What happens to f(x)=(x²−1)/(x−1) as x approaches 1?",
+			"At x=1 the denominator is zero. For x≠1 factor x²−1 as (x−1)(x+1) and cancel.",
+			"Near 1 we have f(x)=x+1. At 0.99 the output is 1.99, at 1.01 it is 2.01. Both sides approach 2.",
+			"The limit is 2. The original function has a hole. Defining f(1)=2 makes it continuous there.",
+			"Draw a tariff that adds a fixed charge from a threshold onwards. Compare the two limits and explain whether changing one point could fix it."
+		]
+	},
+	{
+		"id": "29",
+		"prev": [
+			"19",
+			"28"
+		],
+		"aliases": "ableitung von null steigung sekante tangente momentane mittlere änderungsrate delta y differentialquotient beschleunigung slope gradient derivative first principles velocity acceleration difference quotient",
+		"de": [
+			"Was eine Ableitung misst",
+			"Wie kann ein Tacho ein Tempo für einen einzigen Moment anzeigen?",
+			"Zwischen zwei Punkten misst die Steigung der Verbindungsgeraden, der Sekante, die mittlere Änderung pro Einheit. Rücke den zweiten Punkt immer näher an den ersten. Nähert sich die Steigung von beiden Seiten demselben endlichen Wert, ist er die Ableitung f′(x). Die zugehörige Gerade heißt Tangente.",
+			"Mittlere Rate = [f(x+h)−f(x)]/h    ·    h ≠ 0    ·    für h → 0 entsteht f′(x), falls der Grenzwert existiert.",
+			"Bei einer Fahrt ist s(t) der Ort in Metern. Die erste Ableitung s′(t) ist die Geschwindigkeit in m/s. Ihre Änderung pro Sekunde, s″(t), ist die Beschleunigung in m/s². Ein negativer Wert von s′ zeigt die Fahrt in Gegenrichtung.",
+			"Setze h nie im ursprünglichen Bruch gleich 0. Bei einer scharfen Ecke können links und rechts unterschiedliche Steigungen entstehen."
+		],
+		"ex_de": [
+			"Ein Wagen folgt s(t)=t² in Metern. Wie schnell ist er genau bei t=2 Sekunden?",
+			"Von 2 bis 3 steigt der Ort von 4 auf 9. Die mittlere Geschwindigkeit ist 5 m/s. Von 2 bis 2,1 sind es (4,41−4)/0,1 = 4,1 m/s.",
+			"Rechne mit einem beliebigen kleinen Schritt h. [(2+h)²−4]/h = (4h+h²)/h = 4+h für h ≠ 0.",
+			"Für h gegen 0 nähert sich 4+h von beiden Seiten der 4. Die momentane Geschwindigkeit ist 4 m/s. Die zurückgelegten 4 m haben eine andere Einheit.",
+			"Schätze das Tempo bei 2 s aus drei Messpunkten mit 0, 6 und 14 m bei 0, 2 und 4 s. Vergleiche die Raten links und rechts. Warum bleibt es eine Näherung?"
+		],
+		"en": [
+			"What a derivative measures",
+			"How can a speedometer show a speed at a single instant?",
+			"Between two points the slope of their connecting line, the secant, measures average change per unit. Move the second point closer and closer to the first. If the slope approaches the same finite value from both sides, that limit is the derivative f′(x). The corresponding line is the tangent.",
+			"Average rate = [f(x+h)−f(x)]/h    ·    h ≠ 0    ·    as h → 0 the limit, if it exists, is f′(x).",
+			"On a trip, s(t) gives position in metres. Its first derivative s′(t) is velocity in m/s. The change in velocity per second, s″(t), is acceleration in m/s². Negative s′ means movement in the opposite direction.",
+			"Never put h=0 into the original fraction. At a sharp corner the two sides can give different slopes."
+		],
+		"ex_en": [
+			"A cart follows s(t)=t² metres. What is its velocity exactly at t=2 seconds?",
+			"From 2 to 3 its position rises from 4 to 9. The average velocity is 5 m/s. From 2 to 2.1 the rate is (4.41−4)/0.1 = 4.1 m/s.",
+			"Use any small step h. [(2+h)²−4]/h = (4h+h²)/h = 4+h when h ≠ 0.",
+			"As h approaches zero from either side, 4+h approaches 4. The instantaneous velocity is 4 m/s. The 4 metres already travelled have a different unit.",
+			"Estimate speed at 2 s using 0, 6 and 14 m at 0, 2 and 4 s. Compare the rates on each side. Why is it only an estimate?"
+		]
+	},
+	{
+		"id": "30",
+		"prev": [
+			"29",
+			"7",
+			"22"
+		],
+		"aliases": "ableiten produktregel kettenregel ableitungsregeln potenzregel exponentialfunktion konstante e^x derivative product rule chain rule calculus",
+		"de": [
+			"Ableiten mit System",
+			"Wann addiere ich zwei Beiträge und wann multipliziere ich sie?",
+			"Eine Konstante ändert sich nicht. Für xⁿ gilt n·x^(n−1), wo die Regel definiert ist. Summen leitest du termweise ab, feste Faktoren bleiben. Ändern sich zwei Faktoren eines Produkts, trägt jeder zur Änderung bei. Bei einer Verkettung wirkt die innere Änderung über die äußere Funktion.",
+			"(uv)′ = u′v + uv′    ·    [f(g(x))]′ = f′(g(x))·g′(x)    ·    (eˣ)′ = eˣ",
+			"Eine wachsende rechteckige Platte bekommt einen Streifen an jeder Seite. Das erklärt die zwei Beiträge zum Produkt. Bei (3x+1)² ändert sich das Innere dreimal so schnell wie x. Daher 2(3x+1)·3.",
+			"Bei x²·eˣ wäre 2x·eˣ allein nur ein Beitrag. Bei e^(2x) gehört die innere Ableitung 2 dazu."
+		],
+		"ex_de": [
+			"Leite f(x)=x²·e^(2x) ab. Wie groß ist die Steigung bei x=1?",
+			"Trenne die Faktoren u=x² und v=e^(2x). Die Potenzregel gibt u′=2x. Außen bleibt die e-Funktion, innen liefert 2x die Ableitung 2. Somit v′=2e^(2x).",
+			"Setze in die Produktregel ein. f′(x)=2x·e^(2x)+x²·2e^(2x). Klammere aus zu (2x+2x²)e^(2x).",
+			"Bei x=1 ergibt das (2+2)e²=4e² ≈ 29,56. Eine sehr kurze Sekante um 1 sollte fast dieselbe Steigung liefern.",
+			"Markiere im Term (2x−1)³·eˣ zuerst die äußerste Rechenart. Leite ab und vergleiche an zwei Stellen mit kurzen Sekanten."
+		],
+		"en": [
+			"Choosing derivative rules",
+			"When do two contributions add, and when do they multiply?",
+			"A constant has zero derivative. For xⁿ use n·x^(n−1) where the rule applies. Differentiate sums term by term and keep constant multipliers. When two factors in a product change, each contributes. In a composition the inner change acts through the outer function.",
+			"(uv)′ = u′v + uv′    ·    [f(g(x))]′ = f′(g(x))·g′(x)    ·    (eˣ)′ = eˣ",
+			"A growing rectangle gains a strip along each side. That explains the two contributions to a product. In (3x+1)² the inside changes three times as fast as x. Hence 2(3x+1)·3.",
+			"For x²·eˣ the expression 2x·eˣ alone accounts for just one contribution. For e^(2x) remember the inner derivative 2."
+		],
+		"ex_en": [
+			"Differentiate f(x)=x²·e^(2x). What is the slope at x=1?",
+			"Split the factors into u=x² and v=e^(2x). The power rule gives u′=2x. The outer exponential stays and the inner derivative is 2. Thus v′=2e^(2x).",
+			"Apply the product rule. f′(x)=2x·e^(2x)+x²·2e^(2x). Factor this as (2x+2x²)e^(2x).",
+			"At x=1 this is (2+2)e²=4e² ≈ 29.56. A very short secant around 1 should give almost the same slope.",
+			"In (2x−1)³·eˣ first identify the outermost operation. Differentiate and compare with short secants at two points."
+		]
+	},
+	{
+		"id": "31",
+		"prev": [
+			"30",
+			"17"
+		],
+		"aliases": "wendepunkt wendestelle extremstellen minimum maximum hochpunkt tiefpunkt krümmung extrema inflection second derivative optimisation",
+		"de": [
+			"Höhen, Tiefen und Wendepunkte",
+			"Ist jede waagrechte Tangente ein Gipfel?",
+			"Die erste Ableitung misst die Steigung. Wechselt sie von positiv auf negativ, liegt ein Hochpunkt vor. Ein Wechsel von negativ auf positiv zeigt einen Tiefpunkt. Die zweite Ableitung misst, wie sich die Steigung ändert. Bei einem Wendepunkt wechselt die Krümmung, also bei glatten Polynomen das Vorzeichen von f″.",
+			"Kandidaten im Inneren    ·    f′=0 für Extrema    ·    f″=0 für Wendepunkte bei Polynomen",
+			"Denk an eine Fahrt bergauf. Solange die Steigung positiv ist, gewinnst du Höhe. Sie kann dabei bereits kleiner werden. Bei gleichen Achsenmaßstäben ergibt arctan(f′) den gerichteten Steigungswinkel.",
+			"Prüfe Vorzeichen auf beiden Seiten. x³ hat bei 0 eine waagrechte Tangente und steigt trotzdem weiter. Vergleiche für das absolute Extremum auch die Randwerte."
+		],
+		"ex_de": [
+			"Untersuche f(x)=x³−3x auf [−3,3]. Wo liegen die lokalen Extrema im Inneren und der Wendepunkt?",
+			"f′(x)=3x²−3 ist null bei −1 und 1. Außerhalb dieser beiden Werte ist die Ableitung positiv, dazwischen negativ.",
+			"Bei −1 wechselt die Steigung von + nach −. Der Hochpunkt ist (−1,2). Bei 1 liegt der Tiefpunkt (1,−2).",
+			"f″=6x wechselt bei 0 das Vorzeichen. Der Wendepunkt ist (0,0). Die Ränder liefern −18 und 18 und sind hier die absoluten Extrema.",
+			"Suche in einer Tageskurve den höchsten Wert und den stärksten Anstieg. Erkläre, warum beides selten gleichzeitig auftritt."
+		],
+		"en": [
+			"Peaks, troughs and inflection",
+			"Is every horizontal tangent a peak?",
+			"The first derivative measures slope. A switch from positive to negative signals a local maximum. Negative to positive signals a minimum. The second derivative measures how the slope changes. At an inflection the bending changes, seen in a smooth polynomial as a sign change of f″.",
+			"Interior candidates    ·    f′=0 for extrema    ·    f″=0 for inflections of polynomials",
+			"Picture a climb. You gain height as long as the slope stays positive, even when it is becoming less steep. With equal axis scales arctan(f′) gives the signed inclination.",
+			"Check signs on both sides. At zero x³ has a horizontal tangent but continues to rise. Compare endpoints too when seeking absolute extrema."
+		],
+		"ex_en": [
+			"Study f(x)=x³−3x on [−3,3]. Find the interior local extrema and the inflection.",
+			"f′(x)=3x²−3 vanishes at −1 and 1. The derivative is positive outside those two roots and negative between them.",
+			"At −1 the slope goes from + to −. The local peak is (−1,2). At 1 there is a local minimum (1,−2).",
+			"f″=6x switches sign at zero. The inflection is (0,0). The endpoints give −18 and 18, the absolute extremes here.",
+			"Find the highest reading and steepest rise in a daily record. Explain why they rarely occur at the same time."
+		]
+	},
+	{
+		"id": "32",
+		"prev": [
+			"30"
+		],
+		"aliases": "kurvenskizze ableitungsgraph stammfunktion antiderivative slope sketch graphs",
+		"de": [
+			"Drei Graphen auseinanderhalten",
+			"Wie liest du aus einer Kurve die Form ihrer Ableitung ab?",
+			"Nenne den Ausgangsgraphen f. An jedem x ist die Höhe des Graphen f′ die Steigung von f. Eine Stammfunktion F geht in die andere Richtung. Sie sucht einen Graphen, dessen Steigung genau die Höhe von f ist. Parallelverschiebungen nach oben ändern daran nichts.",
+			"F′=f    ·    f steigt bei f′>0    ·    F steigt bei f>0",
+			"Denke an einen Wasserstand F und die Zuflussrate f. Positiver, aber sinkender Zufluss erhöht den Stand immer noch. Die Abnahme des Zuflusses zeigt sich als negatives f′.",
+			"Ein Hochpunkt von f liegt oft weit über der Achse. Im Ableitungsgraphen suchst du dort die Höhe null und einen Vorzeichenwechsel."
+		],
+		"ex_de": [
+			"Skizziere für f(x)=2x die Ableitung und zwei mögliche Stammfunktionen.",
+			"Die Gerade steigt an jeder Stelle um zwei Einheiten pro Schritt. Zeichne für f′ die waagrechte Linie bei 2.",
+			"Die Funktion F(x)=x² hat die Ableitung 2x. Links von null fällt F, rechts steigt F.",
+			"Auch x²+4 hat dieselbe Ableitung. Der zweite Graph liegt vier Einheiten höher. Erst eine Anfangshöhe legt fest, welche Kurve passt.",
+			"Skizziere zu einer steigenden, immer flacher werdenden Kurve die Vorzeichen von f′ und f″. Zeichne die Steigungen an drei Stellen ein."
+		],
+		"en": [
+			"Reading three related graphs",
+			"How can a curve tell you the shape of its derivative?",
+			"Call the original function f. At each x the height of f′ equals the slope of f. An antiderivative F reverses the question. It is a curve whose slope equals the height of f. Sliding it vertically keeps that property.",
+			"F′=f    ·    f rises where f′>0    ·    F rises where f>0",
+			"Picture a water level F and its inflow rate f. A positive but decreasing inflow still raises the water level. Its decrease shows up as negative f′.",
+			"A peak of f may be high above the axis. At the same input look for a zero and a sign change on the derivative graph."
+		],
+		"ex_en": [
+			"For f(x)=2x sketch its derivative and two possible antiderivatives.",
+			"The line rises by two per step everywhere. Draw f′ as the horizontal line at 2.",
+			"F(x)=x² has derivative 2x. It falls to the left of zero and rises on the right.",
+			"The function x²+4 has the same derivative. Its graph is four units higher. An initial height selects the appropriate curve.",
+			"For a rising curve that gradually flattens, mark the signs of f′ and f″. Draw slopes at three locations."
+		]
+	},
+	{
+		"id": "33",
+		"prev": [
+			"32"
+		],
+		"aliases": "aufleiten stammfunktion unbestimmtes integral integrationskonstante reverse power rule antiderivative",
+		"de": [
+			"Die Ableitung rückgängig machen",
+			"Wie bekommst du aus einer Rate die ursprüngliche Größe zurück?",
+			"Beim Ableiten einer Potenz sinkt die Hochzahl um eins und die alte Hochzahl wird ein Faktor. Gehe rückwärts. Erhöhe die Hochzahl um eins und teile durch die neue Zahl. In einem Polynom bearbeitest du jeden Summanden einzeln. Eine unbekannte Anfangshöhe bleibt als Konstante C.",
+			"∫ xⁿ dx = x^(n+1)/(n+1) + C für n ≠ −1 im passenden Intervall",
+			"Stell dir eine Aufzeichnung nur der Höhenänderungen vor. Du kannst jeden Anstieg rekonstruieren, aber ohne Startwert nicht die absolute Seehöhe. Genau diese Information fehlt in C.",
+			"Auch eine Konstante als Integrand wird integriert. Aus 5 wird 5x + C. Für 1/x gilt stattdessen ln(abs(x)) + C auf Intervallen ohne null."
+		],
+		"ex_de": [
+			"Bestimme F mit F′(x)=8x³−6x+5 und F(0)=7.",
+			"Aus 8x³ wird 8x⁴/4 = 2x⁴. Aus −6x wird −6x²/2 = −3x². Zu 5 gehört 5x.",
+			"Schreibe F(x)=2x⁴−3x²+5x+C. Bei x=0 bleibt nur C. Die Angabe setzt C=7.",
+			"Leite 2x⁴−3x²+5x+7 ab. Du erhältst wieder 8x³−6x+5. Auch der Startwert stimmt.",
+			"Erfinde eine Zuflussrate und zwei verschiedene Anfangsstände. Vergleiche die Änderung in derselben Stunde."
+		],
+		"en": [
+			"Reversing differentiation",
+			"How do you recover a quantity from its rate?",
+			"Differentiating a power lowers its exponent by one and multiplies by the old exponent. Reverse those steps. Increase the exponent by one and divide by that new number. Handle each term in a polynomial separately. An unknown starting height remains as a constant C.",
+			"∫ xⁿ dx = x^(n+1)/(n+1) + C for n ≠ −1 on a suitable interval",
+			"Imagine a log recording only changes of altitude. You can reconstruct every climb but need a starting value to know the altitude above sea level. C holds that missing information.",
+			"A constant integrand also needs integrating. 5 becomes 5x + C. For 1/x use ln(abs(x)) + C on intervals avoiding zero."
+		],
+		"ex_en": [
+			"Find F with F′(x)=8x³−6x+5 and F(0)=7.",
+			"Turn 8x³ into 8x⁴/4 = 2x⁴. Turn −6x into −6x²/2 = −3x². The constant 5 gives 5x.",
+			"Write F(x)=2x⁴−3x²+5x+C. At x=0 only C remains. The given value fixes C=7.",
+			"Differentiate 2x⁴−3x²+5x+7 to recover 8x³−6x+5. The starting value checks out too.",
+			"Invent an inflow rate and two starting levels. Compare the changes during the same hour."
+		]
+	},
+	{
+		"id": "34",
+		"prev": [
+			"33",
+			"28"
+		],
+		"aliases": "riemannsumme produktsummen fläche integral intervall rechteck integration strips rectangles limit",
+		"de": [
+			"Eine Summe wird zum Integral",
+			"Wie addierst du einen Zufluss, der sich ständig ändert?",
+			"Bei konstanter Rate gilt Menge = Rate mal Dauer. Zerlege bei wechselnder Rate die Zeit in kurze Stücke und nimm je Stück eine gemessene Rate. Jedes Produkt ist die Fläche eines schmalen Rechtecks. Für stetige Raten nähert sich die Summe einem festen Wert, wenn selbst das breiteste Stück gegen null geht.",
+			"Summe der Produkte f(tᵢ)·Δtᵢ   →   ∫ₐᵇ f(t) dt = F(b)−F(a) mit F′=f",
+			"Eine Treppe aus immer schmaleren Stufen nähert sich einer Rampe. Bei einer steigenden Rate unterschätzt der linke Rand jedes Stücks die Menge und der rechte überschätzt sie.",
+			"Vergiss die Breite nicht. Liter pro Minute mal Minuten ergibt Liter. Eine Summe bloßer Raten hat die falsche Einheit."
+		],
+		"ex_de": [
+			"Ein Hahn liefert f(t)=2t Liter pro Minute. Wie viel kommt von Minute 0 bis 2 an?",
+			"Mit zwei Stücken der Breite 1 ergibt die linke Summe 0+2=2 Liter, die rechte 2+4=6 Liter.",
+			"Mit vier Stücken der Breite 0,5 werden es links (0+1+2+3)×0,5=3, rechts (1+2+3+4)×0,5=5 Liter.",
+			"Eine Stammfunktion ist t². Die genaue Menge beträgt 2²−0²=4 Liter. Die beiden Schätzungen rücken an diesen Wert heran.",
+			"Nutze eine Messreihe mit ungleichen Zeitabständen. Rechne für jedes Stück mit seiner tatsächlichen Dauer und kennzeichne deine Näherung."
+		],
+		"en": [
+			"When a sum becomes an integral",
+			"How do you add an inflow that keeps changing?",
+			"At a constant rate, quantity equals rate times duration. For a changing rate split time into short pieces and use a reading in each. Each product is the area of a narrow rectangle. For continuous rates, as even the widest piece shrinks towards zero the sum approaches a definite value.",
+			"Sum of products f(tᵢ)·Δtᵢ   →   ∫ₐᵇ f(t) dt = F(b)−F(a) where F′=f",
+			"A staircase made of narrower steps approaches a ramp. For a rising rate each left endpoint underestimates the amount and each right endpoint overestimates it.",
+			"Include the width. Litres per minute times minutes gives litres. Adding bare rates leaves the wrong unit."
+		],
+		"ex_en": [
+			"A tap delivers f(t)=2t litres per minute. How much arrives from minute 0 to 2?",
+			"With two intervals of width 1 the left estimate gives 0+2=2 litres. The right estimate gives 2+4=6 litres.",
+			"With four widths of 0.5 the left gives (0+1+2+3)×0.5=3 and the right (1+2+3+4)×0.5=5 litres.",
+			"An antiderivative is t². The exact amount is 2²−0²=4 litres. The estimates approach this value from either side.",
+			"Take a log with unequal time intervals. Multiply each rate by its actual interval and label your result an estimate."
+		]
+	},
+	{
+		"id": "35",
+		"prev": [
+			"34",
+			"24",
+			"5"
+		],
+		"aliases": "orientierte fläche bilanz netto integral betrag area signed distance displacement",
+		"de": [
+			"Nettoänderung oder Gesamtweg?",
+			"Wie kann ein Integral null sein, obwohl du unterwegs warst?",
+			"Oberhalb der Achse liefern Flächen positive, unterhalb negative Beiträge. Das Integral summiert diese mit Vorzeichen. Suchst du die geometrische Fläche, trenne an den Vorzeichenwechseln und addiere die Beträge der Teilintegrale. Für zwei Kurven betrachtest du ihre Differenz.",
+			"Ortsänderung = ∫ v(t) dt    ·    Weglänge = ∫ abs(v(t)) dt über dieselbe Zeit",
+			"Ein Schritt vor und ein Schritt zurück bringen dich zum Anfang. Deine Schuhe haben trotzdem zwei Schritte zurückgelegt. Genau so unterscheiden sich Bilanz und gesamte Bewegung.",
+			"Der Betrag der gesamten Summe kann kleiner sein als die Summe der Beträge. Trenne die Abschnitte vor dem Addieren."
+		],
+		"ex_de": [
+			"Ein Wagen fährt mit v(t)=t−2 m/s von t=0 bis t=4. Wie weit fährt er?",
+			"Bei t=2 ändert die Geschwindigkeit das Vorzeichen. Links liegt ein Dreieck unter der Achse, rechts eines darüber.",
+			"Jedes hat Grundseite 2 s und Höhe 2 m/s. Die Beiträge sind −2 m und +2 m, weil die Dreiecksfläche halbe Grundseite mal Höhe ist.",
+			"Die Ortsänderung beträgt 0 m. Die gesamte Strecke ist 2+2=4 m. Der Wagen kehrt an den Ausgangsort zurück.",
+			"Ein Behälter hat abwechselnd Zu- und Abfluss. Wähle ein Beispiel. Vergleiche Bestandsänderung und insgesamt bewegte Flüssigkeit."
+		],
+		"en": [
+			"Net change or total distance?",
+			"How can an integral be zero when you have been moving?",
+			"Areas above the axis make positive contributions and those below make negative ones. The integral sums signed contributions. For geometric area split at sign changes and add the magnitudes of the partial integrals. For two curves use their difference.",
+			"Displacement = ∫ v(t) dt    ·    distance = ∫ abs(v(t)) dt over the same time",
+			"Take one step forward and one back. You are at the start but your shoes travelled two steps. The same distinction separates net change from total movement.",
+			"The magnitude of a sum can be smaller than the sum of magnitudes. Split into sections before adding."
+		],
+		"ex_en": [
+			"A cart moves with v(t)=t−2 m/s from t=0 to t=4. How far does it travel?",
+			"At t=2 the velocity changes sign. There is a triangle below the axis on the left and one above on the right.",
+			"Each has base 2 s and height 2 m/s. The contributions are −2 m and +2 m because triangle area is half the base times the height.",
+			"Displacement is 0 m. Total distance is 2+2=4 m. The cart returns to its starting point.",
+			"A tank alternates between inflow and outflow. Give an example and compare the net change with the total liquid moved."
+		]
+	},
+	{
+		"id": "36",
+		"prev": [
+			"m10",
+			"4"
+		],
+		"aliases": "diagramm diagramme balken säulen kreis absolute relative häufigkeit chart pie axis",
+		"de": [
+			"Was ein Diagramm verschweigen kann",
+			"Wie verwandelt man Beobachtungen in eine faire Grafik?",
+			"Die absolute Häufigkeit zählt Fälle. Teile sie durch die Gesamtzahl, um die relative Häufigkeit zu erhalten. Nutze Balken zum Vergleichen und Kreissektoren für Anteile an einem Ganzen. Für einen Kreis müssen die Kategorien einander ausschließen und zusammen alles abdecken.",
+			"Sektorwinkel = Anteil × 360°    ·    Prozentwert der Häufigkeit = Anteil × 100 %",
+			"Die Länge eines Balkens trägt die Information. Startet die Achse bei 48, wirkt ein Anstieg von 49 auf 50 wie eine Verdopplung der sichtbaren Länge. Prüfe deshalb immer den Nullpunkt.",
+			"Sind mehrere Antworten je Person erlaubt, kann die Summe über 100 % liegen. Dann wäre ein Kreis der Personenanteile irreführend."
+		],
+		"ex_de": [
+			"Von 40 Gästen kommen 18 mit dem Zug, 14 mit dem Rad und acht zu Fuß. Wie groß ist das Zugsegment?",
+			"Prüfe 18+14+8=40. Jede Person erscheint genau einmal. Ein Kreis ist möglich.",
+			"18/40=0,45. Somit kommen 45 % mit dem Zug. Multipliziere 0,45 × 360°.",
+			"Das Zugsegment misst 162°. Die anderen beiden messen 126° und 72°. Zusammen ergeben sie 360°.",
+			"Zeichne dieselben Daten einmal als Balken und einmal als Kreis. Prüfe, woran du den Unterschied von vier Personen schneller erkennst."
+		],
+		"en": [
+			"What a chart can hide",
+			"How do you turn observations into a fair graph?",
+			"Absolute frequency counts cases. Divide by the total to obtain relative frequency. Bars compare values. Pie sectors show parts of one whole. In a pie the categories must be mutually exclusive and cover all cases.",
+			"Sector angle = share × 360°    ·    percentage = share × 100%",
+			"The length of a bar carries meaning. If its axis starts at 48, a rise from 49 to 50 appears to double the visible length. Always check the zero point.",
+			"If people can pick multiple answers the shares can total over 100%. A pie of those percentages would be misleading."
+		],
+		"ex_en": [
+			"Of 40 visitors, 18 arrive by train, 14 by bike and eight on foot. How large is the train sector?",
+			"Check 18+14+8=40. Each visitor appears once so a pie is possible.",
+			"18/40=0.45. Thus 45% arrive by train. Multiply 0.45 × 360°.",
+			"The train sector measures 162°. The others measure 126° and 72°. Together they make 360°.",
+			"Draw both a bar chart and a pie. Decide which makes the difference of four people easier to see."
+		]
+	},
+	{
+		"id": "37",
+		"prev": [
+			"m10",
+			"m8"
+		],
+		"aliases": "boxplot quartil standardabweichung median mittelwert varianz streuung average mean sigma variance deviation outlier",
+		"de": [
+			"Mitte und Streuung",
+			"Wie können zwei Gruppen denselben Schnitt und ganz andere Risiken haben?",
+			"Sortiere zuerst. Der Median halbiert die Liste, der Mittelwert verteilt die Summe gleichmäßig. Q1 und Q3 begrenzen die mittlere Hälfte. Ihr Abstand ist der Quartilsabstand. Die Spannweite ist Maximum minus Minimum. Die Varianz mittelt quadrierte Abstände vom Mittelwert. Ihre Wurzel ist die Standardabweichung.",
+			"σ² = Σ(xᵢ−μ)²/n    ·    σ = √Varianz    ·    μ ist hier der Mittelwert aller n Werte.",
+			"Im einfachen Boxplot reichen die Linien von Minimum bis Maximum. Die Box reicht von Q1 bis Q3, der Strich darin markiert den Median. Ein einzelner großer Wert verschiebt oft den Mittelwert stärker als den Median.",
+			"Prüfe die Quartilsdefinition und die Antennen deines Geräts. Hier verwenden wir die Mediane der Hälften und teilen für die beschriebene Gesamtheit durch n. Stichprobenschätzer verwenden häufig n−1."
+		],
+		"ex_de": [
+			"Vier Wartezeiten sind 2, 4, 6 und 8 Minuten. Beschreibe Mitte und Streuung.",
+			"Der Mittelwert ist 20/4=5, der Median (4+6)/2=5. Die beiden Hälften liefern Q1=3 und Q3=7.",
+			"Die Spannweite ist 8−2=6, der Quartilsabstand 7−3=4. Die Abstände zur 5 sind −3, −1, 1, 3.",
+			"Varianz = (9+1+1+9)/4=5 min². Standardabweichung = √5 ≈ 2,24 min. Damit hat die Streuung wieder die Einheit der Wartezeit.",
+			"Vergleiche die Liste mit 4, 4, 6, 6. Zeichne zwei Boxplots auf derselben Achse. Begründe, welche Linie du vor einem wichtigen Termin bevorzugst."
+		],
+		"en": [
+			"Centre and spread",
+			"How can groups with the same average have different risks?",
+			"Sort first. The median halves the list. The mean shares out the total equally. Quartiles Q1 and Q3 bound the middle half. Their difference is the interquartile range. The full range is maximum minus minimum. Variance averages squared distances from the mean. Its square root is standard deviation.",
+			"σ² = Σ(xᵢ−μ)²/n    ·    σ = √variance    ·    μ is the mean of all n values here.",
+			"A simple box plot extends from minimum to maximum. The box runs from Q1 to Q3, with a mark for the median. One large value often moves the mean more than the median.",
+			"Check the quartile and whisker conventions on your tool. Here we use medians of halves and divide by n to describe the whole group. Sample estimators often use n−1."
+		],
+		"ex_en": [
+			"Four waiting times are 2, 4, 6 and 8 minutes. Describe centre and spread.",
+			"Mean = 20/4=5 and median = (4+6)/2=5. The two halves give Q1=3 and Q3=7.",
+			"Range = 8−2=6 and interquartile range = 7−3=4. Distances from 5 with signs are −3, −1, 1, 3.",
+			"Variance = (9+1+1+9)/4=5 min². Standard deviation = √5 ≈ 2.24 min. Spread has the same unit as the wait again.",
+			"Compare these times with 4, 4, 6, 6. Plot both boxes on one axis. Which route would you take to an important appointment and why?"
+		]
+	},
+	{
+		"id": "38",
+		"prev": [
+			"m10"
+		],
+		"aliases": "wahrscheinlichkeit laplace würfel chance zufall relative häufigkeit probability odds random sample space",
+		"de": [
+			"Modell und Zufall",
+			"Warum kommt bei sechs Würfen nicht immer eine Sechs?",
+			"Ein Ergebnis ist ein möglicher einzelner Ausgang. Ein Ereignis fasst passende Ausgänge zusammen. Im Laplace-Modell sind alle Einzelergebnisse gleich wahrscheinlich. Dann reicht Zählen. In einer Versuchsreihe misst du stattdessen den Anteil der Treffer. Er kann vom Modellwert abweichen.",
+			"P(E) = günstige ÷ mögliche Ergebnisse bei Gleichverteilung    ·    P(nicht E)=1−P(E)",
+			"Eine Wahrscheinlichkeit von 1/6 beschreibt die Chance pro fairem Wurf. Auch nach fünf Fehlwürfen bleibt sie bei unabhängigen Würfen gleich. Lange Reihen stabilisieren oft den Anteil, erzwingen aber keine Reihenfolge.",
+			"Beim Werfen zweier Würfel sind die Summen 2 bis 12 nicht gleich wahrscheinlich. Zähle die 36 geordneten Paare."
+		],
+		"ex_de": [
+			"Wie groß ist die Chance auf mindestens 5 Augen bei einem fairen Würfel? Im Versuch gab es 9 Treffer in 24 Würfen.",
+			"Von sechs gleich wahrscheinlichen Seiten passen 5 und 6. Das Modell ergibt 2/6 = 1/3.",
+			"Der beobachtete Anteil ist 9/24 = 0,375 = 37,5 %. Der Modellwert wäre rund 33,3 %.",
+			"Die Differenz von rund 4,2 Prozentpunkten ist eine Beobachtung. Sie beweist für sich allein keinen unfairen Würfel.",
+			"Erstelle eine Tabelle der Paare zweier fairer, unabhängiger Würfel. Vergleiche die Chance auf Summe 7 mit der Chance auf Summe 2."
+		],
+		"en": [
+			"Chance and observations",
+			"Why do six rolls not always give you a six?",
+			"An outcome is one possible result. An event groups qualifying outcomes together. In a uniform model each individual outcome is equally likely. Then counting works. In a series of trials you measure the share of successes instead. It may differ from the model value.",
+			"P(E) = favourable ÷ possible outcomes if equally likely    ·    P(not E)=1−P(E)",
+			"A probability of 1/6 describes each fair roll. Even after five misses that probability stays the same on independent rolls. Long runs often stabilise the share without imposing a sequence.",
+			"When rolling two dice the totals from 2 to 12 are not equally likely. Count the 36 ordered pairs."
+		],
+		"ex_en": [
+			"What is the chance of at least five on one fair die? A trial gave 9 successes in 24 rolls.",
+			"Two faces, 5 and 6, qualify out of six equally likely faces. The model gives 2/6 = 1/3.",
+			"The observed share is 9/24 = 0.375 = 37.5%. The model would give about 33.3%.",
+			"The gap of about 4.2 percentage points is an observation. By itself it does not prove that the die is unfair.",
+			"Tabulate all pairs from two fair independent dice. Compare the probabilities of a total of 7 and a total of 2."
+		]
+	},
+	{
+		"id": "39",
+		"prev": [
+			"38",
+			"m4"
+		],
+		"aliases": "baumdiagramm pfadregel ohne mit zurücklegen conditional probability tree replacement",
+		"de": [
+			"Ein Baum für mehrere Schritte",
+			"Wann multiplizierst du Chancen und wann addierst du sie?",
+			"An jeder Verzweigung trägt jeder Ast die Chance unter der Bedingung, dass du schon dort bist. Die Äste eines Knotens ergeben zusammen 1. Multipliziere entlang eines Pfades. Addiere die Wahrscheinlichkeiten verschiedener vollständiger Pfade, die das Ereignis erfüllen.",
+			"P(A und B) = P(A) × P(B nach A)    ·    getrennte passende Pfade addieren",
+			"Stell dir 100 Personen vor. Gehen 60 % links und von diesen die Hälfte geradeaus, kommen dort 30 % aller Personen an. Ein anderer Weg kann weitere Personen beisteuern.",
+			"Ohne Zurücklegen ändert sich nach der ersten Ziehung die Zusammensetzung. Mit Zurücklegen und neuem Mischen gelten wieder die ursprünglichen Chancen."
+		],
+		"ex_de": [
+			"Drei rote und zwei blaue Lose. Wie wahrscheinlich ziehst du ohne Zurücklegen bei zwei Ziehungen genau ein rotes?",
+			"Rot dann blau hat die Chance 3/5 × 2/4 = 6/20. Nach dem roten Los bleiben vier Lose, davon zwei blau.",
+			"Blau dann rot liefert 2/5 × 3/4 = 6/20. Die beiden Reihenfolgen schließen einander aus.",
+			"Zusammen 12/20 = 60 %. Mit Zurücklegen wären es 2 × 3/5 × 2/5 = 48 %.",
+			"Drei rote und zwei blaue Lose. Ziehe zweimal ohne Zurücklegen. Zeichne RR, RB, BR und BB. Prüfe die Summe der Pfadwahrscheinlichkeiten."
+		],
+		"en": [
+			"Trees for several steps",
+			"When do you multiply probabilities and when do you add them?",
+			"At each junction a branch shows a probability given that you already reached that point. All branches from a junction add to one. Multiply along a path. Add the probabilities of distinct complete paths that satisfy the event.",
+			"P(A and B) = P(A) × P(B given A)    ·    add disjoint qualifying paths",
+			"Imagine 100 people. If 60% go left and half of those go straight on, 30% of all people arrive there. Another route may add more.",
+			"Without replacement the mix changes after the first draw. Replacing and reshuffling restores the original chances."
+		],
+		"ex_en": [
+			"There are three red and two blue tickets. What is the chance of exactly one red in two draws without replacement?",
+			"Red then blue has probability 3/5 × 2/4 = 6/20. After a red ticket four remain, two of them blue.",
+			"Blue then red gives 2/5 × 3/4 = 6/20. The two orders exclude each other.",
+			"Together that is 12/20 = 60%. With replacement it would be 2 × 3/5 × 2/5 = 48%.",
+			"Start with three red and two blue tickets. Draw twice without replacement. Draw RR, RB, BR and BB. Check the sum of the four probabilities."
+		]
+	},
+	{
+		"id": "40",
+		"prev": [
+			"39",
+			"36"
+		],
+		"aliases": "binomialverteilung binomialkoeffizient erwartungswert bernoulli binomial distribution cdf trials",
+		"de": [
+			"Eine feste Zahl von Versuchen",
+			"Wie groß ist die Chance auf zwei bis vier Treffer?",
+			"Die Binomialverteilung zählt Erfolge in n unabhängigen Versuchen mit zwei Kategorien und derselben Trefferchance p. Für genau k Erfolge hat eine bestimmte Reihenfolge die Wahrscheinlichkeit pᵏ(1−p)^(n−k). Der Binomialkoeffizient n über k zählt alle passenden Anordnungen.",
+			"Erwartungswert np    ·    F(k)=P(X≤k)    ·    P(a≤X≤b)=F(b)−F(a−1) für ganze Grenzen",
+			"Stell dir zehn Kästchen vor. Für zwei Treffer wählst du zwei Plätze. Die Reihenfolge ihrer Auswahl ist egal. Es gibt 10 × 9 ÷ 2 = 45 Möglichkeiten.",
+			"Beim Ziehen ohne Zurücklegen aus einer kleinen Gruppe ändert sich p. Beim Gerätebefehl für „höchstens“ ist die Grenze eingeschlossen. Für „mindestens 2“ ziehst du F(1) von 1 ab."
+		],
+		"ex_de": [
+			"Fünf unabhängige Anrufe erreichen je mit p=0,4 ihr Ziel. Wie groß ist die Chance auf zwei oder drei Treffer?",
+			"Definiere X als Anzahl erreichter Personen, n=5 und p=0,4. Am Gerät wähle die kumulierte Binomialverteilung und bilde F(3)−F(1).",
+			"Kontrolliere einzeln. Für zwei Treffer erhältst du 10 × 0,4² × 0,6³ = 0,3456. Für drei sind es 10 × 0,4³ × 0,6² = 0,2304.",
+			"Addiere 0,3456 + 0,2304 = 0,576, also 57,6 %. Die erwartete Zahl 5 × 0,4 = 2 ist keine Garantie.",
+			"Prüfe für 20 Versuche mit p=0,2 am Gerät das Intervall 2 bis 4. Dokumentiere beide kumulierten Eingaben. Was würde eine gemeinsame Störung ändern?"
+		],
+		"en": [
+			"Counting successes",
+			"What is the chance of two through four successes?",
+			"The binomial distribution counts successes in n independent trials with two categories and the same success probability p. For exactly k successes a particular order has probability pᵏ(1−p)^(n−k). The binomial coefficient n choose k counts the qualifying orders.",
+			"Mean np    ·    F(k)=P(X≤k)    ·    P(a≤X≤b)=F(b)−F(a−1) for integer limits",
+			"Imagine ten boxes. For two successes choose two positions. The order in which you choose them does not matter. That gives 10 × 9 ÷ 2 = 45 ways.",
+			"Drawing without replacement from a small group changes p. A cumulative probability includes its upper bound. For at least two subtract F(1) from one."
+		],
+		"ex_en": [
+			"Each of five independent calls succeeds with p=0.4. What is the chance of two or three successes?",
+			"Let X count people reached, with n=5 and p=0.4. On your tool choose the cumulative binomial distribution and calculate F(3)−F(1).",
+			"Verify separately. Two successes have chance 10 × 0.4² × 0.6³ = 0.3456. Three give 10 × 0.4³ × 0.6² = 0.2304.",
+			"Add 0.3456 + 0.2304 = 0.576 or 57.6%. The expected count of 5 × 0.4 = 2 is no guarantee.",
+			"For 20 trials with p=0.2 find the probability of 2 through 4 on a tool. Document both cumulative inputs. How would a common disruption affect the model?"
+		]
+	},
+	{
+		"id": "41",
+		"prev": [
+			"37",
+			"38",
+			"34"
+		],
+		"aliases": "normalverteilung gauß glockenkurve quantil sigma standardisieren z wert normal distribution density bell curve percentile",
+		"de": [
+			"Wahrscheinlichkeit als Fläche",
+			"Welche Grenze hält ein bestimmter Anteil der Werte ein?",
+			"Die Normalverteilung ist ein symmetrisches Modell für stetige Messwerte. Der Mittelwert μ setzt die Mitte, die Standardabweichung σ > 0 die Breite. Die Dichte ist die Höhe der Glocke. Erst die Fläche unter ihr ist eine Wahrscheinlichkeit. Die Verteilungsfunktion F(x) misst die Fläche links von x.",
+			"z=(x−μ)/σ    ·    P(a≤X≤b)=F(b)−F(a)    ·    Quantil q mit F(q)=p",
+			"Das Quantil dreht die Frage um. Statt die Fläche bis zu einer bekannten Marke zu suchen, gibst du die Fläche vor und suchst die Marke. Beim 95%-Quantil liegen 5 % rechts.",
+			"Ein mittlerer Bereich von 95 % lässt je 2,5 % an beiden Enden frei. Dafür brauchst du die Quantile 0,025 und 0,975. Die Kurvenhöhe allein ist keine Trefferchance."
+		],
+		"ex_de": [
+			"Ein Messwert sei normalverteilt mit μ=100 und σ=5. Welcher Anteil liegt zwischen 95 und 105?",
+			"Standardisiere die Grenzen. (95−100)/5=−1 und (105−100)/5=1. Der Bereich reicht eine Standardabweichung zu jeder Seite.",
+			"Am Gerät wähle die kumulierte Normalverteilung mit Mittelwert 100 und Standardabweichung 5. F(105)≈0,8413 und F(95)≈0,1587.",
+			"Der Unterschied ist rund 0,6827 mit ungerundeten Werten, also 68,27 %. Die Mitte der Glocke liegt bei 100.",
+			"Finde für dasselbe Modell das 90%-Quantil mit der inversen Verteilungsfunktion. Kontrolliere es über F und erkläre, was rechts davon liegt."
+		],
+		"en": [
+			"Probability as area",
+			"What threshold contains a given share of readings?",
+			"A normal distribution is a symmetric model for continuous measurements. Mean μ sets the centre and standard deviation σ > 0 sets the width. Density is the height of the bell. Probability is an area under it. The cumulative function F(x) measures the area to the left of x.",
+			"z=(x−μ)/σ    ·    P(a≤X≤b)=F(b)−F(a)    ·    quantile q satisfies F(q)=p",
+			"A quantile reverses the question. Instead of asking for area up to a known mark, you give the area and find the mark. Five percent lies above the 95th percentile.",
+			"A central 95% interval leaves 2.5% in each tail. Use quantiles 0.025 and 0.975. The height of the curve alone cannot give a probability."
+		],
+		"ex_en": [
+			"A measurement is normal with μ=100 and σ=5. What share lies between 95 and 105?",
+			"Standardise the bounds. (95−100)/5=−1 and (105−100)/5=1. This covers one standard deviation on either side.",
+			"Choose cumulative normal probability with mean 100 and standard deviation 5. F(105)≈0.8413 and F(95)≈0.1587.",
+			"Using unrounded values, the difference is about 0.6827 or 68.27%. The bell is centred at 100.",
+			"Find the 90th percentile of this model with an inverse cumulative function. Check it using F and describe the area to its right."
+		]
+	},
+	{
+		"id": "42",
+		"prev": [
+			"0",
+			"m10"
+		],
+		"aliases": "venn mengenlehre schnittmenge vereinigung komplement teilmenge sets union venn intersection difference",
+		"de": [
+			"Mengen ohne Doppelzählung",
+			"Wie zählst du Personen mit mehreren Interessen genau einmal?",
+			"Eine Menge enthält jedes Element höchstens einmal. Die Vereinigung A∪B umfasst alles in mindestens einer der Mengen. Der Schnitt A∩B enthält nur gemeinsame Elemente. A∖B lässt alle Elemente von B aus A weg. Das Komplement umfasst alles außerhalb von A in einer festgelegten Grundmenge.",
+			"Anzahl in A∪B = Anzahl A + Anzahl B − Anzahl in A∩B",
+			"Zeichne zwei überlappende Kreise. Fülle zuerst die Mitte, dann die beiden äußeren Teile. Außerhalb beider Kreise steht, wer keine der beiden Bedingungen erfüllt.",
+			"A ist echte Teilmenge von B, wenn jedes Element von A auch in B liegt und B mindestens ein weiteres hat. Ein gemeinsames Element allein reicht nicht."
+		],
+		"ex_de": [
+			"Von 30 Personen fahren 18 Rad und 14 Zug. Acht verwenden beides. Wie viele verwenden keines von beiden?",
+			"Trage acht in die Mitte. Nur Rad sind 18−8=10, nur Zug 14−8=6.",
+			"Mindestens eines nutzen 10+8+6=24. Alternativ 18+14−8=24.",
+			"30−24=6 Personen nutzen keines. Alle vier disjunkten Felder ergeben 10+8+6+6=30.",
+			"Erzeuge eigene Mengen mit Namen statt Zahlen. Markiere A∖B und danach das Komplement von A∩B. Erkläre den Unterschied."
+		],
+		"en": [
+			"Sets without double counting",
+			"How can you count people with two interests just once?",
+			"A set contains each element at most once. The union A∪B includes everything in at least one set. The intersection A∩B includes only shared elements. A∖B removes elements of B from A. The complement includes everything outside A within a defined universe.",
+			"Count in A∪B = count in A + count in B − count in A∩B",
+			"Draw overlapping circles. Fill the shared middle first and then the two outside pieces. People meeting neither condition sit outside both circles.",
+			"A is a proper subset of B if all its elements belong to B and B has at least one more. Merely sharing an element is insufficient."
+		],
+		"ex_en": [
+			"Of 30 people, 18 cycle and 14 use the train. Eight do both. How many do neither?",
+			"Place eight in the intersection. Cycling only gives 18−8=10 and train only 14−8=6.",
+			"At least one is used by 10+8+6=24 people. Alternatively 18+14−8=24.",
+			"30−24=6 use neither. All four separate regions sum to 10+8+6+6=30.",
+			"Make sets using names instead of counts. Shade A∖B and then the complement of A∩B. Explain the difference."
+		]
+	},
+	{
+		"id": "43",
+		"prev": [
+			"m7",
+			"17"
+		],
+		"aliases": "vektor ortsvektor einheitsvektor skalarprodukt normalvektor dot product vector angle perpendicular",
+		"de": [
+			"Bewegung als Pfeil",
+			"Wie beschreibst du Richtung und Länge gleichzeitig?",
+			"Ein Ortsvektor führt vom Ursprung zu einem Punkt. Von A nach B rechnest du B−A komponentenweise. Addiere Wege pro Achse. Multipliziere beide Komponenten mit derselben Zahl, um den Pfeil zu strecken oder umzukehren. Die Länge folgt aus dem Satz des Pythagoras.",
+			"Länge u = √(u₁²+u₂²)    ·    u·v = u₁v₁+u₂v₂ = Länge u × Länge v × cos α",
+			"Teile einen Pfeil durch seine Länge und du erhältst einen Einheitsvektor. Der Gegenvektor dreht die Richtung um. Ein Normalvektor zu (a,b) ist (−b,a), denn das Skalarprodukt wird null.",
+			"Der Nullvektor hat keine Richtung. Für einen Winkel zwischen zwei Pfeilen müssen beide Längen positiv sein. Ein negatives Skalarprodukt bedeutet einen stumpfen Winkel oder 180°."
+		],
+		"ex_de": [
+			"Ein Weg geht von A(1,2) nach B(4,6). Wie groß ist der Winkel zur positiven x-Achse?",
+			"B−A=(3,4). Die Länge ist √(9+16)=5. Der Einheitsvektor ist (0,6 ∣ 0,8).",
+			"Die positive x-Richtung ist (1,0). Das Skalarprodukt mit (3,4) ist 3. Teile durch 5 × 1.",
+			"cos α=0,6. Der Winkel ist arccos(0,6)≈53,13°. Der Normalvektor (−4,3) liefert −12+12=0.",
+			"Skizziere einen Umweg aus zwei Pfeilen. Berechne die direkte Verbindung und unterscheide deren Länge von der tatsächlich gelaufenen Strecke."
+		],
+		"en": [
+			"Movement as an arrow",
+			"How do you describe direction and length together?",
+			"A position vector runs from the origin to a point. From A to B subtract A from B component by component. Add journeys along each axis separately. Multiply both components by one number to scale or reverse the arrow. Use Pythagoras for length.",
+			"Length of u = √(u₁²+u₂²)    ·    u·v = u₁v₁+u₂v₂ = length of u × length of v × cos α",
+			"Divide a nonzero arrow by its length to get a unit vector. The opposite vector reverses direction. A perpendicular to (a,b) is (−b,a) because their dot product is zero.",
+			"The zero vector has no direction. To measure an angle both lengths must be positive. A negative dot product implies an obtuse angle or 180°."
+		],
+		"ex_en": [
+			"A route runs from A(1,2) to B(4,6). What angle does it make with the positive x-axis?",
+			"B−A=(3,4). Length is √(9+16)=5. The unit vector is (0.6,0.8).",
+			"The positive x direction is (1,0). Its dot product with (3,4) is 3. Divide by 5 × 1.",
+			"cos α=0.6. The angle is arccos(0.6)≈53.13°. The normal vector (−4,3) gives −12+12=0.",
+			"Sketch a detour of two arrows. Calculate the direct displacement and distinguish its magnitude from the distance actually walked."
+		]
+	},
+	{
+		"id": "44",
+		"prev": [
+			"17",
+			"27"
+		],
+		"aliases": "sinussatz kosinussatz allgemeines dreieck sss sws triangle cosine rule sine area",
+		"de": [
+			"Dreiecke ohne rechten Winkel",
+			"Welcher Satz passt zu den gegebenen Seiten und Winkeln?",
+			"Beschrifte jede Seite mit dem Buchstaben ihres gegenüberliegenden Winkels. Kennst du ein vollständiges Gegenüberpaar, hilft der Sinussatz. Bei drei Seiten oder zwei Seiten mit eingeschlossenem Winkel hilft der Kosinussatz. Der Sinus des eingeschlossenen Winkels liefert die nötige Höhe für die Fläche.",
+			"a/sin α = b/sin β    ·    c²=a²+b²−2ab cos γ    ·    Fläche = ab sin γ/2",
+			"Bei 90° verschwindet der Kosinusterm. Der Satz des Pythagoras ist also der Spezialfall. Bei einem stumpfen Winkel wird cos γ negativ und die Gegenseite länger.",
+			"Zu einem Sinuswert passen oft β und 180°−β. Prüfe beide mit Winkelsumme und Seitenlängen. Eine Seite muss kürzer sein als die Summe der beiden anderen."
+		],
+		"ex_de": [
+			"Zwei Wege von 5 km und 8 km schließen 60° ein. Wie weit sind ihre Endpunkte auseinander?",
+			"Die 60° liegen zwischen den bekannten Seiten. Gesucht ist die dritte Seite c. Nutze den Kosinussatz.",
+			"c²=5²+8²−2×5×8×cos(60°)=25+64−40=49.",
+			"c=7 km. Die Entfernung liegt zwischen 8−5 und 8+5. Die eingeschlossene Fläche beträgt 5×8×sin(60°)/2≈17,32 km².",
+			"Skizziere mit α=30°, a=5 und b=8 beide möglichen Dreiecke. Begründe, warum zwei Lösungen die Winkelsumme einhalten."
+		],
+		"en": [
+			"Triangles without right angles",
+			"Which rule fits the sides and angles you know?",
+			"Label each side after its opposite angle. With a complete opposite pair consider the sine rule. Use the cosine rule for three sides or two sides and their included angle. Sine of the included angle also supplies the height for area.",
+			"a/sin α = b/sin β    ·    c²=a²+b²−2ab cos γ    ·    area = ab sin γ/2",
+			"At 90° the cosine term disappears. Pythagoras is the special case. For an obtuse angle cosine is negative and the opposite side grows longer.",
+			"A sine value can fit both β and 180°−β. Check each against angle sum and side lengths. Each side must be shorter than the two others together."
+		],
+		"ex_en": [
+			"Two paths of 5 km and 8 km meet at 60°. How far apart are their far ends?",
+			"The 60° angle lies between the known sides. Use the cosine rule for the third side c.",
+			"c²=5²+8²−2×5×8×cos(60°)=25+64−40=49.",
+			"c=7 km. This lies between 8−5 and 8+5. The enclosed area is 5×8×sin(60°)/2≈17.32 km².",
+			"With α=30°, a=5 and b=8 sketch both possible triangles. Explain why both satisfy the angle sum."
+		]
+	},
+	{
+		"id": "45",
+		"prev": [
+			"21",
+			"31"
+		],
+		"aliases": "polynom vierten grades modellierung quartic degree four extremstelle symmetry",
+		"de": [
+			"Ein Modell vierten Grades",
+			"Warum können zwei Endpunkte und die Mitte wichtiger sein als eine lange Formel?",
+			"Ein Polynom vierten Grades kann bis zu drei Extremstellen haben. Beschreibe zuerst, welche Form die Situation verlangt. Bei Symmetrie zur y-Achse fallen ungerade Potenzen weg. Berührt eine Kurve die Achse, ist ein quadrierter Faktor oft ein guter Ansatz.",
+			"f(x)=ax⁴+bx³+cx²+dx+e    ·    a ≠ 0    ·    bei Achsensymmetrie zur y-Achse b=d=0",
+			"Markiere die Ränder eines Profils und überlege, ob die Kurve dort schräg oder waagrecht ankommen soll. Ein doppelter Faktor erzwingt dort Höhe und Steigung null.",
+			"Eine passende Kurve ist ein Modell. Die Formel kann nach dem Rand wieder ansteigen, obwohl das Bauteil dort endet."
+		],
+		"ex_de": [
+			"Ein Hügel ist von x=−2 bis x=2 definiert. Er soll an beiden Enden flach auslaufen und in der Mitte 4 m hoch sein.",
+			"Zwei doppelte Nullstellen liefern f(x)=a(x+2)²(x−2)²=a(x²−4)².",
+			"Setze x=0 ein. 16a=4, also a=1/4. Die Funktion ist f(x)=0,25x⁴−2x²+4.",
+			"f′(x)=x³−4x ist bei −2, 0 und 2 null. Auf dem Intervall steigt das Profil bis zur Mitte und fällt anschließend. Die Endhöhen sind null.",
+			"Strecke das Profil f(x) = (x²−4)²/4 auf [−2, 2] senkrecht auf die dreifache Höhe. Was passiert mit Nullstellen, Steigungen und Fläche?"
+		],
+		"en": [
+			"Building a quartic model",
+			"Why start with the edges and centre before writing a long formula?",
+			"A degree-four polynomial can have up to three turning points. Begin with the shape needed. Symmetry about the vertical axis removes odd powers. A squared factor is often useful when a graph just touches the axis.",
+			"f(x)=ax⁴+bx³+cx²+dx+e    ·    a ≠ 0    ·    vertical-axis symmetry gives b=d=0",
+			"Mark the edges of a profile and decide whether the curve should arrive at a slope or horizontally. A double factor forces both zero height and zero slope there.",
+			"A fitted curve is a model. The formula may rise again beyond an edge even if the physical object stops there."
+		],
+		"ex_en": [
+			"A hill runs from x=−2 to x=2. It joins the ground smoothly at both ends and is 4 m high at the centre.",
+			"Two double roots suggest f(x)=a(x+2)²(x−2)²=a(x²−4)².",
+			"Set x=0. Then 16a=4 so a=1/4. The function is f(x)=0.25x⁴−2x²+4.",
+			"f′(x)=x³−4x vanishes at −2, 0 and 2. On the interval the profile rises to the middle then falls. Both end heights are zero.",
+			"Stretch f(x) = (x²−4)²/4 on [−2, 2] vertically to triple the height. What happens to the zeros, slopes and area?"
+		]
+	},
+	{
+		"id": "46",
+		"prev": [
+			"23"
+		],
+		"aliases": "folge rekursiv explizit arithmetisch geometrisch sequence recursion nth term",
+		"de": [
+			"Folgen Schritt für Schritt",
+			"Wie findest du den hundertsten Wert, ohne 99 Zeilen zu schreiben?",
+			"Eine Folge ordnet ganzen Schrittnummern Werte zu. Eine rekursive Regel baut den nächsten Wert aus dem letzten. Eine explizite Regel springt direkt zur Nummer n. Arithmetisch heißt, dass du immer dieselbe Differenz d addierst. Geometrisch heißt, dass du mit demselben Faktor q multiplizierst.",
+			"Start a₁    ·    arithmetisch aₙ=a₁+(n−1)d    ·    geometrisch aₙ=a₁q^(n−1)",
+			"Von der ersten Haltestelle zur fünften fährst du vier Abschnitte. Daher steht bei Startnummer 1 im Term n−1. Bei Startnummer 0 wären es n Schritte.",
+			"Ein konstanter Zuwachs von 5 Stück ist etwas anderes als ein Zuwachs von 5 %. Achte bei Nullwerten darauf, ob der Quotient definiert ist."
+		],
+		"ex_de": [
+			"Die Werte lauten 40, 60, 90, 135. Welche Regel passt und wie groß ist der sechste Wert?",
+			"Die Differenzen 20, 30, 45 wechseln. Die Quotienten 60/40, 90/60 und 135/90 sind alle 1,5.",
+			"Rekursiv a₁=40 und aₙ₊₁=1,5aₙ. Explizit aₙ=40 × 1,5^(n−1).",
+			"a₆=40 × 1,5⁵=303,75. Kontrolliere über 135 × 1,5 = 202,5 und nochmals mal 1,5.",
+			"Vergleiche fünf Monate mit einer festen monatlichen Erhöhung und fünf mit einer prozentualen. Begründe den Startindex."
+		],
+		"en": [
+			"Sequences step by step",
+			"How can you find term 100 without writing 99 lines?",
+			"A sequence assigns values to whole-number steps. A recursive rule builds a term from the last. An explicit rule jumps directly to term n. An arithmetic sequence adds a fixed difference d. A geometric sequence multiplies by a fixed ratio q.",
+			"Start a₁    ·    arithmetic aₙ=a₁+(n−1)d    ·    geometric aₙ=a₁q^(n−1)",
+			"You travel four sections from the first station to the fifth. Starting at index 1 gives n−1 steps. Starting at 0 would give n steps.",
+			"Adding five items differs from growing by five percent. With zero terms check whether ratios are defined."
+		],
+		"ex_en": [
+			"The values are 40, 60, 90, 135. Which rule fits and what is term six?",
+			"The differences 20, 30, 45 vary. The ratios 60/40, 90/60 and 135/90 are all 1.5.",
+			"Recursively a₁=40 and aₙ₊₁=1.5aₙ. Explicitly aₙ=40 × 1.5^(n−1).",
+			"a₆=40 × 1.5⁵=303.75. Verify by multiplying 135 by 1.5 to get 202.5 and multiplying by 1.5 again.",
+			"Compare five months of fixed monthly increases with five of percentage growth. Justify your starting index."
+		]
+	},
+	{
+		"id": "47",
+		"prev": [
+			"8",
+			"22"
+		],
+		"aliases": "logarithmusfunktion umkehrfunktion dekade lg ln skala inverse logarithm base ten e",
+		"de": [
+			"Logarithmische Skalen lesen",
+			"Warum können gleiche Abstände völlig verschiedene Zuwächse bedeuten?",
+			"Der Graph des Logarithmus entsteht aus dem Exponentialgraphen durch Vertauschen von Ein- und Ausgabe. Er ist die Spiegelung an y=x. Für Basis 10 oder e wächst der Logarithmus auf x>0 immer langsamer, geht durch (1,0) und nähert sich links der y-Achse.",
+			"10^(log₁₀ x)=x    ·    e^(ln x)=x    ·    log₁₀(10x)=1+log₁₀ x für x>0",
+			"Auf einer Zehnerskala stehen 1, 10, 100 und 1 000 gleich weit auseinander. Jede Stufe vervielfacht den Wert. Im Original werden die absoluten Unterschiede immer größer.",
+			"ln und log₁₀ verwenden verschiedene Basen. Beide erlauben im Reellen nur positive Eingaben. Ihr Ergebnis darf sehr wohl negativ sein."
+		],
+		"ex_de": [
+			"Zwei Messwerte sind 200 und 20 000 Einheiten. Wie weit liegen sie auf der Zehnerskala auseinander?",
+			"Bilde die Differenz der Logarithmen. Das ist log₁₀(20 000/200).",
+			"Der Quotient beträgt 100 = 10². Der Logarithmus beträgt daher 2.",
+			"Zwischen den Punkten liegen zwei Zehnerstufen. Mit ln wäre der Abstand ln(100)≈4,605. Der ursprüngliche Faktor bleibt 100.",
+			"Zeichne y=10^x und y=log₁₀ x mit gleicher Achsenskalierung. Markiere zwei gespiegelte Punktpaare. Wiederhole mit e und ln."
+		],
+		"en": [
+			"Reading logarithmic scales",
+			"Why can equal gaps represent very different increases?",
+			"A logarithm reverses an exponential by swapping input and output. Their graphs reflect across y=x. For base 10 or e the logarithm grows more slowly as x increases, passes through (1,0) and approaches the vertical axis on the left.",
+			"10^(log₁₀ x)=x    ·    e^(ln x)=x    ·    log₁₀(10x)=1+log₁₀ x for x>0",
+			"On a base-ten log scale 1, 10, 100 and 1,000 sit equally far apart. Every step multiplies the value. In original units the absolute gaps get larger.",
+			"ln and log₁₀ use different bases. Both need positive real inputs. Their outputs can be negative."
+		],
+		"ex_en": [
+			"Two readings are 200 and 20,000 units. How far apart are they on a base-ten log scale?",
+			"Subtract their logarithms. This gives log₁₀(20,000/200).",
+			"The ratio is 100 = 10². Its logarithm is 2.",
+			"The points are two decades apart. With ln the gap is ln(100)≈4.605. The original factor remains 100.",
+			"Plot y=10^x and y=log₁₀ x with equal axis scales. Mark two pairs of reflected points. Repeat with e and ln."
+		]
+	},
+	{
+		"id": "48",
+		"prev": [
+			"45",
+			"13"
+		],
+		"aliases": "steckbriefaufgabe polynom aus bedingungen interpolation ableitung koeffizient reconstruct polynomial constraints",
+		"de": [
+			"Aus Hinweisen eine Kurve bauen",
+			"Wie übersetzt du Punkte und Steigungen in Gleichungen?",
+			"Ein allgemeines Polynom vierten Grades hat fünf unbekannte Koeffizienten. Jeder gegebene Funktionswert liefert eine Gleichung für f. Steigungen werden zu Werten von f′. Eine vorgegebene zweite Ableitung liefert eine Gleichung für f″. Löse das lineare System und überprüfe die ursprüngliche Beschreibung.",
+			"P(u,v) → f(u)=v    ·    waagrecht → f′(u)=0    ·    Wendekandidat → f″(u)=0",
+			"Jeder unabhängige Hinweis engt die Auswahl ein. Die Angaben „waagrecht“ und „Steigung null“ am selben Ort geben dieselbe Gleichung.",
+			"Fünf Zeilen allein reichen nicht. Prüfe Unabhängigkeit, a ≠ 0 und die geforderten Vorzeichenwechsel bei Extrem- oder Wendepunkten."
+		],
+		"ex_de": [
+			"Gesucht ist f=ax⁴+bx³+cx²+dx+e mit f(0)=2, f′(0)=0, f″(0)=−4, f(1)=1 und f(−1)=1.",
+			"An der Stelle 0 bleiben e=2, d=0 und 2c=−4, also c=−2. Das folgt aus f′=4ax³+3bx²+2cx+d und f″=12ax²+6bx+2c.",
+			"Bei 1 und −1 bleiben a+b=1 und a−b=1. Addieren ergibt 2a=2, also a=1 und b=0.",
+			"f(x)=x⁴−2x²+2 erfüllt alle fünf Angaben. Prüfe f(±1)=1, f(0)=2, f′(0)=0 und f″(0)=−4.",
+			"Gib die fünf ursprünglichen Bedingungen einem Gleichungslöser. Ersetze eine Bedingung durch ihr Doppeltes und danach durch eine Kopie einer anderen. Beschreibe den Unterschied."
+		],
+		"en": [
+			"Reconstructing a curve",
+			"How do you turn points and slopes into equations?",
+			"A general quartic has five unknown coefficients. Each known function value gives an equation in f. A slope gives a value of f′. A specified second derivative gives an equation in f″. Solve the linear system and check the original description.",
+			"P(u,v) → f(u)=v    ·    horizontal → f′(u)=0    ·    possible inflection → f″(u)=0",
+			"Every independent clue narrows the options. Horizontal and zero slope at the same point supply the very same equation.",
+			"Five lines alone are insufficient. Check independence, a ≠ 0 and the required sign changes at extrema or inflections."
+		],
+		"ex_en": [
+			"Find f=ax⁴+bx³+cx²+dx+e with f(0)=2, f′(0)=0, f″(0)=−4, f(1)=1 and f(−1)=1.",
+			"At zero we get e=2, d=0 and 2c=−4 so c=−2. Use f′=4ax³+3bx²+2cx+d and f″=12ax²+6bx+2c.",
+			"At 1 and −1 the conditions give a+b=1 and a−b=1. Add to get 2a=2. Thus a=1 and b=0.",
+			"f(x)=x⁴−2x²+2 meets all five conditions. Verify f(±1)=1, f(0)=2, f′(0)=0 and f″(0)=−4.",
+			"Give a solver all five original conditions. Replace one with twice itself, then with a copy of another. Describe the difference."
+		]
+	},
+	{
+		"id": "49",
+		"prev": [
+			"37",
+			"19",
+			"23"
+		],
+		"aliases": "regression korrelation pearson r streudiagramm ausgleichsgerade residuals correlation scatter data fit",
+		"de": [
+			"Eine Linie durch Messpunkte",
+			"Wie gut trägt der Trend eine Vorhersage?",
+			"Trage zusammengehörige x- und y-Werte als Punktwolke ein. Die übliche Regressionsgerade minimiert die Summe quadrierter senkrechter Abweichungen. Ein Residuum ist Beobachtung minus Vorhersage. Pearson-r beschreibt Richtung und Stärke eines linearen Zusammenhangs, wenn beide Größen streuen.",
+			"−1 ≤ r ≤ 1    ·    Vorhersage ŷ=kx+d    ·    Residuum y−ŷ",
+			"Vergleiche bei gebogener Punktwolke auch Polynom-, Exponential- und Logarithmusmodelle im passenden Bereich. Prüfe die Restfehler auf der ursprünglichen Skala und möglichst an zurückgehaltenen Daten.",
+			"Ein hohes r belegt keine Ursache. Ein r nahe null schließt eine gekrümmte Beziehung nicht aus. Achte auf Ausreißer und Vorhersagen jenseits der Daten."
+		],
+		"ex_de": [
+			"Die Paare (1,2), (2,4), (3,3) und (4,7) liegen vor. Schätze y für x=3 und prüfe die Abweichung.",
+			"Gib x und y als zwei gleich lange Listen mit unveränderter Paarung ein. Wähle lineare Regression mit Achsenabschnitt und Pearson-Korrelation.",
+			"Die Mittelwerte sind 2,5 und 4. Die Summe der Abweichungsprodukte ist 7, die Quadratsummen sind 5 und 14. Also k=7/5=1,4, d=4−1,4×2,5=0,5 und r=7/√70≈0,837.",
+			"Bei x=3 liefert die Gerade 4,7. Gemessen wurde 3. Das Residuum ist 3−4,7=−1,7. Vier Punkte tragen nur eine vorsichtige Deutung.",
+			"Vergleiche an positiven Daten drei Modelltypen. Halte den letzten Punkt zurück und beurteile die Vorhersageabweichung jedes Modells getrennt."
+		],
+		"en": [
+			"Fitting a line to data",
+			"How far can a trend support a prediction?",
+			"Plot paired x and y observations as a scatter graph. Ordinary linear regression minimises the sum of squared vertical errors. A residual is the observation minus its prediction. Pearson r describes the direction and strength of a linear association when both variables vary.",
+			"−1 ≤ r ≤ 1    ·    prediction ŷ=kx+d    ·    residual y−ŷ",
+			"For a curved scatter also compare polynomial, exponential and logarithmic fits on appropriate domains. Examine errors in the original units and preferably on held-out data.",
+			"A high r cannot establish cause. An r near zero does not rule out a curved relationship. Beware of outliers and extrapolation."
+		],
+		"ex_en": [
+			"Use (1,2), (2,4), (3,3) and (4,7). Estimate y at x=3 and check the error.",
+			"Enter x and y as equal-length lists keeping each pair together. Choose linear regression with an intercept and Pearson correlation.",
+			"The means are 2.5 and 4. Centred products sum to 7, squared deviations to 5 and 14. Thus k=7/5=1.4, d=4−1.4×2.5=0.5 and r=7/√70≈0.837.",
+			"At x=3 the line predicts 4.7. The observed value is 3. The residual is 3−4.7=−1.7. Four points warrant a cautious interpretation.",
+			"Compare three model types on positive data. Hold back the last point and judge the prediction error of each model separately."
+		]
+	},
+	{
+		"id": "50",
+		"prev": [
+			"37",
+			"38"
+		],
+		"aliases": "diskrete zufallsvariable erwartungswert varianz verteilungsfunktion wahrscheinlichkeit stufenfunktion discrete random variable cdf expectation",
+		"de": [
+			"Verteilte Chancen und Risiken",
+			"Warum reicht der durchschnittliche Ausgang oft nicht für eine Entscheidung?",
+			"Eine diskrete Zufallsvariable X ordnet Ergebnissen einzelne Zahlenwerte zu. Jede Wahrscheinlichkeit pᵢ ist nichtnegativ und alle zusammen ergeben 1. Multipliziere jeden Wert mit seiner Chance und addiere für den Erwartungswert μ. Die Varianz gewichtet entsprechend die quadrierten Abstände von μ.",
+			"μ = Σ xᵢ pᵢ    ·    Var(X)=Σ (xᵢ−μ)² pᵢ    ·    F(t)=P(X≤t)",
+			"Die Verteilungsfunktion ist eine Treppe. Links vom kleinsten Wert beginnt sie bei 0. Bei jedem möglichen Wert steigt sie um dessen Wahrscheinlichkeit. Der neue Wert gilt bereits an der Sprungstelle.",
+			"Ein Erwartungswert ist ein langfristiger Mittelwert. Er muss bei einem einzelnen Versuch überhaupt nicht möglich sein."
+		],
+		"ex_de": [
+			"Option A gibt sicher 4 Punkte. Option B gibt 0 oder 8 mit gleicher Chance. Vergleiche beide.",
+			"A hat Erwartungswert 4 und Varianz 0. Bei B erhältst du 0 × 0,5 + 8 × 0,5 = 4.",
+			"Bei B beträgt die Varianz (0−4)² × 0,5 + (8−4)² × 0,5 = 16. Die Standardabweichung ist 4.",
+			"F für B ist 0 unter 0, 0,5 von 0 bis unter 8 und 1 ab 8. Für mindestens 3 Punkte ist A sicher, B schafft es nur zur Hälfte.",
+			"A bringt sicher 4 Punkte, B je zur Hälfte 0 oder 8. Erfinde C mit gleichem Mittel und anderem Risiko. Zeichne F. Entscheide mit Mindestziel 3 und ohne."
+		],
+		"en": [
+			"Expected values and risk",
+			"Why might the average outcome be insufficient for a decision?",
+			"A discrete random variable X assigns separate numerical values to outcomes. Each probability pᵢ is nonnegative and together they total one. Multiply each value by its chance and sum to get the expected value μ. Variance similarly weights the squared distances from μ.",
+			"μ = Σ xᵢ pᵢ    ·    Var(X)=Σ (xᵢ−μ)² pᵢ    ·    F(t)=P(X≤t)",
+			"The cumulative distribution is a staircase. It starts at zero below the smallest possible value. At each possible outcome it jumps by that outcome’s probability. The new height includes the jump point itself.",
+			"An expectation is a long-run average. It may be impossible to obtain in a single trial."
+		],
+		"ex_en": [
+			"Option A gives four points for certain. Option B gives zero or eight with equal chances. Compare them.",
+			"A has mean 4 and variance 0. For B the mean is 0 × 0.5 + 8 × 0.5 = 4.",
+			"For B the variance is (0−4)² × 0.5 + (8−4)² × 0.5 = 16. Its standard deviation is 4.",
+			"For B, F is 0 below zero, 0.5 from zero to just below eight and 1 from eight. If you need at least three, A guarantees it while B succeeds half the time.",
+			"A gives 4 for sure. B gives 0 or 8 with equal chances. Invent C with the same mean and different risk. Plot F. Decide with a target of 3 and without."
+		]
+	}
+]

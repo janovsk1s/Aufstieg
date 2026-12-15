@@ -2,7 +2,7 @@ extends RefCounted
 
 ## Modular, articulated machines. Meshes are shared by every formation.
 ## The two wing pivots deploy independently of the face and its spinning iris.
-const Geo=preload("res://sprint/geo.gd")
+const Geo=preload("res://sprint/parts.gd")
 const L=preload("res://flux/strecken.gd")
 const BLACK=Color("090e1b")
 const STEEL=Color("30354b")
@@ -14,12 +14,16 @@ const LED=[BLACK,Color("ff334d"),Color("53f3ff"),Color("ff9c14"),Color("ff448e")
 var cache={}
 var solid
 var light
+var optics
 
 func prepare(city):
 	solid=city.solid.duplicate()
-	solid.set_shader_parameter("fill",.35)
+	solid.set_shader_parameter("fill",.20)
+	solid.set_shader_parameter("equipment",1.)
 	solid.set_shader_parameter("gloss",.67)
 	light=city.neon
+	optics=ShaderMaterial.new()
+	optics.shader=preload("res://flux/optik.gdshader")
 
 func add_mesh(root,m,cast=true):
 	var mesh=MeshInstance3D.new()
@@ -56,6 +60,12 @@ func body(k,boss):
 			g.plate(Vector3((.83+.027*j)*side,.0-.083*j,.557),Vector3(.23,.043,.15),.012,BLACK,tilt)
 		for j in 2:
 			n.box(Vector3((.68+.107*j)*side,.46+.03*j,.898),Vector3(.064,.12,.02),glow,tilt)
+		g.screw(Vector3(.402*side,.368,.889),.034)
+		g.screw(Vector3(.721*side,-.164,.824),.029)
+		g.grille(Vector3(.572*side,-.235,.821),.164,.135,4,tilt)
+		g.plate(Vector3(.814*side,.192,.577),Vector3(.207,.125,.02),.018,BLACK,tilt)
+		for i in 4:
+			g.box(Vector3(.814*side,.192,.591)+tilt*Vector3((i-1.5)*.032,0.,0.),Vector3(.015,.074,.009),EDGE,tilt)
 		g.plate(Vector3(.44*side,.516,-.057),Vector3(.54,.36,.95),.12,tint)
 		var spike=Vector3(1.08*side,1.15,-.5) if not sweep else Vector3(1.46*side,.76,-.22)
 		if low:spike=Vector3(1.51*side,.53,.2)
@@ -80,12 +90,17 @@ func body(k,boss):
 				g.rod(Vector3(side*.96,-.52,z),Vector3(side*1.04,-.52,z),.22,EDGE,10)
 	# Iris: three real rings over a luminous core. Front faces look down +Z.
 	var eye=Vector3(.0,.039,.84)
-	g.hoop(eye,Vector3.RIGHT,Vector3.UP,.411,.13,.174,STEEL,12)
-	g.hoop(eye+Vector3.BACK*.07,Vector3.RIGHT,Vector3.UP,.35,.13,.11,BLACK,24)
-	n.hoop(eye+Vector3.BACK*.133,Vector3.RIGHT,Vector3.UP,.283,.046,.026,glow,30)
+	g.hoop(eye,Vector3.RIGHT,Vector3.UP,.435,.119,.178,STEEL,32)
+	g.hoop(eye+Vector3.BACK*.084,Vector3.RIGHT,Vector3.UP,.42,.032,.035,EDGE,48)
+	g.hoop(eye+Vector3.BACK*.07,Vector3.RIGHT,Vector3.UP,.35,.13,.11,BLACK,48)
+	n.hoop(eye+Vector3.BACK*.133,Vector3.RIGHT,Vector3.UP,.283,.037,.026,glow,56)
+	for i in 40:
+		var b:=Basis(Vector3.BACK,TAU*i/40.)
+		g.box(eye+b*Vector3(0,.301,.141),Vector3(.012,.036 if i%5==0 else .015,.008),WHITE if i%5==0 else EDGE,b)
+	g.hoop(eye+Vector3.BACK*.15,Vector3.RIGHT,Vector3.UP,.237,.026,.057,EDGE,48)
+	g.hoop(eye+Vector3.BACK*.174,Vector3.RIGHT,Vector3.UP,.223,.022,.035,BLACK,48)
 	g.rod(eye,eye+Vector3.BACK*.139,.241,BLACK,24)
-	n.rod(eye+Vector3.BACK*.14,eye+Vector3.BACK*.204,.18,Color("ff1642") if boss else glow,16,.129)
-	n.rod(eye+Vector3.BACK*.207,eye+Vector3.BACK*.218,.094,WHITE,16,.081)
+	n.rod(eye+Vector3.BACK*.14,eye+Vector3.BACK*.204,.211,Color("ff1642") if boss else glow,48,.201)
 	if boss:
 		g.plate(Vector3(0,.64,-.25),Vector3(1.62,.35,.59),.105,GOLD)
 		for j in range(-2,3):
@@ -101,7 +116,7 @@ func body(k,boss):
 	var spin=Geo.new()
 	for i in 8:
 		spin.hoop(Vector3.ZERO,Vector3.RIGHT,Vector3.UP,.392,.071,.036,WHITE if i%2==0 else glow,3,TAU*i/8.,.338)
-	return [g.mesh(solid),n.mesh(light),spin.mesh(light)]
+	return [g.mesh(solid),n.mesh(optics),spin.mesh(light)]
 
 func wing(k,side,boss):
 	var g=Geo.new()
@@ -115,14 +130,19 @@ func wing(k,side,boss):
 	var hub=at+Vector3(.09*side,.05,-.002)
 	g.beam(joint,at,.32,.28,BLACK)
 	g.rod(at-Vector3.BACK*.29,at+Vector3.BACK*.21,.495,STEEL,12)
-	g.hoop(hub,Vector3.RIGHT,Vector3.UP,.58,.187,.671,BLACK,12)
-	g.hoop(hub+Vector3.BACK*.25,Vector3.RIGHT,Vector3.UP,.56,.14,.26,col,12)
-	g.hoop(hub+Vector3.BACK*.33,Vector3.RIGHT,Vector3.UP,.471,.055,.12,WHITE,16)
-	n.hoop(hub+Vector3.BACK*.36,Vector3.RIGHT,Vector3.UP,.422,.056,.07,glow,24)
-	for i in 6:
-		var r=Basis(Vector3.BACK,TAU*float(i)/6.)
-		rotor.plate(r*Vector3(.06,.232,0),Vector3(.139,.246,.076),.038,EDGE,r*Basis(Vector3.BACK,.36))
+	g.hoop(hub,Vector3.RIGHT,Vector3.UP,.58,.187,.671,BLACK,32)
+	g.hoop(hub+Vector3.BACK*.25,Vector3.RIGHT,Vector3.UP,.56,.14,.26,col,40)
+	g.hoop(hub+Vector3.BACK*.33,Vector3.RIGHT,Vector3.UP,.471,.055,.12,WHITE,40)
+	g.hoop(hub+Vector3.BACK*.373,Vector3.RIGHT,Vector3.UP,.374,.023,.024,EDGE,40)
+	n.hoop(hub+Vector3.BACK*.36,Vector3.RIGHT,Vector3.UP,.422,.043,.07,glow,40)
+	for i in 8:
+		var r=Basis(Vector3.BACK,TAU*float(i)/8.)
+		g.screw(hub+r*Vector3(.514,0.,.383),.029)
+		rotor.plate(r*Vector3(.047,.239,0),Vector3(.124,.251,.049),.024,EDGE,r*Basis(Vector3.BACK,.43)*Basis(Vector3.UP,.62))
+		rotor.box(r*Vector3(.019,.333,.028),Vector3(.104,.023,.012),col,r*Basis(Vector3.BACK,.43))
 	rotor.rod(Vector3.FORWARD*.02,Vector3.BACK*.07,.139,BLACK,8,.117)
+	rotor.hoop(Vector3.BACK*.066,Vector3.RIGHT,Vector3.UP,.107,.026,.027,EDGE,24)
+	rotor.screw(Vector3.BACK*.07,.063)
 	if not span:
 		var fin=hub+Vector3(.53*side,.821,-.28)
 		g.beam(hub+Vector3(.22*side,.25,0),fin,.227,.185,col,Vector3.FORWARD)
@@ -136,6 +156,10 @@ func wing(k,side,boss):
 		var tilt=Basis(Vector3.BACK,side*.056)
 		g.plate(basic,Vector3(4.37,1.09,1.01),.206,BLACK,tilt)
 		g.plate(basic+Vector3.BACK*.141,Vector3(4.19,.963,1.038),.192,col,tilt)
+		g.grille(Vector3(.852*side,.017,.49),.236,.44,6,tilt)
+		for edge in [-1,1]:
+			g.plate(Vector3(2.48*side,.099+.426*edge,.489),Vector3(2.94,.054,.04),.019,STEEL,tilt)
+			for j in 4:g.screw(Vector3((1.10+j*.939)*side,.029+.053*j+.394*edge,.509),.03)
 		for i in 3:
 			var pos=Vector3((1.57+i*1.022)*side,.044+.064*i,.436)
 			g.plate(pos,Vector3(.98,.755,.219),.083,BLACK,tilt)

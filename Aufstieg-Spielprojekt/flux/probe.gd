@@ -53,6 +53,10 @@ func begin(probe):
 		await realtime()
 		return
 	g.set_process(false)
+	if "--foes" in args:
+		await hangar_test()
+		test.finish_test()
+		return
 	if "--endlos" in args:
 		await endless_test()
 		test.finish_test()
@@ -369,6 +373,137 @@ func realtime():
 	test.verify(g.screen=="home" and g.music.playing and not g.sprint_music.playing,"Musik nach FLUX")
 	test.finish_test()
 
+func check_biome(index):
+	var place=g.city.landscape
+	test.verify(index==g.region_index() and index==place.index,"Gewählte Landschaft "+str(index))
+	test.verify(g.city.sky_mat.get_shader_parameter("region")==index,"Passender Horizont")
+	for i in place.groups.size():
+		if i==index:test.verify(place.groups[i].size()>=g.city.city_blocks.size(),"Alle Abschnitte vorhanden")
+		for node in place.groups[i]:
+			test.verify(node.visible==(i==index),"Nur eine Kulisse sichtbar")
+	for block in g.city.city_blocks:
+		test.verify(block.is_inside_tree() and block.transform==Transform3D.IDENTITY,"Unveränderte Fahrbahn")
+
+func hangar_test():
+	if "--weiter" in args:
+		test.verify(g.region_index()==2,"Fjord nach Neustart")
+		key(KEY_ENTER)
+		check_biome(2)
+		await snap("fjord-sprint")
+		return
+	test.verify(g.region_index()==(2 if g.season_index()==g.Seasons.WINTER else 1),"Startkulisse folgt der Saison")
+	g.s.landscape=1
+	key(KEY_B)
+	test.verify(g.region_index()==2 and g.screen=="home","B am Titel")
+	pick("setup")
+	key(KEY_B)
+	test.verify(g.region_index()==0 and g.screen=="setup","B in der Sprint-Auswahl")
+	key(KEY_ESCAPE)
+	word("FLUX")
+	check_biome(0)
+	key(KEY_K)
+	test.verify(mode.menu=="league" and mode.League.board(mode.records).self.points==0,"Leere Liga")
+	key(KEY_N)
+	word("LUNA")
+	key(KEY_ENTER)
+	test.verify(mode.menu=="league" and mode.records.user=="LUNA","Name in der Liga")
+	key(KEY_ESCAPE)
+	key(KEY_B)
+	check_biome(1)
+	var records_before=JSON.stringify(mode.records.openings)
+	var street=g.city.city_blocks.duplicate()
+	key(KEY_M)
+	test.verify(mode.world.card==4,"M in der Levelwahl")
+	key(KEY_F1)
+	key(KEY_M)
+	test.verify(mode.world.card==5 and mode.menu=="rules","M in den Regeln")
+	key(KEY_ESCAPE)
+	key(KEY_I)
+	test.verify(mode.world.card==0 and mode.menu=="infinite","Manta zum Einstieg")
+	for id in 8:
+		if id==1:pick("flux_hangar")
+		elif id>1:key(KEY_M)
+		test.verify(mode.world.card==id,"Vorschau "+str(id))
+		var card=mode.Fleet.CARDS[id]
+		for model in mode.world.display:
+			test.verify(model.get("shell",0)==card[0] and model.kind==card[1] and model.boss==card[2],"Modell passt zum Text")
+		await snap("hangar"+str(id))
+	key(KEY_M)
+	test.verify(mode.world.card==0 and records_before==JSON.stringify(mode.records.openings),"Vorschau ändert keinen Lauf")
+	pick("landscape")
+	check_biome(2)
+	test.verify(street==g.city.city_blocks,"Straße bleibt erhalten")
+	var saved=JSON.parse_string(FileAccess.get_file_as_string(g.dir+"stand.json"))
+	test.verify(saved.landscape==2,"Kulisse lokal gesichert")
+	await snap("fjord")
+	key(KEY_ENTER)
+	test.verify(g.screen=="chase" and g.runner.endless,"Start nach Wechsel")
+	key(KEY_M)
+	key(KEY_B)
+	check_biome(2)
+	mode.start_infinite(630027)
+	var r=g.runner
+	var seen_forms={}
+	var last={}
+	var done=false
+	var start=0.
+	var pairs=0
+	for frame in 8700:
+		if r.phase!="run" or r.total_metres()>=6550:break
+		var b=r.barrier
+		if b!=last:
+			last=b
+			done=false
+			start=r.race_time
+		if b.has("enemy"):
+			if not r.threat():
+				test.verify(b.rigs.all(func(rig):return not rig.node.visible),"Kein Hinweis vor Signal")
+			elif not done and r.race_time-r.reaction.onset>=.215:
+				g.update_hud()
+				test.verify(mode.stats.threat.text.begins_with(g.loc(mode.Fleet.title(b))),"Richtige Gegnerkennung")
+				test.verify(b.rigs.all(func(rig):return rig.node.visible and rig.get("shell",0)==b.shell),"Modell sichtbar")
+				if b.shell>0:
+					var code="%d-%d"%[b.shell,b.enemy]
+					if not seen_forms.has(code):await snap("enemy-"+code)
+					seen_forms[code]=true
+				if b.get("beat",0)==2:pairs+=1
+				if b.enemy==mode.L.RUNNER:key(KEY_SPACE)
+				elif b.enemy==mode.L.GLIDER:key(KEY_SHIFT)
+				elif b.enemy==mode.L.HUNTER:key(KEY_A if r.lane>0 else KEY_D)
+				else:key(KEY_D if b.lane>r.lane else KEY_A)
+				done=true
+		else:
+			if r.race_time-start>=.18 and (b.what==g.WALL or b.get("narrow",false)) and r.lane!=b.lane:key(KEY_A if b.lane<r.lane else KEY_D)
+			if not done and b.what!=g.WALL and b.d-r.distance-1.12<r.speed*.31:
+				key(KEY_SPACE if b.what==g.LOW else KEY_SHIFT)
+				done=true
+		r.run_frame(.025)
+		if frame%70==0:await get_tree().process_frame
+		if r.covered>0 and r.distance>1301.:await snap("fjord-loop")
+	test.verify(r.hits==0 and r.total_metres()>=6550 and r.covered>0,"Fjord über die Naht hinweg")
+	if not r.barrier.done and r.barrier.get("beat",0)==2 and done:pairs-=1
+	test.verify(seen_forms.size()==8 and pairs>0 and mode.world.fleet.doubles==pairs and mode.world.fleet.attempts==pairs,"Alle Angriffe und vollständige Doppel")
+	test.logline("FLOTTENTEST   %d m    %d Varianten    %d/%d Doppel    %d Treffer"%[r.total_metres(),seen_forms.size(),mode.world.fleet.doubles,pairs,r.hits])
+	key(KEY_ESCAPE)
+	pick("flux_bank")
+	await snap("fleet-result")
+	key(KEY_R)
+	test.verify(mode.world.fleet.attempts==0 and mode.world.fleet.doubles==0,"Doppelzähler je Lauf")
+	key(KEY_ESCAPE)
+	pick("flux_bank")
+	key(KEY_ESCAPE)
+	key(KEY_K)
+	var ranking=mode.League.board(mode.records)
+	test.verify(mode.menu=="league" and ranking.self.points==6 and ranking.self.tier==1,"Sechs Distanzpunkte")
+	key(KEY_N)
+	word("NOVA")
+	key(KEY_ENTER)
+	ranking=mode.League.board(mode.records)
+	test.verify(ranking.self.points==0 and ranking.runners.size()==2 and ranking.runners[0].name=="LUNA","Eigenes Profil pro Kürzel")
+	await snap("league")
+	key(KEY_K)
+	test.verify(mode.menu=="infinite","Von der Liga zu Endlos")
+
 func endless_test():
 	var original=JSON.stringify(g.s)
 	word("FLUX")
@@ -402,8 +537,11 @@ func endless_test():
 	var r=g.runner
 	test.verify(g.screen=="chase" and r.endless and r.lives==1,"Vollgas Endlos")
 	var first_seed=r.waves.rng.seed
+	var opening=r.waves.opening
 	key(KEY_R)
 	test.verify(g.runner.waves.rng.seed!=first_seed and g.runner.endless,"Frische Folge nach R")
+	var fresh=g.runner.waves.opening
+	test.verify(fresh.moves[0]!=opening.moves[0] and fresh.foe!=opening.foe and fresh.sky!=opening.sky,"Neues Startmanöver, neuer Angriff und neuer Himmel nach R")
 	key(KEY_ESCAPE)
 	key(KEY_TAB)
 	test.verify(g.runner.paused and g.keys.owner()==g.hooks.flux_resume,"Pause per Tab")
@@ -450,7 +588,7 @@ func endless_test():
 				else:key(KEY_D if b.lane>r.lane else KEY_A)
 				moved=true
 				if r.wave==2:await snap("signal")
-				if r.wave==3 and b.boss:await snap("krone")
+				if b.boss:await snap("krone")
 		else:
 			if r.race_time-start>=.18 and (b.what==g.WALL or b.get("narrow",false)) and r.lane!=b.lane:key(KEY_A if b.lane<r.lane else KEY_D)
 			if not moved and b.what!=g.WALL and b.d-r.distance-1.12<r.speed*.31:

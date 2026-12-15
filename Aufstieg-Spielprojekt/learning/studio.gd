@@ -5,8 +5,11 @@ extends RefCounted
 const Review=preload("res://learning/review.gd")
 const MathDesk=preload("res://learning/math_desk.gd")
 var g
+var origin="today"
 var by_id={}
 var math=MathDesk.new()
+var work_pages=preload("res://learning/work_pages.gd").new()
+var paper=preload("res://learning/paper_cases.gd").new()
 var gates=preload("res://learning/gate_practice.gd").new()
 var check=preload("res://learning/mixed.gd").new()
 var packages=[]
@@ -21,6 +24,7 @@ func setup(game):
 	g=game
 	if math_items.is_empty():
 		math_items=read_bank("math")
+		paper.setup(self,read_bank("paper_cases"))
 		speeches=read_bank("speaking")
 		cases=read_bank("cases")
 		packages=read_bank("writing")
@@ -44,7 +48,8 @@ func retry(id):
 	g.go("drills")
 	if r.has("kind") or r.has("gates"):
 		choose("ma")
-		math.start(gates.generate(r,item_state(id),g.memory.library) if r.has("gates") else r)
+		if r.get("paper",false):math.start(paper.draw(self,id))
+		else:math.start(gates.generate(r,item_state(id),g.memory.library) if r.has("gates") else r)
 	elif r.has("tasks"):
 		choose("de")
 		writing.choose(r)
@@ -65,10 +70,12 @@ func read_bank(name):
 	return JSON.parse_string(raw)
 
 func menu():
+	if "answer_log" in g:g.answer_log.clear()
 	active=null
-	g.layout_header(g.loc("PRÜFUNGSTRAINING"),g.loc("Trainiere längere Aufgaben. In den Prüfsaal gehören vollständige Proben mit externem Material."),"today")
+	g.layout_header(g.loc("PRÜFUNGSTRAINING"),g.loc("Trainiere längere Aufgaben. In den Prüfsaal gehören vollständige Proben mit externem Material."),origin)
+	g.btn("N    /    "+("Grammar" if g.english else "Grammatik")+"   C1–C2",1000,39,397,64,g.go.bind("grammar"),"ghost",21,null,"grammar")
 	var names=[g.loc("Mathematik"),"Deutsch","English","BWRW"]
-	var labels=[g.loc("35 Aufgaben   /   7 Formate"),g.loc("Zwei Texte   /   900 Wörter"),g.loc("10 Themen   /   4 Minuten"),g.loc("9 Kapitel   /   45 Fälle")]
+	var labels=[("7 formats   /   Paired cases" if g.english else "7 Formate   /   Fallpaare"),g.loc("Zwei Texte   /   900 Wörter"),g.loc("10 Themen   /   4 Minuten"),g.loc("9 Kapitel   /   45 Fälle")]
 	var goals=[g.loc("Dokumentiere deinen Ansatz, ergänze Graphen und wähle aus fünf Aussagen."),g.loc("Lies die Quellen, schreibe und prüfe beide Texte getrennt."),g.loc("Stelle eine Grafik vor und antworte spontan auf Nachfragen."),g.loc("Erkläre eine Entscheidung. Dann ändert sich eine Annahme.")]
 	for i in 4:
 		var f=g.CODES[i]
@@ -116,7 +123,7 @@ func input(e):
 	if owner is TextEdit or owner is LineEdit:return false
 	if e.keycode==KEY_ESCAPE:
 		if active!=null:active.back()
-		else:g.go("today")
+		else:g.go(origin)
 		return true
 	if active==null and e.keycode in g.GAME_KEYS:
 		choose(g.CODES[g.GAME_KEYS.find(e.keycode)])

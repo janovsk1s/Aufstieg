@@ -13,13 +13,33 @@ func begin(g):
 	var args=OS.get_cmdline_user_args()
 	if visual and "--uhd" in args:
 		DisplayServer.window_set_flag(DisplayServer.WINDOW_FLAG_BORDERLESS,true)
-		DisplayServer.window_set_size(Vector2i(3840,2160))
+		if DisplayServer.window_get_size()!=Vector2i(3840,2160):DisplayServer.window_set_size(Vector2i(3840,2160))
 		await get_tree().process_frame
 		await RenderingServer.frame_post_draw
 		var resolution=get_viewport().get_texture().get_image().get_size()
 		logline("UHD   "+str(resolution))
 		verify(resolution==Vector2i(3840,2160),"Native UHD-Ausgabe")
 	await get_tree().process_frame
+	if "--academy-test" in args:
+		var academy=preload("res://academy/probe.gd").new()
+		add_child(academy)
+		academy.begin(self,"--weiter" in args)
+		return
+	if "--aurora-test" in args:
+		var expedition=preload("res://aurora/probe.gd").new()
+		add_child(expedition)
+		expedition.begin(self,"--weiter" in args)
+		return
+	if "--checks" in args:
+		var check_test=preload("res://learning/checks_probe.gd").new()
+		add_child(check_test)
+		check_test.begin(self,"--weiter" in args)
+		return
+	if "--lab" in args:
+		var lab=preload("res://learning/lab_probe.gd").new()
+		add_child(lab)
+		lab.begin(self,"--weiter" in args)
+		return
 	if "--studio" in args:
 		var studio_test=preload("res://learning/studio_probe.gd").new()
 		add_child(studio_test)
@@ -298,6 +318,11 @@ func full_test():
 	ck("check1")
 	ck("check2")
 	ck("fair")
+	ck("reader")
+	for ix in 3:
+		put(ix,str(ix+3))
+		ck("project_cell_%d_1"%ix)
+	ck("save_project")
 	put(0,"Frage")
 	put(1,"Nächster Schritt")
 	put(2,"Nur Probelauf")
@@ -309,6 +334,7 @@ func full_test():
 	put(0,"2026-05")
 	ck("begin")
 	await shot("clock")
+	g.s.exam.M.limit-=10000
 	ck("advance")
 	put(0,"18")
 	ck("check0")
@@ -530,6 +556,7 @@ func audit():
 			g.s.proof.pop_back()
 		put(0,"202"+str(4+i)+"-05")
 		ck("begin")
+		g.s.exam.M.limit-=10000
 		ck("advance")
 		put(0,"32")
 		ck("check0")
@@ -544,6 +571,7 @@ func audit():
 		put(0,"2025-09" if key=="D" else "Eigene Aufgabe")
 		ck("begin")
 		while g.hooks.has("advance"):
+			if key=="D":g.s.exam.D.limit-=10000
 			check_layout()
 			ck("advance")
 		for name in ["grade1","check0","check1","check2","fair"]:ck(name)
@@ -627,6 +655,43 @@ func motion_test():
 	g.auto=true
 	finish_test()
 
+func private_updates(u):
+	# A placeholder, not a credential. The --testlauf engine never opens a socket.
+	var key="github_pat_"+"fixture".repeat(4)
+	var tag="v12.3.11"
+	var asset={"id":12345,"name":"FLUX-12.3.11.exe","state":"uploaded","size":90,"digest":"sha256:"+"2".repeat(64),"browser_download_url":"https://github.com/"+u.DEFAULT+"/releases/download/"+tag+"/FLUX-12.3.11.exe"}
+	var data={"tag_name":tag,"draft":false,"prerelease":false,"assets":[asset]}
+	put(1,key)
+	ck("check")
+	verify(u.busy and u.credential==key and u.token.secret,"Privat, genau eine Freigabe")
+	verify(key not in JSON.stringify(game.s),"Kein Token im Spielstand")
+	u.completed(0,200,[],JSON.stringify(data).to_utf8_buffer())
+	verify(u.phase=="ready" and u.auth_allowed(u.api("assets/12345"),true),"Nur gewählte Datei")
+	verify(not u.auth_allowed(u.api("assets/12346"),true) and not u.auth_allowed(asset.browser_download_url,true),"Kein fremdes Ziel")
+	ck("download")
+	verify(u.credential=="" and u.busy,"Vergiss Token nach Dateianfrage")
+	u.completed(HTTPRequest.RESULT_REDIRECT_LIMIT_REACHED,302,["Location: https://release-assets.githubusercontent.com/asset?dummy=1"],PackedByteArray())
+	verify(u.forwarded and u.busy and u.credential=="","Genau eine anonyme Weiterleitung")
+	u.completed(HTTPRequest.RESULT_REDIRECT_LIMIT_REACHED,302,["Location: https://release-assets.githubusercontent.com/asset"],PackedByteArray())
+	verify(not u.busy and u.phase=="error","Zweite Weiterleitung abgelehnt")
+	put(1,key)
+	ck("check")
+	u.completed(0,200,[],JSON.stringify(data).to_utf8_buffer())
+	ck("back_settings")
+	verify(u.credential=="" and u.phase=="idle","Token beim Verlassen verworfen")
+	ck("updates")
+	put(1,key)
+	ck("check")
+	var old=data.duplicate(true)
+	old.tag_name="v2.4.0"
+	u.completed(0,200,[],JSON.stringify(old).to_utf8_buffer())
+	verify(u.phase=="current" and u.credential=="" and not game.hooks.has("download"),"Kein Rückschritt zur GitHub-Version")
+	await shot("update-local")
+	put(0,"example/Aufstieg")
+	put(1,key)
+	ck("check")
+	verify(not u.busy and u.phase=="error" and u.credential.is_empty(),"Kein Token für Fremdprojekte")
+
 func options_test(resume):
 	var g=game
 	g.set_process(false)
@@ -651,7 +716,8 @@ func options_test(resume):
 	ck("settings")
 	ck("updates")
 	await shot("update")
-	verify(g.screen=="updates" and not u.busy and u.repo=="","Offline-Start")
+	verify(g.screen=="updates" and not u.busy and u.repo==u.DEFAULT,"Offline-Start")
+	await private_updates(u)
 	for bad in ["",".././../","https://example.com/abc/def","file:///data","g/a?f=2","g/a#token","https://github.com/x/y/releases","api:password@github.com","x/y/..","test\\bad","x/..","a/."]:
 		verify(u.repository(bad)=="","Ungültige Adresse")
 	for good in ["example/Aufstieg","https://github.com/example/Aufstieg/","example/Aufstieg.git"]:

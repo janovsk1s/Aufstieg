@@ -1,0 +1,5912 @@
+{
+	"0": {
+		"de": [
+			[
+				"Zwischen welchen zwei benachbarten ganzen Zahlen liegt √20? Gib die kleinere ein.",
+				"4",
+				"4² = 16 < 20 < 25 = 5² → 4 < √20 < 5"
+			],
+			[
+				"Nenne die kleinste ganze Zahl, die größer ist als −√30.",
+				"-5",
+				"25 < 30 < 36 → −6 < −√30 < −5"
+			],
+			[
+				"Schreibe 0,375 als vollständig gekürzten Bruch. Gib nur den Nenner ein.",
+				"8",
+				"375/1000 = 3/8"
+			],
+			[
+				"Welcher Menge gehört −12 zuerst an, wenn du ℕ, ℤ, ℚ und ℝ in dieser Reihenfolge prüfst? Tippe N, Z, Q oder R.",
+				"Z~ℤ",
+				"−12 ∉ ℕ, −12 ∈ ℤ ⊂ ℚ ⊂ ℝ"
+			],
+			[
+				"Welche ist die kleinste der Mengen N, Z, Q, R, die √11 enthält? Ein Buchstabe.",
+				"R~ℝ",
+				"11 ist keine Quadratzahl. √11 ist irrational und reell."
+			]
+		],
+		"en": [
+			[
+				"Which two consecutive integers bracket √20? Enter the smaller.",
+				"4",
+				"4² = 16 < 20 < 25 = 5² → 4 < √20 < 5"
+			],
+			[
+				"Enter the smallest integer greater than −√30.",
+				"-5",
+				"25 < 30 < 36 → −6 < −√30 < −5"
+			],
+			[
+				"Write 0.375 in lowest terms. Enter only the denominator.",
+				"8",
+				"375/1000 = 3/8"
+			],
+			[
+				"Check N, Z, Q, R in that order. Which is the first set containing −12? Type one letter.",
+				"Z~ℤ",
+				"−12 ∉ ℕ, −12 ∈ ℤ ⊂ ℚ ⊂ ℝ"
+			],
+			[
+				"Which is the smallest of N, Z, Q, R containing √11? Enter one letter.",
+				"R~ℝ",
+				"11 is not a perfect square. Its square root is real and irrational."
+			]
+		]
+	},
+	"1": {
+		"de": [
+			[
+				"Schreibe 56000 als 5,6 × 10ⁿ. Wie groß ist n?",
+				"4",
+				"5,6 × 10000 = 5,6 × 10⁴"
+			],
+			[
+				"Welche Zehnerpotenz braucht 0,000072 als 7,2 × 10ⁿ? Gib n ein.",
+				"-5",
+				"7,2 ÷ 100000 = 7,2 × 10⁻⁵"
+			],
+			[
+				"Eine Strecke misst 3,04 × 10⁻³ m. Gib die Dezimalzahl in m ein.",
+				"0.00304",
+				"3,04 ÷ 1000 = 0,00304 m"
+			],
+			[
+				"Schreibe −8300000 als a × 10⁶. Welches a?",
+				"-8.3",
+				"−8300000 ÷ 1000000 = −8,3"
+			],
+			[
+				"(6 × 10⁴) × (4 × 10³) = 2,4 × 10ⁿ. Welches n?",
+				"8",
+				"24 × 10⁷ = 2,4 × 10⁸"
+			]
+		],
+		"en": [
+			[
+				"Write 56000 as 5.6 × 10ⁿ. Find n.",
+				"4",
+				"5.6 × 10000 = 5.6 × 10⁴"
+			],
+			[
+				"Write 0.000072 as 7.2 × 10ⁿ. Enter n.",
+				"-5",
+				"7.2 ÷ 100000 = 7.2 × 10⁻⁵"
+			],
+			[
+				"A distance is 3.04 × 10⁻³ m. Enter the decimal in metres.",
+				"0.00304",
+				"3.04 ÷ 1000 = 0.00304 m"
+			],
+			[
+				"Write −8300000 as a × 10⁶. Find a.",
+				"-8.3",
+				"−8300000 ÷ 1000000 = −8.3"
+			],
+			[
+				"(6 × 10⁴) × (4 × 10³) = 2.4 × 10ⁿ. Find n.",
+				"8",
+				"24 × 10⁷ = 2.4 × 10⁸"
+			]
+		]
+	},
+	"2": {
+		"de": [
+			[
+				"Wie viele Zentimeter sind 2,35 m?",
+				"235",
+				"2,35 × 100 = 235 cm"
+			],
+			[
+				"Ein Boden hat 1,2 m². Fläche in cm²?",
+				"12000",
+				"1,2 × 100² = 12000 cm²"
+			],
+			[
+				"0,08 m³ Wasser sind wie viele Liter?",
+				"80",
+				"0,08 × 1000 = 80 l"
+			],
+			[
+				"Eine Bahn fährt 72 km/h. Geschwindigkeit in m/s?",
+				"20",
+				"72000 m ÷ 3600 s = 20 m/s"
+			],
+			[
+				"Eine Pumpe fördert 0,6 l pro Sekunde. Liter pro Stunde?",
+				"2160",
+				"0,6 × 60 × 60 = 2160 l/h"
+			]
+		],
+		"en": [
+			[
+				"How many centimetres are in 2.35 m?",
+				"235",
+				"2.35 × 100 = 235 cm"
+			],
+			[
+				"A floor has area 1.2 m². Area in cm²?",
+				"12000",
+				"1.2 × 100² = 12000 cm²"
+			],
+			[
+				"How many litres of water are in 0.08 m³?",
+				"80",
+				"0.08 × 1000 = 80 l"
+			],
+			[
+				"A train travels at 72 km/h. Speed in m/s?",
+				"20",
+				"72000 m ÷ 3600 s = 20 m/s"
+			],
+			[
+				"A pump supplies 0.6 litres per second. How many litres per hour?",
+				"2160",
+				"0.6 × 60 × 60 = 2160 l/h"
+			]
+		]
+	},
+	"3": {
+		"de": [
+			[
+				"Runde 18,476 auf Hundertstel.",
+				"18.48",
+				"18,476 → 18,48"
+			],
+			[
+				"53 Bleche, 8 je Kiste. Wie viele Kisten brauchst du mindestens?",
+				"7",
+				"6 × 8 = 48 < 53 ≤ 56 = 7 × 8"
+			],
+			[
+				"Du hast 40 €. Eine Karte kostet 6,30 €. Wie viele ganze Karten kannst du kaufen?",
+				"6",
+				"6 × 6,30 = 37,80 ≤ 40 < 44,10 = 7 × 6,30"
+			],
+			[
+				"Runde −7,85 kaufmännisch auf Zehntel, bei genau 5 vom Nullpunkt weg.",
+				"-7.9",
+				"−7,85 → −7,9"
+			],
+			[
+				"Ein Drittel von 10 wird mit 3 multipliziert. Runde erst das Endergebnis auf Cent. Wie viele Euro?",
+				"10",
+				"(10 ÷ 3) × 3 = 10,00 € ≠ 3,33 × 3"
+			]
+		],
+		"en": [
+			[
+				"Round 18.476 to the nearest hundredth.",
+				"18.48",
+				"18.476 → 18.48"
+			],
+			[
+				"53 sheets, 8 to a box. Minimum number of boxes?",
+				"7",
+				"6 × 8 = 48 < 53 ≤ 56 = 7 × 8"
+			],
+			[
+				"Your budget is €40. Tickets cost €6.30 each. Maximum number of whole tickets?",
+				"6",
+				"6 × 6.30 = 37.80 ≤ 40 < 44.10 = 7 × 6.30"
+			],
+			[
+				"Round −7.85 to tenths, taking ties away from zero.",
+				"-7.9",
+				"−7.85 → −7.9"
+			],
+			[
+				"Multiply one third of €10 by 3. Round only the final result to cents. How many euros?",
+				"10",
+				"(10 ÷ 3) × 3 = 10.00 € ≠ 3.33 × 3"
+			]
+		]
+	},
+	"4": {
+		"de": [
+			[
+				"Wie viel Euro sind 15 % von 80 €?",
+				"12",
+				"0,15 × 80 = 12 €"
+			],
+			[
+				"Nach 25 % Rabatt zahlst du 90 €. Ursprünglicher Preis in Euro?",
+				"120",
+				"90 ÷ (1 − 0,25) = 90 ÷ 0,75 = 120 €"
+			],
+			[
+				"Ein Betrag steigt von 48 € auf 60 €. Um wie viel Prozent?",
+				"25",
+				"(60 − 48) ÷ 48 × 100 = 25 %"
+			],
+			[
+				"Die Gebühr beträgt 8 ‰ von 2500 €. Wie viel Euro sind das?",
+				"20",
+				"8 ÷ 1000 × 2500 = 20 €"
+			],
+			[
+				"Erst +20 %, dann −20 % auf 100 €. Endpreis in Euro?",
+				"96",
+				"100 × 1,2 × 0,8 = 96 €"
+			]
+		],
+		"en": [
+			[
+				"How many euros are 15% of €80?",
+				"12",
+				"0.15 × 80 = 12 €"
+			],
+			[
+				"You pay €90 after a 25% discount. Original price in euros?",
+				"120",
+				"90 ÷ (1 − 0.25) = 90 ÷ 0.75 = 120 €"
+			],
+			[
+				"An amount rises from €48 to €60. Percentage increase?",
+				"25",
+				"(60 − 48) ÷ 48 × 100 = 25 %"
+			],
+			[
+				"A fee is 8 per thousand of €2500. Fee in euros?",
+				"20",
+				"8 ÷ 1000 × 2500 = 20 €"
+			],
+			[
+				"Start at €100. Increase by 20%, then decrease by 20%. Final price in euros?",
+				"96",
+				"100 × 1.2 × 0.8 = 96 €"
+			]
+		]
+	},
+	"5": {
+		"de": [
+			[
+				"Wie groß ist der Abstand zwischen −2 und 5 auf der Zahlengeraden?",
+				"7",
+				"abs(−2 − 5) = abs(−7) = 7"
+			],
+			[
+				"abs(x − 12) ≤ 0,4. Welcher kleinste Wert ist erlaubt?",
+				"11.6",
+				"12 − 0,4 = 11,6 ≤ x ≤ 12,4"
+			],
+			[
+				"Ein Maß darf von 3,50 cm höchstens 0,08 cm abweichen. Größtes Maß in cm?",
+				"3.58",
+				"3,50 + 0,08 = 3,58 cm"
+			],
+			[
+				"Welche kleinere Lösung hat abs(x + 4) = 3?",
+				"-7",
+				"x + 4 = ±3 → x = −7, −1"
+			],
+			[
+				"Das zulässige Intervall ist [5,7]. Welche Toleranz r gehört zu abs(x − 6) ≤ r?",
+				"1",
+				"(7 − 5) ÷ 2 = 1"
+			]
+		],
+		"en": [
+			[
+				"What is the distance from −2 to 5 on a number line?",
+				"7",
+				"abs(−2 − 5) = abs(−7) = 7"
+			],
+			[
+				"abs(x − 12) ≤ 0.4. What is the smallest allowed value?",
+				"11.6",
+				"12 − 0.4 = 11.6 ≤ x ≤ 12.4"
+			],
+			[
+				"A length may differ from 3.50 cm by at most 0.08 cm. Maximum length in cm?",
+				"3.58",
+				"3.50 + 0.08 = 3.58 cm"
+			],
+			[
+				"Find the smaller solution of abs(x + 4) = 3.",
+				"-7",
+				"x + 4 = ±3 → x = −7, −1"
+			],
+			[
+				"The interval is [5,7]. What tolerance r gives abs(x − 6) ≤ r?",
+				"1",
+				"(7 − 5) ÷ 2 = 1"
+			]
+		]
+	},
+	"6": {
+		"de": [
+			[
+				"Welcher konstante Summand entsteht beim Ausmultiplizieren von 3(x − 5)?",
+				"-15",
+				"3x + 3 × (−5) = 3x − 15"
+			],
+			[
+				"Für welches x ist (x² − 16)/(x + 4) auch nach dem Kürzen ausgeschlossen?",
+				"-4",
+				"x + 4 = 0 → x = −4. (x − 4)(x + 4)/(x + 4) = x − 4, x ≠ −4"
+			],
+			[
+				"Fasse 5a − 2(a + 4) zusammen. Faktor vor a?",
+				"3",
+				"5a − 2a − 8 = 3a − 8"
+			],
+			[
+				"Kürze (6x² + 9x)/(3x) für x ≠ 0. Was ergibt sich bei x = 4?",
+				"11",
+				"3x(2x + 3)/(3x) = 2x + 3 → 8 + 3 = 11"
+			],
+			[
+				"Welchen Koeffizienten hat x im ausmultiplizierten Term (x − 7)(x + 2)?",
+				"-5",
+				"x² + 2x − 7x − 14 = x² − 5x − 14"
+			]
+		],
+		"en": [
+			[
+				"What is the constant term after expanding 3(x − 5)?",
+				"-15",
+				"3x + 3 × (−5) = 3x − 15"
+			],
+			[
+				"Which x must stay excluded when simplifying (x² − 16)/(x + 4)?",
+				"-4",
+				"x + 4 = 0 → x = −4. (x − 4)(x + 4)/(x + 4) = x − 4, x ≠ −4"
+			],
+			[
+				"Simplify 5a − 2(a + 4). Coefficient of a?",
+				"3",
+				"5a − 2a − 8 = 3a − 8"
+			],
+			[
+				"Simplify (6x² + 9x)/(3x) for x ≠ 0. Value at x = 4?",
+				"11",
+				"3x(2x + 3)/(3x) = 2x + 3 → 8 + 3 = 11"
+			],
+			[
+				"Find the coefficient of x in the expansion of (x − 7)(x + 2).",
+				"-5",
+				"x² + 2x − 7x − 14 = x² − 5x − 14"
+			]
+		]
+	},
+	"7": {
+		"de": [
+			[
+				"x³ × x⁴ = xⁿ für alle x > 0. Wie groß ist n?",
+				"7",
+				"3 + 4 = 7"
+			],
+			[
+				"Welchen Dezimalwert hat 2⁻³?",
+				"0.125",
+				"2⁻³ = 1/2³ = 1/8 = 0,125"
+			],
+			[
+				"Berechne 16^(3/4).",
+				"8",
+				"16^(3/4) = (⁴√16)³ = 2³ = 8"
+			],
+			[
+				"(x³)⁴ / x⁵ = xⁿ für alle x > 0. Gib n an.",
+				"7",
+				"3 × 4 − 5 = 12 − 5 = 7"
+			],
+			[
+				"Wie viel ist 25^(−1/2)?",
+				"0.2~1/5",
+				"25^(−1/2) = 1/√25 = 1/5 = 0,2"
+			]
+		],
+		"en": [
+			[
+				"x³ × x⁴ = xⁿ for all positive x. Find n.",
+				"7",
+				"3 + 4 = 7"
+			],
+			[
+				"Give 2⁻³ as a decimal.",
+				"0.125",
+				"2⁻³ = 1/2³ = 1/8 = 0.125"
+			],
+			[
+				"Evaluate 16^(3/4).",
+				"8",
+				"16^(3/4) = (⁴√16)³ = 2³ = 8"
+			],
+			[
+				"(x³)⁴ / x⁵ = xⁿ for all positive x. Find n.",
+				"7",
+				"3 × 4 − 5 = 12 − 5 = 7"
+			],
+			[
+				"Evaluate 25^(−1/2).",
+				"0.2~1/5",
+				"25^(−1/2) = 1/√25 = 1/5 = 0.2"
+			]
+		]
+	},
+	"8": {
+		"de": [
+			[
+				"log₂(32) fragt nach welchem Exponenten?",
+				"5",
+				"2⁵ = 32 → log₂(32) = 5"
+			],
+			[
+				"Berechne log₁₀(0,001).",
+				"-3",
+				"10⁻³ = 0,001"
+			],
+			[
+				"Wie viel ist log₃(81) − log₃(9)?",
+				"2",
+				"log₃(81/9) = log₃(9) = 2"
+			],
+			[
+				"Wenn log₂(a) = 4, welchen Wert hat log₂(a³)?",
+				"12",
+				"log₂(a³) = 3 log₂(a) = 3 × 4 = 12"
+			],
+			[
+				"Die positive Basis b erfüllt log_b(125) = 3. Finde b.",
+				"5",
+				"b³ = 125 → b = 5"
+			]
+		],
+		"en": [
+			[
+				"Which exponent is log₂(32)?",
+				"5",
+				"2⁵ = 32 → log₂(32) = 5"
+			],
+			[
+				"Evaluate log₁₀(0.001).",
+				"-3",
+				"10⁻³ = 0.001"
+			],
+			[
+				"Work out log₃(81) − log₃(9).",
+				"2",
+				"log₃(81/9) = log₃(9) = 2"
+			],
+			[
+				"If log₂(a) = 4, find log₂(a³).",
+				"12",
+				"log₂(a³) = 3 log₂(a) = 3 × 4 = 12"
+			],
+			[
+				"A positive base b satisfies log_b(125) = 3. Find b.",
+				"5",
+				"b³ = 125 → b = 5"
+			]
+		]
+	},
+	"9": {
+		"de": [
+			[
+				"Löse 4x + 3 = 19 nach x.",
+				"4",
+				"4x = 16 → x = 16 ÷ 4 = 4"
+			],
+			[
+				"Finde x aus 5 − 3x = 20.",
+				"-5",
+				"−3x = 15 → x = 15 ÷ (−3) = −5"
+			],
+			[
+				"Ein Taxi kostet 5 € plus 2,50 € pro km. Wie viele km kosten zusammen 22,50 €?",
+				"7",
+				"(22,50 − 5) ÷ 2,50 = 17,50 ÷ 2,50 = 7 km"
+			],
+			[
+				"Löse 2(x − 3) = 5x + 9.",
+				"-5",
+				"2x − 6 = 5x + 9 → −15 = 3x → x = −5"
+			],
+			[
+				"Eine Bestellung kostet 9 € Versand und 6 € je Buch. Wie viele Bücher für insgesamt 75 €?",
+				"11",
+				"6x + 9 = 75 → 6x = 66 → x = 11"
+			]
+		],
+		"en": [
+			[
+				"Solve 4x + 3 = 19 for x.",
+				"4",
+				"4x = 16 → x = 16 ÷ 4 = 4"
+			],
+			[
+				"Find x if 5 − 3x = 20.",
+				"-5",
+				"−3x = 15 → x = 15 ÷ (−3) = −5"
+			],
+			[
+				"A taxi charges €5 plus €2.50 per km. How many km give a total of €22.50?",
+				"7",
+				"(22.50 − 5) ÷ 2.50 = 17.50 ÷ 2.50 = 7 km"
+			],
+			[
+				"Solve 2(x − 3) = 5x + 9.",
+				"-5",
+				"2x − 6 = 5x + 9 → −15 = 3x → x = −5"
+			],
+			[
+				"An order costs €9 for shipping and €6 per book. How many books cost €75 including shipping?",
+				"11",
+				"6x + 9 = 75 → 6x = 66 → x = 11"
+			]
+		]
+	},
+	"10": {
+		"de": [
+			[
+				"Ein Prisma hat 18 cm² Grundfläche und 7 cm Höhe. Volumen in cm³?",
+				"126",
+				"V = 18 × 7 = 126 cm³"
+			],
+			[
+				"Eine Pyramide steht auf einem Quadrat mit Seite 6 m. Höhe 5 m. Volumen in m³?",
+				"60",
+				"G = 6² = 36 → V = 36 × 5 ÷ 3 = 60 m³"
+			],
+			[
+				"Ein Kegel mit r = 2 cm und h = 9 cm hat Volumen aπ cm³. Welches a?",
+				"12",
+				"V = π × 2² × 9 ÷ 3 = 12π cm³"
+			],
+			[
+				"Kugeldurchmesser 10 cm. Die Oberfläche beträgt aπ cm². Welches a?",
+				"100",
+				"r = 10 ÷ 2 = 5 → 4π × 5² = 100π cm²"
+			],
+			[
+				"Ein Behälter ist ein Quader mit Innenmaßen 50 × 20 × 30 cm. Wie viele Liter passen hinein?",
+				"30",
+				"50 × 20 × 30 = 30000 cm³ → 30000 ÷ 1000 = 30 l"
+			]
+		],
+		"en": [
+			[
+				"A prism has a base area of 18 cm² and height 7 cm. Volume in cm³?",
+				"126",
+				"V = 18 × 7 = 126 cm³"
+			],
+			[
+				"A pyramid has a square base of side 6 m and height 5 m. Volume in m³?",
+				"60",
+				"G = 6² = 36 → V = 36 × 5 ÷ 3 = 60 m³"
+			],
+			[
+				"A cone with r = 2 cm and h = 9 cm has volume aπ cm³. Find a.",
+				"12",
+				"V = π × 2² × 9 ÷ 3 = 12π cm³"
+			],
+			[
+				"A sphere is 10 cm across. Its surface area is aπ cm². Find a.",
+				"100",
+				"r = 10 ÷ 2 = 5 → 4π × 5² = 100π cm²"
+			],
+			[
+				"A rectangular tank measures 50 × 20 × 30 cm inside. Capacity in litres?",
+				"30",
+				"50 × 20 × 30 = 30000 cm³ → 30000 ÷ 1000 = 30 l"
+			]
+		]
+	},
+	"11": {
+		"de": [
+			[
+				"v = s/t. Für s = 90 km und v = 60 km/h, wie groß ist t in Stunden?",
+				"1.5",
+				"vt = s → t = s/v = 90/60 = 1,5 h"
+			],
+			[
+				"Ein Dreieck hat A = bh/2 = 42 cm² und b = 12 cm. Finde h in cm.",
+				"7",
+				"2A = bh → h = 2A/b = 84/12 = 7 cm"
+			],
+			[
+				"Bei konstantem V = πr²h verdreifachst du r. Durch welche Zahl musst du h teilen?",
+				"9",
+				"h = V/(πr²) → h₂/h₁ = 1/3² = 1/9"
+			],
+			[
+				"P = U × I. Ein Gerät hat 230 V und 460 W. Wie groß ist I in Ampere?",
+				"2",
+				"I = P/U = 460/230 = 2 A"
+			],
+			[
+				"Rechteckumfang U = 2(a + b) = 34 m. Bei a = 12 m ist b wie lang in m?",
+				"5",
+				"b = U/2 − a = 17 − 12 = 5 m"
+			]
+		],
+		"en": [
+			[
+				"v = s/t. With s = 90 km and v = 60 km/h, find t in hours.",
+				"1.5",
+				"vt = s → t = s/v = 90/60 = 1.5 h"
+			],
+			[
+				"A triangle has A = bh/2 = 42 cm² and b = 12 cm. Find h in cm.",
+				"7",
+				"2A = bh → h = 2A/b = 84/12 = 7 cm"
+			],
+			[
+				"You triple r at fixed V = πr²h. By what number must you divide h?",
+				"9",
+				"h = V/(πr²) → h₂/h₁ = 1/3² = 1/9"
+			],
+			[
+				"P = U × I. A device uses 460 W at 230 V. Find I in amperes.",
+				"2",
+				"I = P/U = 460/230 = 2 A"
+			],
+			[
+				"A rectangle has perimeter U = 2(a + b) = 34 m. With a = 12 m, find b in m.",
+				"5",
+				"b = U/2 − a = 17 − 12 = 5 m"
+			]
+		]
+	},
+	"12": {
+		"de": [
+			[
+				"x + y = 10 und x − y = 4. Finde x.",
+				"7",
+				"2x = 14 → x = 7"
+			],
+			[
+				"8 Tickets kosten 46 €. Kleine kosten 5 €, große 7 €. Wie viele große wurden gekauft?",
+				"3",
+				"5(8 − x) + 7x = 46 → 40 + 2x = 46 → x = 3"
+			],
+			[
+				"2a + b = 18 und a + b = 11. Finde b.",
+				"4",
+				"a = 18 − 11 = 7 → b = 11 − 7 = 4"
+			],
+			[
+				"Auf 14 Räder kommen 5 Fahrzeuge mit je zwei oder vier Rädern. Wie viele haben vier Räder?",
+				"2",
+				"4x + 2(5 − x) = 14 → 2x = 4 → x = 2"
+			],
+			[
+				"Löse y = 2x − 1 und 3x + y = 19. Gib y ein.",
+				"7",
+				"3x + 2x − 1 = 19 → x = 4 → y = 7"
+			]
+		],
+		"en": [
+			[
+				"x + y = 10 and x − y = 4. Find x.",
+				"7",
+				"2x = 14 → x = 7"
+			],
+			[
+				"8 tickets cost €46. Small ones are €5 and large ones €7. How many large tickets?",
+				"3",
+				"5(8 − x) + 7x = 46 → 40 + 2x = 46 → x = 3"
+			],
+			[
+				"2a + b = 18 and a + b = 11. Find b.",
+				"4",
+				"a = 18 − 11 = 7 → b = 11 − 7 = 4"
+			],
+			[
+				"Five vehicles with either two or four wheels have 14 wheels altogether. How many have four wheels?",
+				"2",
+				"4x + 2(5 − x) = 14 → 2x = 4 → x = 2"
+			],
+			[
+				"Solve y = 2x − 1 and 3x + y = 19. Enter y.",
+				"7",
+				"3x + 2x − 1 = 19 → x = 4 → y = 7"
+			]
+		]
+	},
+	"13": {
+		"de": [
+			[
+				"x + y + z = 18, x + y = 11, x − y = 3. Finde z.",
+				"7",
+				"z = 18 − (x + y) = 18 − 11 = 7"
+			],
+			[
+				"a + b = 8, b + c = 9, a + c = 11. Finde b.",
+				"3",
+				"2b = 8 + 9 − 11 = 6 → b = 3"
+			],
+			[
+				"Drei Pakete wiegen zusammen 24 kg. B wiegt doppelt so viel wie A, C wiegt 4 kg mehr als A. Gewicht von A in kg?",
+				"5",
+				"a + 2a + (a + 4) = 24 → 4a = 20 → a = 5 kg"
+			],
+			[
+				"x + y + z = 15, 2x + y + z = 19, x + 3y + z = 27. Finde z.",
+				"5",
+				"x = 19 − 15 = 4, 2y = 27 − 15 = 12 → z = 15 − 4 − 6 = 5"
+			],
+			[
+				"Die Zeilen [1 1 0 ∣ 10], [0 1 1 ∣ 8] und [1 0 1 ∣ 6] betreffen x, y, z. Finde x.",
+				"4",
+				"(x + y) + (x + z) − (y + z) = 2x = 10 + 6 − 8 = 8 → x = 4"
+			]
+		],
+		"en": [
+			[
+				"x + y + z = 18, x + y = 11, x − y = 3. Find z.",
+				"7",
+				"z = 18 − (x + y) = 18 − 11 = 7"
+			],
+			[
+				"a + b = 8, b + c = 9, a + c = 11. Find b.",
+				"3",
+				"2b = 8 + 9 − 11 = 6 → b = 3"
+			],
+			[
+				"Three parcels weigh 24 kg. B weighs twice as much as A, C weighs 4 kg more than A. Mass of A in kg?",
+				"5",
+				"a + 2a + (a + 4) = 24 → 4a = 20 → a = 5 kg"
+			],
+			[
+				"x + y + z = 15, 2x + y + z = 19, x + 3y + z = 27. Find z.",
+				"5",
+				"x = 19 − 15 = 4, 2y = 27 − 15 = 12 → z = 15 − 4 − 6 = 5"
+			],
+			[
+				"Rows [1 1 0 ∣ 10], [0 1 1 ∣ 8] and [1 0 1 ∣ 6] refer to x, y, z. Find x.",
+				"4",
+				"(x + y) + (x + z) − (y + z) = 2x = 10 + 6 − 8 = 8 → x = 4"
+			]
+		]
+	},
+	"14": {
+		"de": [
+			[
+				"Wie groß ist die kleinere Lösung von x² = 36?",
+				"-6",
+				"x = ±√36 = ±6 → −6 < 6"
+			],
+			[
+				"x² − 7x + 10 = 0. Gib die größere Lösung ein.",
+				"5",
+				"(x − 2)(x − 5) = 0 → x = 2, 5"
+			],
+			[
+				"Ein Rechteck hat Seiten x und x + 4 in m, Fläche 45 m². Finde x in m.",
+				"5",
+				"x² + 4x − 45 = (x + 9)(x − 5) = 0, x > 0 → x = 5"
+			],
+			[
+				"Wie viele verschiedene reelle Lösungen hat 2x² + 4x + 5 = 0?",
+				"0",
+				"D = 4² − 4 × 2 × 5 = −24 < 0 → 0"
+			],
+			[
+				"Welche doppelte Lösung hat 9x² − 12x + 4 = 0? Bruch oder 3 Dezimalstellen.",
+				"2/3~0.667",
+				"(3x − 2)² = 0 → 3x = 2 → x = 2/3 ≈ 0,667"
+			]
+		],
+		"en": [
+			[
+				"What is the smaller solution of x² = 36?",
+				"-6",
+				"x = ±√36 = ±6 → −6 < 6"
+			],
+			[
+				"x² − 7x + 10 = 0. Enter the larger root.",
+				"5",
+				"(x − 2)(x − 5) = 0 → x = 2, 5"
+			],
+			[
+				"A rectangle has sides x and x + 4 in metres, area 45 m². Find x in m.",
+				"5",
+				"x² + 4x − 45 = (x + 9)(x − 5) = 0, x > 0 → x = 5"
+			],
+			[
+				"How many distinct real roots does 2x² + 4x + 5 = 0 have?",
+				"0",
+				"D = 4² − 4 × 2 × 5 = −24 < 0 → 0"
+			],
+			[
+				"Find the double root of 9x² − 12x + 4 = 0. Fraction or 3 decimal places.",
+				"2/3~0.667",
+				"(3x − 2)² = 0 → 3x = 2 → x = 2/3 ≈ 0.667"
+			]
+		]
+	},
+	"15": {
+		"de": [
+			[
+				"50 × 2ᵗ = 400. Gib t ein.",
+				"3",
+				"2ᵗ = 8 = 2³ → t = 3"
+			],
+			[
+				"Eine Menge halbiert sich alle 4 Stunden. Nach wie vielen Stunden bleiben 1/8?",
+				"12",
+				"1/8 = (1/2)³ → 3 × 4 = 12 h"
+			],
+			[
+				"100 × 1,05ᵗ = 150. Bestimme t auf zwei Dezimalstellen.",
+				"8.31",
+				"t = ln(1,5)/ln(1,05) ≈ 8,31"
+			],
+			[
+				"Eine Maschine ist nach t Jahren 3000 × 0,8ᵗ Euro wert. In wie vielen Jahren sind es 1920 €?",
+				"2",
+				"0,8ᵗ = 1920/3000 = 0,64 = 0,8² → t = 2"
+			],
+			[
+				"Ein Speicher wächst monatlich um 10 %. Nach wie vielen vollen Monaten hat er sich erstmals mindestens verdoppelt?",
+				"8",
+				"ln(2)/ln(1,1) ≈ 7,27 → 1,1⁷ < 2 < 1,1⁸"
+			]
+		],
+		"en": [
+			[
+				"50 × 2ᵗ = 400. Enter t.",
+				"3",
+				"2ᵗ = 8 = 2³ → t = 3"
+			],
+			[
+				"An amount halves every 4 hours. How many hours until 1/8 remains?",
+				"12",
+				"1/8 = (1/2)³ → 3 × 4 = 12 h"
+			],
+			[
+				"100 × 1.05ᵗ = 150. Find t to two decimal places.",
+				"8.31",
+				"t = ln(1.5)/ln(1.05) ≈ 8.31"
+			],
+			[
+				"A machine is worth 3000 × 0.8ᵗ euros after t years. When is it worth €1920?",
+				"2",
+				"0.8ᵗ = 1920/3000 = 0.64 = 0.8² → t = 2"
+			],
+			[
+				"A store grows by 10% each month. After how many full months will it first at least double?",
+				"8",
+				"ln(2)/ln(1.1) ≈ 7.27 → 1.1⁷ < 2 < 1.1⁸"
+			]
+		]
+	},
+	"16": {
+		"de": [
+			[
+				"Wie viele verschiedene Lösungen hat (x − 2)(x + 1) = 0 im Intervall [0; 5]?",
+				"1",
+				"Ein Faktor muss null sein. Die Lösungen sind 2 und −1. Nur 2 liegt zwischen 0 und 5."
+			],
+			[
+				"Ein Solver zeigt bei x³ − 9x = 0 nur x = 3. Größte negative Lösung?",
+				"-3",
+				"x(x − 3)(x + 3) = 0 → x = −3, 0, 3"
+			],
+			[
+				"Für sin(x) = 0,5 in [0°,360°] ist eine Lösung 30°. Welche zweite Lösung in Grad?",
+				"150",
+				"sin(180° − 30°) = sin(30°) → 150°"
+			],
+			[
+				"Wie viele echte Lösungen hat (x² − 1)/(x − 1) = 2? Beachte den Nenner.",
+				"0",
+				"x + 1 = 2 → x = 1, x − 1 = 0 → ∅"
+			],
+			[
+				"Löse x³ − 2 = 0 im Intervall [1,2] numerisch. Gib x auf drei Dezimalstellen an.",
+				"1.260",
+				"∛2 ≈ 1,259921 → 1,260. 1,260³ ≈ 2,000376"
+			]
+		],
+		"en": [
+			[
+				"How many distinct solutions of (x − 2)(x + 1) = 0 lie in [0, 5]?",
+				"1",
+				"One factor must be zero. The roots are 2 and −1. Only 2 lies in [0, 5]."
+			],
+			[
+				"A solver only shows x = 3 for x³ − 9x = 0. Largest negative solution?",
+				"-3",
+				"x(x − 3)(x + 3) = 0 → x = −3, 0, 3"
+			],
+			[
+				"For sin(x) = 0.5 on [0°,360°] one answer is 30°. Second answer in degrees?",
+				"150",
+				"sin(180° − 30°) = sin(30°) → 150°"
+			],
+			[
+				"How many valid roots does (x² − 1)/(x − 1) = 2 have? Check the denominator.",
+				"0",
+				"x + 1 = 2 → x = 1, x − 1 = 0 → ∅"
+			],
+			[
+				"Solve x³ − 2 = 0 numerically in [1,2]. Enter x to three decimal places.",
+				"1.260",
+				"∛2 ≈ 1.259921 → 1.260. 1.260³ ≈ 2.000376"
+			]
+		]
+	},
+	"17": {
+		"de": [
+			[
+				"Gegenkathete 5, Hypotenuse 10. Wie groß ist sin α?",
+				"0.5~1/2",
+				"sin α = 5/10 = 0,5"
+			],
+			[
+				"Eine 10 m lange Rampe steigt 5 m. Winkel zur Waagrechten in Grad?",
+				"30",
+				"sin α = 5/10 → α = arcsin(0,5) = 30°"
+			],
+			[
+				"Ein Weg steigt auf 100 m waagrecht um 12 m. Winkel in Grad auf eine Dezimalstelle?",
+				"6.8",
+				"tan α = 12/100 → α = arctan(0,12) ≈ 6,8°"
+			],
+			[
+				"Eine 12 m lange Strecke bildet 60° zur Waagrechten. Wie lang ist die waagrechte Projektion in m?",
+				"6",
+				"12 × cos(60°) = 12 × 0,5 = 6 m"
+			],
+			[
+				"Von einem Punkt auf ebenem Boden sieht man eine Mastspitze unter 45°. Der Fuß ist 17 m entfernt. Höhe in m?",
+				"17",
+				"h/17 = tan(45°) = 1 → h = 17 m"
+			]
+		],
+		"en": [
+			[
+				"Opposite side 5, hypotenuse 10. Find sin α.",
+				"0.5~1/2",
+				"sin α = 5/10 = 0.5"
+			],
+			[
+				"A ramp is 10 m long and rises 5 m. Angle to the horizontal in degrees?",
+				"30",
+				"sin α = 5/10 → α = arcsin(0.5) = 30°"
+			],
+			[
+				"A path rises 12 m for 100 m horizontally. Angle in degrees to one decimal place?",
+				"6.8",
+				"tan α = 12/100 → α = arctan(0.12) ≈ 6.8°"
+			],
+			[
+				"A 12 m segment makes a 60° angle to the horizontal. Horizontal projection in m?",
+				"6",
+				"12 × cos(60°) = 12 × 0.5 = 6 m"
+			],
+			[
+				"From ground level the angle up to a mast tip is 45°. The foot is 17 m away horizontally. Height in m?",
+				"17",
+				"h/17 = tan(45°) = 1 → h = 17 m"
+			]
+		]
+	},
+	"18": {
+		"de": [
+			[
+				"f(x) = 3x − 1. Was ist f(5)?",
+				"14",
+				"f(5) = 3 × 5 − 1 = 14"
+			],
+			[
+				"Welches kleinste reelle x ist für f(x) = √(x − 7) erlaubt?",
+				"7",
+				"x − 7 ≥ 0 → x ≥ 7"
+			],
+			[
+				"Eine Lieferung kostet 6 € bis einschließlich 2 kg, darüber 1,50 € je weiterem kg anteilig. Euro für 5 kg?",
+				"10.5",
+				"6 + (5 − 2) × 1,50 = 10,50 €"
+			],
+			[
+				"Für welchen x-Wert ergeben (1, 3), (2, 4), (3, 4), (2, 5) keine eindeutige Zuordnung?",
+				"2",
+				"2 → 4, 2 → 5, 4 ≠ 5"
+			],
+			[
+				"f(t) = 120 − 8t beschreibt Restwasser in Litern ab t = 0. Bei welchem t endet das Modell spätestens, wenn die Menge nie negativ ist?",
+				"15",
+				"120 − 8t ≥ 0 → 0 ≤ t ≤ 15"
+			]
+		],
+		"en": [
+			[
+				"f(x) = 3x − 1. Find f(5).",
+				"14",
+				"f(5) = 3 × 5 − 1 = 14"
+			],
+			[
+				"Smallest real x allowed for f(x) = √(x − 7)?",
+				"7",
+				"x − 7 ≥ 0 → x ≥ 7"
+			],
+			[
+				"Shipping is €6 up to 2 kg, plus €1.50 per extra kg, pro rata. Euros for 5 kg?",
+				"10.5",
+				"6 + (5 − 2) × 1.50 = 10.50 €"
+			],
+			[
+				"For which x do (1, 3), (2, 4), (3, 4), (2, 5) give conflicting outputs?",
+				"2",
+				"2 → 4, 2 → 5, 4 ≠ 5"
+			],
+			[
+				"f(t) = 120 − 8t models water left in litres from t = 0. Latest t before the model goes negative?",
+				"15",
+				"120 − 8t ≥ 0 → 0 ≤ t ≤ 15"
+			]
+		]
+	},
+	"19": {
+		"de": [
+			[
+				"Von (1, 9) nach (4, 3). Wie groß ist die Steigung mit Vorzeichen?",
+				"-2",
+				"Δy = 3 − 9 = −6, Δx = 4 − 1 = 3 → k = −6/3 = −2"
+			],
+			[
+				"Eine Gerade mit k = −3 geht durch (2, 5). Welchen Achsenabschnitt d hat sie?",
+				"11",
+				"5 = −3 × 2 + d → d = 5 + 6 = 11"
+			],
+			[
+				"Nach 3 min sind 68 l im Tank, nach 8 min noch 53 l. Änderung in Litern je Minute?",
+				"-3",
+				"(53 − 68)/(8 − 3) = −15/5 = −3 l/min"
+			],
+			[
+				"Eine lineare Gebühr beträgt 14 € für 2 h und 26 € für 5 h. Grundgebühr in Euro?",
+				"6",
+				"k = (26 − 14)/(5 − 2) = 4 → d = 14 − 2 × 4 = 6 €"
+			],
+			[
+				"Bei x = −2 ist y = 3, bei x = 4 ist y = 0. Bestimme k.",
+				"-0.5~-1/2",
+				"k = (0 − 3)/(4 − (−2)) = −3/6 = −0,5"
+			]
+		],
+		"en": [
+			[
+				"From (1, 9) to (4, 3). Find the signed slope.",
+				"-2",
+				"Δy = 3 − 9 = −6, Δx = 4 − 1 = 3 → k = −6/3 = −2"
+			],
+			[
+				"A line with k = −3 passes through (2, 5). What is its intercept d?",
+				"11",
+				"5 = −3 × 2 + d → d = 5 + 6 = 11"
+			],
+			[
+				"A tank holds 68 L at minute 3 and 53 L at minute 8. Signed change in litres per minute?",
+				"-3",
+				"(53 − 68)/(8 − 3) = −15/5 = −3 l/min"
+			],
+			[
+				"A linear charge is €14 for 2 h and €26 for 5 h. Base fee in euros?",
+				"6",
+				"k = (26 − 14)/(5 − 2) = 4 → d = 14 − 2 × 4 = 6 €"
+			],
+			[
+				"At x = −2, y = 3. At x = 4, y = 0. Find k.",
+				"-0.5~-1/2",
+				"k = (0 − 3)/(4 − (−2)) = −3/6 = −0.5"
+			]
+		]
+	},
+	"20": {
+		"de": [
+			[
+				"f(x) = 1/x. Bestimme f(−4).",
+				"-0.25~-1/4",
+				"1/(−4) = −1/4 = −0,25"
+			],
+			[
+				"Bei f(x) = √x ist f(x) = 7. Welche Eingabe x ist nötig?",
+				"49",
+				"√x = 7 → x = 7² = 49"
+			],
+			[
+				"Ein Modell y = 16/x² gilt für x > 0. Welcher Bruchteil von y bleibt, wenn x verdoppelt wird? Dezimalzahl.",
+				"0.25",
+				"16/(2x)² = (16/x²)/4 → 1/4 = 0,25"
+			],
+			[
+				"Bei f(x) = x³ ist f(−2) wie groß?",
+				"-8",
+				"(−2)³ = (−2) × (−2) × (−2) = −8"
+			],
+			[
+				"Die Zeit für eine feste Strecke ist T(v) = 120/v. Wie viel Prozent der alten Zeit bleiben bei dreifachem v > 0? Eine Dezimalstelle.",
+				"33.3",
+				"T(3v)/T(v) = 1/3 → 100/3 ≈ 33,3 %"
+			]
+		],
+		"en": [
+			[
+				"f(x) = 1/x. Find f(−4).",
+				"-0.25~-1/4",
+				"1/(−4) = −1/4 = −0.25"
+			],
+			[
+				"For f(x) = √x, which input x gives the output 7?",
+				"49",
+				"√x = 7 → x = 7² = 49"
+			],
+			[
+				"In y = 16/x² with x > 0, what fraction of y remains if x doubles? Give a decimal.",
+				"0.25",
+				"16/(2x)² = (16/x²)/4 → 1/4 = 0.25"
+			],
+			[
+				"For f(x) = x³, find f(−2).",
+				"-8",
+				"(−2)³ = (−2) × (−2) × (−2) = −8"
+			],
+			[
+				"Time for a fixed distance is T(v) = 120/v. What percentage of the original time remains at triple speed? One decimal place.",
+				"33.3",
+				"T(3v)/T(v) = 1/3 → 100/3 ≈ 33.3 %"
+			]
+		]
+	},
+	"21": {
+		"de": [
+			[
+				"f(x) = (x − 4)² + 2. x-Koordinate des Scheitels?",
+				"4",
+				"(x − 4)² = 0 → x = 4 → S(4, 2)"
+			],
+			[
+				"Ein Bogen hat h(x) = −3(x + 1)² + 12. Maximale Höhe?",
+				"12",
+				"(x + 1)² ≥ 0 → h(x) ≤ 12, h(−1) = 12"
+			],
+			[
+				"Finde die größere Nullstelle von f(x) = (x − 2)² − 9.",
+				"5",
+				"(x − 2)² = 9 → x = 2 ± 3 → −1, 5"
+			],
+			[
+				"Welchen Grad hat das Polynom (x − 2)²(x + 1)³?",
+				"5",
+				"x² × x³ = x⁵ → 2 + 3 = 5"
+			],
+			[
+				"Der Scheitel ist (3, −2), die Parabel geht durch (5, 6). Finde a in a(x − 3)² − 2.",
+				"2",
+				"6 = a(5 − 3)² − 2 → 8 = 4a → a = 2"
+			]
+		],
+		"en": [
+			[
+				"f(x) = (x − 4)² + 2. What is the vertex x-coordinate?",
+				"4",
+				"(x − 4)² = 0 → x = 4 → S(4, 2)"
+			],
+			[
+				"An arch follows h(x) = −3(x + 1)² + 12. Maximum height?",
+				"12",
+				"(x + 1)² ≥ 0 → h(x) ≤ 12, h(−1) = 12"
+			],
+			[
+				"Find the larger zero of f(x) = (x − 2)² − 9.",
+				"5",
+				"(x − 2)² = 9 → x = 2 ± 3 → −1, 5"
+			],
+			[
+				"What is the degree of the polynomial (x − 2)²(x + 1)³?",
+				"5",
+				"x² × x³ = x⁵ → 2 + 3 = 5"
+			],
+			[
+				"The vertex is (3, −2) and the parabola passes through (5, 6). Find a in a(x − 3)² − 2.",
+				"2",
+				"6 = a(5 − 3)² − 2 → 8 = 4a → a = 2"
+			]
+		]
+	},
+	"22": {
+		"de": [
+			[
+				"120 Einheiten wachsen je Schritt um 10 %. Wie viele nach zwei Schritten?",
+				"145.2",
+				"120 × 1,1² = 120 × 1,21 = 145,2"
+			],
+			[
+				"Ein Messwert fällt alle 6 Stunden auf die Hälfte. Anfangswert 360. Wert nach 18 h?",
+				"45",
+				"360 × 0,5^(18/6) = 360/8 = 45"
+			],
+			[
+				"T(t) = 18 + 64 × 0,5^(t/5) in °C. Welchem Wert nähert sich T auf lange Sicht?",
+				"18",
+				"0,5^(t/5) → 0 → 18 + 64 × 0 = 18 °C"
+			],
+			[
+				"Aus 200 werden in zwei gleichen Wachstumsschritten 242. Wachstumsrate pro Schritt in Prozent?",
+				"10",
+				"q = √(242/200) = 1,1 → (1,1 − 1) × 100 = 10 %"
+			],
+			[
+				"Eine Substanz verliert pro Tag 15 %. Halbwertszeit in Tagen auf zwei Dezimalstellen?",
+				"4.27",
+				"q = 0,85 → ln(0,5)/ln(0,85) ≈ 4,27"
+			]
+		],
+		"en": [
+			[
+				"120 units grow by 10% per step. How many after two steps?",
+				"145.2",
+				"120 × 1.1² = 120 × 1.21 = 145.2"
+			],
+			[
+				"A reading halves every 6 hours from 360. Reading at 18 h?",
+				"45",
+				"360 × 0.5^(18/6) = 360/8 = 45"
+			],
+			[
+				"T(t) = 18 + 64 × 0.5^(t/5) in °C. Which value does T approach in the long run?",
+				"18",
+				"0.5^(t/5) → 0 → 18 + 64 × 0 = 18 °C"
+			],
+			[
+				"200 grows to 242 in two identical growth steps. Percentage growth per step?",
+				"10",
+				"q = √(242/200) = 1.1 → (1.1 − 1) × 100 = 10 %"
+			],
+			[
+				"An amount shrinks by 15% each day. Half-life in days to two decimal places?",
+				"4.27",
+				"q = 0.85 → ln(0.5)/ln(0.85) ≈ 4.27"
+			]
+		]
+	},
+	"23": {
+		"de": [
+			[
+				"Die Folge 7, 11, 15, 19 folgt einem linearen Modell. Welcher Wert kommt danach?",
+				"23",
+				"11 − 7 = 15 − 11 = 19 − 15 = 4 → 19 + 4 = 23"
+			],
+			[
+				"Bei Messungen 5, 15, 45, 135 in gleichen Abständen passt ein exponentielles Modell ohne Verschiebung. Gib den Faktor ein.",
+				"3",
+				"15/5 = 45/15 = 135/45 = 3"
+			],
+			[
+				"Eine App hat 1000, 900 und 810 Nutzer in aufeinanderfolgenden Monaten. Prognose für den nächsten Monat bei konstantem Faktor?",
+				"729",
+				"900/1000 = 810/900 = 0,9 → 810 × 0,9 = 729"
+			],
+			[
+				"Ein Modell ergänzt alle 3 Tage 12 Stück. Start bei 25. Modellwert nach 15 Tagen?",
+				"85",
+				"15 ÷ 3 = 5 → 25 + 5 × 12 = 85"
+			],
+			[
+				"Gemessen werden 20, 40, 79. Das Modell verdoppelt ab 20. Wie groß ist beim dritten Wert die Abweichung Messwert minus Modell?",
+				"-1",
+				"20 × 2² = 80 → 79 − 80 = −1"
+			]
+		],
+		"en": [
+			[
+				"Readings 7, 11, 15, 19 follow a linear model. Next value?",
+				"23",
+				"11 − 7 = 15 − 11 = 19 − 15 = 4 → 19 + 4 = 23"
+			],
+			[
+				"Equally spaced readings 5, 15, 45, 135 fit an unshifted exponential model. Enter the factor.",
+				"3",
+				"15/5 = 45/15 = 135/45 = 3"
+			],
+			[
+				"An app has 1000, 900 and 810 users in successive months. Predict the next month at a constant factor.",
+				"729",
+				"900/1000 = 810/900 = 0.9 → 810 × 0.9 = 729"
+			],
+			[
+				"A model adds 12 items every 3 days, starting at 25. Predicted count after 15 days?",
+				"85",
+				"15 ÷ 3 = 5 → 25 + 5 × 12 = 85"
+			],
+			[
+				"Readings are 20, 40, 79. A model doubles from 20. Give observed minus predicted for reading three.",
+				"-1",
+				"20 × 2² = 80 → 79 − 80 = −1"
+			]
+		]
+	},
+	"24": {
+		"de": [
+			[
+				"Wann ist f(x) = 18 − 3x gleich null?",
+				"6",
+				"18 − 3x = 0 → 3x = 18 → x = 6"
+			],
+			[
+				"h(t) = 12t − 2t². Bei welchem t > 0 ist die Höhe null?",
+				"6",
+				"2t(6 − t) = 0 → t = 0, 6 → t > 0"
+			],
+			[
+				"Wie viele verschiedene Nullstellen hat f(x) = (x − 4)²(x + 1)?",
+				"2",
+				"x = 4 oder x = −1. Die doppelte Nullstelle 4 zählt als ein Ort."
+			],
+			[
+				"Die Gewinnfunktion G(x) = 7x − 112 erreicht bei welcher Stückzahl die Gewinnschwelle?",
+				"16",
+				"G(x) = 0 → 7x = 112 → x = 16"
+			],
+			[
+				"Welche Nullstelle hat x² − 9 im Intervall [−5; 0]?",
+				"-3",
+				"Aus x² = 9 folgen −3 und 3. Im Intervall [−5; 0] liegt nur −3."
+			]
+		],
+		"en": [
+			[
+				"Where is f(x) = 18 − 3x equal to zero?",
+				"6",
+				"18 − 3x = 0 → 3x = 18 → x = 6"
+			],
+			[
+				"h(t) = 12t − 2t². When is the height zero for t > 0?",
+				"6",
+				"2t(6 − t) = 0 → t = 0, 6 → t > 0"
+			],
+			[
+				"How many distinct zeros does f(x) = (x − 4)²(x + 1) have?",
+				"2",
+				"x = 4 or x = −1. The repeated root 4 counts as one location."
+			],
+			[
+				"At what quantity does the profit G(x) = 7x − 112 reach break-even?",
+				"16",
+				"G(x) = 0 → 7x = 112 → x = 16"
+			],
+			[
+				"Which zero of x² − 9 lies in [−5, 0]?",
+				"-3",
+				"Both −3 and 3 satisfy x² = 9. Only −3 lies in [−5, 0]."
+			]
+		]
+	},
+	"25": {
+		"de": [
+			[
+				"Wann kostet Tarif A = 5 + 2x so viel wie Tarif B = 17 + x? Gib x ein.",
+				"12",
+				"5 + 2x = 17 + x → x = 12"
+			],
+			[
+				"Für x ≥ 0 schneiden sich f(x) = x² und g(x) = 18 − x². Gib den y-Wert an.",
+				"9",
+				"2x² = 18 → x = 3 → y = 3² = 9"
+			],
+			[
+				"A hat 72 l und verliert 4 l/min. B hat 12 l und gewinnt 2 l/min. Gleicher Inhalt nach wie vielen Minuten?",
+				"10",
+				"72 − 4t = 12 + 2t → 60 = 6t → t = 10"
+			],
+			[
+				"Wie viele Schnittpunkte haben y = 3x + 2 und y = 3x − 4?",
+				"0",
+				"3x + 2 = 3x − 4 → 2 = −4 → ∅"
+			],
+			[
+				"Wo berühren sich y = x² und y = 6x − 9? Gib x ein.",
+				"3",
+				"x² − 6x + 9 = (x − 3)² = 0 → x = 3"
+			]
+		],
+		"en": [
+			[
+				"When do plans A = 5 + 2x and B = 17 + x cost the same? Enter x.",
+				"12",
+				"5 + 2x = 17 + x → x = 12"
+			],
+			[
+				"For x ≥ 0, f(x) = x² meets g(x) = 18 − x². Enter the y-coordinate.",
+				"9",
+				"2x² = 18 → x = 3 → y = 3² = 9"
+			],
+			[
+				"A holds 72 L and loses 4 L/min. B has 12 L and gains 2 L/min. Minutes until equal?",
+				"10",
+				"72 − 4t = 12 + 2t → 60 = 6t → t = 10"
+			],
+			[
+				"How many intersections do y = 3x + 2 and y = 3x − 4 have?",
+				"0",
+				"3x + 2 = 3x − 4 → 2 = −4 → ∅"
+			],
+			[
+				"Where do y = x² and y = 6x − 9 touch? Enter x.",
+				"3",
+				"x² − 6x + 9 = (x − 3)² = 0 → x = 3"
+			]
+		]
+	},
+	"26": {
+		"de": [
+			[
+				"E(12) = 144 €, K(12) = 105 €. Wie hoch ist der Gewinn in Euro?",
+				"39",
+				"G(12) = E(12) − K(12) = 144 − 105 = 39 €"
+			],
+			[
+				"K(x) = 40 + 2x + 0,01x³. Preis 8 € je Stück. Gewinn in Euro bei 10 verkauften Stück?",
+				"10",
+				"E = 80, K = 40 + 20 + 10 = 70 → G = 80 − 70 = 10 €"
+			],
+			[
+				"500 € wachsen zwei Jahre lang mit 4 % Zinseszins pro Jahr. Endbetrag in Euro?",
+				"540.8",
+				"500 × 1,04² = 540,80 €"
+			],
+			[
+				"Bei E(x) = 9x und K(x) = 80 + 5x ist der Gewinn erstmals bei welcher ganzen Stückzahl positiv?",
+				"21",
+				"4x − 80 > 0 → x > 20 → 21"
+			],
+			[
+				"Nach zwei Jahren mit je 10 % Zinseszins sind es 1210 €. Wie viel Euro waren es am Anfang?",
+				"1000",
+				"K₀ = 1210/1,1² = 1210/1,21 = 1000 €"
+			]
+		],
+		"en": [
+			[
+				"E(12) = €144 revenue, K(12) = €105 cost. Profit in euros?",
+				"39",
+				"G(12) = E(12) − K(12) = 144 − 105 = 39 €"
+			],
+			[
+				"K(x) = 40 + 2x + 0.01x³. Price €8 each. Profit in euros on 10 sales?",
+				"10",
+				"E = 80, K = 40 + 20 + 10 = 70 → G = 80 − 70 = 10 €"
+			],
+			[
+				"€500 earns 4% compound interest each year for two years. Final euros?",
+				"540.8",
+				"500 × 1.04² = 540.80 €"
+			],
+			[
+				"With E(x) = 9x and K(x) = 80 + 5x, what is the first whole quantity with positive profit?",
+				"21",
+				"4x − 80 > 0 → x > 20 → 21"
+			],
+			[
+				"After two years at 10% annual compound interest, the balance is €1210. Starting euros?",
+				"1000",
+				"K₀ = 1210/1.1² = 1210/1.21 = 1000 €"
+			]
+		]
+	},
+	"27": {
+		"de": [
+			[
+				"Bei 180° ist das Bogenmaß aπ. Was ist a?",
+				"1",
+				"180 × π/180 = π"
+			],
+			[
+				"3π/2 im Bogenmaß entspricht wie viel Grad?",
+				"270",
+				"(3π/2) × 180/π = 270°"
+			],
+			[
+				"Bestimme sin(210°).",
+				"-0.5~-1/2",
+				"210° = 180° + 30° → sin(210°) = −sin(30°) = −0,5"
+			],
+			[
+				"Welche positive Periode in Grad hat die Welle sin(3x) als kleinste?",
+				"120",
+				"3T = 360° → T = 120°"
+			],
+			[
+				"Ein Zeiger der Länge 6 bei 120° ab der positiven x-Achse hat welche x-Koordinate? Ursprung (0,0).",
+				"-3",
+				"x = 6 × cos(120°) = 6 × (−0,5) = −3"
+			]
+		],
+		"en": [
+			[
+				"180° equals aπ radians. Find a.",
+				"1",
+				"180 × π/180 = π"
+			],
+			[
+				"How many degrees is 3π/2 radians?",
+				"270",
+				"(3π/2) × 180/π = 270°"
+			],
+			[
+				"Find sin(210°).",
+				"-0.5~-1/2",
+				"210° = 180° + 30° → sin(210°) = −sin(30°) = −0.5"
+			],
+			[
+				"Smallest positive period in degrees for the wave sin(3x)?",
+				"120",
+				"3T = 360° → T = 120°"
+			],
+			[
+				"A pointer of length 6 starts at (0,0) and makes 120° from positive x. Find the tip’s x-coordinate.",
+				"-3",
+				"x = 6 × cos(120°) = 6 × (−0.5) = −3"
+			]
+		]
+	},
+	"28": {
+		"de": [
+			[
+				"Welchem Wert nähert sich 2x + 1 für x → 3?",
+				"7",
+				"lim (2x + 1) = 2 × 3 + 1 = 7"
+			],
+			[
+				"Welchen Grenzwert hat (x² − 16)/(x − 4) bei x → 4?",
+				"8",
+				"(x − 4)(x + 4)/(x − 4) = x + 4, x ≠ 4 → 8"
+			],
+			[
+				"Für x ≠ 2 sei f(x) = x² + 1. Welcher Wert f(2) macht f stetig?",
+				"5",
+				"lim f(x) = 2² + 1 = 5 → f(2) = 5"
+			],
+			[
+				"Für x < 1 gilt f(x) = 2x, ab x = 1 gilt f(x) = 7. Wie groß ist der Sprung rechts minus links bei 1?",
+				"5",
+				"7 − 2 × 1 = 5"
+			],
+			[
+				"Wohin strebt 4 + 30/x für x → +∞?",
+				"4",
+				"30/x → 0 → 4 + 0 = 4"
+			]
+		],
+		"en": [
+			[
+				"What does 2x + 1 approach as x → 3?",
+				"7",
+				"lim (2x + 1) = 2 × 3 + 1 = 7"
+			],
+			[
+				"Find the limit of (x² − 16)/(x − 4) as x → 4.",
+				"8",
+				"(x − 4)(x + 4)/(x − 4) = x + 4, x ≠ 4 → 8"
+			],
+			[
+				"For x ≠ 2 let f(x) = x² + 1. Which value f(2) makes f continuous?",
+				"5",
+				"lim f(x) = 2² + 1 = 5 → f(2) = 5"
+			],
+			[
+				"For x < 1, f(x) = 2x. From x = 1, f(x) = 7. Right limit minus left limit at 1?",
+				"5",
+				"7 − 2 × 1 = 5"
+			],
+			[
+				"What does 4 + 30/x approach as x → +∞?",
+				"4",
+				"30/x → 0 → 4 + 0 = 4"
+			]
+		]
+	},
+	"29": {
+		"de": [
+			[
+				"s(t) = t². Gib die mittlere Geschwindigkeit von t = 1 bis t = 3 ein.",
+				"4",
+				"(3² − 1²)/(3 − 1) = 8/2 = 4"
+			],
+			[
+				"f(x) = x². Was ist die momentane Steigung bei x = 5?",
+				"10",
+				"[(5 + h)² − 25]/h = 10 + h → 10"
+			],
+			[
+				"Eine Menge sinkt in 8 min von 50 auf 30 Liter. Mittlere Rate mit Vorzeichen in l/min?",
+				"-2.5",
+				"(30 − 50)/8 = −20/8 = −2,5 l/min"
+			],
+			[
+				"s(t) = 3t² in m, t in Sekunden. Geschwindigkeit genau bei t = 4 in m/s?",
+				"24",
+				"s′(t) = 6t → s′(4) = 24 m/s"
+			],
+			[
+				"Der Differenzenquotient an einer Stelle vereinfacht sich zu −6 + 2h für h ≠ 0. Wie groß ist die Ableitung dort?",
+				"-6",
+				"h → 0 → −6 + 2h → −6"
+			]
+		],
+		"en": [
+			[
+				"s(t) = t². Find average velocity from t = 1 to t = 3.",
+				"4",
+				"(3² − 1²)/(3 − 1) = 8/2 = 4"
+			],
+			[
+				"f(x) = x². Instantaneous slope at x = 5?",
+				"10",
+				"[(5 + h)² − 25]/h = 10 + h → 10"
+			],
+			[
+				"A volume falls from 50 to 30 litres in 8 min. Signed average rate in L/min?",
+				"-2.5",
+				"(30 − 50)/8 = −20/8 = −2.5 l/min"
+			],
+			[
+				"s(t) = 3t² metres, t in seconds. Velocity at exactly t = 4 in m/s?",
+				"24",
+				"s′(t) = 6t → s′(4) = 24 m/s"
+			],
+			[
+				"A difference quotient simplifies to −6 + 2h for h ≠ 0. Derivative at that point?",
+				"-6",
+				"h → 0 → −6 + 2h → −6"
+			]
+		]
+	},
+	"30": {
+		"de": [
+			[
+				"f(x) = 4x³ − 2x. Bestimme f′(1).",
+				"10",
+				"f′(x) = 12x² − 2 → f′(1) = 12 − 2 = 10"
+			],
+			[
+				"f(x) = (2x + 1)³. Finde die Steigung bei x = 1.",
+				"54",
+				"f′(x) = 3(2x + 1)² × 2 → 6 × 3² = 54"
+			],
+			[
+				"f(x) = x²(x + 3). Bestimme f′(2) mit der Produktregel.",
+				"24",
+				"f′(x) = 2x(x + 3) + x² → 4 × 5 + 4 = 24"
+			],
+			[
+				"f(x) = 7e^(−2x). Bestimme f′(0).",
+				"-14",
+				"f′(x) = −14e^(−2x) → −14e⁰ = −14"
+			],
+			[
+				"f(x) = (x + 2)e^(3x). Wie groß ist f′(0)?",
+				"7",
+				"f′(x) = e^(3x) + (x + 2)3e^(3x) → 1 + 2 × 3 = 7"
+			]
+		],
+		"en": [
+			[
+				"f(x) = 4x³ − 2x. Find f′(1).",
+				"10",
+				"f′(x) = 12x² − 2 → f′(1) = 12 − 2 = 10"
+			],
+			[
+				"f(x) = (2x + 1)³. Find the slope at x = 1.",
+				"54",
+				"f′(x) = 3(2x + 1)² × 2 → 6 × 3² = 54"
+			],
+			[
+				"Use the product rule to find f′(2) for f(x) = x²(x + 3).",
+				"24",
+				"f′(x) = 2x(x + 3) + x² → 4 × 5 + 4 = 24"
+			],
+			[
+				"f(x) = 7e^(−2x). Find f′(0).",
+				"-14",
+				"f′(x) = −14e^(−2x) → −14e⁰ = −14"
+			],
+			[
+				"f(x) = (x + 2)e^(3x). What is f′(0)?",
+				"7",
+				"f′(x) = e^(3x) + (x + 2)3e^(3x) → 1 + 2 × 3 = 7"
+			]
+		]
+	},
+	"31": {
+		"de": [
+			[
+				"Die Ableitung ist 2x − 8. Bei welchem x liegt das Minimum?",
+				"4",
+				"2x − 8 = 0 → x = 4, f″ = 2 > 0"
+			],
+			[
+				"f(x) = x³ − 12x. Gib die x-Koordinate des lokalen Maximums ein.",
+				"-2",
+				"f′ = 3x² − 12 = 0 → x = ±2. f″(−2) = −12 < 0"
+			],
+			[
+				"f(x) = x³ − 6x² + 3. Bei welchem x ist der Wendepunkt?",
+				"2",
+				"f″ = 6x − 12 = 0 → x = 2, f‴ = 6 ≠ 0"
+			],
+			[
+				"f(x) = x² auf [−3,2]. Wie groß ist der größte Funktionswert?",
+				"9",
+				"f(−3) = 9, f(0) = 0, f(2) = 4 → 9"
+			],
+			[
+				"Wie viele Wendepunkte hat f(x) = x⁴ auf ganz ℝ?",
+				"0",
+				"f″ = 12x² ≥ 0. Bei 0 wechselt die Krümmung nicht."
+			]
+		],
+		"en": [
+			[
+				"The derivative is 2x − 8. At which x is the minimum?",
+				"4",
+				"2x − 8 = 0 → x = 4, f″ = 2 > 0"
+			],
+			[
+				"f(x) = x³ − 12x. Find the x-coordinate of the local maximum.",
+				"-2",
+				"f′ = 3x² − 12 = 0 → x = ±2. f″(−2) = −12 < 0"
+			],
+			[
+				"f(x) = x³ − 6x² + 3. Find x at the inflection point.",
+				"2",
+				"f″ = 6x − 12 = 0 → x = 2, f‴ = 6 ≠ 0"
+			],
+			[
+				"f(x) = x² on [−3,2]. Find the maximum function value.",
+				"9",
+				"f(−3) = 9, f(0) = 0, f(2) = 4 → 9"
+			],
+			[
+				"How many inflection points does f(x) = x⁴ have on the real line?",
+				"0",
+				"f″ = 12x² ≥ 0. Concavity does not change at 0."
+			]
+		]
+	},
+	"32": {
+		"de": [
+			[
+				"F ist eine Stammfunktion von f(x) = 3x − 2. Wie groß ist F′(4)?",
+				"10",
+				"F′(4) = f(4) = 3 × 4 − 2 = 10"
+			],
+			[
+				"f(x) = x² − 4, F′ = f. Gib die positive x-Stelle an, an der F ein lokales Minimum hat.",
+				"2",
+				"F′(2) = 0, F″(2) = f′(2) = 4 > 0"
+			],
+			[
+				"Der Graph von f ist eine Gerade durch (1, 7) und (4, 1). Wie groß ist f′(10)?",
+				"-2",
+				"f′(x) = (1 − 7)/(4 − 1) = −2"
+			],
+			[
+				"F′ = f und f(x) = −x + 6. An welcher x-Stelle hat F eine waagrechte Tangente?",
+				"6",
+				"F′(x) = f(x) = 0 → −x + 6 = 0 → x = 6"
+			],
+			[
+				"F(x) = x³ + 7, f = F′. Berechne f′(2).",
+				"12",
+				"f(x) = 3x² → f′(x) = 6x → f′(2) = 12"
+			]
+		],
+		"en": [
+			[
+				"F is an antiderivative of f(x) = 3x − 2. Find F′(4).",
+				"10",
+				"F′(4) = f(4) = 3 × 4 − 2 = 10"
+			],
+			[
+				"f(x) = x² − 4 and F′ = f. At which positive x does F have a local minimum?",
+				"2",
+				"F′(2) = 0, F″(2) = f′(2) = 4 > 0"
+			],
+			[
+				"The graph of f is a line through (1, 7) and (4, 1). What is f′(10)?",
+				"-2",
+				"f′(x) = (1 − 7)/(4 − 1) = −2"
+			],
+			[
+				"F′ = f and f(x) = −x + 6. For what x is the tangent to F horizontal?",
+				"6",
+				"F′(x) = f(x) = 0 → −x + 6 = 0 → x = 6"
+			],
+			[
+				"F(x) = x³ + 7, f = F′. Calculate f′(2).",
+				"12",
+				"f(x) = 3x² → f′(x) = 6x → f′(2) = 12"
+			]
+		]
+	},
+	"33": {
+		"de": [
+			[
+				"Für F′(x) = 6x² gilt F(x) = ax³ + C. Welches a?",
+				"2",
+				"3a = 6 → a = 2"
+			],
+			[
+				"F′(x) = 4x und F(0) = 3. Finde F(2).",
+				"11",
+				"F(x) = 2x² + 3 → F(2) = 2 × 4 + 3 = 11"
+			],
+			[
+				"F′(x) = 3x² + 2, F(1) = 9. Gib die Integrationskonstante C in x³ + 2x + C an.",
+				"6",
+				"1 + 2 + C = 9 → C = 6"
+			],
+			[
+				"Geschwindigkeit v(t) = 6t in m/s und s(0) = 5 m. Ort nach 3 s in m?",
+				"32",
+				"s(t) = 3t² + 5 → s(3) = 27 + 5 = 32 m"
+			],
+			[
+				"F′(x) = 12x³ − 6x. F(0) = 0. Berechne F(−2).",
+				"36",
+				"F(x) = 3x⁴ − 3x² → 3 × 16 − 3 × 4 = 36"
+			]
+		],
+		"en": [
+			[
+				"For F′(x) = 6x², F(x) = ax³ + C. Find a.",
+				"2",
+				"3a = 6 → a = 2"
+			],
+			[
+				"F′(x) = 4x and F(0) = 3. Find F(2).",
+				"11",
+				"F(x) = 2x² + 3 → F(2) = 2 × 4 + 3 = 11"
+			],
+			[
+				"F′(x) = 3x² + 2 and F(1) = 9. Find C in x³ + 2x + C.",
+				"6",
+				"1 + 2 + C = 9 → C = 6"
+			],
+			[
+				"Velocity v(t) = 6t in m/s and s(0) = 5 m. Position in m after 3 s?",
+				"32",
+				"s(t) = 3t² + 5 → s(3) = 27 + 5 = 32 m"
+			],
+			[
+				"F′(x) = 12x³ − 6x. F(0) = 0. Find F(−2).",
+				"36",
+				"F(x) = 3x⁴ − 3x² → 3 × 16 − 3 × 4 = 36"
+			]
+		]
+	},
+	"34": {
+		"de": [
+			[
+				"3 l/min während 5 Minuten. Welchen Wert hat das Integral der Rate in Litern?",
+				"15",
+				"3 × (5 − 0) = 15 l"
+			],
+			[
+				"Berechne das Integral von 2x zwischen 1 und 4.",
+				"15",
+				"F(x) = x² → F(4) − F(1) = 16 − 1 = 15"
+			],
+			[
+				"Nähere die Fläche unter y = x auf [0,4] mit zwei gleich breiten Rechtecken an. Verwende linke Ränder.",
+				"4",
+				"Δx = 2 → 2 × 0 + 2 × 2 = 4"
+			],
+			[
+				"Ein Zufluss folgt f(t) = 3t² in l/min. Wie viel Liter kommen zwischen Minute 1 und 3 hinzu?",
+				"26",
+				"F(t) = t³ → 3³ − 1³ = 27 − 1 = 26 l"
+			],
+			[
+				"Eine Rate steigt linear von 4 auf 10 pro Stunde in 6 Stunden. Wie groß ist der gesamte Zuwachs?",
+				"42",
+				"(4 + 10) ÷ 2 × 6 = 7 × 6 = 42"
+			]
+		],
+		"en": [
+			[
+				"3 L/min for 5 minutes. Integral of the rate in litres?",
+				"15",
+				"3 × (5 − 0) = 15 l"
+			],
+			[
+				"Integrate 2x from 1 to 4.",
+				"15",
+				"F(x) = x² → F(4) − F(1) = 16 − 1 = 15"
+			],
+			[
+				"Estimate the area under y = x on [0,4] with two equal-width rectangles. Use left endpoints.",
+				"4",
+				"Δx = 2 → 2 × 0 + 2 × 2 = 4"
+			],
+			[
+				"Inflow is f(t) = 3t² in L/min. Litres added from minute 1 to minute 3?",
+				"26",
+				"F(t) = t³ → 3³ − 1³ = 27 − 1 = 26 l"
+			],
+			[
+				"A rate rises linearly from 4 to 10 per hour over 6 hours. Total increase?",
+				"42",
+				"(4 + 10) ÷ 2 × 6 = 7 × 6 = 42"
+			]
+		]
+	},
+	"35": {
+		"de": [
+			[
+				"Du gehst 8 m vor und 3 m zurück. Ortsänderung in Metern, vorwärts positiv?",
+				"5",
+				"8 + (−3) = 5 m"
+			],
+			[
+				"2 s lang +4 m/s, dann 3 s lang −2 m/s. Gesamter Weg in m?",
+				"14",
+				"2 × abs(4) + 3 × abs(−2) = 8 + 6 = 14 m"
+			],
+			[
+				"v(t) = t − 3 für t von 0 bis 6. Ortsänderung in Metern?",
+				"0",
+				"F(t) = t²/2 − 3t → F(6) − F(0) = 18 − 18 = 0 m"
+			],
+			[
+				"v(t) = 2t − 2 in m/s für 0 bis 3 s. Gesamte Weglänge in m?",
+				"5",
+				"v(1) = 0 → 1 × 2/2 + 2 × 4/2 = 1 + 4 = 5 m"
+			],
+			[
+				"Eine Pumpe liefert 4 min lang 3 l/min, dann fließen 5 min lang 2 l/min ab. Nettoänderung in Litern?",
+				"2",
+				"4 × 3 − 5 × 2 = 12 − 10 = +2 l"
+			]
+		],
+		"en": [
+			[
+				"You go 8 m forward and 3 m back. Signed displacement in metres, forward positive?",
+				"5",
+				"8 + (−3) = 5 m"
+			],
+			[
+				"Velocity is +4 m/s for 2 s, then −2 m/s for 3 s. Total distance in m?",
+				"14",
+				"2 × abs(4) + 3 × abs(−2) = 8 + 6 = 14 m"
+			],
+			[
+				"v(t) = t − 3 from 0 to 6. Signed displacement in metres?",
+				"0",
+				"F(t) = t²/2 − 3t → F(6) − F(0) = 18 − 18 = 0 m"
+			],
+			[
+				"v(t) = 2t − 2 in m/s from 0 to 3 s. Total distance in metres?",
+				"5",
+				"v(1) = 0 → 1 × 2/2 + 2 × 4/2 = 1 + 4 = 5 m"
+			],
+			[
+				"A pump adds 3 L/min for 4 min, then 2 L/min drains out for 5 min. Net change in litres?",
+				"2",
+				"4 × 3 − 5 × 2 = 12 − 10 = +2 l"
+			]
+		]
+	},
+	"36": {
+		"de": [
+			[
+				"Wie groß ist der Kreissektor für 25 % in Grad?",
+				"90",
+				"0,25 × 360° = 90°"
+			],
+			[
+				"Ein Sektor hat 144°. Wie viel Prozent stellt er dar?",
+				"40",
+				"144 ÷ 360 × 100 = 40 %"
+			],
+			[
+				"Eine Achse startet bei 90. Die Werte 95 und 100 ergeben sichtbare Balkenhöhen von 5 und 10. Tatsächlicher Anstieg von 95 auf 100 in Prozent, eine Dezimalstelle?",
+				"5.3",
+				"(100 − 95) ÷ 95 × 100 ≈ 5,3 %"
+			],
+			[
+				"Ein Kreis mit 240 Antworten zeigt 60° für eine Gruppe. Wie viele Antworten sind das?",
+				"40",
+				"240 × 60/360 = 40"
+			],
+			[
+				"Ein Anteil steigt von 18 % auf 27 %. Anstieg in Prozentpunkten?",
+				"9",
+				"27 − 18 = 9. Relativ sind es 9/18 = 50 %."
+			]
+		],
+		"en": [
+			[
+				"How many degrees represent 25% of a pie chart?",
+				"90",
+				"0.25 × 360° = 90°"
+			],
+			[
+				"A pie slice spans 144°. What percentage does it represent?",
+				"40",
+				"144 ÷ 360 × 100 = 40 %"
+			],
+			[
+				"An axis begins at 90. Values 95 and 100 appear as bars of height 5 and 10. Actual percentage increase from 95 to 100 to one decimal place?",
+				"5.3",
+				"(100 − 95) ÷ 95 × 100 ≈ 5.3 %"
+			],
+			[
+				"A pie of 240 replies gives one group 60°. How many replies is that?",
+				"40",
+				"240 × 60/360 = 40"
+			],
+			[
+				"A share rises from 18% to 27%. Increase in percentage points?",
+				"9",
+				"27 − 18 = 9. The relative increase is 9/18 = 50%."
+			]
+		]
+	},
+	"37": {
+		"de": [
+			[
+				"Bestimme den Median von 9, 2, 4, 7, 3.",
+				"4",
+				"2 < 3 < 4 < 7 < 9 → 4"
+			],
+			[
+				"Die gesamte Grundgesamtheit besteht aus 2, 4, 6, 8. Wie groß ist ihre Varianz mit Divisor n?",
+				"5",
+				"μ = 5 → (9 + 1 + 1 + 9)/4 = 5"
+			],
+			[
+				"Die Werte 1, 3, 5, 7, 9, 11, 13, 15 sind sortiert. Quartile sind die Mediane der beiden Hälften. Gib Q₃ − Q₁ ein.",
+				"8",
+				"Q₁ = (3 + 5)/2 = 4, Q₃ = (11 + 13)/2 = 12 → 12 − 4 = 8"
+			],
+			[
+				"Wie groß ist die Standardabweichung der Grundgesamtheit 3, 3, 7, 7 mit Divisor n?",
+				"2",
+				"μ = 5 → σ = √((4 + 4 + 4 + 4)/4) = 2"
+			],
+			[
+				"Fünf Wartezeiten haben im Mittel 12 min. Vier davon sind 5, 7, 12, 16 min. Welche fehlt?",
+				"20",
+				"5 × 12 − (5 + 7 + 12 + 16) = 60 − 40 = 20 min"
+			]
+		],
+		"en": [
+			[
+				"Find the median of 9, 2, 4, 7, 3.",
+				"4",
+				"2 < 3 < 4 < 7 < 9 → 4"
+			],
+			[
+				"A population consists of 2, 4, 6, 8. Find its population variance, dividing by n.",
+				"5",
+				"μ = 5 → (9 + 1 + 1 + 9)/4 = 5"
+			],
+			[
+				"Sorted values are 1, 3, 5, 7, 9, 11, 13, 15. Use the medians of the two halves as quartiles. Enter Q₃ − Q₁.",
+				"8",
+				"Q₁ = (3 + 5)/2 = 4, Q₃ = (11 + 13)/2 = 12 → 12 − 4 = 8"
+			],
+			[
+				"Population standard deviation of 3, 3, 7, 7, dividing by n?",
+				"2",
+				"μ = 5 → σ = √((4 + 4 + 4 + 4)/4) = 2"
+			],
+			[
+				"Five waiting times average 12 min. Four are 5, 7, 12, 16 min. Find the missing time in minutes.",
+				"20",
+				"5 × 12 − (5 + 7 + 12 + 16) = 60 − 40 = 20 min"
+			]
+		]
+	},
+	"38": {
+		"de": [
+			[
+				"Ein fairer Würfel zeigt gerade Zahlen mit welcher Wahrscheinlichkeit in Prozent?",
+				"50",
+				"{2, 4, 6} → 3/6 = 50 %"
+			],
+			[
+				"Die Chance auf einen Ausfall beträgt 0,08. Chance auf keinen Ausfall in Prozent?",
+				"92",
+				"1 − 0,08 = 0,92 = 92 %"
+			],
+			[
+				"Bei 80 Versuchen trifft eine Spielfigur 22-mal. Relative Trefferhäufigkeit in Prozent?",
+				"27.5",
+				"22/80 × 100 = 27,5 %"
+			],
+			[
+				"Zwei faire unabhängige Münzen. Wahrscheinlichkeit in Prozent für genau einmal Kopf?",
+				"50",
+				"KZ, ZK → 2/4 = 50 %"
+			],
+			[
+				"Eine gleichverteilte ganze Zahl von 1 bis 20 einschließlich wird gezogen. Chance auf ein Vielfaches von 4 in Prozent?",
+				"25",
+				"{4, 8, 12, 16, 20} → 5/20 = 25 %"
+			]
+		],
+		"en": [
+			[
+				"What percentage chance does a fair die have of showing an even number?",
+				"50",
+				"{2, 4, 6} → 3/6 = 50 %"
+			],
+			[
+				"Failure probability is 0.08. Percentage chance of no failure?",
+				"92",
+				"1 − 0.08 = 0.92 = 92 %"
+			],
+			[
+				"22 hits in 80 tries. Observed hit rate as a percentage?",
+				"27.5",
+				"22/80 × 100 = 27.5 %"
+			],
+			[
+				"Two independent fair coins. Percentage chance of exactly one head?",
+				"50",
+				"HT, TH → 2/4 = 50%"
+			],
+			[
+				"An integer is drawn uniformly from 1 to 20 inclusive. Percentage chance of a multiple of 4?",
+				"25",
+				"{4, 8, 12, 16, 20} → 5/20 = 25 %"
+			]
+		]
+	},
+	"39": {
+		"de": [
+			[
+				"Zwei unabhängige Trefferchancen 0,6 und 0,5. Wahrscheinlichkeit für beide in Prozent?",
+				"30",
+				"0,6 × 0,5 = 0,30 = 30 %"
+			],
+			[
+				"Drei rote, zwei blaue Lose. Zweimal ohne Zurücklegen. Chance auf zwei rote in Prozent?",
+				"30",
+				"3/5 × 2/4 = 6/20 = 30 %"
+			],
+			[
+				"4 helle, 1 dunkle Kugel. Zweimal mit Zurücklegen. Genau eine dunkle in Prozent?",
+				"32",
+				"1/5 × 4/5 + 4/5 × 1/5 = 8/25 = 32 %"
+			],
+			[
+				"Erst fällt mit 40 % Wahrscheinlichkeit Regen. Wenn es regnet, kommt der Bus mit 25 % Wahrscheinlichkeit zu spät. Chance für beides in Prozent?",
+				"10",
+				"P(R) × P(B nach R) = 0,40 × 0,25 = 0,10 = 10 %"
+			],
+			[
+				"Zwei unabhängige Versuche mit je 20 % Erfolg. Chance auf mindestens einen Erfolg in Prozent?",
+				"36",
+				"1 − 0,8 × 0,8 = 1 − 0,64 = 36 %"
+			]
+		],
+		"en": [
+			[
+				"Two independent chances of success are 0.6 and 0.5. Percentage chance of both?",
+				"30",
+				"0.6 × 0.5 = 0.30 = 30 %"
+			],
+			[
+				"Three red and two blue tickets. Draw twice without replacement. Percentage chance both are red?",
+				"30",
+				"3/5 × 2/4 = 6/20 = 30 %"
+			],
+			[
+				"4 light balls and 1 dark ball. Draw twice with replacement. Exactly one dark ball in percent?",
+				"32",
+				"1/5 × 4/5 + 4/5 × 1/5 = 8/25 = 32 %"
+			],
+			[
+				"Rain probability is 40%. If it rains, the bus has a 25% chance of being late. Percentage chance of rain and a late bus?",
+				"10",
+				"P(rain) × P(late given rain) = 0.40 × 0.25 = 0.10 = 10%"
+			],
+			[
+				"Two independent trials with 20% success each. Percentage chance of at least one success?",
+				"36",
+				"1 − 0.8 × 0.8 = 1 − 0.64 = 36 %"
+			]
+		]
+	},
+	"40": {
+		"de": [
+			[
+				"Bei 30 unabhängigen Versuchen mit p = 0,4 werden wie viele Treffer erwartet?",
+				"12",
+				"E(X) = np = 30 × 0,4 = 12"
+			],
+			[
+				"F(7) = 0,91, F(3) = 0,22. Für ganzzahliges X, wie groß ist P(4 ≤ X ≤ 7) in Prozent?",
+				"69",
+				"F(7) − F(4 − 1) = 0,91 − 0,22 = 0,69 = 69 %"
+			],
+			[
+				"Zehn unabhängige Anrufe mit p = 0,2. Chance auf keinen Treffer in Prozent auf eine Dezimalstelle?",
+				"10.7",
+				"0,8¹⁰ ≈ 0,107374 → 10,7 %"
+			],
+			[
+				"Fünf unabhängige faire Münzwürfe. Genau zweimal Kopf in Prozent?",
+				"31.25",
+				"Für die beiden Köpfe gibt es 5 × 4 ÷ 2 = 10 mögliche Positionen. Von 2⁵ = 32 gleich wahrscheinlichen Folgen passen 10. Das sind 31,25 %."
+			],
+			[
+				"X ist binomialverteilt mit n = 20, p = 0,3. Bestimme P(4 ≤ X ≤ 8) in Prozent auf eine Dezimalstelle.",
+				"78",
+				"F(8) − F(3) ≈ 0,88667 − 0,10709 ≈ 0,77958 → 78,0 %"
+			]
+		],
+		"en": [
+			[
+				"Expected successes in 30 independent trials with p = 0.4?",
+				"12",
+				"E(X) = np = 30 × 0.4 = 12"
+			],
+			[
+				"F(7) = 0.91, F(3) = 0.22. For integer X, find P(4 ≤ X ≤ 7) in percent.",
+				"69",
+				"F(7) − F(4 − 1) = 0.91 − 0.22 = 0.69 = 69 %"
+			],
+			[
+				"Ten independent calls with p = 0.2. Percentage chance of zero successes to one decimal place?",
+				"10.7",
+				"0.8¹⁰ ≈ 0.107374 → 10.7 %"
+			],
+			[
+				"Five independent fair coin tosses. Percentage chance of exactly two heads?",
+				"31.25",
+				"Choose two of five positions for heads. C(5, 2) = 5 × 4 ÷ 2 = 10. Of 2⁵ = 32 equally likely sequences, 10 qualify. That is 31.25%."
+			],
+			[
+				"X is binomial with n = 20, p = 0.3. Find P(4 ≤ X ≤ 8) in percent to one decimal place.",
+				"78",
+				"F(8) − F(3) ≈ 0.88667 − 0.10709 ≈ 0.77958 → 78.0 %"
+			]
+		]
+	},
+	"41": {
+		"de": [
+			[
+				"μ = 50, σ = 4. Welchen z-Wert hat x = 58?",
+				"2",
+				"z = (58 − 50)/4 = 2"
+			],
+			[
+				"Für eine Normalverteilung ist F(90) = 0,16 und F(110) = 0,84. Anteil zwischen 90 und 110 in Prozent?",
+				"68",
+				"(0,84 − 0,16) × 100 = 68 %"
+			],
+			[
+				"Eine Normalverteilung hat μ = 80, σ = 6. Für ein Quantil ist z = 1,5. Wie groß ist das Quantil x?",
+				"89",
+				"x = μ + zσ = 80 + 1,5 × 6 = 89"
+			],
+			[
+				"Eine Normalverteilung hat Mittelwert 14 und σ = 3. Wie viel Prozent liegen über 14?",
+				"50",
+				"Wegen der Symmetrie ist P(X > μ) = 1/2 = 50 %."
+			],
+			[
+				"Bei normalverteilten Zeiten mit μ = 120 und σ = 8 gehört zum 95-%-Quantil z ≈ 1,645. Gib die Zeit auf zwei Dezimalstellen an.",
+				"133.16",
+				"120 + 1,645 × 8 = 133,16"
+			]
+		],
+		"en": [
+			[
+				"Mean 50, standard deviation 4. What is the z-score for x = 58?",
+				"2",
+				"z = (58 − 50)/4 = 2"
+			],
+			[
+				"A normal distribution has F(90) = 0.16 and F(110) = 0.84. Percentage between 90 and 110?",
+				"68",
+				"(0.84 − 0.16) × 100 = 68 %"
+			],
+			[
+				"A normal distribution has mean 80, SD 6. A quantile has z = 1.5. Find the quantile x.",
+				"89",
+				"x = μ + zσ = 80 + 1.5 × 6 = 89"
+			],
+			[
+				"A normal distribution has mean 14 and SD 3. What percentage lies above 14?",
+				"50",
+				"Symmetry gives P(X > μ) = 1/2 = 50%."
+			],
+			[
+				"Normal times have mean 120 and SD 8. Use z ≈ 1.645 for the 95th percentile. Find the time to two decimal places.",
+				"133.16",
+				"120 + 1.645 × 8 = 133.16"
+			]
+		]
+	},
+	"42": {
+		"de": [
+			[
+				"18 Menschen lesen A, 12 lesen B, 7 lesen beide. Wie viele lesen mindestens eines?",
+				"23",
+				"18 + 12 − 7 = 23"
+			],
+			[
+				"Von 40 Personen nutzen 21 Bus, 17 Bahn, 9 beides. Wie viele nutzen keines?",
+				"11",
+				"40 − (21 + 17 − 9) = 40 − 29 = 11"
+			],
+			[
+				"A hat 14, B hat 19, ihre Vereinigung 26 Elemente. Größe des Schnitts?",
+				"7",
+				"14 + 19 − 26 = 7"
+			],
+			[
+				"A = {1, 2, 4, 8}, B = {2, 3, 8}. Wie viele Elemente sind in A, aber nicht in B?",
+				"2",
+				"A ∖ B = {1, 4} → 2"
+			],
+			[
+				"Von 80 Personen spielen 49 A und 44 B. Alle 80 spielen mindestens eines. Wie viele spielen nur B?",
+				"31",
+				"49 + 44 − 80 = 13 → 44 − 13 = 31"
+			]
+		],
+		"en": [
+			[
+				"18 people read A, 12 read B and 7 read both. How many read at least one?",
+				"23",
+				"18 + 12 − 7 = 23"
+			],
+			[
+				"Of 40 people, 21 use buses, 17 use trains, 9 use both. How many use neither?",
+				"11",
+				"40 − (21 + 17 − 9) = 40 − 29 = 11"
+			],
+			[
+				"A has 14, B has 19 and their union has 26 elements. Size of the intersection?",
+				"7",
+				"14 + 19 − 26 = 7"
+			],
+			[
+				"A = {1, 2, 4, 8}, B = {2, 3, 8}. How many elements of A are outside B?",
+				"2",
+				"A ∖ B = {1, 4} → 2"
+			],
+			[
+				"Of 80 people, 49 play A and 44 play B. All 80 play at least one. How many play only B?",
+				"31",
+				"49 + 44 − 80 = 13 → 44 − 13 = 31"
+			]
+		]
+	},
+	"43": {
+		"de": [
+			[
+				"Von A(−2, 1) nach B(5, 4). Gib die x-Komponente des Vektors an.",
+				"7",
+				"B − A = (5 − (−2), 4 − 1) = (7, 3)"
+			],
+			[
+				"Wie lang ist der Vektor (−6, 8)?",
+				"10",
+				"√((−6)² + 8²) = √100 = 10"
+			],
+			[
+				"Berechne das Skalarprodukt von (3, −2) und (4, 1).",
+				"10",
+				"3 × 4 + (−2) × 1 = 10"
+			],
+			[
+				"Für welches a stehen (2, a) und (3, 1) senkrecht aufeinander?",
+				"-6",
+				"2 × 3 + a × 1 = 0 → a = −6"
+			],
+			[
+				"Ein Weg verläuft 3 km nach Osten und 3 km nach Norden. Winkel zur Ostrichtung in Grad?",
+				"45",
+				"tan α = 3/3 = 1 → α = 45°"
+			]
+		],
+		"en": [
+			[
+				"From A(−2, 1) to B(5, 4). Find the x-component of the displacement.",
+				"7",
+				"B − A = (5 − (−2), 4 − 1) = (7, 3)"
+			],
+			[
+				"Find the length of (−6, 8).",
+				"10",
+				"√((−6)² + 8²) = √100 = 10"
+			],
+			[
+				"Find the dot product of (3, −2) and (4, 1).",
+				"10",
+				"3 × 4 + (−2) × 1 = 10"
+			],
+			[
+				"For which a are (2, a) and (3, 1) perpendicular?",
+				"-6",
+				"2 × 3 + a × 1 = 0 → a = −6"
+			],
+			[
+				"A route goes 3 km east and 3 km north. Angle of the displacement from east in degrees?",
+				"45",
+				"tan α = 3/3 = 1 → α = 45°"
+			]
+		]
+	},
+	"44": {
+		"de": [
+			[
+				"Zwei Seiten 5 und 8 schließen 30° ein. Flächeninhalt?",
+				"10",
+				"A = 5 × 8 × sin(30°)/2 = 40 × 0,5/2 = 10"
+			],
+			[
+				"Zwei Seiten 3 und 8 schließen 60° ein. Länge der dritten Seite?",
+				"7",
+				"c² = 9 + 64 − 2 × 3 × 8 × 0,5 = 49 → c = 7"
+			],
+			[
+				"a = 5 liegt gegenüber 30°. Seite b liegt gegenüber 90°. Finde b.",
+				"10",
+				"b = 5 × sin(90°)/sin(30°) = 5/0,5 = 10"
+			],
+			[
+				"Die Seiten sind 4, 4, 4. Welcher Winkel liegt der ersten Seite gegenüber? Grad.",
+				"60",
+				"cos α = (16 + 16 − 16)/(2 × 4 × 4) = 0,5 → α = 60°"
+			],
+			[
+				"Zwei Wege zu je 6 km schließen 120° ein. Abstand der Endpunkte in km auf zwei Dezimalstellen?",
+				"10.39",
+				"c² = 36 + 36 − 72 × (−0,5) = 108 → c ≈ 10,39 km"
+			]
+		],
+		"en": [
+			[
+				"Sides 5 and 8 enclose 30°. Find the area.",
+				"10",
+				"A = 5 × 8 × sin(30°)/2 = 40 × 0.5/2 = 10"
+			],
+			[
+				"Sides 3 and 8 enclose 60°. Length of the third side?",
+				"7",
+				"c² = 9 + 64 − 2 × 3 × 8 × 0.5 = 49 → c = 7"
+			],
+			[
+				"Side a = 5 is opposite 30°. Side b is opposite 90°. Find b.",
+				"10",
+				"b = 5 × sin(90°)/sin(30°) = 5/0.5 = 10"
+			],
+			[
+				"A triangle has sides 4, 4, 4. Find the angle opposite the first side in degrees.",
+				"60",
+				"cos α = (16 + 16 − 16)/(2 × 4 × 4) = 0.5 → α = 60°"
+			],
+			[
+				"Two 6 km paths from a junction enclose 120°. Distance between endpoints in km to two decimal places?",
+				"10.39",
+				"c² = 36 + 36 − 72 × (−0.5) = 108 → c ≈ 10.39 km"
+			]
+		]
+	},
+	"45": {
+		"de": [
+			[
+				"f(x) = ax⁴ + bx³ + cx² + dx + 7 ist zur y-Achse symmetrisch. Gib b ein.",
+				"0",
+				"f(−x) = f(x) → b = d = 0"
+			],
+			[
+				"f(x) = a(x² − 4)² hat in der Mitte f(0) = 8. Bestimme a.",
+				"0.5~1/2",
+				"a × (−4)² = 8 → 16a = 8 → a = 0,5"
+			],
+			[
+				"Welche positive Nullstelle hat das Profil f(x) = (x² − 9)²?",
+				"3",
+				"x² − 9 = 0 → x = ±3 → x > 0"
+			],
+			[
+				"f(x) = x⁴ + bx² + 7 soll bei x = 2 eine waagrechte Tangente haben. Finde b.",
+				"-8",
+				"f′(x) = 4x³ + 2bx → 32 + 4b = 0 → b = −8"
+			],
+			[
+				"Ein Bogen hat das Modell f(x) = 0,25(x² − 4)² für −2 ≤ x ≤ 2. Höhe bei x = 1?",
+				"2.25",
+				"f(1) = 0,25 × (1 − 4)² = 0,25 × 9 = 2,25"
+			]
+		],
+		"en": [
+			[
+				"f(x) = ax⁴ + bx³ + cx² + dx + 7 is symmetric about the y-axis. Find b.",
+				"0",
+				"f(−x) = f(x) → b = d = 0"
+			],
+			[
+				"f(x) = a(x² − 4)² has f(0) = 8. Find a.",
+				"0.5~1/2",
+				"a × (−4)² = 8 → 16a = 8 → a = 0.5"
+			],
+			[
+				"What is the positive zero of the profile f(x) = (x² − 9)²?",
+				"3",
+				"x² − 9 = 0 → x = ±3 → x > 0"
+			],
+			[
+				"f(x) = x⁴ + bx² + 7 must have a horizontal tangent at x = 2. Find b.",
+				"-8",
+				"f′(x) = 4x³ + 2bx → 32 + 4b = 0 → b = −8"
+			],
+			[
+				"An arch is modelled by f(x) = 0.25(x² − 4)² for −2 ≤ x ≤ 2. Height at x = 1?",
+				"2.25",
+				"f(1) = 0.25 × (1 − 4)² = 0.25 × 9 = 2.25"
+			]
+		]
+	},
+	"46": {
+		"de": [
+			[
+				"a₁ = 3, aₙ₊₁ = aₙ + 4. Gib a₅ ein.",
+				"19",
+				"a₅ = 3 + (5 − 1) × 4 = 19"
+			],
+			[
+				"Eine geometrische Folge beginnt 5, 10, 20. Wie groß ist a₆ bei a₁ = 5?",
+				"160",
+				"q = 2 → a₆ = 5 × 2⁵ = 160"
+			],
+			[
+				"Ein Guthaben startet bei 100. Am Monatsende erst +10 %, dann kommen 20 hinzu. Stand nach zwei Monaten?",
+				"163",
+				"100 × 1,1 + 20 = 130 → 130 × 1,1 + 20 = 163"
+			],
+			[
+				"Eine arithmetische Folge hat a₂ = 11 und a₆ = 27. Welche Differenz d?",
+				"4",
+				"(27 − 11)/(6 − 2) = 16/4 = 4"
+			],
+			[
+				"a₁ = 80, aₙ₊₁ = 0,5aₙ + 6. Finde a₄.",
+				"20.5",
+				"80 → 46 → 29 → 20,5"
+			]
+		],
+		"en": [
+			[
+				"a₁ = 3, aₙ₊₁ = aₙ + 4. Find a₅.",
+				"19",
+				"a₅ = 3 + (5 − 1) × 4 = 19"
+			],
+			[
+				"A geometric sequence begins 5, 10, 20. Find a₆ when a₁ = 5.",
+				"160",
+				"q = 2 → a₆ = 5 × 2⁵ = 160"
+			],
+			[
+				"A balance starts at 100. At each month end it grows 10%, then 20 is deposited. Balance after two months?",
+				"163",
+				"100 × 1.1 + 20 = 130 → 130 × 1.1 + 20 = 163"
+			],
+			[
+				"An arithmetic sequence has a₂ = 11 and a₆ = 27. Common difference d?",
+				"4",
+				"(27 − 11)/(6 − 2) = 16/4 = 4"
+			],
+			[
+				"a₁ = 80, aₙ₊₁ = 0.5aₙ + 6. Find a₄.",
+				"20.5",
+				"80 → 46 → 29 → 20.5"
+			]
+		]
+	},
+	"47": {
+		"de": [
+			[
+				"Welchem Wert entspricht die Marke 3 auf der Skala log₁₀(x)?",
+				"1000",
+				"log₁₀(x) = 3 → x = 10³ = 1000"
+			],
+			[
+				"Wie viele Einheiten Abstand haben 4 und 4000 auf einer Zehnerlogarithmus-Skala?",
+				"3",
+				"log₁₀(4000/4) = log₁₀(1000) = 3"
+			],
+			[
+				"Ein Wert steigt auf einer log₁₀-Skala von −2 auf 0. Um welchen Faktor wächst der ursprüngliche Wert?",
+				"100",
+				"10^(0 − (−2)) = 10² = 100"
+			],
+			[
+				"Welcher Wert liegt auf einer logarithmischen Achse genau zwischen 10 und 1000?",
+				"100",
+				"(1 + 3)/2 = 2 → 10² = 100"
+			],
+			[
+				"Wie groß ist x, wenn ln(x) = 0?",
+				"1",
+				"x = e⁰ = 1"
+			]
+		],
+		"en": [
+			[
+				"What value corresponds to 3 on a log₁₀(x) scale?",
+				"1000",
+				"log₁₀(x) = 3 → x = 10³ = 1000"
+			],
+			[
+				"How many units apart are 4 and 4000 on a base-10 logarithmic scale?",
+				"3",
+				"log₁₀(4000/4) = log₁₀(1000) = 3"
+			],
+			[
+				"A log₁₀ reading rises from −2 to 0. By what factor did the original value grow?",
+				"100",
+				"10^(0 − (−2)) = 10² = 100"
+			],
+			[
+				"What value lies exactly halfway between 10 and 1000 on a logarithmic axis?",
+				"100",
+				"(1 + 3)/2 = 2 → 10² = 100"
+			],
+			[
+				"Find x if ln(x) = 0.",
+				"1",
+				"x = e⁰ = 1"
+			]
+		]
+	},
+	"48": {
+		"de": [
+			[
+				"f(x) = ax² + bx + c verläuft durch (0, 7). Finde c.",
+				"7",
+				"f(0) = 0 + 0 + c = 7"
+			],
+			[
+				"f(x) = 2x² + bx + 3 ist bei x = −1 waagrecht. Finde b.",
+				"4",
+				"f′(x) = 4x + b → −4 + b = 0 → b = 4"
+			],
+			[
+				"f(x) = x³ + bx² + c hat bei x = 2 einen Wendepunkt. Finde b.",
+				"-6",
+				"f″(x) = 6x + 2b → 12 + 2b = 0 → b = −6, f‴ = 6"
+			],
+			[
+				"f(x) = ax⁴ + bx² + 5. Für f″(0) = −12 und f(1) = 1, gib a an.",
+				"2",
+				"2b = −12 → b = −6 → a − 6 + 5 = 1 → a = 2"
+			],
+			[
+				"f(x) = ax³ + bx hat bei x = 1 den Wert 4 und die Steigung 8. Finde a.",
+				"2",
+				"a + b = 4, 3a + b = 8 → 2a = 4 → a = 2"
+			]
+		],
+		"en": [
+			[
+				"f(x) = ax² + bx + c passes through (0, 7). Find c.",
+				"7",
+				"f(0) = 0 + 0 + c = 7"
+			],
+			[
+				"f(x) = 2x² + bx + 3 is horizontal at x = −1. Find b.",
+				"4",
+				"f′(x) = 4x + b → −4 + b = 0 → b = 4"
+			],
+			[
+				"f(x) = x³ + bx² + c has an inflection point at x = 2. Find b.",
+				"-6",
+				"f″(x) = 6x + 2b → 12 + 2b = 0 → b = −6, f‴ = 6"
+			],
+			[
+				"f(x) = ax⁴ + bx² + 5. Given f″(0) = −12 and f(1) = 1, find a.",
+				"2",
+				"2b = −12 → b = −6 → a − 6 + 5 = 1 → a = 2"
+			],
+			[
+				"f(x) = ax³ + bx has value 4 and slope 8 at x = 1. Find a.",
+				"2",
+				"a + b = 4, 3a + b = 8 → 2a = 4 → a = 2"
+			]
+		]
+	},
+	"49": {
+		"de": [
+			[
+				"Die Regressionsgerade ist ŷ = 2x + 3. Prognose für x = 5?",
+				"13",
+				"2 × 5 + 3 = 13"
+			],
+			[
+				"Bei x = 4 wird y = 10 beobachtet. ŷ = 3x + 1. Residuum y − ŷ?",
+				"-3",
+				"ŷ = 3 × 4 + 1 = 13 → 10 − 13 = −3"
+			],
+			[
+				"Die Punkte (1, 9), (2, 6), (3, 3) liegen exakt auf einer fallenden Geraden. Pearson-r?",
+				"-1",
+				"y = −3x + 12. Perfekt linear und fallend ergibt r = −1."
+			],
+			[
+				"Bestimme am Gerät die Steigung der linearen Ausgleichsgeraden mit Achsenabschnitt für (1, 2), (2, 5), (3, 6), (4, 9).",
+				"2.2",
+				"x̄ = 2,5, ȳ = 5,5 → Σ(x−x̄)(y−ȳ) = 11, Σ(x−x̄)² = 5 → k = 11/5 = 2,2"
+			],
+			[
+				"Für x = 0, 1, 2 sind die Messwerte 2, 6, 18. Prognose für x = 3 mit y = a × bˣ?",
+				"54",
+				"a = 2, b = 6/2 = 3 → 2 × 3³ = 54"
+			]
+		],
+		"en": [
+			[
+				"Regression line ŷ = 2x + 3. Prediction at x = 5?",
+				"13",
+				"2 × 5 + 3 = 13"
+			],
+			[
+				"Observed y = 10 at x = 4. Prediction ŷ = 3x + 1. Residual y − ŷ?",
+				"-3",
+				"ŷ = 3 × 4 + 1 = 13 → 10 − 13 = −3"
+			],
+			[
+				"Points (1, 9), (2, 6), (3, 3) lie exactly on a falling line. Pearson r?",
+				"-1",
+				"y = −3x + 12. A perfect decreasing linear relation gives r = −1."
+			],
+			[
+				"Use a calculator to find the least-squares slope fitting an intercept to (1, 2), (2, 5), (3, 6), (4, 9).",
+				"2.2",
+				"x̄ = 2.5, ȳ = 5.5 → Σ(x−x̄)(y−ȳ) = 11, Σ(x−x̄)² = 5 → k = 11/5 = 2.2"
+			],
+			[
+				"Measurements at x = 0, 1, 2 are 2, 6, 18. Predict y at x = 3 with y = a × bˣ.",
+				"54",
+				"a = 2, b = 6/2 = 3 → 2 × 3³ = 54"
+			]
+		]
+	},
+	"50": {
+		"de": [
+			[
+				"Gleich wahrscheinliche Auszahlungen 0 und 10 Punkte. Erwartungswert?",
+				"5",
+				"0 × 0,5 + 10 × 0,5 = 5"
+			],
+			[
+				"Mit 25 % gibt es 12 Punkte, sonst −4. Erwartungswert?",
+				"0",
+				"12 × 0,25 − 4 × 0,75 = 3 − 3 = 0"
+			],
+			[
+				"X nimmt 2 und 8 mit gleicher Wahrscheinlichkeit an. Varianz?",
+				"9",
+				"μ = 5 → 0,5(2 − 5)² + 0,5(8 − 5)² = 9"
+			],
+			[
+				"X nimmt 0, 1, 2 mit 20 %, 50 %, 30 % an. Gib F(1) in Prozent ein.",
+				"70",
+				"F(1) = P(X ≤ 1) = 20 % + 50 % = 70 %"
+			],
+			[
+				"Der Erwartungswert einer Bruttoauszahlung ist 8 €. Der Einsatz ist fest 6 €. Erwarteter Nettogewinn in Euro?",
+				"2",
+				"E(X − 6) = E(X) − 6 = 8 − 6 = 2 €"
+			]
+		],
+		"en": [
+			[
+				"Payoffs of 0 and 10 points are equally likely. Expected payoff?",
+				"5",
+				"0 × 0.5 + 10 × 0.5 = 5"
+			],
+			[
+				"You gain 12 points with probability 25%, otherwise −4. Expected value?",
+				"0",
+				"12 × 0.25 − 4 × 0.75 = 3 − 3 = 0"
+			],
+			[
+				"X takes 2 and 8 with equal probability. Variance?",
+				"9",
+				"μ = 5 → 0.5(2 − 5)² + 0.5(8 − 5)² = 9"
+			],
+			[
+				"X takes 0, 1, 2 with probabilities 20%, 50%, 30%. Enter F(1) in percent.",
+				"70",
+				"F(1) = P(X ≤ 1) = 20 % + 50 % = 70 %"
+			],
+			[
+				"Expected gross payout is €8. The fixed entry cost is €6. Expected net gain in euros?",
+				"2",
+				"E(X − 6) = E(X) − 6 = 8 − 6 = 2 €"
+			]
+		]
+	},
+	"51": {
+		"native": [
+			[
+				"„Die Lieferung kommt voraussichtlich morgen.“ Welches Wort verhindert, dass du daraus einen fixen Termin machst?",
+				"voraussichtlich",
+				"Das Wort kennzeichnet eine Prognose. Kläre vor einer Zusage, wann die Bestätigung kommt."
+			],
+			[
+				"„Ab Donnerstag wäre der Raum frei, sofern die Reparatur fertig ist.“ Ab welchem Wort beginnt die Bedingung? Gib ein Wort ein.",
+				"sofern",
+				"Nur bei beendeter Reparatur gilt die Aussicht auf Donnerstag. Eine gute Rückfrage betrifft die Abnahme."
+			],
+			[
+				"„Wir schaffen mindestens zwölf Stück.“ Sind zwölf eine Obergrenze oder eine Untergrenze?",
+				"Untergrenze~eine Untergrenze",
+				"„Mindestens“ lässt höhere Zahlen zu. Weitergeben darfst du hier eine Untergrenze."
+			],
+			[
+				"„Vielleicht wechseln wir im Juni.“ Gib das Wort wieder, das Unsicherheit ausdrückt.",
+				"vielleicht",
+				"Der Monat gehört zum Vorschlag. Das einleitende Wort lässt offen, ob es überhaupt zum Wechsel kommt."
+			],
+			[
+				"„Nur falls der Vorstand zustimmt, starten wir im März.“ Wessen Zustimmung fehlt laut Bedingung? Nenne die Stelle im Nominativ.",
+				"Vorstand~der Vorstand",
+				"Das Startdatum hängt von der Zustimmung des Vorstands ab. Frage nach dem Zeitpunkt der Entscheidung."
+			]
+		]
+	},
+	"52": {
+		"native": [
+			[
+				"Mach die Frage offen. „… brauchen Sie noch für die Freigabe?“ Nimm das Fragewort für eine Sache.",
+				"Was",
+				"„Was“ fordert eine inhaltliche Antwort. Mit „Brauchen Sie noch etwas?“ wäre auch ein bloßes Ja möglich."
+			],
+			[
+				"„Morgen schickt jemand das Angebot.“ Welche Frage klärt die Zuständigkeit? Gib nur das Fragewort ein.",
+				"Wer",
+				"„Wann?“ ist mit „morgen“ bereits beantwortet. „Wer?“ macht die Vereinbarung überprüfbar."
+			],
+			[
+				"„Verstehe ich Sie richtig, Sie möchten mehr Vorlauf?“ Welcher Schritt ist das? Gib „Spiegeln“ oder „Entscheiden“ ein.",
+				"Spiegeln",
+				"Die Aussage wird in eigenen Worten zur Bestätigung vorgelegt. Es gibt noch keinen Beschluss."
+			],
+			[
+				"„Eva prüft die Zahlen.“ Gib das zweiteilige Fragewort für die fehlende Frist ein.",
+				"Bis wann",
+				"Mit „Bis wann?“ ergänzt du eine überprüfbare Frist zur schon bekannten Zuständigkeit."
+			],
+			[
+				"Ein Kollege möchte Ruhe, eine Kollegin kurze Rückfragen. Ergänze die offene Frage mit dem Fragewort für die Art und Weise. „… können wir beides ermöglichen?“",
+				"Wie",
+				"Die Frage lädt zu mehreren Lösungen ein. Ein Vorschlag wäre ein festes Zeitfenster für Rückfragen."
+			]
+		]
+	},
+	"53": {
+		"native": [
+			[
+				"„Neun von zehn befragten Vereinsmitgliedern stimmen zu.“ Auf welche Gruppe beschränkt sich der Befund? Kopiere die letzten zwei Wörter vor „stimmen“.",
+				"befragten Vereinsmitgliedern",
+				"Die Stichprobe besteht aus Befragten des Vereins. Andere Mitglieder und Außenstehende können anders denken."
+			],
+			[
+				"Nach einem Umbau steigen die Verkäufe. Ist mit dieser Zeitfolge allein eine Ursache bewiesen? Ja oder nein?",
+				"nein",
+				"Der zeitliche Zusammenhang lässt auch Saison, Werbung oder andere Änderungen als Erklärung zu."
+			],
+			[
+				"„Ganz Österreich will den neuen Tarif.“ Daten gibt es aus einer Schulklasse. Welches Wort macht die Reichweite besonders problematisch?",
+				"Ganz",
+				"„Ganz“ erweitert die Aussage auf das gesamte Land. Aus einer Klasse lässt sich das nicht ableiten."
+			],
+			[
+				"Eine Anzeige nennt 80 % zufriedene Gäste, aber keine Zahl der Antworten. Welche Angabe fehlt? „Stichprobengröße“ oder „Datum des Drucks“?",
+				"Stichprobengröße~Stichprobenumfang~Anzahl der Antworten",
+				"80 % kann vier von fünf oder 800 von 1000 bedeuten. Auch die Auswahl der Gäste müsste geprüft werden."
+			],
+			[
+				"Zwei Gruppen wurden nur einmal befragt. Welche Aussage ist dadurch eher belegbar, „Unterschied“ oder „Entwicklung“?",
+				"Unterschied",
+				"Eine Entwicklung erfordert vergleichbare Zeitpunkte. Ein Gruppenunterschied kann bereits bei einer Erhebung auffallen."
+			]
+		]
+	},
+	"54": {
+		"native": [
+			[
+				"„Laut Monatsbericht kamen 80 Besucher.“ Kopiere die zwei Wörter, die den Quellenbezug herstellen.",
+				"Laut Monatsbericht",
+				"Diese beiden Wörter trennen die Herkunft der Angabe von deiner eigenen Bewertung."
+			],
+			[
+				"„Die Studie misst 18 Minuten Wartezeit. Das halte ich für zu lang.“ Was ist der zweite Satz, „Befund“ oder „Wertung“?",
+				"Wertung~eine Wertung",
+				"„Ich halte“ und „zu lang“ zeigen den eigenen Maßstab. Die Messung liefert nur den Wert."
+			],
+			[
+				"Eine Quelle nennt 90 Teilnahmen, manche kamen zweimal. Welches Wort muss in die Wiedergabe, „Teilnahmen“ oder „Personen“?",
+				"Teilnahmen",
+				"Nenne die tatsächlich gezählte Einheit. Eine Person kann mehrere Teilnahmen verursachen."
+			],
+			[
+				"„Die Redaktion vermutet eine Erholung.“ Welches Verb erhält die Unsicherheit, „belegt“ oder „vermutet“?",
+				"vermutet",
+				"Ein Bericht über eine Vermutung belegt noch keine tatsächliche Erholung."
+			],
+			[
+				"Aus 20 werden 30 Anmeldungen. Welches Verb passt zum belegten Vergleich? „Die Zahl … um zehn.“ Verwende die einfache Vergangenheit von „steigen“.",
+				"stieg",
+				"„Stieg um zehn“ gibt die beobachtete Differenz wieder. Redaktionsarbeit oder Werbung als Ursache wäre eine zusätzliche Deutung."
+			]
+		]
+	},
+	"55": {
+		"native": [
+			[
+				"Ersetze „kriegen“ durch ein neutrales Verb mit acht Buchstaben und Anfangsbuchstaben E. „Wann … wir die Bestätigung?“",
+				"erhalten",
+				"„Erhalten“ hat acht Buchstaben und passt in eine formelle Anfrage. „Empfangen“ wäre auch möglich, hat aber neun Buchstaben."
+			],
+			[
+				"„Könnten … mir das Dokument zusenden?“ Gib die höfliche Anrede mit großem Anfangsbuchstaben ein.",
+				"Sie",
+				"Die höfliche Anrede „Sie“ wird großgeschrieben. Hier ist sie das Subjekt."
+			],
+			[
+				"„Ich danke … für den Hinweis.“ Ergänze die förmliche Anrede im Dativ.",
+				"Ihnen",
+				"„Danken“ verlangt den Dativ. Bei der höflichen Anrede schreibt man „Ihnen“ groß."
+			],
+			[
+				"„Schicken Sie das bald.“ Welches Wort solltest du durch eine überprüfbare Frist ersetzen?",
+				"bald",
+				"„Bis Montag um 12 Uhr“ macht die Bitte handlungsfähig, sofern die Frist tatsächlich vereinbart ist."
+			],
+			[
+				"Formelle Anfrage. „Könnten Sie mir bitte … Angebot schicken?“ Nutze die förmliche Possessivform für ein Angebot der angeschriebenen Person.",
+				"Ihr",
+				"„Das Angebot“ ist sächlich. Die formelle Possessivform „Ihr“ hat hier keine Endung und beginnt groß."
+			]
+		]
+	},
+	"56": {
+		"native": [
+			[
+				"Eine Firma nennt eine Schließung „unser gemeinsamer Erfolg“. Welches Wort beansprucht Zugehörigkeit durch Besitzanzeige?",
+				"unser",
+				"Das Possessivwort bindet eine Gruppe ein. Wer zu dieser Gruppe gehören soll, bleibt zu klären."
+			],
+			[
+				"„Die Filiale wird geschlossen.“ Was bleibt in dieser Form ungenannt, „Ortstyp“ oder „Entscheidungsträger“?",
+				"Entscheidungsträger~der Entscheidungsträger",
+				"Das Passiv nennt den Vorgang und die Filiale. Wer die Schließung veranlasst, bleibt offen."
+			],
+			[
+				"Eine Werbung nennt ein Abo „Freiheit“. Welche Angabe fehlt bei der Prüfung der Bindung eher, „Farbauswahl“ oder „Kündigungsfrist“?",
+				"Kündigungsfrist",
+				"Die emotionale Bezeichnung legt eine Sicht nahe. Prüfe, wie lange die Kundschaft gebunden ist."
+			],
+			[
+				"Ein Verein bewirbt lautere Abendkonzerte. Welche Perspektive fehlt beim Thema Nachtruhe? Ergänze „die direkten …“ mit einem Wort für Menschen nebenan.",
+				"Nachbarn~Nachbarinnen und Nachbarn~Nachbarinnen",
+				"Was für Gäste ein Vorteil ist, kann für die Menschen in der Umgebung eine Belastung sein."
+			],
+			[
+				"„Endlich Ordnung!“ Welches Wort präsentiert eine Veränderung als lange ersehnt?",
+				"Endlich",
+				"Das Wort legt Zustimmung nahe. Ob alle Betroffenen die Maßnahme erwartet haben, muss separat belegt werden."
+			]
+		]
+	},
+	"57": {
+		"native": [
+			[
+				"„Ein späterer Beginn wäre sinnvoll, weil viele Pendler sonst den Anschluss verpassen.“ Welches Wort leitet die Begründung ein?",
+				"weil",
+				"Vor „weil“ steht die These. Danach folgt die Begründung, die du mit Verbindungsdaten prüfen könntest."
+			],
+			[
+				"„Im Versuch kamen 36 von 40 pünktlich.“ Welche Rolle spielt diese konkrete Beobachtung für ein Argument, „Beleg“ oder „Forderung“?",
+				"Beleg~ein Beleg",
+				"Der Versuch liefert eine prüfbare Beobachtung. Sein Umfang begrenzt die Verallgemeinerung."
+			],
+			[
+				"„Allerdings steigen dann die Personalkosten.“ Welches Wort signalisiert den Einwand?",
+				"allerdings",
+				"Ein Gegenargument muss ernst genommen werden. Zeige anschließend, wie stark es im Vergleich wiegt."
+			],
+			[
+				"Zwei Alternativen sind unterschiedlich teuer. Was brauchst du für eine faire Abwägung, einen gemeinsamen „Maßstab“ oder denselben „Wortlaut“?",
+				"Maßstab~Massstab~einen gemeinsamen Maßstab",
+				"Kosten je erreichte Person wären ein gemeinsamer Maßstab. Vergleiche beide Vorschläge unter denselben Bedingungen."
+			],
+			[
+				"Vervollständige den typischen Rahmen einer Abwägung. „Einerseits spart das Zeit, … kostet es Geld.“",
+				"andererseits",
+				"Die beiden Seiten sind damit benannt. Zum Urteil fehlt noch, was unter den gegebenen Bedingungen stärker wiegt."
+			]
+		]
+	},
+	"58": {
+		"native": [
+			[
+				"„Der letzte Bus fällt aus. Das ist ein Rückschritt.“ Gib das wertende Nomen ein.",
+				"Rückschritt",
+				"Das Nomen macht aus der Meldung eine erkennbare Bewertung. Sie braucht anschließend einen Grund."
+			],
+			[
+				"„Was nützt ein Onlineamt ohne erreichbare Hilfe?“ Die Frage erwartet hier keine Antwort. Wie nennt man sie? Ergänze „… Frage“.",
+				"rhetorische~rhetorische Frage",
+				"Die rhetorische Frage lenkt die Aufmerksamkeit auf einen Widerspruch. Das ersetzt keinen Sachbeleg."
+			],
+			[
+				"„Nur noch Kartenzahlung.“ Welche Information macht daraus einen Anlass für einen Kommentar, „aktuelle Umstellung“ oder „Lieblingsfarbe“?",
+				"aktuelle Umstellung~Umstellung",
+				"Eine konkrete Änderung schafft einen Anlass. Beziehe danach Stellung zu ihren Folgen."
+			],
+			[
+				"„Einfacher für die Verwaltung, schwerer für die Kundschaft.“ Welche zwei Wörter bilden den Gegensatz? Gib sie in dieser Reihenfolge ohne Satzzeichen ein.",
+				"einfacher schwerer",
+				"Die parallele Form schärft den Gegensatz. Belege, für welche Menschen der Zugang schwieriger wird."
+			],
+			[
+				"Der Befund betrifft drei getestete Filialen. Welches Wort überschreitet diesen Beleg in „Überall versagt das System“?",
+				"Überall",
+				"Eine pointierte Schlussformulierung darf die überprüfte Reichweite nicht verlassen. Begrenze die Aussage auf die getesteten Standorte."
+			]
+		]
+	},
+	"59": {
+		"native": [
+			[
+				"„Zu Ihrem Artikel vom 8. Mai …“ Welche Textfunktion erfüllt der Einstieg, „Bezug“ oder „Appell“?",
+				"Bezug~Bezugnahme",
+				"Die Leserschaft soll erkennen, auf welchen Beitrag du antwortest. Bei Bedarf ergänze Titel und Medium."
+			],
+			[
+				"„Sie schreiben, alle Wege seien kurz.“ Welches Wort markiert die Aussage als indirekte Rede im Konjunktiv?",
+				"seien",
+				"„Seien“ ist Konjunktiv I im Plural. Die fremde Position wird von der eigenen Reaktion getrennt."
+			],
+			[
+				"„Als Pendlerin verpasse ich den letzten Bus.“ Welchen Bereich belegt das direkt, „Einzelfall“ oder „Gesamtstadt“?",
+				"Einzelfall~einen Einzelfall",
+				"Die eigene Erfahrung erklärt das Anliegen. Für einen Befund über die ganze Stadt wären weitere Daten nötig."
+			],
+			[
+				"„Ich bitte die Redaktion, auch die Betroffenen zu befragen.“ Gib das Verb ein, das den Wunsch direkt ausdrückt.",
+				"bitte",
+				"Der Schluss nennt eine angesprochene Stelle und eine konkrete Handlung."
+			],
+			[
+				"Ein Brief richtet sich an ein Redaktionsteam. Ergänze die übliche höfliche Anrede „Sehr … Redaktion,“ mit einem Wort.",
+				"geehrte",
+				"„Redaktion“ ist weiblich und steht hier im Singular. Der anschließende Text beginnt nach dem Komma regulär klein, sofern das Wort sonst klein wäre."
+			]
+		]
+	},
+	"60": {
+		"native": [
+			[
+				"„Liebe Kolleginnen und Kollegen!“ Was ist das, „Anrede“ oder „Beleg“?",
+				"Anrede~eine Anrede",
+				"Mit der Anrede wendest du dich direkt an die Menschen im Raum. Der gemeinsame Anlass kann folgen."
+			],
+			[
+				"„Wir hören zu. Wir fragen nach. Wir ändern etwas.“ Welches Wort wird am Satzanfang wiederholt?",
+				"Wir",
+				"Der gleiche Anfang erzeugt einen hörbaren Rhythmus und stellt gemeinsames Handeln in den Vordergrund."
+			],
+			[
+				"„Stimmen Sie heute für den Versuch!“ Welche Funktion erfüllt dieser Schluss, „Appell“ oder „Rückblick“?",
+				"Appell~ein Appell",
+				"Die Aufforderung nennt Handlung und Zeitpunkt. Prüfe, ob das Publikum tatsächlich abstimmen kann."
+			],
+			[
+				"In einer Rede an Mitschüler fehlt das vertraute Pronomen. „Was würdet … an meiner Stelle tun?“",
+				"ihr",
+				"„Ihr“ spricht mehrere Personen direkt und vertraut an. Die Form „würdet“ zeigt die zweite Person Plural."
+			],
+			[
+				"„Heute entscheiden wir, morgen beginnen wir.“ Welche zwei Zeitangaben gliedern den Ablauf? Gib sie ohne Satzzeichen in Reihenfolge ein.",
+				"heute morgen",
+				"Die knappen Zeitangaben strukturieren den Ablauf beim Zuhören. Beide Satzteile haben einen parallelen Bau."
+			]
+		]
+	},
+	"61": {
+		"native": [
+			[
+				"„Kein Geld. Kein Plan. Kein Beginn.“ Dasselbe Wort eröffnet mehrere Einheiten. Wie heißt diese Figur mit A?",
+				"Anapher",
+				"„Kein“ kehrt am Anfang wieder. Die Wiederholung kann den Eindruck einer Häufung verstärken."
+			],
+			[
+				"„Das Gerücht ist ein Lauffeuer.“ Welcher bildliche Ausdruck steht nach „ein“? Nenne das Nomen.",
+				"Lauffeuer",
+				"Die Metapher kann eine schnelle und schwer kontrollierbare Verbreitung nahelegen. Prüfe den Kontext."
+			],
+			[
+				"„Leise wie Schnee.“ Welches Wort signalisiert den ausdrücklichen Vergleich?",
+				"wie",
+				"„Wie“ verbindet hier zwei Bereiche über die Eigenschaft „leise“. Beschreibe im nächsten Schritt die Wirkung."
+			],
+			[
+				"„Die Tür fiel zu. Stille.“ Die zweite Einheit lässt Satzteile aus. Wie heißt das Stilmittel mit E?",
+				"Ellipse",
+				"Der verkürzte Ausdruck kann eine Pause spürbar machen. Eine Wirkung muss am Zusammenhang begründet werden."
+			],
+			[
+				"„Wir fordern Zeit, wir fordern Raum.“ Wie oft erscheint die Wortfolge „wir fordern“? Gib die Zahl ein.",
+				"2~zweimal",
+				"Die belegte Wiederholung am Anfang aufeinanderfolgender Teile kann der Forderung Nachdruck verleihen. Trenne Zählung und Deutung."
+			]
+		]
+	},
+	"62": {
+		"native": [
+			[
+				"„Ich wartete bis zur letzten Bahn.“ Ist das „Ich“ im Prosatext automatisch die Autorin oder der Autor? Ja oder nein?",
+				"nein",
+				"Die erzählende Stimme ist eine Textinstanz. Für eine autobiografische Deutung brauchst du weitere Anhaltspunkte."
+			],
+			[
+				"„Der Morgen klopft ans Fenster.“ Gib das Verb ein, das den Morgen wie einen Menschen handeln lässt.",
+				"klopft",
+				"Die Personifikation kann Nähe oder auch ein Eindringen andeuten. Der Kontext entscheidet, welche Lesart trägt."
+			],
+			[
+				"„Sie lächelte, doch ihre Hände zitterten.“ Welches Wort signalisiert eine Spannung zwischen den Beobachtungen?",
+				"doch",
+				"„Doch“ setzt die beiden Signale gegeneinander. Unsicherheit ist eine mögliche Lesart, kein sicherer Befund."
+			],
+			[
+				"„Vielleicht kam er nie zurück.“ Welches Wort schränkt die Gewissheit der Erzählstimme ein?",
+				"vielleicht",
+				"Die Formulierung lässt mehrere Fortgänge offen. Eine Interpretation muss diese Offenheit berücksichtigen."
+			],
+			[
+				"Eine Deutung behauptet völlige Einsamkeit. Der Text nennt später einen Besuch. Prüfst du damit „Gegenbeleg“ oder „Rechtschreibung“?",
+				"Gegenbeleg~einen Gegenbeleg",
+				"Prüfe, ob der Besuch die These widerlegt oder ob die Figur trotz Gesellschaft einsam bleibt. Dafür brauchst du Textstellen."
+			]
+		]
+	},
+	"63": {
+		"native": [
+			[
+				"„Der Bericht hält eine Schließung für möglich.“ Welches Wort bewahrt die Unsicherheit in der Kurzfassung?",
+				"möglich",
+				"Die Quelle spricht von einer Möglichkeit. Aus ihr eine feste Schließung zu machen, würde die Aussage verändern."
+			],
+			[
+				"„Der Verein plant erfreulicherweise einen Ausbau.“ Streiche das Wort, das eine eigene positive Wertung ergänzt.",
+				"erfreulicherweise",
+				"„Der Verein plant einen Ausbau“ gibt die Nachricht sachlich wieder, sofern der Verein so berichtet hat."
+			],
+			[
+				"„Die Stadt plant zwei Kurse und bei Bedarf einen dritten.“ Gib die zwei Wörter ein, die den dritten Kurs einschränken.",
+				"bei Bedarf",
+				"Zwei Kurse sind geplant. Der dritte ist an eine Bedingung gebunden. Aus drei Möglichkeiten werden keine drei Zusagen."
+			],
+			[
+				"In welcher Grundzeit schreibst du eine sachliche Zusammenfassung? Nenne den grammatischen Fachbegriff.",
+				"Präsens",
+				"Der Grundtext steht üblicherweise im Präsens. Zeitliche Vorstufen müssen trotzdem erkennbar bleiben."
+			],
+			[
+				"Eine Studie spricht von einem Teil der Befragten. Welches Wort verfälscht „Alle Befragten befürworten den Plan“?",
+				"Alle",
+				"„Ein Teil“ darf weder zu „alle“ noch ohne weitere Belege zu „die Mehrheit“ werden."
+			]
+		]
+	},
+	"64": {
+		"native": [
+			[
+				"„Vergleichen Sie beide Vorschläge im Hinblick auf die Kosten.“ Welches Wort legt das Kriterium fest?",
+				"Kosten",
+				"Der Operator „vergleichen“ verlangt, beide Vorschläge am selben Kriterium zu messen."
+			],
+			[
+				"„Geben Sie die Position wieder und beurteilen Sie einen Einwand.“ Welches Verb verlangt ein eigenes begründetes Urteil?",
+				"beurteilen",
+				"Die Wiedergabe bleibt bei der Quelle. Das Urteil braucht einen erkennbaren Maßstab und eine Begründung."
+			],
+			[
+				"„Nennen Sie zwei Maßnahmen und erklären Sie deren Wirkung.“ Worauf bezieht sich „deren“? Ein Nomen im Plural.",
+				"Maßnahmen~Massnahmen",
+				"Zu jeder genannten Maßnahme gehört eine Erklärung ihrer Wirkung. Eine bloße Liste bleibt unvollständig."
+			],
+			[
+				"„Analysieren Sie die Wortwahl im letzten Absatz.“ Auf welchen Abschnitt ist der Auftrag beschränkt? Kopiere die letzten zwei Wörter.",
+				"letzten Absatz",
+				"Lege Belege aus genau diesem Absatz vor und beschreibe ihre Funktion. Die Inhaltsangabe des Gesamttexts reicht dafür nicht."
+			],
+			[
+				"„Erörtern Sie Chancen und Risiken und nehmen Sie abschließend Stellung.“ Welches Wort ordnet das Urteil zeitlich ein?",
+				"abschließend~abschliessend",
+				"Die Position soll aus der Abwägung hervorgehen. Plane dafür einen eigenen Schluss ein."
+			]
+		]
+	},
+	"65": {
+		"native": [
+			[
+				"Übungsbereich 270 bis 330 Wörter. Du hast 248. Wie viele fehlen zum Minimum?",
+				"22",
+				"270 − 248 = 22. Prüfe, welcher Arbeitsauftrag noch zu knapp ausgeführt ist."
+			],
+			[
+				"Ein Paket verlangt 405–495 Wörter pro Text. Deine Texte haben 398 und 480 Wörter. Wie viele Wörter fehlen im kürzeren mindestens?",
+				"7",
+				"405 − 398 = 7. Die Gesamtlänge von 878 liegt im Zielbereich, trotzdem ist der erste Einzelbereich verfehlt."
+			],
+			[
+				"Von 300 Minuten sind 45 fürs Lesen und 30 fürs Überarbeiten reserviert. Wie viele bleiben zum Planen und Schreiben?",
+				"225",
+				"300 − 45 − 30 = 225 Minuten. Teile die Zeit anhand der Aufgaben und ihrer Länge auf."
+			],
+			[
+				"Der zweite Text soll 540–660 Wörter haben. Er hat 683. Wie viele müssen mindestens weg?",
+				"23",
+				"683 − 660 = 23. Kürze Wiederholungen, bevor du Belege entfernst."
+			],
+			[
+				"Zwei Zielumfänge sind 300 und 600 Wörter. Verteile 210 reine Schreibminuten proportional. Wie viele Minuten bekommt der längere Text?",
+				"140",
+				"600/900 × 210 = 140. Für den kürzeren bleiben 70 Minuten. Das ist eine Planungshilfe, keine Prüfungsvorgabe."
+			]
+		]
+	},
+	"66": {
+		"native": [
+			[
+				"Ein Beleg stammt aus einem Bezirk. Welches Wort musst du in „In ganz Österreich stiegen die Preise“ zuerst hinterfragen?",
+				"ganz",
+				"Zeige die Fundstelle, beschränke deine Behauptung auf den untersuchten Bezirk und nenne die fehlenden Vergleichsdaten."
+			],
+			[
+				"„Auf Seite 2 schreibe ich …“ Was leistest du damit zuerst, „Fundstelle“ oder „Gegenargument“?",
+				"Fundstelle~eine Fundstelle",
+				"Die konkrete Stelle ermöglicht dem Gegenüber, deine anschließende Begründung nachzuvollziehen."
+			],
+			[
+				"„Ich wollte die Dringlichkeit zeigen, deshalb wiederhole ich den Anfang.“ Welches Nomen benennt die gewünschte Wirkung?",
+				"Dringlichkeit",
+				"Die Absicht ist benannt. Ergänze einen Satz dazu, wie die Wiederholung im konkreten Abschnitt wirkt."
+			],
+			[
+				"In der Präsentation fasst du eine fremde These zusammen. Mit welchem einleitenden Wort kannst du die Quelle nennen? „… dem Beitrag steigt die Nachfrage.“",
+				"Laut~Nach~Gemäß~Gemäss",
+				"„Laut dem Beitrag“, „Nach dem Beitrag“ und „Gemäß dem Beitrag“ machen die Quelle sichtbar."
+			],
+			[
+				"Auf die Frage nach einer Schwäche nennst du eine zu pauschale Aussage. Was folgt sinnvoll, „Präzisierung“ oder „Themenwechsel“?",
+				"Präzisierung~eine Präzisierung",
+				"Gib eine belegbare Ersatzformulierung. So wird sichtbar, wie du deinen Text tatsächlich verbessern würdest."
+			]
+		]
+	},
+	"67": {
+		"native": [
+			[
+				"Complete the phrase for the busiest time. “The resort is crowded during the … season.” Use a word beginning with p.",
+				"peak",
+				"Peak season means the period of highest demand. It can put pressure on housing and transport."
+			],
+			[
+				"“Visitors spend €80 per night and stay longer.” Which missing noun completes the indicator “average length of …”?",
+				"stay",
+				"Length of stay links visitor numbers to total nights and spending. Check how much money remains in the area."
+			],
+			[
+				"Give the missing preposition. “New tours put pressure … local bus services.”",
+				"on",
+				"We put pressure on services. A practical recommendation could spread arrivals across the day."
+			],
+			[
+				"“Hotels here offer lower rates after the summer crowds leave.” Complete “off-…” with a six-letter word.",
+				"season",
+				"Off-season means outside the main tourist season. Off-peak can also refer to quieter hours of the day."
+			],
+			[
+				"Complete a question about where spending goes. “How much revenue stays in the local …?” Use a noun beginning with e.",
+				"economy",
+				"Local economic benefit depends partly on what visitors buy and who owns the businesses."
+			]
+		]
+	},
+	"68": {
+		"native": [
+			[
+				"Supply the missing word for the entire journey. “Compare door-to-… travel times.”",
+				"door",
+				"Door-to-door includes the time spent reaching stops, changing vehicles and getting to the destination."
+			],
+			[
+				"“The train is cheaper … passenger than an almost empty van.” Add the word meaning for each.",
+				"per",
+				"A per-passenger measure divides total cost by the actual number of travellers. Occupancy can change the comparison."
+			],
+			[
+				"Complete “At the station we need to … trains.” Use the verb beginning with c for switching services.",
+				"change",
+				"To change trains takes time and creates a risk of missing the next service. Include both effects."
+			],
+			[
+				"The last trip runs at 18:00. A worker finishes at 19:00. Which issue matters first, “availability” or “comfort”?",
+				"availability",
+				"The service does not run when needed. A more comfortable seat would not make this connection possible."
+			],
+			[
+				"Complete the collocation. “A missed connection could lead … a long delay.”",
+				"to",
+				"“Lead to” links a risk to its consequence. You can compare the usual time and a delayed journey separately."
+			]
+		]
+	},
+	"69": {
+		"native": [
+			[
+				"Complete the phrase for the people a campaign is meant to reach. “Our target … is local shop owners.” Use a noun starting with a.",
+				"audience",
+				"Define the intended audience before choosing a channel or wording."
+			],
+			[
+				"Complete “The number of buyers divided by visits is the conversion … .”",
+				"rate",
+				"The conversion rate links visits to a desired action. Use the same definition in both groups."
+			],
+			[
+				"“We want to find … whether the offer works.” Add the missing particle.",
+				"out",
+				"“Find out whether” frames a testable question. Decide in advance what result would justify the campaign."
+			],
+			[
+				"An ad has many views but no orders. Which measure directly tracks the sales goal, “orders” or “views”?",
+				"orders",
+				"Views measure exposure. Orders show a step closer to revenue, which still needs to be compared with costs."
+			],
+			[
+				"“Compare two headlines while keeping the price the … .” Give the missing word.",
+				"same",
+				"Keep the price and audience comparable to learn more about the headline. Random assignment can help reduce other differences."
+			]
+		]
+	},
+	"70": {
+		"native": [
+			[
+				"Complete the preposition. “Everyone should have access … the service.”",
+				"to",
+				"“Access to” names what people need to use. Describe a specific barrier and who faces it."
+			],
+			[
+				"“A phone-only booking system can leave some residents … .” Supply the particle meaning excluded.",
+				"out",
+				"To leave people out means to exclude them. Offer an accessible route serving the same purpose."
+			],
+			[
+				"Complete the alternative. “People could book in … at the counter.” Use one noun.",
+				"person",
+				"“In person” means physically present. Check whether opening hours and travel make the option practical."
+			],
+			[
+				"“An accessible system must take different needs … account.” Give the preposition.",
+				"into",
+				"“Take into account” means consider. Give a concrete example such as a screen reader or step-free access."
+			],
+			[
+				"“Residents were turned away because … a rule.” Which preposition follows “because” before a noun phrase?",
+				"of",
+				"“Because of” introduces a noun phrase. When presenting the problem, distinguish the effect of a rule from its intended purpose."
+			]
+		]
+	},
+	"71": {
+		"native": [
+			[
+				"A product moves from raw materials to the customer through a supply … . Complete the term.",
+				"chain",
+				"A supply chain includes sourcing, processing and delivery. A disruption at one stage can affect later stages."
+			],
+			[
+				"“Depending … one supplier creates a risk.” Supply the preposition.",
+				"on~upon",
+				"“Depend on” introduces the source of a dependency. Explain what happens if that supplier cannot deliver."
+			],
+			[
+				"“Imported parts are cheaper, … delivery takes longer.” Use a three-letter contrast word.",
+				"but~yet",
+				"The contrast connects a lower price with a possible disadvantage. Compare total cost, including waiting time."
+			],
+			[
+				"Which phrase names the time from ordering to receiving goods? Complete “… time” with a word beginning with l.",
+				"lead",
+				"Lead time matters when demand changes. A longer lead time may mean holding extra stock."
+			],
+			[
+				"“The company needs a second source in … of delays.” Supply a four-letter noun.",
+				"case",
+				"“In case of” introduces a risk to prepare for. A second source can add resilience and may also add cost."
+			]
+		]
+	},
+	"72": {
+		"native": [
+			[
+				"A business gets paid for repairs. Complete “Repairs are the main source of … .” Use the noun beginning with r for sales income.",
+				"revenue",
+				"Revenue is income from sales before subtracting costs. Profit also depends on the costs of providing the service."
+			],
+			[
+				"“Who is responsible … scheduling repairs?” Add the preposition.",
+				"for",
+				"“Responsible for” identifies a duty. A person who manages a task need not own the business."
+			],
+			[
+				"“The owner employs two mechanics.” Which word identifies the person who owns the business?",
+				"owner~the owner",
+				"The owner holds the business interest. The mechanics are employees unless additional information says otherwise."
+			],
+			[
+				"“To cover our costs, we have to break … .” Complete the term.",
+				"even",
+				"At break-even, revenue covers costs. Explain how order volume or a change in price could affect that point."
+			],
+			[
+				"“We provide customers … an estimate before work begins.” Give the preposition used after “provide customers”.",
+				"with",
+				"Provide someone with something. An estimate helps the customer decide before committing to a repair."
+			]
+		]
+	},
+	"73": {
+		"native": [
+			[
+				"“I … to take evening classes, but now I work nights.” Give the word for a past habit beginning with u.",
+				"used",
+				"“Used to” contrasts a past situation with a different present one. Say what changed and why it matters."
+			],
+			[
+				"“If I had weekends free, I … take the longer course.” Use the usual conditional auxiliary starting with w.",
+				"would",
+				"“If I had … I would …” lets you discuss a different present situation without presenting it as fact."
+			],
+			[
+				"“I chose the train instead … driving.” Which preposition completes the phrase?",
+				"of",
+				"“Instead of” can be followed by a noun or an -ing form. Explain the trade-off in your next sentence."
+			],
+			[
+				"“What matters most … me is flexibility.” Supply the two-letter preposition that expresses a personal priority.",
+				"to",
+				"“Matters to me” introduces a personal priority. Link it to one practical effect on your day."
+			],
+			[
+				"“Looking …, I would ask for help earlier.” Supply the particle for reflecting on the past.",
+				"back",
+				"“Looking back” introduces reflection. Add what you would change in a similar situation."
+			]
+		]
+	},
+	"74": {
+		"native": [
+			[
+				"Complete “The poll was shared … a social media platform.” Use the preposition for where it appeared.",
+				"on",
+				"“On a platform” names the channel. The people reached by that channel may differ from the whole population."
+			],
+			[
+				"A poll contains only club members. Who is represented directly? Copy the two-word group.",
+				"club members",
+				"A result describes the people reached by the poll. Generalising to everyone would need further evidence."
+			],
+			[
+				"“This association does not prove that one change … the other.” Use the simple past of “cause”.",
+				"caused",
+				"A correlation can arise for several reasons. Timing, common causes and selection all matter."
+			],
+			[
+				"“A single post went … and reached a million people.” Use the word starting with v for rapid online spread.",
+				"viral",
+				"Reach describes distribution. It tells you little about whether the claim is true."
+			],
+			[
+				"A headline says “Everyone agrees”. Which word should you question first if only volunteers replied?",
+				"Everyone",
+				"Volunteers may differ from non-respondents. Ask how the sample was obtained before accepting a universal claim."
+			]
+		]
+	},
+	"75": {
+		"native": [
+			[
+				"“To compare cups fairly, calculate the impact per … .” Give the three-letter noun meaning one occasion of drinking from a cup.",
+				"use",
+				"Compare the same service. Production costs are spread across actual uses, while washing adds impact each time."
+			],
+			[
+				"“We can cut down … waste by repairing equipment.” Supply the preposition.",
+				"on",
+				"“Cut down on” means reduce. Explain what needs repairing, how often and with what resources."
+			],
+			[
+				"A container is reused only twice. Which assumption should you revisit, “number of uses” or “brand name”?",
+				"number of uses~uses",
+				"A low reuse count leaves more production impact per use. The expected benefit may depend on many more returns."
+			],
+			[
+				"Complete “We should take washing costs … account.”",
+				"into",
+				"The phrase is “take into account”. Include transport and replacement as well if they differ between options."
+			],
+			[
+				"“The new process produces … emissions than the old one.” Use the comparative of “few”.",
+				"fewer",
+				"Emissions is a plural count noun in this phrasing. Compare total emissions for the same amount of service."
+			]
+		]
+	},
+	"76": {
+		"native": [
+			[
+				"“Employees can work … home twice a week.” Give the preposition.",
+				"from~at",
+				"“Work from home” describes the work arrangement. “Work at home” also fits when the location is the focus."
+			],
+			[
+				"“The team agreed … a trial period.” Add the preposition beginning with o.",
+				"on",
+				"“Agree on” identifies a shared decision. Specify the duration and what you will measure."
+			],
+			[
+				"“Customer calls must still be … .” Supply the past participle of “answer”.",
+				"answered",
+				"The passive focuses on the required outcome. Next, identify who is responsible for making that happen."
+			],
+			[
+				"“If response times get worse, we … review the plan.” Use the future auxiliary beginning with w.",
+				"will",
+				"“If” plus present and “will” describes a possible future action. Give a clear threshold for reviewing the plan."
+			],
+			[
+				"A company cares about covering its helpline. Which result is more relevant, “missed calls” or “desks occupied”?",
+				"missed calls",
+				"Missed calls are closer to service quality than physical attendance. Compare similar periods and call volumes."
+			]
+		]
+	},
+	"77": {
+		"native": [
+			[
+				"Complete an opening. “Today I’m going to … two ways of reducing waste.” Use the verb beginning with c for examining similarities and differences.",
+				"compare",
+				"Name the subject and direction early. The listener now knows to expect two options and a reasoned choice."
+			],
+			[
+				"“According … the chart, afternoon traffic fell.” Give the preposition.",
+				"to",
+				"Name the source of the figure before interpreting it. Keep the chart separate from your own recommendation."
+			],
+			[
+				"Complete the transition. “On the other …, the proposal could save time.”",
+				"hand",
+				"This signals an alternative view. Make the actual contrast clear before moving on."
+			],
+			[
+				"You have used 2 minutes 45 seconds of a 4-minute practice talk. How many seconds remain for the last argument and conclusion?",
+				"75",
+				"Four minutes is 240 seconds. After 165 seconds, 75 remain. Finish the main argument and leave space for the conclusion."
+			],
+			[
+				"“To sum …, I would trial the route for a month.” Give the missing particle.",
+				"up",
+				"A strong conclusion briefly connects evidence to the decision. Avoid introducing a new argument at the end."
+			]
+		]
+	},
+	"78": {
+		"native": [
+			[
+				"“Could you clarify what you mean … ‘affordable’?” Add the preposition.",
+				"by",
+				"Ask about the exact term that could change your answer. Wait for the reply before defending your view."
+			],
+			[
+				"“I see your …, but the cost still matters.” Use a five-letter noun beginning with p for the other speaker’s argument.",
+				"point",
+				"Acknowledge the objection, then explain which part of your view it changes or leaves intact."
+			],
+			[
+				"“What would happen … the funding stopped?” Add a two-letter word introducing the condition.",
+				"if",
+				"A hypothetical question changes one assumption. Explain which result would change with it."
+			],
+			[
+				"“Could you give me an … of the problem?” Use a noun starting with e for a specific case.",
+				"example",
+				"A concrete example helps establish whether both speakers are discussing the same issue."
+			],
+			[
+				"Complete a question that hands the turn back. “How … that sound to you?” Use the present tense of “do”.",
+				"does",
+				"“That” is singular, so use “does”. Listen to the response and build your next turn on it."
+			]
+		]
+	},
+	"79": {
+		"native": [
+			[
+				"Welche Leitfrage ist enger prüfbar, „Wie gelingt Erfolg?“ oder „Wie viele Termine fallen pro Woche aus?“ Gib das zu zählende Nomen im Plural ein.",
+				"Termine~Ausfälle",
+				"Eine abgrenzbare Einheit, ein Zeitraum und verfügbare Daten machen die Frage prüfbar. Definiere noch, wann ein Termin als ausgefallen gilt."
+			],
+			[
+				"Du willst echte Verkaufszahlen auswerten. Vor dem Start brauchst du die Erlaubnis zur Nutzung. Ergänze „schriftliche …“ mit einem Wort für Zustimmung.",
+				"Freigabe~Zustimmung~Erlaubnis~Einwilligung~Genehmigung",
+				"Kläre, welche Daten du tatsächlich verwenden darfst. Beschränke die Auswertung auf erforderliche und geeignete Angaben."
+			],
+			[
+				"Laut VBS-Leitfaden ist die erste Handbuchfassung binnen wie vieler Wochen ab Anmeldung vorgesehen? Zahl eingeben.",
+				"3",
+				"Plane mit drei Wochen ab der tatsächlichen Anmeldung und prüfe deinen verbindlichen Termin in den aktuellen VBS-Unterlagen."
+			],
+			[
+				"Eine Werkstatt hat keine historischen Buchungen gespeichert. Was musst du zuerst sichern, „Datenzugang“ oder „Folienfarben“?",
+				"Datenzugang~die Daten",
+				"Prüfe, ob du rechtzeitig neue Daten erheben darfst oder eine andere Frage wählen musst."
+			],
+			[
+				"Ziel sind weniger Stornierungen pro 100 Buchungen. Wie heißt der gemeinsame Bezugswert im Plural? Ein Nomen.",
+				"Buchungen",
+				"Eine Rate pro 100 Buchungen macht unterschiedlich große Wochen vergleichbar. Die Erhebungsbedingungen müssen ebenfalls passen."
+			]
+		]
+	},
+	"80": {
+		"native": [
+			[
+				"Vorher 8 Ausfälle bei 40 Terminen. Gib die Ausfallquote in Prozent ein.",
+				"20",
+				"8/40 × 100 = 20 %. Verwende für den Vergleich dieselbe Definition von Ausfall."
+			],
+			[
+				"Nachher 9 Ausfälle bei 60 Terminen. Wie hoch ist die Quote in Prozent?",
+				"15",
+				"9/60 × 100 = 15 %. Die absolute Zahl ist bei unterschiedlich vielen Terminen allein wenig aussagekräftig."
+			],
+			[
+				"Eine Quote sinkt von 22 % auf 14 %. Um wie viele Prozentpunkte sinkt sie?",
+				"8",
+				"22 − 14 = 8 Prozentpunkte. Ein relativer Prozentrückgang hätte 22 als Bezugsgröße."
+			],
+			[
+				"Während des Versuchs beginnen Ferien. Ist die neue Erinnerung damit als einzige Ursache einer Verbesserung bewiesen? Ja oder nein?",
+				"nein",
+				"Die Ferien können das Verhalten ebenfalls verändert haben. Benenne diese Grenze und plane einen geeigneten Vergleich."
+			],
+			[
+				"Ein neues Verfahren spart 180 € pro Monat und kostet monatlich 65 €. Monatlicher Nettovorteil im Modell in Euro?",
+				"115",
+				"180 − 65 = 115 €. Prüfe, ob einmalige Einrichtung oder zusätzlicher Arbeitsaufwand fehlen."
+			]
+		]
+	},
+	"81": {
+		"native": [
+			[
+				"Das Protokoll enthält 40, 75 und 35 Minuten. Welche Gesamtzeit in Minuten muss erkennbar sein?",
+				"150",
+				"40 + 75 + 35 = 150 Minuten = 2 h 30 min. VBS verlangt die Gesamtstunden auf der letzten Protokollseite."
+			],
+			[
+				"1 h 20 min und 2 h 10 min. Wie viele Dezimalstunden ergeben sich insgesamt?",
+				"3.5",
+				"80 + 130 = 210 Minuten. 210/60 = 3,5 Stunden. Minuten sind keine Hundertstelstunden."
+			],
+			[
+				"Was brauchst du für eine übernommene Abbildung neben ihrer Nummer, „Quellenangabe“ oder „Animation“?",
+				"Quellenangabe~Quelle",
+				"Die Herkunft muss nachvollziehbar sein. Prüfe auch Nutzungsrechte und die Vorgaben zum Abbildungsverzeichnis."
+			],
+			[
+				"Eine fremde Textstelle ist wortgleich übernommen. Was fehlt neben dem Beleg zur Kennzeichnung der wörtlichen Übernahme im Fließtext?",
+				"Anführungszeichen~Anführungsstriche~Gänsefüßchen",
+				"Kennzeichne das Zitat am Text und gib die genaue Fundstelle an. Der Eintrag im Literaturverzeichnis allein genügt dafür nicht."
+			],
+			[
+				"Welche Fassung soll mit der abgegebenen Datei inhaltlich übereinstimmen, „Druckfassung“ oder „Rohfassung“?",
+				"Druckfassung~die Druckfassung",
+				"Kontrolliere vor der Abgabe Seiten, Anhänge und Quellen in der endgültigen Datei und in der gedruckten Version."
+			]
+		]
+	},
+	"82": {
+		"native": [
+			[
+				"Ein Probevortrag dauert 5 min 30 s. Wie viele Sekunden sind das?",
+				"330",
+				"5 × 60 + 30 = 330 Sekunden. Plane einen kurzen Einstieg und den größten Teil für deinen eigenen Beitrag."
+			],
+			[
+				"Von 330 s sind 60 s für den Einstieg und 45 s für den Schluss reserviert. Sekunden für den Mittelteil?",
+				"225",
+				"330 − 60 − 45 = 225 Sekunden. Erkläre darin Methode, wichtigste Daten und deren Bedeutung."
+			],
+			[
+				"Welche Information zeigt den eigenen Projektbeitrag eher, „Messmethode“ oder „Firmenlogo“?",
+				"Messmethode",
+				"Beschreibe, was du selbst gemessen oder verglichen hast. Das Logo belegt keine eigene Untersuchung."
+			],
+			[
+				"Du zeigst 25 % weniger Ausfälle. Der Vergleichswert fehlt. Ergänze „25 % weniger als im …“ mit einem passenden Wort für den Zeitraum davor.",
+				"Vorzeitraum~Vormonat~Vorjahr~Vergleichszeitraum~Vorgängermonat~Vorquartal",
+				"Der Zeitraum muss zu den tatsächlich verwendeten Daten passen. Nenne außerdem Ausgangswert und Fallzahl."
+			],
+			[
+				"Im Probedurchlauf sprichst du 6 min 20 s. Um wie viele Sekunden musst du für deine Zielzeit 5 min 40 s kürzen?",
+				"40",
+				"380 − 340 = 40 Sekunden. Streiche Nebenbefunde, bevor du Ergebnis und Begründung kürzt."
+			]
+		]
+	},
+	"83": {
+		"native": [
+			[
+				"Ein Betrieb hat Gewinn, kann aber heute nicht zahlen. Welcher Fachbegriff mit L bezeichnet die Zahlungsfähigkeit?",
+				"Liquidität",
+				"Der Erfolg berücksichtigt Erträge und Aufwendungen. Für fällige Zahlungen sind verfügbare Mittel entscheidend."
+			],
+			[
+				"Fällige Zahlung 900 €, sofort verfügbare Mittel 650 €. Wie viele Euro fehlen jetzt ohne weitere Quellen?",
+				"250",
+				"900 − 650 = 250 €. Erkläre anschließend, ob eine erwartete Zahlung rechtzeitig und sicher eingeht."
+			],
+			[
+				"Ein Kunde zahlt vor Fälligkeit 300 € statt erst nächste Woche. Um wie viel Euro sinkt heute die offene Forderung?",
+				"300",
+				"Die Forderung nimmt um 300 € ab. Der Eingang verändert die Liquidität, ohne erneut Umsatzerlös zu erzeugen."
+			],
+			[
+				"Bei einer Fachfrage ändern sich die Fixkosten. Welchen Schritt musst du für die Entscheidung wiederholen, „Berechnung“ oder „Begrüßung“?",
+				"Berechnung~die Berechnung",
+				"Rechne mit der neuen Annahme und begründe, ob die bisherige Empfehlung noch gilt."
+			],
+			[
+				"Eine Entscheidung spart im besten Fall 800 €, kostet aber sicher 300 €. Wie groß ist der Vorteil im besten Fall in Euro?",
+				"500",
+				"800 − 300 = 500 € im besten Fall. Ohne Wahrscheinlichkeit oder andere Szenarien darfst du das nicht als erwarteten Vorteil präsentieren."
+			]
+		]
+	},
+	"84": {
+		"native": [
+			[
+				"Wareneinkauf um 500 € netto mit 20 % USt. Voller Vorsteuerabzug im Beispiel. Wie viel Euro Vorsteuer?",
+				"100",
+				"500 × 0,20 = 100 €. Brutto sind es 600 €."
+			],
+			[
+				"Listenpreis 800 € netto, 10 % Rabatt, 20 % USt. Rechnungsbetrag in Euro?",
+				"864",
+				"800 × 0,90 = 720 € netto. 720 × 1,20 = 864 € brutto."
+			],
+			[
+				"Eine Rechnung von 1200 € brutto mit 20 % USt wird mit 2 % Skonto bezahlt. Überweisung in Euro?",
+				"1176",
+				"1200 × 0,98 = 1176 €. Von 24 € Abzug entfallen 20 € auf den Nettobetrag und 4 € auf die Steuer."
+			],
+			[
+				"Bei 720 € brutto, 20 % USt und 3 % Skonto, um wie viele Euro sinkt im Beispiel die abziehbare Vorsteuer?",
+				"3.6",
+				"720 × 0,03 = 21,60 € Bruttoabzug. 21,60/6 = 3,60 € Vorsteuerkorrektur."
+			],
+			[
+				"Einkauf auf Ziel mit Vorsteuerabzug. Welches Konto steht für den offenen Bruttobetrag im Haben, „Vorsteuer“ oder „Lieferverbindlichkeiten“?",
+				"Lieferverbindlichkeiten~Verbindlichkeiten",
+				"Einkauf und abziehbare Vorsteuer stehen im Soll. Im Haben steigt die Schuld gegenüber dem Lieferanten."
+			]
+		]
+	},
+	"85": {
+		"native": [
+			[
+				"Eine Maschine kostet netto 9000 € und wird linear über fünf Jahre abgeschrieben. Volle Jahres-AfA ohne Restwert in Euro?",
+				"1800",
+				"9000/5 = 1800 € pro vollem Jahr. Anschaffungskosten und Nutzungsdauer sind vorgegeben."
+			],
+			[
+				"Inbetriebnahme im September, Kalenderjahr, volle lineare Jahres-AfA 2400 €. AfA im ersten Jahr nach der österreichischen Halbjahresregel im Standardfall?",
+				"1200",
+				"Nutzung im Wirtschaftsjahr höchstens sechs Monate. Im Standardfall ist die Hälfte der Jahres-AfA anzusetzen. 2400/2 = 1200 €."
+			],
+			[
+				"Anfangsbestand 400 €, Zugänge 1700 €, Endbestand 550 €. Verbrauch in Euro ohne sonstige Veränderungen?",
+				"1550",
+				"Anfangsbestand + Zugänge − Endbestand = 400 + 1700 − 550 = 1550 €."
+			],
+			[
+				"Eine Maschine wird mit 8000 € erfasst. Nach zwei vollen Jahren mit je 1600 € planmäßiger Abschreibung beträgt der Buchwert wie viele Euro?",
+				"4800",
+				"8000 − 2 × 1600 = 4800 €. Der Buchwert ist kein garantierter Verkaufspreis."
+			],
+			[
+				"Ein Aufwand gehört wirtschaftlich ins alte Jahr, die Verpflichtung besteht wahrscheinlich, der Betrag ist noch ungewiss. Was prüfst du eher, „Rückstellung“ oder „Kassa“?",
+				"Rückstellung~eine Rückstellung",
+				"Prüfe die Voraussetzungen für eine Rückstellung und die verlässliche Schätzung. Eine Barzahlung ist im Sachverhalt nicht genannt."
+			]
+		]
+	},
+	"86": {
+		"native": [
+			[
+				"Preis 14 €, variable Stückkosten 9 €. Stückdeckungsbeitrag in Euro?",
+				"5",
+				"14 − 9 = 5 € je Stück. Erst die Summe der Deckungsbeiträge deckt die Fixkosten."
+			],
+			[
+				"Fixkosten 805 €, Stückdeckungsbeitrag 6 €. Wie viele ganze Stück brauchst du mindestens zur Deckung?",
+				"135",
+				"805/6 ≈ 134,17. 134 × 6 = 804 € reicht noch nicht. 135 Stück decken die Fixkosten."
+			],
+			[
+				"120 Stück zu je 4 € Deckungsbeitrag, Fixkosten 520 €. Ergebnis mit Vorzeichen in Euro?",
+				"-40",
+				"120 × 4 − 520 = −40 €. Der positive Stückdeckungsbeitrag reicht bei dieser Menge nicht zur Deckung."
+			],
+			[
+				"Auf 3000 € Einzelkosten entfallen 450 € zugehörige Gemeinkosten. Zuschlagssatz in Prozent?",
+				"15",
+				"450/3000 × 100 = 15 %. Die passende Bezugsbasis ist in der Aufgabe vorgegeben."
+			],
+			[
+				"Engpasszeit 4 min je Stück, Deckungsbeitrag 12 € je Stück. Relativer Deckungsbeitrag in Euro je Engpassminute?",
+				"3",
+				"12/4 = 3 €/min. Vergleiche bei einem bindenden Engpass den Deckungsbeitrag je knapper Einheit."
+			]
+		]
+	},
+	"87": {
+		"native": [
+			[
+				"Übungswerte in Euro. Brutto 2500, Dienstnehmer-SV 450, Lohnsteuer 260. Netto ohne weitere Abzüge?",
+				"1790",
+				"2500 − 450 − 260 = 1790 €. Die Angaben sind Übungswerte, keine aktuellen Tarife."
+			],
+			[
+				"Vereinfachte Abrechnung. Netto 2110 €, 150 € Vorschuss bereits erhalten. Was wird noch überwiesen?",
+				"1960",
+				"2110 − 150 = 1960 €. Der Vorschuss verändert die offene Auszahlung, nicht das Brutto."
+			],
+			[
+				"Brutto 3000 €, Dienstgeber-SV 630 €. Nur diese beiden Kosten im Modell. Summe in Euro?",
+				"3630",
+				"3000 + 630 = 3630 €. Weitere Lohnnebenkosten fehlen im Modell. Die Dienstgeber-SV wird hier nicht vom Netto abgezogen."
+			],
+			[
+				"Dienstnehmer-SV 460 € und Dienstgeber-SV 540 €. Gesamte SV im vereinfachten Beispiel in Euro?",
+				"1000",
+				"460 + 540 = 1000 €. Trenne die gesamte Abfuhr vom Abzug bei der einzelnen Person."
+			],
+			[
+				"Netto 1840 €, Dienstnehmer-SV 430 €, Lohnsteuer 230 €. Brutto ohne weitere Posten in Euro?",
+				"2500",
+				"1840 + 430 + 230 = 2500 €. Eine echte Abrechnung prüfst du anhand der aktuellen Unterlagen."
+			]
+		]
+	},
+	"88": {
+		"native": [
+			[
+				"Ein Angebot nennt 10 € je Stück. Die Antwort lautet „Wir kaufen für 8 €“. Wurde der angebotene Preis unverändert angenommen? Ja oder nein?",
+				"nein",
+				"Der Preis wurde geändert. Prüfe ein neues Angebot und dessen Annahme, bevor du von einer Einigung ausgehst."
+			],
+			[
+				"Bestellt sind 50 Stück, geliefert 44. Welche Menge fehlt?",
+				"6",
+				"50 − 44 = 6. Dokumentiere Lieferung und Abweichung. Für Ansprüche sind weitere Angaben nötig."
+			],
+			[
+				"B2B-Warenkauf im Anwendungsbereich von § 377 UGB. Wie heißt die Mitteilung eines bei der Prüfung entdeckten Mangels an den Verkäufer? Fachwort mit M.",
+				"Mängelrüge~Mangelrüge~Mängelanzeige",
+				"Untersuche die Ware im üblichen Geschäftsgang und zeige festgestellte Mängel binnen angemessener Frist an. Prüfe den konkreten Anwendungsbereich."
+			],
+			[
+				"Welche Bezeichnung passt zur gesetzlichen Mängelhaftung des Verkäufers, „Gewährleistung“ oder „Garantie“?",
+				"Gewährleistung",
+				"Die Gewährleistung betrifft Mängel bei Übergabe. Eine Garantie folgt ihrer eigenen Zusage. Prüfe Beteiligte und Vertrag."
+			],
+			[
+				"Der Vertrag sieht Lieferung am 4. vor. Am 5. ist keine Ware da. Welche Abweichung prüfst du zuerst, „Verzug“ oder „Farbfehler“?",
+				"Verzug~Lieferverzug",
+				"Prüfe Fälligkeit, vereinbarte Leistung und tatsächlichen Ablauf. Daraus allein folgt noch kein bestimmter Ersatzanspruch."
+			]
+		]
+	},
+	"89": {
+		"native": [
+			[
+				"120 Aufgaben pro Woche benötigen je 15 Minuten. Wie viele Arbeitsstunden sind das?",
+				"30",
+				"120 × 15 = 1800 Minuten. 1800/60 = 30 Stunden."
+			],
+			[
+				"84 Arbeitsstunden werden benötigt, pro Vollzeitkraft stehen 28 Stunden dafür zur Verfügung. Wie viele Vollzeitäquivalente?",
+				"3",
+				"84/28 = 3. Prüfe zusätzlich, ob die Arbeitsstunden zur richtigen Zeit zur Verfügung stehen."
+			],
+			[
+				"Eine Person legt alle Entscheidungen allein fest. Welcher Führungsstil passt eher, „autoritär“ oder „kooperativ“?",
+				"autoritär~autoritärer Führungsstil",
+				"Alleinige Entscheidungen sind ein Hinweis auf autoritäre Führung. Analysiere zusätzlich Situation und Handlungsspielraum."
+			],
+			[
+				"Fünf Personen haben je 18 Stunden für Kundentermine frei. Geplant sind 104 Stunden. Wie viele Stunden fehlen?",
+				"14",
+				"5 × 18 = 90 Stunden verfügbar. 104 − 90 = 14 Stunden fehlen."
+			],
+			[
+				"Ein Team erhält eine Aufgabe, darf aber nichts entscheiden. Was fehlt zur Ausführung eher, „Befugnis“ oder „Logo“?",
+				"Befugnis~Entscheidungsbefugnis",
+				"Aufgabe, Entscheidungsbefugnis und Verantwortung sollten zusammenpassen. Benenne konkret, was das Team entscheiden dürfen muss."
+			]
+		]
+	},
+	"90": {
+		"native": [
+			[
+				"Verbrauch 20 Stück je Arbeitstag, Lieferzeit fünf Arbeitstage, Reserve 15. Meldebestand in Stück?",
+				"115",
+				"20 × 5 + 15 = 115 Stück. Die Reserve ist darin bereits enthalten."
+			],
+			[
+				"Die Lieferzeit steigt um drei Arbeitstage. Verbrauch 18 Stück je Arbeitstag, Reserve gleich. Um wie viele Stück wächst der Meldebestand?",
+				"54",
+				"18 × 3 = 54 Stück zusätzlich. Die unveränderte Reserve fällt im Vergleich weg."
+			],
+			[
+				"Jahresverbrauch 2400 Stück, durchschnittlicher Bestand 300 Stück. Wie oft schlägt sich das Lager pro Jahr um?",
+				"8",
+				"2400/300 = 8 Umschläge im Jahr. Beide Größen stehen in derselben Mengeneinheit."
+			],
+			[
+				"250 Stück sind tatsächlich vorhanden. Sieben Arbeitstage lang werden je 42 Stück gebraucht. Wie viele Stück fehlen ohne Zugang?",
+				"44",
+				"7 × 42 = 294. Nach vollständigem Verbrauch der vorhandenen 250 fehlen 44 Stück."
+			],
+			[
+				"Lagerumschlag 6 pro Jahr, Modelljahr 360 Tage. Durchschnittliche Lagerdauer in Tagen?",
+				"60",
+				"360/6 = 60 Tage. Das verwendete Jahr ist eine Modellannahme der Aufgabe."
+			]
+		]
+	},
+	"91": {
+		"native": [
+			[
+				"Eine Bäckerei testet Bestellungen vor dem Frühzug. Welche Gruppe ist die engere Zielgruppe, „Pendelnde“ oder „alle Menschen“?",
+				"Pendelnde~Pendler",
+				"Wer vor dem Frühzug einkauft, hat einen konkreten Zeitbedarf. Prüfe, wie viele Menschen du tatsächlich erreichst."
+			],
+			[
+				"Welcher Bereich des Marketingmix betrifft die Abholung am Bahnhof, „Vertrieb“ oder „Preis“?",
+				"Vertrieb~Distribution~Distributionspolitik",
+				"Die Abholstelle verändert den Zugang zum Angebot. Die Preisentscheidung ist ein anderer Teil des Marketingmix."
+			],
+			[
+				"Eine Aktion erreicht 400 Personen. 32 kaufen. Kaufquote in Prozent?",
+				"8",
+				"32/400 × 100 = 8 %. Das ist die beobachtete Quote, nicht automatisch ein Zusatzverkauf durch die Aktion."
+			],
+			[
+				"Eine Kampagne kostet 200 €. Jeder zusätzliche Verkauf bringt 5 € Deckungsbeitrag. Wie viele zusätzliche Verkäufe decken die Kosten?",
+				"40",
+				"200/5 = 40 zusätzliche Verkäufe. Verkäufe, die auch ohne die Aktion erfolgt wären, zählen nicht hinzu."
+			],
+			[
+				"Zwei Anzeigen sollen allein nach dem Bild verglichen werden. Welche Größe hältst du gleich, „Preis“ oder „Bild“?",
+				"Preis~den Preis",
+				"Verändere das Bild und halte Angebot und Preis konstant. Vergleichbare Zielgruppen und Zeiträume verbessern die Aussagekraft."
+			]
+		]
+	},
+	"92": {
+		"native": [
+			[
+				"Eine Investition kostet 1000 € und bringt in einem Jahr 1100 €. Barwert des Rückflusses bei 10 % in Euro?",
+				"1000",
+				"1100/1,10 = 1000 €. Gefragt ist der heutige Wert des Rückflusses vor Abzug der Investition."
+			],
+			[
+				"Heute −800 €, nach einem Jahr +945 €. Kapitalwert bei 5 % in Euro?",
+				"100",
+				"945/1,05 − 800 = 900 − 800 = 100 €. Der Überschuss liegt nach Abzinsung über dem Einsatz."
+			],
+			[
+				"Anfangsauszahlung 1200 €, nach zwei Jahren einmalig 1331 €. Kapitalwert bei 10 % je Jahr in Euro?",
+				"-100",
+				"1331/1,10² − 1200 = 1100 − 1200 = −100 €."
+			],
+			[
+				"Eigenkapital 36000 €, Gesamtkapital 90000 €. Eigenkapitalquote in Prozent?",
+				"40",
+				"36000/90000 × 100 = 40 %. Die Quote allein sagt wenig über die Zahlungsfähigkeit morgen."
+			],
+			[
+				"Ein Bankdarlehen bringt dem Betrieb Geld, das er zurückzahlen muss. Was steigt unmittelbar, „Fremdkapital“ oder „Eigenkapital“?",
+				"Fremdkapital~das Fremdkapital",
+				"Die Rückzahlungspflicht macht das Darlehen zu Fremdkapital. Verwechsle die Auszahlung nicht mit einem Ertrag."
+			]
+		]
+	},
+	"m1": {
+		"de": [
+			[
+				"Was fehlt von 3,60 € bis 5 €?",
+				"1.4",
+				"5,00 − 3,60 = 1,40 €"
+			],
+			[
+				"Welche Zahl ist 7 Zehntel größer als 2,09?",
+				"2.79",
+				"2,09 + 0,70 = 2,79"
+			],
+			[
+				"Du hast 12,40 €. Wie viel bleibt nach 6,75 € Einkauf?",
+				"5.65",
+				"12,40 − 6,75 = 5,65 €"
+			],
+			[
+				"Wie viel sind 3 Zehner, 8 Einer und 5 Hundertstel zusammen?",
+				"38.05",
+				"30 + 8 + 0,05 = 38,05"
+			],
+			[
+				"Ein Brett misst 1,8 m, das nächste 1,08 m. Unterschied in Metern?",
+				"0.72",
+				"1,80 − 1,08 = 0,72 m"
+			]
+		],
+		"en": [
+			[
+				"How many euros take you from €3.60 to €5?",
+				"1.4",
+				"5.00 − 3.60 = 1.40 €"
+			],
+			[
+				"Add seven tenths to 2.09.",
+				"2.79",
+				"2.09 + 0.70 = 2.79"
+			],
+			[
+				"Your balance is €12.40. How many euros remain after spending €6.75?",
+				"5.65",
+				"12.40 − 6.75 = 5.65 €"
+			],
+			[
+				"Combine 3 tens, 8 ones and 5 hundredths.",
+				"38.05",
+				"30 + 8 + 0.05 = 38.05"
+			],
+			[
+				"Two boards are 1.8 m and 1.08 m long. How many metres apart are their lengths?",
+				"0.72",
+				"1.80 − 1.08 = 0.72 m"
+			]
+		]
+	},
+	"m2": {
+		"de": [
+			[
+				"Von −6 °C steigt die Temperatur um 4 °C. Endwert in °C?",
+				"-2",
+				"−6 + 4 = −2 °C"
+			],
+			[
+				"Ein Konto sinkt von +8 € auf −3 €. Gib die Änderung mit Vorzeichen an.",
+				"-11",
+				"−3 − (+8) = −11 €"
+			],
+			[
+				"Ein Lift fährt von Ebene −5 auf Ebene −1. Änderung in Stockwerken?",
+				"4",
+				"−1 − (−5) = −1 + 5 = +4"
+			],
+			[
+				"Nach einem Minus von 9 Punkten stehst du bei −2. Vorheriger Punktestand?",
+				"7",
+				"x − 9 = −2 → x = 7"
+			],
+			[
+				"Eine Sonde fällt von −4 m auf −18 m. Gib die Höhenänderung in Metern an.",
+				"-14",
+				"−18 − (−4) = −14 m"
+			]
+		],
+		"en": [
+			[
+				"The temperature rises by 4°C from −6°C. Final reading in °C?",
+				"-2",
+				"−6 + 4 = −2 °C"
+			],
+			[
+				"A balance drops from +€8 to −€3. Give the signed change in euros.",
+				"-11",
+				"−3 − (+8) = −11 €"
+			],
+			[
+				"A lift travels from level −5 to −1. Signed change in floors?",
+				"4",
+				"−1 − (−5) = −1 + 5 = +4"
+			],
+			[
+				"After losing 9 points your score is −2. What was it before?",
+				"7",
+				"x − 9 = −2 → x = 7"
+			],
+			[
+				"A probe falls from −4 m to −18 m. Give the signed elevation change in metres.",
+				"-14",
+				"−18 − (−4) = −14 m"
+			]
+		]
+	},
+	"m3": {
+		"de": [
+			[
+				"Berechne 7 + 4 × 3.",
+				"19",
+				"7 + (4 × 3) = 7 + 12 = 19"
+			],
+			[
+				"Verteile 48 Karten nach Abzug von 6 Karten auf 7 Personen. Wie viele pro Person?",
+				"6",
+				"(48 − 6) ÷ 7 = 42 ÷ 7 = 6"
+			],
+			[
+				"Wie viel ist 64 ÷ 8 × 2?",
+				"16",
+				"(64 ÷ 8) × 2 = 8 × 2 = 16"
+			],
+			[
+				"Fünf Pakete mit je 8 Heften kosten zusammen 60 €. Euro je Heft?",
+				"1.5",
+				"60 ÷ (5 × 8) = 60 ÷ 40 = 1,50 €"
+			],
+			[
+				"Zwei Teams erhalten je 3 volle Kisten und 4 lose Bälle. 6 Bälle pro Kiste. Wie viele Bälle insgesamt?",
+				"44",
+				"2 × (3 × 6 + 4) = 2 × 22 = 44"
+			]
+		],
+		"en": [
+			[
+				"Calculate 7 + 4 × 3.",
+				"19",
+				"7 + (4 × 3) = 7 + 12 = 19"
+			],
+			[
+				"Remove 6 cards from a deck of 48. Share the rest between 7 people. Cards each?",
+				"6",
+				"(48 − 6) ÷ 7 = 42 ÷ 7 = 6"
+			],
+			[
+				"Evaluate 64 ÷ 8 × 2.",
+				"16",
+				"(64 ÷ 8) × 2 = 8 × 2 = 16"
+			],
+			[
+				"Five packs of 8 notebooks cost €60 in total. Euros per notebook?",
+				"1.5",
+				"60 ÷ (5 × 8) = 60 ÷ 40 = 1.50 €"
+			],
+			[
+				"Two teams each get 3 full boxes plus 4 loose balls. Six balls per box. How many balls altogether?",
+				"44",
+				"2 × (3 × 6 + 4) = 2 × 22 = 44"
+			]
+		]
+	},
+	"m4": {
+		"de": [
+			[
+				"1/2 + 1/4 = ? Gib die Dezimalzahl an.",
+				"0.75",
+				"2/4 + 1/4 = 3/4 = 0,75"
+			],
+			[
+				"Eine Schicht dauert 9 h. Wie viele Stunden sind 2/3 davon?",
+				"6",
+				"9 ÷ 3 × 2 = 6 h"
+			],
+			[
+				"Wie viele Viertelliter passen in 1,5 l?",
+				"6",
+				"1,5 ÷ (1/4) = 1,5 × 4 = 6"
+			],
+			[
+				"Von einem Liter bleiben nach Verbrauch von 3/8 und 1/4 wie viele Liter übrig?",
+				"0.375~3/8",
+				"8/8 − 3/8 − 2/8 = 3/8 = 0,375 l"
+			],
+			[
+				"3/5 der Strecke sind 18 km. Gesamtlänge in km?",
+				"30",
+				"18 ÷ 3 × 5 = 6 × 5 = 30 km"
+			]
+		],
+		"en": [
+			[
+				"Write 1/2 + 1/4 as a decimal.",
+				"0.75",
+				"2/4 + 1/4 = 3/4 = 0.75"
+			],
+			[
+				"How many hours are two thirds of a 9-hour shift?",
+				"6",
+				"9 ÷ 3 × 2 = 6 h"
+			],
+			[
+				"How many quarter-litres fit into 1.5 litres?",
+				"6",
+				"1.5 ÷ (1/4) = 1.5 × 4 = 6"
+			],
+			[
+				"You use 3/8 and 1/4 of a litre from a full litre. Litres left?",
+				"0.375~3/8",
+				"8/8 − 3/8 − 2/8 = 3/8 = 0.375 l"
+			],
+			[
+				"Three fifths of a route cover 18 km. Total length in km?",
+				"30",
+				"18 ÷ 3 × 5 = 6 × 5 = 30 km"
+			]
+		]
+	},
+	"m5": {
+		"de": [
+			[
+				"Vier Brötchen kosten 3 €. Euro pro Stück?",
+				"0.75",
+				"3 € ÷ 4 = 0,75 €"
+			],
+			[
+				"Ein Drucker schafft 54 Seiten in 3 Minuten. Wie viele in 8 Minuten bei gleichem Tempo?",
+				"144",
+				"54 ÷ 3 = 18 → 18 × 8 = 144"
+			],
+			[
+				"750 g kosten 4,50 €. Was kostet 1 kg in Euro zum gleichen Kilopreis?",
+				"6",
+				"4,50 ÷ 750 × 1000 = 6 €"
+			],
+			[
+				"Ein Rezept für 6 braucht 450 g Reis. Gramm für 14 Personen?",
+				"1050",
+				"450 ÷ 6 × 14 = 75 × 14 = 1050 g"
+			],
+			[
+				"7 gleiche Akkus wiegen 1,4 kg. Wie viele davon wiegen 3 kg?",
+				"15",
+				"1,4 ÷ 7 = 0,2 kg → 3 ÷ 0,2 = 15"
+			]
+		],
+		"en": [
+			[
+				"Four rolls cost €3. Euros per roll?",
+				"0.75",
+				"3 € ÷ 4 = 0.75 €"
+			],
+			[
+				"A printer makes 54 pages in 3 minutes. How many in 8 minutes at the same rate?",
+				"144",
+				"54 ÷ 3 = 18 → 18 × 8 = 144"
+			],
+			[
+				"750 g costs €4.50. At that rate, how much is 1 kg in euros?",
+				"6",
+				"4.50 ÷ 750 × 1000 = 6 €"
+			],
+			[
+				"A recipe for 6 uses 450 g of rice. Grams needed for 14 people?",
+				"1050",
+				"450 ÷ 6 × 14 = 75 × 14 = 1050 g"
+			],
+			[
+				"Seven identical batteries weigh 1.4 kg. How many weigh 3 kg?",
+				"15",
+				"1.4 ÷ 7 = 0.2 kg → 3 ÷ 0.2 = 15"
+			]
+		]
+	},
+	"m6": {
+		"de": [
+			[
+				"Was ergibt 2x + 5 für x = 4?",
+				"13",
+				"2 × 4 + 5 = 8 + 5 = 13"
+			],
+			[
+				"Setze y = −3 in 4 − 2y ein.",
+				"10",
+				"4 − 2 × (−3) = 4 + 6 = 10"
+			],
+			[
+				"Eine Miete kostet 8 + 3t Euro. Was kosten 2,5 Stunden, wenn t die Stunden zählt?",
+				"15.5",
+				"8 + 3 × 2,5 = 8 + 7,5 = 15,50 €"
+			],
+			[
+				"Berechne (a + b)² für a = −5 und b = 2.",
+				"9",
+				"(−5 + 2)² = (−3)² = 9"
+			],
+			[
+				"Sechs gleiche Kisten enthalten je x Kugeln. Pro Kiste gehen zwei verloren. Wie viele bleiben bei x = 7 insgesamt?",
+				"30",
+				"6(x − 2) = 6(7 − 2) = 30"
+			]
+		],
+		"en": [
+			[
+				"Evaluate 2x + 5 for x = 4.",
+				"13",
+				"2 × 4 + 5 = 8 + 5 = 13"
+			],
+			[
+				"Substitute y = −3 into 4 − 2y.",
+				"10",
+				"4 − 2 × (−3) = 4 + 6 = 10"
+			],
+			[
+				"A hire costs 8 + 3t euros for t hours. How many euros for 2.5 hours?",
+				"15.5",
+				"8 + 3 × 2.5 = 8 + 7.5 = 15.50 €"
+			],
+			[
+				"Work out (a + b)² for a = −5 and b = 2.",
+				"9",
+				"(−5 + 2)² = (−3)² = 9"
+			],
+			[
+				"Six boxes each hold x marbles. Each box loses two. For x = 7 how many marbles remain altogether?",
+				"30",
+				"6(x − 2) = 6(7 − 2) = 30"
+			]
+		]
+	},
+	"m7": {
+		"de": [
+			[
+				"Im Punkt (3, 8) ist x die Zeit und y die Höhe. Welche Höhe liest du ab?",
+				"8",
+				"(x, y) = (3, 8) → y = 8"
+			],
+			[
+				"(x, y) = (Stunde, Stück). Nach wie vielen Stunden sind laut Punkt (6, 48) genau 48 Stück fertig?",
+				"6",
+				"x = 6, y = 48"
+			],
+			[
+				"Auf einer Achse liegen zwischen 0 und 30 genau 6 gleiche Abstände. Wert am vierten Strich nach 0?",
+				"20",
+				"30 ÷ 6 = 5 → 4 × 5 = 20"
+			],
+			[
+				"Eine gerade Strecke verbindet (2, 10) und (6, 2). Welches y liegt genau in der Mitte?",
+				"6",
+				"(10 + 2) ÷ 2 = 6"
+			],
+			[
+				"In der Zeitreihe (0, 3), (2, 7), (4, 5) steht x für Stunden. Zu welcher Stunde liegt der höchste Messwert vor?",
+				"2",
+				"7 > 5 > 3 → (2, 7) → x = 2"
+			]
+		],
+		"en": [
+			[
+				"At (3, 8), x is time and y is height. Read the height.",
+				"8",
+				"(x, y) = (3, 8) → y = 8"
+			],
+			[
+				"(x, y) = (hours, items). At point (6, 48), how many hours have elapsed?",
+				"6",
+				"x = 6, y = 48"
+			],
+			[
+				"An axis from 0 to 30 spans six equal intervals. Value at the fourth mark after 0?",
+				"20",
+				"30 ÷ 6 = 5 → 4 × 5 = 20"
+			],
+			[
+				"A straight segment joins (2, 10) and (6, 2). Give y at its midpoint.",
+				"6",
+				"(10 + 2) ÷ 2 = 6"
+			],
+			[
+				"Readings are (0, 3), (2, 7), (4, 5), x in hours. At which hour was the highest value recorded?",
+				"2",
+				"7 > 5 > 3 → (2, 7) → x = 2"
+			]
+		]
+	},
+	"m8": {
+		"de": [
+			[
+				"Ein Quadrat hat 49 m² Fläche. Seitenlänge in m?",
+				"7",
+				"√49 = 7 m"
+			],
+			[
+				"Berechne (−4)².",
+				"16",
+				"(−4) × (−4) = 16"
+			],
+			[
+				"Ein Würfel hat Kantenlänge 5 cm. Volumen in cm³?",
+				"125",
+				"5³ = 5 × 5 × 5 = 125 cm³"
+			],
+			[
+				"Wie groß ist die nichtnegative Wurzel √((−9)²)? Das Quadrat steht unter der Wurzel.",
+				"9",
+				"√((−9)²) = √81 = 9"
+			],
+			[
+				"Ein Würfel fasst 216 cm³. Kantenlänge in cm?",
+				"6",
+				"6 × 6 × 6 = 216 → ∛216 = 6 cm"
+			]
+		],
+		"en": [
+			[
+				"A square has area 49 m². Side length in m?",
+				"7",
+				"√49 = 7 m"
+			],
+			[
+				"Calculate (−4)².",
+				"16",
+				"(−4) × (−4) = 16"
+			],
+			[
+				"A cube has sides of 5 cm. Volume in cm³?",
+				"125",
+				"5³ = 5 × 5 × 5 = 125 cm³"
+			],
+			[
+				"Take the non-negative square root of (−9)². The square is inside the radical.",
+				"9",
+				"√((−9)²) = √81 = 9"
+			],
+			[
+				"A cube holds 216 cm³. Side length in cm?",
+				"6",
+				"6 × 6 × 6 = 216 → ∛216 = 6 cm"
+			]
+		]
+	},
+	"m9": {
+		"de": [
+			[
+				"Katheten 6 cm und 8 cm. Wie lang ist die Hypotenuse in cm?",
+				"10",
+				"√(6² + 8²) = √100 = 10 cm"
+			],
+			[
+				"Eine 13 m lange Leiter steht unten 5 m von einer senkrechten Wand entfernt. Höhe in m bei waagrechtem Boden?",
+				"12",
+				"√(13² − 5²) = √144 = 12 m"
+			],
+			[
+				"Ein Rechteck ist 9 m breit und 12 m lang. Diagonale in m?",
+				"15",
+				"√(81 + 144) = √225 = 15 m"
+			],
+			[
+				"Ein straffes 17 m langes Seil führt vom ebenen Boden zur Spitze eines senkrechten, 8 m hohen Masts. Abstand vom Anker zum Mastfuß in m?",
+				"15",
+				"√(17² − 8²) = √225 = 15 m"
+			],
+			[
+				"Von einem rechtwinkligen Dreieck sind 25 cm als längste und 24 cm als weitere Seite bekannt. Dritte Seite in cm?",
+				"7",
+				"√(625 − 576) = √49 = 7 cm"
+			]
+		],
+		"en": [
+			[
+				"A right triangle has legs of 6 cm and 8 cm. Hypotenuse in cm?",
+				"10",
+				"√(6² + 8²) = √100 = 10 cm"
+			],
+			[
+				"A 13 m ladder reaches a vertical wall. Its foot is 5 m away on level ground. Height in m?",
+				"12",
+				"√(13² − 5²) = √144 = 12 m"
+			],
+			[
+				"A rectangle measures 9 m by 12 m. Diagonal in m?",
+				"15",
+				"√(81 + 144) = √225 = 15 m"
+			],
+			[
+				"A taut 17 m rope runs from level ground to the top of an 8 m vertical mast. Horizontal distance in m?",
+				"15",
+				"√(17² − 8²) = √225 = 15 m"
+			],
+			[
+				"A right triangle has longest side 25 cm and another side 24 cm. Third side in cm?",
+				"7",
+				"√(625 − 576) = √49 = 7 cm"
+			]
+		]
+	},
+	"m10": {
+		"de": [
+			[
+				"Von 40 Radfahrern tragen 10 einen Helm. Wie viel Prozent sind das?",
+				"25",
+				"10 ÷ 40 × 100 = 25 %"
+			],
+			[
+				"120 Anrufe, davon 18 verpasst. Wie viel Prozent wurden angenommen, wenn alle anderen angenommen wurden?",
+				"85",
+				"(120 − 18) ÷ 120 × 100 = 85 %"
+			],
+			[
+				"Von 15 Zügen sind 3 verspätet, von 25 weiteren 5. Verspätungsanteil aller Züge in Prozent?",
+				"20",
+				"(3 + 5) ÷ (15 + 25) × 100 = 20 %"
+			],
+			[
+				"Unter 80 Antworten sind 12 unlesbar. 34 lesbare Antworten sind positiv. Anteil positiver unter den lesbaren in Prozent?",
+				"50",
+				"34 ÷ (80 − 12) × 100 = 50 %"
+			],
+			[
+				"12 von 30 und 6 von 10 wählen Ja. Wie viel Prozent der zusammen 40 Personen wählen Ja?",
+				"45",
+				"(12 + 6) ÷ (30 + 10) × 100 = 45 %"
+			]
+		],
+		"en": [
+			[
+				"10 of 40 cyclists wear a helmet. What percentage is that?",
+				"25",
+				"10 ÷ 40 × 100 = 25 %"
+			],
+			[
+				"18 of 120 calls were missed. Every other call was answered. What percentage was answered?",
+				"85",
+				"(120 − 18) ÷ 120 × 100 = 85 %"
+			],
+			[
+				"3 of 15 trains and 5 of 25 other trains are late. Percentage late overall?",
+				"20",
+				"(3 + 5) ÷ (15 + 25) × 100 = 20 %"
+			],
+			[
+				"12 of 80 replies are illegible. 34 readable replies are positive. What percentage of readable replies is positive?",
+				"50",
+				"34 ÷ (80 − 12) × 100 = 50 %"
+			],
+			[
+				"12 of 30 and 6 of 10 vote yes. What percentage of all 40 vote yes?",
+				"45",
+				"(12 + 6) ÷ (30 + 10) × 100 = 45 %"
+			]
+		]
+	},
+	"d1": {
+		"native": [
+			[
+				"Welches gebeugte Verb steht in „Am Freitag hat die Post geöffnet“?",
+				"hat",
+				"„Hat“ trägt Person und Zeit, „geöffnet“ gehört zum zweiten Teil der Verbklammer."
+			],
+			[
+				"„Wir bringen morgen das Paket.“ Stell „Morgen“ voran. Gib die ersten drei Wörter ein.",
+				"Morgen bringen wir",
+				"Das Zeitglied besetzt das Vorfeld. Das gebeugte Verb bleibt an zweiter Stelle, erst dann folgt „wir“."
+			],
+			[
+				"„Heute Abend rufe ich zurück.“ Welcher Teil der Verbklammer schließt den Satz?",
+				"zurück",
+				"„Zurückrufen“ ist trennbar. „Rufe“ ist gebeugt und „zurück“ schließt die Klammer."
+			],
+			[
+				"„Am Montag in der Früh fährt der erste Zug.“ Gib das gebeugte Verb ein.",
+				"fährt",
+				"Auch wenn die Zeitangabe mehrere Wörter umfasst, steht danach das gebeugte Verb „fährt“."
+			],
+			[
+				"Vervollständige mit „hat“ und „Lea“ in der passenden Reihenfolge. „Nach der Pause … … gewonnen.“",
+				"hat Lea",
+				"Die Zeitangabe steht vorn. Danach kommen das gebeugte Hilfsverb und das Subjekt. „Gewonnen“ schließt die Klammer."
+			]
+		]
+	},
+	"d2": {
+		"native": [
+			[
+				"„Der Gast reicht dem Kind den Ball.“ Gib die zwei Wörter im Dativ ein.",
+				"dem Kind",
+				"Wem reicht der Gast den Ball? Dem Kind. Der Empfänger steht hier im Dativ."
+			],
+			[
+				"„Die Chefin schickt … Kunden den Brief.“ Ein männlicher Kunde, bestimmter Artikel. Ergänze den Artikel.",
+				"dem",
+				"Wem schickt sie den Brief? Dem Kunden. Das Nomen erhält hier zusätzlich die Endung „-n“."
+			],
+			[
+				"„Die Farbe des Mantels gefällt mir.“ Welcher Fall zeigt, wessen Farbe gemeint ist?",
+				"Genitiv~2. Fall",
+				"„Des Mantels“ bezeichnet die Zugehörigkeit. Die Frage lautet „wessen?“."
+			],
+			[
+				"„Den Bericht prüft die Leiterin.“ Gib das Subjekt mit Artikel ein.",
+				"die Leiterin",
+				"Wer prüft? Die Leiterin. „Den Bericht“ steht trotz erster Position im Akkusativ."
+			],
+			[
+				"„Wir besuchen … Nachbarn aus Wien.“ Ein männlicher Nachbar. Welcher bestimmte Artikel fehlt?",
+				"den",
+				"Wen besuchen wir? Den Nachbarn. „Besuchen“ verlangt hier ein Akkusativobjekt."
+			]
+		]
+	},
+	"e1": {
+		"native": [
+			[
+				"Complete the reason. “I prefer the bus … it stops outside my office.” Use a conjunction beginning with b.",
+				"because",
+				"“Because” connects a claim with a reason. Add a personal example when you say it aloud."
+			],
+			[
+				"“I would move the class … the teacher agreed.” Use the two-letter word that introduces a condition.",
+				"if",
+				"“If” introduces the condition. “Would” in the main clause pairs with “agreed” in this hypothetical example."
+			],
+			[
+				"Give the missing word in a phrase introducing a case. “For …, our late shift ends at nine.” Use a word starting with e.",
+				"example",
+				"“For example” links a general point to a specific instance that listeners can picture."
+			],
+			[
+				"“I agree … the aim, but I have a question about the cost.” Give the preposition.",
+				"with",
+				"We agree with a person, view or aim. Follow it with the point you still need to discuss."
+			],
+			[
+				"Complete a balanced recommendation with a preposition. “That depends … who pays for transport.”",
+				"on~upon",
+				"“Depends on” introduces a condition that could change your view. Explain how each outcome affects your advice."
+			]
+		]
+	},
+	"e2": {
+		"native": [
+			[
+				"“Attendance rose … 40 to 55.” Supply the preposition that marks the starting value.",
+				"from",
+				"Use “from” for the starting value and “to” for the new level. The change itself is 15."
+			],
+			[
+				"“Sales rose from 80 to 90. They rose … 10 units.” Give the preposition for the size of the change.",
+				"by",
+				"“By” gives the size of the increase. “To” would give the final value."
+			],
+			[
+				"“A rise from 30% to 35% is five percentage … .” Supply the missing noun.",
+				"points",
+				"Subtract the two percentages to get percentage points. The relative increase is about 16.7%."
+			],
+			[
+				"“While weekday visits rose, weekend visits … .” Use the simple past of “fall”.",
+				"fell",
+				"“Fell” gives the opposite trend. A comparison is clearer when you also name the period and the size of each change."
+			],
+			[
+				"A survey asked only evening students. Which two words limit the claim in “Among evening students, online practice was popular”? Give the group only.",
+				"evening students",
+				"Name the sample before interpreting the result. There is no information about the preferences of day students."
+			]
+		]
+	},
+	"b1": {
+		"native": [
+			[
+				"Eine Kundin zahlt heute eine schon im April erfasste Rechnung. Was steigt heute unmittelbar, „Geldbestand“ oder „Ertrag“?",
+				"Geldbestand~der Geldbestand",
+				"Der Zahlungseingang erhöht das Bankguthaben und baut eine Forderung ab. Der Ertrag wurde bereits erfasst."
+			],
+			[
+				"Ertrag 800 €, Aufwand 550 €, erst 300 € von Kunden erhalten. Wie hoch ist der Erfolg in Euro?",
+				"250",
+				"Erfolg = 800 − 550 = 250 €. Der Zahlungseingang allein bestimmt ihn nicht."
+			],
+			[
+				"Ein Betrieb nimmt 2000 € Kredit auf. Wie viel Euro Ertrag entstehen allein durch die Auszahlung an den Betrieb?",
+				"0",
+				"Bankguthaben und Verbindlichkeit nehmen gleich stark zu. Die Auszahlung ist keine erbrachte Leistung."
+			],
+			[
+				"Anfangsbestand 900 €, Einzahlungen 450 €, Auszahlungen 610 €. Endbestand in Euro?",
+				"740",
+				"900 + 450 − 610 = 740 €. Der Geldbestand fällt um 160 €."
+			],
+			[
+				"Eine bereits gebuchte Lieferrechnung über 360 € wird beglichen. Um wie viel Euro sinkt das Bankguthaben bei Zahlung ohne Abzüge?",
+				"360",
+				"Die Bankzahlung beträgt 360 €. Gleichzeitig sinkt die Verbindlichkeit, ohne dass derselbe Aufwand ein zweites Mal entsteht."
+			]
+		]
+	},
+	"b2": {
+		"native": [
+			[
+				"Positives Bankguthaben wächst. Welche Kontoseite nimmt auf diesem Aktivkonto zu?",
+				"Soll~im Soll",
+				"Ein Zugang auf einem Aktivkonto steht im Soll. Den Gegenposten bestimmst du aus dem Geschäftsfall."
+			],
+			[
+				"Eine offene Lieferverbindlichkeit wird per Bank bezahlt. Auf welcher Seite steht die Abnahme der Verbindlichkeit?",
+				"Soll~im Soll",
+				"Schulden sind Passivposten. Ihre Abnahme steht im Soll, die Abnahme des positiven Bankguthabens im Haben."
+			],
+			[
+				"Ein Kunde begleicht eine Forderung per Bank. Welches Konto steht im Haben, „Bank“ oder „Forderungen“?",
+				"Forderungen~Lieferforderungen",
+				"Die Forderung nimmt ab und steht als Aktivkonto im Haben. Das Bankguthaben wächst im Soll."
+			],
+			[
+				"Ein Buchungssatz hat im Soll 420 € und 84 €. Im Haben steht nur ein Betrag. Wie hoch ist er in Euro?",
+				"504",
+				"Soll und Haben müssen gleich hoch sein. 420 + 84 = 504 €. Diese Gleichheit allein beweist noch keine richtige Kontenwahl."
+			],
+			[
+				"100 € werden unmittelbar aus der Kassa auf das Bankkonto eingezahlt. Auf welcher Seite des Kassakontos stehen die 100 €?",
+				"Haben~im Haben",
+				"Die Kassa ist ein Aktivkonto und nimmt ab. Bei zeitlich getrennten Belegen ist ein Zwischenkonto zu prüfen."
+			]
+		]
+	},
+	"g0": {
+		"native": [
+			[
+				"„Ich habe angerufen“, sagt Eva. Gib das Hilfsverb im Konjunktiv I ein. „Eva sagt, sie … angerufen.“",
+				"habe",
+				"Der Konjunktiv I der dritten Person Singular von „haben“ ist „habe“. Das Partizip bleibt."
+			],
+			[
+				"„Ich kam später“, berichtet Jan. Ergänze „Er berichtet, er … später gekommen.“",
+				"sei",
+				"„Kommen“ bildet das Perfekt mit „sein“. In der berichteten Vergangenheit steht hier „sei gekommen“."
+			],
+			[
+				"„Ich musste absagen.“ Ergänze die beiden Verben nach „Sie erklärt, sie habe … …“.",
+				"absagen müssen",
+				"Das Modalverb steht mit einem weiteren Infinitiv im Ersatzinfinitiv. „Habe absagen müssen“ bildet die vergangene Pflicht ab."
+			],
+			[
+				"„Ich bin in Linz geblieben.“ Ergänze „Er erklärt, er … in Linz geblieben.“ im Konjunktiv I.",
+				"sei",
+				"„Bleiben“ bildet die Vergangenheit mit „sein“. In der indirekten Rede lautet die Form „sei geblieben“."
+			],
+			[
+				"„Ich prüfte den Vertrag“, sagt Lisa. Gib nur die zwei fehlenden Verbformen ein. „Sie sagt, sie … den Vertrag … .“",
+				"habe geprüft",
+				"Die Vorzeitigkeit wird mit Konjunktiv I von „haben“ und Partizip II ausgedrückt. Das Präteritum der direkten Rede muss nicht erhalten bleiben."
+			]
+		]
+	},
+	"g1": {
+		"native": [
+			[
+				"„Wir haben Zeit.“ Ersetze den formgleichen Konjunktiv I durch Konjunktiv II. „Die Gäste sagen, sie … Zeit.“",
+				"hätten",
+				"„Sie haben“ sieht aus wie der Indikativ. „Sie hätten“ kennzeichnet hier die Redewiedergabe."
+			],
+			[
+				"„Wir sind bereit.“ Nutze den erkennbaren Konjunktiv I. „Die Teams sagen, sie … bereit.“",
+				"seien",
+				"„Seien“ ist vom Indikativ „sind“ klar unterscheidbar. Eine Ersatzform ist nicht nötig."
+			],
+			[
+				"„Wir prüfen den Antrag.“ Verwende die würde-Form. „Sie erklären, sie … den Antrag prüfen.“",
+				"würden",
+				"„Sie prüfen“ fällt mit dem Indikativ zusammen, „sie prüften“ mit dem Präteritum. Die würde-Form ist hier eindeutig."
+			],
+			[
+				"„Wir kommen morgen.“ Gib die einfache Ersatzform im Konjunktiv II ein. „Sie sagen, sie … morgen.“",
+				"kämen",
+				"„Kämen“ unterscheidet sich sowohl von „kommen“ als auch von „kamen“. Im Bericht kann es die fremde Aussage markieren."
+			],
+			[
+				"„Ich bin sicher.“ Nutze den erkennbaren Konjunktiv I. „Mira erklärt, sie … sicher.“",
+				"sei",
+				"Das Bezugswort ist eine einzelne Person. „Sie sei“ unterscheidet sich von „sie ist“."
+			]
+		]
+	},
+	"g2": {
+		"native": [
+			[
+				"„Wenn ich mehr geübt …, hätte ich bestanden.“ Ergänze den irrealen Rückblick.",
+				"hätte",
+				"„Üben“ bildet das Perfekt mit „haben“. Der irreale Rückblick verlangt „geübt hätte“."
+			],
+			[
+				"„Wenn wir früher losgefahren …, hätten wir den Zug erreicht.“",
+				"wären",
+				"Bei „losfahren“ steht hier „sein“. Im Plural lautet der Konjunktiv II „wären“."
+			],
+			[
+				"„Sie hätte angerufen, wenn sie die Nummer gewusst … .“",
+				"hätte",
+				"Das Hilfsverb des irrealen Bedingungssatzes steht am Ende. „Gewusst hätte“ bezieht sich auf die Vergangenheit."
+			],
+			[
+				"Formuliere als verpasste Möglichkeit. „Ich … den Bus noch erreichen können.“ Ergänze das Hilfsverb für den Konjunktiv II der Vergangenheit.",
+				"hätte",
+				"Bei Modalverb und weiterem Infinitiv steht „hätte erreichen können“. Beide Infinitive bleiben erhalten."
+			],
+			[
+				"„Wenn er pünktlich gekommen wäre, … er jetzt hier.“ Gib die einfache Form von „sein“ im Konjunktiv II ein.",
+				"wäre",
+				"Die Bedingung liegt in der Vergangenheit. Ihre gedachte Folge gilt jetzt. Dafür reicht „wäre“ ohne Partizip."
+			]
+		]
+	},
+	"g3": {
+		"native": [
+			[
+				"„Man muss das Gerät prüfen.“ Ergänze das Passiv. „Das Gerät muss geprüft … .“",
+				"werden",
+				"Das Vorgangspassiv mit Modalverb endet im Hauptsatz auf Partizip II und „werden“."
+			],
+			[
+				"„Der Betrieb muss die Pläne ändern.“ Ergänze „Die Pläne … geändert werden.“",
+				"müssen",
+				"Im Passiv sind die Pläne das Subjekt. Das gebeugte Modalverb steht deshalb im Plural."
+			],
+			[
+				"„Man musste dem Gast helfen.“ Ergänze „Dem Gast … geholfen werden.“",
+				"musste",
+				"„Dem Gast“ bleibt Dativ. Das unpersönliche Passiv steht hier im Singular und in der Vergangenheit."
+			],
+			[
+				"Ordne das Satzende nach „…, weil die Türen …“. Verwende „müssen“, „werden“ und „geprüft“.",
+				"geprüft werden müssen",
+				"Im Nebensatz steht das gebeugte Modalverb dieser Konstruktion am Ende. Davor steht „geprüft werden“."
+			],
+			[
+				"„Die Firma hat den Antrag geprüft.“ Ergänze das Vorgangspassiv im Perfekt. „Der Antrag ist geprüft … .“",
+				"worden",
+				"Im Perfekt des Vorgangspassivs lautet die Form „ist geprüft worden“. „Geworden“ gehört hier nicht hin."
+			]
+		]
+	},
+	"g4": {
+		"native": [
+			[
+				"„Das ist der Mann, … ich gestern geholfen habe.“ Gib das Relativpronomen ein.",
+				"dem~welchem",
+				"„Helfen“ verlangt den Dativ. Das Bezugswort ist männlich und steht im Singular."
+			],
+			[
+				"„Ich kenne die Autorin, … Buch du liest.“",
+				"deren",
+				"Das Buch gehört zur Autorin. Bei einem weiblichen Bezugswort lautet der Genitiv „deren“."
+			],
+			[
+				"„Die Leute, mit … wir arbeiten, sind hier.“",
+				"denen~welchen",
+				"„Mit“ verlangt den Dativ, „Leute“ ist Plural. Das Relativpronomen lautet „denen“."
+			],
+			[
+				"„Das ist der Zug, … ich nehmen wollte.“",
+				"den~welchen",
+				"Wen oder was wollte ich nehmen? Den Zug. Der Relativsatz bestimmt den Akkusativ."
+			],
+			[
+				"„Das Kind, … Fahrrad hier steht, ist schon da.“",
+				"dessen",
+				"Das Bezugswort „Kind“ ist sächlich, die Beziehung drückt Zugehörigkeit aus. Der Genitiv lautet „dessen“."
+			]
+		]
+	},
+	"g5": {
+		"native": [
+			[
+				"„Sie wartet auf den Bescheid.“ Ergänze die Frage nach der Sache. „… wartet sie?“",
+				"Worauf",
+				"„Warten auf“ bleibt zusammen. Vor dem Vokal in „auf“ wird ein r eingeschoben."
+			],
+			[
+				"„Er spricht mit der Trainerin.“ Frage nach der Person. „… … spricht er?“",
+				"Mit wem",
+				"Bei Personen stehen Präposition und Fragepronomen getrennt. „Mit“ verlangt den Dativ."
+			],
+			[
+				"„Wir rechnen mit einer Absage.“ Ersetze die Sache. „Wir rechnen … .“",
+				"damit",
+				"„Rechnen mit etwas“ führt bei einer Sache zu „damit“. Bei einer Person wäre etwa „mit ihr“ möglich."
+			],
+			[
+				"Die gute Nachricht ist schon da. „Ich freue mich … die Nachricht.“ Ergänze die typische Präposition für den Anlass.",
+				"über",
+				"„Sich über etwas freuen“ benennt den Anlass. „Auf“ bezeichnet typischerweise die Vorfreude."
+			],
+			[
+				"„Sie hat sich für das Angebot entschieden.“ Frage nach der Sache. „… hat sie sich entschieden?“",
+				"Wofür",
+				"Die feste Verbindung ist „sich für etwas entscheiden“. Bei einer Sache fragst du mit „wofür“."
+			]
+		]
+	},
+	"g6": {
+		"native": [
+			[
+				"„Ein … Termin steht fest.“ Ergänze „neu“ mit Endung.",
+				"neuer",
+				"„Ein“ trägt hier keine sichtbare Endung für den männlichen Nominativ. „Neuer“ markiert ihn."
+			],
+			[
+				"„Wir rechnen mit … Wetter.“ Ergänze „gut“ ohne Artikel.",
+				"gutem",
+				"„Mit“ verlangt den Dativ. Ohne Artikel trägt „gutem“ die starke Endung des sächlichen Singulars."
+			],
+			[
+				"„Sie liest den … Bericht.“ Ergänze „kurz“.",
+				"kurzen",
+				"„Den“ trägt bereits das Kasussignal. Das Adjektiv erhält im männlichen Akkusativ die Endung „-en“."
+			],
+			[
+				"„Trotz der … Kosten fahren wir.“ Setze „hoch“ ein.",
+				"hohen",
+				"Bei „der“ im Genitiv Plural steht die schwache Endung „-en“. Der Stamm lautet hier „hoh-“."
+			],
+			[
+				"„Mit einem … Plan geht es leichter.“ Ergänze „klar“.",
+				"klaren",
+				"Der Artikel „einem“ signalisiert den Dativ. Das folgende Adjektiv bekommt „-en“."
+			]
+		]
+	},
+	"g7": {
+		"native": [
+			[
+				"„Ist das Büro offen?“ Ergänze die indirekte Frage. „Weißt du, … das Büro offen ist?“",
+				"ob",
+				"Die direkte Frage erlaubt Ja oder Nein. Deshalb wird sie mit „ob“ eingeleitet."
+			],
+			[
+				"„Wann fährt der Bus ab?“ Ergänze das letzte Wort. „Ich frage, wann der Bus … .“",
+				"abfährt",
+				"Im Nebensatz rückt das gebeugte Verb ans Ende. Das trennbare Präfix verbindet sich wieder mit dem Verb."
+			],
+			[
+				"„Wo hat sie gewartet?“ Gib die beiden Verben am Ende ein. „Er fragt, wo sie … … .“",
+				"gewartet hat",
+				"Beim Perfekt steht hier das Partizip vor dem gebeugten Hilfsverb."
+			],
+			[
+				"„Was kostet die Karte?“ Ergänze das fehlende Fragewort. „Können Sie sagen, … die Karte kostet?“",
+				"was",
+				"Das ursprüngliche Fragewort bleibt. „Ob“ würde eine andere Frage einleiten."
+			],
+			[
+				"„Kann ich morgen kommen?“ Gib die zwei Verben nach „Ich möchte wissen, ob ich morgen … …“ in der passenden Reihenfolge ein.",
+				"kommen kann",
+				"Der Infinitiv steht vor dem gebeugten Modalverb. Die indirekte Frage hat Nebensatzstellung."
+			]
+		]
+	},
+	"g8": {
+		"native": [
+			[
+				"Ergänze das Paar. „Sie spricht sowohl Deutsch … … Lettisch.“",
+				"als auch",
+				"„Sowohl … als auch“ verbindet hier zwei Sprachen in derselben Funktion."
+			],
+			[
+				"„Er hat weder Zeit … Geld.“ Ergänze den zweiten Teil.",
+				"noch",
+				"„Weder … noch“ verneint beide gleichrangigen Teile. Eine zusätzliche Verneinung ist nicht nötig."
+			],
+			[
+				"„Der Kurs bietet nicht nur Theorie, … … Praxis.“ Gib die zwei Wörter ein.",
+				"sondern auch",
+				"„Nicht nur …, sondern auch“ verbindet hier zwei Angebote. Das Komma steht vor „sondern“."
+			],
+			[
+				"Ordne die drei Wörter „sowohl“, „prüft“, „sie“ am Anfang. Es geht um zwei Gegenstände. „… … … Berichte als auch Rechnungen.“",
+				"Sie prüft sowohl",
+				"Das Verb gilt für beide Objekte. „Sowohl“ steht direkt vor dem ersten Gegenstand."
+			],
+			[
+				"„Wir fahren entweder heute … morgen.“ Ergänze den zweiten Teil.",
+				"oder",
+				"„Entweder … oder“ stellt die zwei Zeitangaben als Alternativen gegenüber."
+			]
+		]
+	},
+	"g9": {
+		"native": [
+			[
+				"„… es regnet, gehen wir hinaus.“ Ergänze das einräumende Bindewort mit O.",
+				"Obwohl~Obgleich~Obschon",
+				"„Obwohl“, „obgleich“ und „obschon“ leiten einen Einwand ein. Die gebeugte Verbform „regnet“ steht im Nebensatz am Ende."
+			],
+			[
+				"Forme den Einwand in einen Hauptsatz um. „Der Kurs ist teuer. Trotzdem … wir ihn.“ Gib „buchen“ in der richtigen Form ein.",
+				"buchen",
+				"„Trotzdem“ besetzt das Vorfeld. Das gebeugte Verb folgt vor dem Subjekt „wir“."
+			],
+			[
+				"Ordne „ist“ und „knapp“. „Obwohl die Zeit … …, prüfen wir alles.“",
+				"knapp ist",
+				"Im Nebensatz mit „obwohl“ steht das finite Verb am Ende. Danach folgt das Komma."
+			],
+			[
+				"„Der Plan ist zwar teuer, … er spart Zeit.“ Ergänze den typischen zweiten Teil des Paars mit a.",
+				"aber",
+				"„Zwar … aber“ räumt einen Nachteil ein und stellt ihm einen weiteren Gesichtspunkt gegenüber."
+			],
+			[
+				"„Trotz der Verspätung kamen wir an.“ Ergänze mit „obwohl“. „Wir kamen an, obwohl wir verspätet … .“",
+				"waren",
+				"Aus der Nomengruppe wird ein Nebensatz. Das Präteritum passt zu „kamen“ und das Verb steht am Ende."
+			]
+		]
+	},
+	"g10": {
+		"native": [
+			[
+				"„Nachdem sie den Brief gelesen …, rief sie an.“ Ergänze das passende Hilfsverb der Vorvergangenheit.",
+				"hatte",
+				"Lesen geschah vor dem Anruf. „Gelesen hatte“ markiert die frühere Handlung im Plusquamperfekt."
+			],
+			[
+				"„Wir stiegen ein, nachdem der Zug angekommen … .“",
+				"war",
+				"„Ankommen“ bildet seine zusammengesetzten Zeiten mit „sein“. Der Zug war vor dem Einstieg angekommen."
+			],
+			[
+				"„Nachdem ich die Daten geprüft …, schicke ich sie ab.“ Ergänze das Hilfsverb im Perfekt.",
+				"habe",
+				"Zur Gegenwart „schicke“ passt für die abgeschlossene Vorhandlung „geprüft habe“."
+			],
+			[
+				"Was geschah zuerst? „Bevor sie bezahlte, prüfte sie die Rechnung.“ Gib die frühere Tätigkeit als Infinitiv ein.",
+				"prüfen",
+				"Die Reihenfolge der Satzteile ist nicht die Ereignisfolge. „Bevor sie bezahlte“ ordnet die Prüfung davor ein."
+			],
+			[
+				"„Als ich ankam, … die Gäste schon gegangen.“ Verwende das Plusquamperfekt.",
+				"waren",
+				"Die Gäste gingen vor der Ankunft. Das Verb „gehen“ bildet das Plusquamperfekt im Plural mit „waren“."
+			]
+		]
+	},
+	"g11": {
+		"native": [
+			[
+				"„Die wartenden Gäste“ sind „die Gäste, die …“. Nutze das Präsens.",
+				"warten",
+				"Das Partizip I bezeichnet hier eine aktive Tätigkeit der Gäste."
+			],
+			[
+				"„Der gestern genehmigte Plan“ wird zu „der Plan, der gestern genehmigt …“. Nutze das Präteritum des Vorgangspassivs.",
+				"wurde",
+				"Am Plan wurde etwas vorgenommen. Das Partizip II lässt sich hier mit einem passiven Relativsatz auflösen."
+			],
+			[
+				"„Die im Büro arbeitende Frau“ wird zu „die Frau, die im Büro …“. Nutze das Präsens.",
+				"arbeitet",
+				"Die Frau führt die Handlung selbst aus. Der Ortsbezug bleibt bei dieser Handlung."
+			],
+			[
+				"Verkürze „die Brücke, die im Mai gesperrt wurde“. Ergänze „die im Mai … Brücke“.",
+				"gesperrte",
+				"Das Partizip II steht als Attribut vor dem Nomen und erhält nach „die“ im Nominativ Singular „-e“."
+			],
+			[
+				"„Die gestern eingetroffenen Briefe“ wird zum Relativsatz „die Briefe, die gestern …“. Verwende ein einziges Verb im Präteritum.",
+				"eintrafen",
+				"„Eintreffen“ ist hier intransitiv. Das Partizip II trägt eine zeitliche Bedeutung, kein Passiv."
+			]
+		]
+	},
+	"g12": {
+		"native": [
+			[
+				"Ersetze „wegen der Sperre“ durch einen Kausalsatz. „Wir warten, … die Straße gesperrt ist.“ Verwende das Bindewort mit w.",
+				"weil",
+				"„Wegen“ markiert einen Grund. Mit „weil“ wird daraus eine eigene Satzhandlung mit Verb am Ende."
+			],
+			[
+				"„Trotz des Regens gingen wir los.“ Ergänze den Einwand mit O. „… es regnete, gingen wir los.“",
+				"obwohl~obgleich~obschon",
+				"Aus „trotz des Regens“ wird ein Nebensatz. „Obwohl“, „obgleich“ und „obschon“ passen. Das Verb „regnete“ steht am Ende."
+			],
+			[
+				"„Nach der Prüfung der Unterlagen durch Mira begann die Freigabe.“ Ergänze das Subjekt. „Nachdem … die Unterlagen geprüft hatte, begann die Freigabe.“",
+				"Mira",
+				"„Durch Mira“ nennt die Handelnde. Im aktiven Nebensatz wird sie zum Subjekt."
+			],
+			[
+				"„Zur Senkung der Kosten teilen wir Räume.“ Ergänze das zweiteilige Satzende. „Wir teilen Räume, um die Kosten … … .“",
+				"zu senken",
+				"„Zur Senkung“ benennt ein Ziel. Ein um-zu-Satz zeigt, wer es verfolgt."
+			],
+			[
+				"„Vor der Abreise kontrollierte er den Pass.“ Ergänze das trennbare Verb „abreisen“ im Präteritum. „Bevor er …, kontrollierte er den Pass.“",
+				"abreiste",
+				"Aus der nominalen Zeitangabe wird eine Vorzeitbeziehung. Im Nebensatz wird das trennbare Verb zusammengeschrieben."
+			]
+		]
+	},
+	"g13": {
+		"native": [
+			[
+				"„Ich notiere den Termin, … ihn nicht zu vergessen.“ Ergänze das Wort vor der Infinitivgruppe.",
+				"um",
+				"Wer notiert, möchte selbst den Termin behalten. Bei gleichem Bezug passt „um … zu“."
+			],
+			[
+				"„Ich erkläre den Weg, … du ihn findest.“ Ergänze die Zweckangabe.",
+				"damit",
+				"Die erste Person erklärt und die zweite findet. „Damit“ ermöglicht ein eigenes Subjekt im Nebensatz."
+			],
+			[
+				"„Wir öffnen früher, damit die Kundinnen weniger warten … .“ Ergänze „müssen“ in der richtigen Form.",
+				"müssen",
+				"„Die Kundinnen“ ist Plural. Das gebeugte Modalverb steht im Zwecksatz am Ende."
+			],
+			[
+				"Bilde die Infinitivgruppe mit „einsparen“. „Sie bündelt die Fahrten, um Zeit … .“",
+				"einzusparen",
+				"Bei einem trennbaren Verb steht „zu“ zwischen Präfix und Stamm. Die Handelnde bleibt dieselbe."
+			],
+			[
+				"Benennt „damit“ in „Ich gebe dir das Buch, damit du nachlesen kannst“ einen „Grund“ oder ein „Ziel“?",
+				"Ziel~ein Ziel",
+				"Der zweite Satz zeigt den beabsichtigten Zweck. Ob er tatsächlich erreicht wird, ist offen."
+			]
+		]
+	},
+	"g14": {
+		"native": [
+			[
+				"Vor welchem Wort steht das fehlende Komma? „Wir eilen um den Bus zu erreichen.“",
+				"um",
+				"„Um den Bus zu erreichen“ ist eine eingeleitete Infinitivgruppe. Die Abgrenzung beginnt vor „um“."
+			],
+			[
+				"Wie viele Kommas fehlen? „Der Wunsch im Ausland zu studieren blieb.“ Gib die Zahl ein.",
+				"2~zwei",
+				"„Der Wunsch, im Ausland zu studieren, blieb.“ Die abhängige Infinitivgruppe unterbricht den Satz und braucht beide Grenzen."
+			],
+			[
+				"Nach welchem Wort fehlt das Komma? „Ohne etwas zu sagen ging sie.“",
+				"sagen",
+				"Die vorangestellte Infinitivgruppe endet nach „sagen“. Erst danach beginnt „ging sie“."
+			],
+			[
+				"Vor welchem Wort fehlt das Komma? „Sie hofft den Zug noch zu erreichen.“",
+				"den",
+				"„Sie hofft, den Zug noch zu erreichen.“ Die erweiterte Infinitivgruppe beginnt schon beim Objekt, nicht erst bei „zu“."
+			],
+			[
+				"Wie viele Kommas braucht „Er ging ohne sich zu verabschieden“? Gib die Zahl ein.",
+				"1~eins~ein",
+				"„Er ging, ohne sich zu verabschieden.“ Die eingeleitete Infinitivgruppe steht am Satzende. Der Punkt schließt den Satz."
+			]
+		]
+	},
+	"g15": {
+		"native": [
+			[
+				"Wie viele Kommas fehlen in „Die Jacke die ich trage ist neu“? Gib die Zahl ein.",
+				"2~zwei",
+				"„Die Jacke, die ich trage, ist neu.“ Ohne den Einschub bleibt „Die Jacke ist neu“."
+			],
+			[
+				"Nach welchem Wort schließt der Relativsatz? „Der Zug, auf den wir warten kommt später.“",
+				"warten",
+				"„Auf den wir warten“ endet hier. Vor dem Hauptverb „kommt“ steht das schließende Komma."
+			],
+			[
+				"„Frau Brandt, unsere Nachbarin ruft an.“ Nach welchem Wort fehlt das schließende Komma?",
+				"Nachbarin",
+				"„Unsere Nachbarin“ bezeichnet Frau Brandt nochmals. Die lockere Apposition wird beidseitig abgegrenzt."
+			],
+			[
+				"Was steht zwischen den Kommas in „Graz, die Hauptstadt der Steiermark, liegt an der Mur“? „Apposition“ oder „Relativsatz“?",
+				"Apposition~eine Apposition",
+				"Der Zusatz nennt dieselbe Stadt mit einer zweiten Nomengruppe. Er enthält kein eigenes gebeugtes Verb."
+			],
+			[
+				"Wie viele Kommas fehlen in „Ich sehe den Bus der am Markt hält“? Gib die Zahl ein.",
+				"1~eins~ein",
+				"„Ich sehe den Bus, der am Markt hält.“ Der Relativsatz steht am Ende. Dort übernimmt der Schlusspunkt die äußere Grenze."
+			]
+		]
+	},
+	"v1": {
+		"native": [
+			[
+				"«Zane lasa grāmatu.» Kurš vārds ir izteicējs?",
+				"lasa",
+				"Ko dara Zane? Viņa lasa. «Grāmatu» nosauc lasīšanas objektu."
+			],
+			[
+				"«Šorīt pie loga sēž kaķis.» Izraksti teikuma priekšmetu.",
+				"kaķis",
+				"Kas sēž? Kaķis. Darītājs var atrasties arī aiz izteicēja."
+			],
+			[
+				"«Gaidām atbildi.» Kuru personas vietniekvārdu var atjaunot kā darītāju?",
+				"mēs",
+				"Galotne rāda pirmo personu daudzskaitlī. Var teikt «Mēs gaidām atbildi»."
+			],
+			[
+				"«Māsa zīmē un krāso.» Cik vienlīdzīgu izteicēju ir šajā teikumā? Raksti skaitli.",
+				"2~divi",
+				"«Zīmē» un «krāso» nosauc vienas darītājas darbības. Tas vien nerada divas patstāvīgas teikuma daļas."
+			],
+			[
+				"«Kad beidzās lietus, bērni izskrēja ārā.» Izraksti virsteikuma izteicēju.",
+				"izskrēja",
+				"Virsteikuma gramatiskais centrs ir «bērni izskrēja». «Beidzās» pieder laika palīgteikumam."
+			]
+		]
+	},
+	"v2": {
+		"native": [
+			[
+				"«Dodiet vēstuli … .» Ievieto vārdu «māsa» datīvā, vienskaitlī.",
+				"māsai",
+				"Kam dot vēstuli? Māsai. Datīvs šeit nosauc saņēmēju."
+			],
+			[
+				"«Mēs satikām … .» Ievieto vārdu «kolēģis» vienskaitlī.",
+				"kolēģi",
+				"Ko satikām? Kolēģi. Darbības vārds «satikt» piesaista akuzatīvu."
+			],
+			[
+				"«Tā ir manas … soma.» Ievieto vārdu «draudzene» vienskaitlī.",
+				"draudzenes",
+				"Kā soma? Draudzenes soma. Piederību izsaka ar ģenitīvu."
+			],
+			[
+				"«Viņš dzīvo … .» Ievieto pilsētas nosaukumu «Liepāja» lokatīvā.",
+				"Liepājā",
+				"Kur dzīvo? Liepājā. Lokatīvā vārda beigās raksta garo «ā»."
+			],
+			[
+				"«Es palīdzēju … .» Ievieto vārdu «kaimiņi» daudzskaitlī.",
+				"kaimiņiem",
+				"Kam palīdzēju? Kaimiņiem. Darbības vārds «palīdzēt» prasa datīvu."
+			]
+		]
+	},
+	"l0": {
+		"native": [
+			[
+				"Aiz kura vārda vajadzīgs komats? «Kad vilciens pienāca mēs izkāpām.»",
+				"pienāca",
+				"«Kad vilciens pienāca, mēs izkāpām.» Laika palīgteikums beidzas pēc «pienāca»."
+			],
+			[
+				"Aiz kura vārda vajadzīgs komats? «Ja rīt būs silts dosimies pārgājienā.»",
+				"silts",
+				"«Ja rīt būs silts, dosimies pārgājienā.» Vārds «silts» vēl raksturo nosacījumu."
+			],
+			[
+				"Pirms kura vārda vajadzīgs komats? «Mēs neizgājām jo stipri lija.»",
+				"jo",
+				"«Mēs neizgājām, jo stipri lija.» Otra daļa pamato pirmajā daļā nosaukto rīcību."
+			],
+			[
+				"Aiz kura vārda vajadzīgs komats? «Lai gan visi steidzās sapulce sākās vēlāk.»",
+				"steidzās",
+				"«Lai gan visi steidzās, sapulce sākās vēlāk.» Ievadvārdi «lai gan» paliek vienā daļā."
+			],
+			[
+				"Pirms kura vārda vajadzīgs komats? «Viņa nezina kur atrodas stacija.»",
+				"kur",
+				"«Viņa nezina, kur atrodas stacija.» Vārds «kur» ievada palīgteikumu."
+			]
+		]
+	},
+	"l1": {
+		"native": [
+			[
+				"Cik komatu trūkst? «Soma kuru meklēju bija skapī.» Raksti skaitli.",
+				"2~divi",
+				"«Soma, kuru meklēju, bija skapī.» Palīgteikums pārtrauc virsteikumu."
+			],
+			[
+				"Aiz kura vārda jāliek otrais komats? «Draugs, kurš vakar zvanīja jau ir klāt.»",
+				"zvanīja",
+				"«Draugs, kurš vakar zvanīja, jau ir klāt.» Vārds «jau» šajā lasījumā attiecas uz «ir klāt»."
+			],
+			[
+				"Izraksti vārdu, ar kuru sākas palīgteikums. «Ceļš, pa kuru braucām, bija slidens.»",
+				"pa",
+				"Palīgteikumam pieder arī prievārds. Pirmā robeža atrodas pirms «pa kuru»."
+			],
+			[
+				"«Ziņa, ka reiss kavēsies pārsteidza visus.» Aiz kura vārda trūkst komata?",
+				"kavēsies",
+				"Virsteikums ir «Ziņa pārsteidza visus». Tātad komats noslēdz daļu «ka reiss kavēsies»."
+			],
+			[
+				"Cik komatu trūkst? «Atradu vēstuli kuru gaidīju.» Raksti skaitli.",
+				"1~viens",
+				"«Atradu vēstuli, kuru gaidīju.» Šeit palīgteikums atrodas beigās. Otru robežu iezīmē punkts."
+			]
+		]
+	},
+	"l2": {
+		"native": [
+			[
+				"Aiz kura vārda trūkst komata? «Lasot grāmatu pamanīju kļūdu.»",
+				"grāmatu",
+				"«Lasot grāmatu, pamanīju kļūdu.» Divdabis «lasot» kopā ar «grāmatu» veido teicienu."
+			],
+			[
+				"Cik komatu trūkst? «Ieva aizverot durvis pasmaidīja.» Raksti skaitli.",
+				"2~divi",
+				"«Ieva, aizverot durvis, pasmaidīja.» Divdabja teiciens atrodas teikuma vidū, tāpēc atdala abas tā robežas."
+			],
+			[
+				"Pirms kura vārda trūkst komata? «Viņš paklupa kāpjot pa kāpnēm.»",
+				"kāpjot",
+				"«Viņš paklupa, kāpjot pa kāpnēm.» Papildu darbība ietver arī vietas norādi."
+			],
+			[
+				"Kas lasa teikumā «Lasot ziņu, Māra klusēja»? Nosauc darītāju.",
+				"Māra",
+				"Māra gan lasa, gan klusē. Abām darbībām šeit ir viens darītājs."
+			],
+			[
+				"«Pabeidzot pēdējo uzdevumu es pārbaudīju laiku.» Aiz kura vārda trūkst komata?",
+				"uzdevumu",
+				"«Pabeidzot pēdējo uzdevumu, es pārbaudīju laiku.» Visa papildinātāja grupa pieder divdabim."
+			]
+		]
+	},
+	"l3": {
+		"native": [
+			[
+				"Aiz kura vārda vajadzīgs komats? «Manuprāt šis plāns der.»",
+				"manuprāt",
+				"«Manuprāt, šis plāns der.» Iespraudums atklāj vērtējuma autoru."
+			],
+			[
+				"Cik komatu vajag teikumā «Varbūt šodien līs»? Raksti skaitli.",
+				"0~nulle",
+				"«Varbūt šodien līs.» Vārds «varbūt» viens pats šeit nav atdalāms ar komatu."
+			],
+			[
+				"Cik komatu trūkst? «Šis lēmums mūsuprāt ir pamatots.»",
+				"2~divi",
+				"«Šis lēmums, mūsuprāt, ir pamatots.» Iespraudumam teikuma vidū ir divas robežas."
+			],
+			[
+				"Cik komatu vajag teikumā «Diemžēl vilciens jau aizbrauca»?",
+				"0~nulle",
+				"«Diemžēl vilciens jau aizbrauca.» Nožēlu izsakošais vārds šeit nav savrupināts."
+			],
+			[
+				"«Kurš tavuprāt uzvarēs?» Izraksti vārdu, kas jāatdala no abām pusēm.",
+				"tavuprāt",
+				"«Kurš, tavuprāt, uzvarēs?» Jautātājs interesējas tieši par sarunas biedra viedokli."
+			]
+		]
+	},
+	"l4": {
+		"native": [
+			[
+				"Aiz kura vārda vajadzīgs komats? «Mīļā Anna atraksti man!»",
+				"Anna",
+				"«Mīļā Anna, atraksti man!» Komats atdala visu uzrunas grupu."
+			],
+			[
+				"Cik komatu vajag teikumā «Vai tu Māri mani dzirdi?»",
+				"2~divi",
+				"«Vai tu, Māri, mani dzirdi?» Uzruna «Māri» ir teikuma vidū."
+			],
+			[
+				"Pirms kura vārda vajadzīgs komats? «Paldies dārgie draugi!»",
+				"dārgie",
+				"«Paldies, dārgie draugi!» Atdala abus uzrunas grupas vārdus kopā."
+			],
+			[
+				"Cik komatu vajag teikumā «Mīļā māsa piezvanīja vakar»?",
+				"0~nulle",
+				"Šeit māsa pati piezvanīja. «Mīļā māsa» ir teikuma priekšmeta grupa, nevis uzruna."
+			],
+			[
+				"«Lūdzu uzmanību, cienījamie viesi!» Izraksti visu uzrunas grupu bez pieturzīmēm.",
+				"cienījamie viesi",
+				"Uzrunāts ir viesu kopums. Vārds «cienījamie» ir uzrunas apzīmētājs."
+			]
+		]
+	},
+	"l5": {
+		"native": [
+			[
+				"Aiz kura vārda liek komatu? «Gan Anna gan Juris piekrita.»",
+				"Anna",
+				"«Gan Anna, gan Juris piekrita.» Komats ir pirms otrās saikļa daļas."
+			],
+			[
+				"«Mēs lasām ne tikai ziņas, … … grāmatas.» Ievieto abus trūkstošos vārdus.",
+				"bet arī",
+				"«Ne tikai …, bet arī» šeit savieno divus lasīšanas objektus."
+			],
+			[
+				"«Viņš ne raksta, … zvana.» Pabeidz pāru saikli ar vienu vārdu.",
+				"ne",
+				"«Viņš ne raksta, ne zvana.» Noliegums attiecas uz abām darbībām."
+			],
+			[
+				"«Piedalījās kā skolēni, … … skolotāji.» Pabeidz pāru saikli.",
+				"tā arī",
+				"«Kā …, tā arī» vienā līmenī sastata abas dalībnieku grupas."
+			],
+			[
+				"Cik komatu trūkst teikumā «Viņa gan lasa gan tulko»?",
+				"1~viens",
+				"«Viņa gan lasa, gan tulko.» Atkārtotā saikļa otro daļu ievada komats."
+			]
+		]
+	},
+	"l6": {
+		"native": [
+			[
+				"«Man jāizlasa … .» Ievieto «grāmata» vienskaitlī.",
+				"grāmata",
+				"Kas jāizlasa? Grāmata. Lietvārds šajā vajadzības izteiksmes konstrukcijā ir nominatīvā."
+			],
+			[
+				"«… jāaizpilda anketa.» Ievieto darītāju «students» vienskaitlī.",
+				"studentam",
+				"Kam jāaizpilda? Studentam. Darītājs ir datīvā, bet «anketa» ir nominatīvā."
+			],
+			[
+				"«Mums jāpārbauda … .» Ievieto «dokuments» daudzskaitlī.",
+				"dokumenti",
+				"Kas jāpārbauda? Dokumenti. Daudzskaitļa nominatīvs ir «dokumenti»."
+			],
+			[
+				"«Vakar man bija … līgums.» Pārveido «parakstīt» vajadzības izteiksmē.",
+				"jāparaksta",
+				"«Bija» nosauc pagātni. «Jā-» un forma «paraksta» rakstāma vienā vārdā."
+			],
+			[
+				"«Direktorei jānosūta … .» Ievieto «vēstule» daudzskaitlī.",
+				"vēstules",
+				"«Direktorei» nosauc darītāju. Darbības objekts ir «vēstules» daudzskaitļa nominatīvā."
+			]
+		]
+	},
+	"l7": {
+		"native": [
+			[
+				"«Ej līdz … .» Ievieto «tilts» vienskaitlī.",
+				"tiltam",
+				"Prievārds «līdz» šeit prasa datīvu. Vienskaitļa forma ir «tiltam»."
+			],
+			[
+				"«Braucu bez … .» Ievieto «draugs» vienskaitlī.",
+				"drauga",
+				"Vienskaitlī aiz «bez» lieto ģenitīvu. Bez kā? Bez drauga."
+			],
+			[
+				"«Viņa runā ar … .» Ievieto «kolēģis» daudzskaitlī.",
+				"kolēģiem",
+				"Daudzskaitļa forma aiz «ar» sakrīt ar datīvu. Ar ko? Ar kolēģiem."
+			],
+			[
+				"«Iztikām bez … .» Ievieto «karte» daudzskaitlī.",
+				"kartēm",
+				"Daudzskaitlī aiz «bez» vajadzīga forma ar datīva galotni. Vienskaitlī būtu «bez kartes»."
+			],
+			[
+				"«Satiksimies pie … .» Ievieto «stacija» vienskaitlī.",
+				"stacijas",
+				"Prievārds «pie» vienskaitlī ir saistīts ar ģenitīvu. Salīdzini «līdz stacijai»."
+			]
+		]
+	},
+	"l8": {
+		"native": [
+			[
+				"«Spēli pārcēla … dēļ.» Ievieto «lietus» vienskaitlī.",
+				"lietus",
+				"Vārdam «lietus» vienskaitļa ģenitīvs sakrīt ar nominatīvu. «Dēļ» atrodas aiz cēloņa nosaukuma."
+			],
+			[
+				"«Tikšanos atcēla … dēļ.» Ievieto «vētra» vienskaitlī.",
+				"vētras",
+				"«Vētras» ir vienskaitļa ģenitīvs. Atcelšanas iemeslu nosauc visa grupa «vētras dēļ»."
+			],
+			[
+				"«Izbraukšana kavējās … dēļ.» Ievieto «remontdarbi» daudzskaitlī.",
+				"remontdarbu",
+				"Arī daudzskaitlī kopā ar «dēļ» lieto ģenitīvu. Tādēļ «remontdarbu dēļ»."
+			],
+			[
+				"Sakārto trīs vārdus un maini galotnes. «spēcīgs / vējš / dēļ». Raksti cēloņa vārdkopu vienskaitlī ar nenoteikto galotni.",
+				"spēcīga vēja dēļ",
+				"Gan apzīmētājs, gan lietvārds ir ģenitīvā. «Dēļ» seko abiem vārdiem."
+			],
+			[
+				"Cik komatu vajag teikumā «Miglas dēļ lidmašīna kavējās»?",
+				"0~nulle",
+				"Cēloņa apstāklis «miglas dēļ» šajā teikumā nav jāatdala ar komatu."
+			]
+		]
+	},
+	"l9": {
+		"native": [
+			[
+				"«Es atradu šo … vēstuli.» Ievieto īpašības vārdu «vecs».",
+				"veco",
+				"Norāde «šo» izceļ konkrētu vēstuli. Vajadzīgs sieviešu dzimtes akuzatīvs ar noteikto galotni."
+			],
+			[
+				"«Piezvanīju savai … kolēģei.» Ievieto «jauns».",
+				"jaunajai",
+				"Piederības norāde un konkrētā persona prasa noteikto galotni. «Kolēģei» ir datīvā."
+			],
+			[
+				"«Izvēlējāmies to … galdu.» Ievieto «apaļš».",
+				"apaļo",
+				"Norādāmais vietniekvārds izceļ konkrētu galdu. Lieto vīriešu dzimtes akuzatīva noteikto formu."
+			],
+			[
+				"«Šajos … vakaros bieži lasu.» Ievieto «garš».",
+				"garajos",
+				"«Šajos vakaros» ir daudzskaitļa lokatīvs. Atbilstošā noteiktā forma ir «garajos»."
+			],
+			[
+				"«Sarunājos ar saviem … draugiem.» Ievieto «sens».",
+				"senajiem",
+				"«Ar saviem draugiem» nosauc zināmus cilvēkus. Īpašības vārda noteiktā forma šajā locījumā ir «senajiem»."
+			]
+		]
+	},
+	"l10": {
+		"native": [
+			[
+				"«Sieviete, … vakar zvanīju, ir mājās.» Ievieto pareizo vārda «kurš» formu.",
+				"kurai",
+				"Es zvanīju sievietei. Darbības vārds «zvanīt» piesaista datīvu."
+			],
+			[
+				"«Redzu cilvēkus, … stāv pie durvīm.» Ievieto «kurš» pareizajā formā.",
+				"kuri",
+				"Cilvēki paši stāv pie durvīm. Palīgteikumā viņi ir teikuma priekšmets."
+			],
+			[
+				"«Grāmata, … tu lasi, ir mana.» Ievieto «kurš» pareizajā formā.",
+				"kuru",
+				"Tu lasi grāmatu. Vajadzīgs sieviešu dzimtes vienskaitļa akuzatīvs."
+			],
+			[
+				"«Kolēģes, ar … strādāju, dzīvo netālu.» Ievieto «kurš» pareizajā formā.",
+				"kurām",
+				"Strādāju ar kolēģēm. Pēc «ar» daudzskaitlī ir forma ar datīva galotni. Šeit vajadzīga sieviešu dzimte."
+			],
+			[
+				"«Māja, … dzīvojām, ir pārdota.» Ievieto «kurš» pareizajā formā bez prievārda.",
+				"kurā",
+				"Dzīvojām mājā. Vieta šajā teikumā izteikta ar lokatīvu."
+			]
+		]
+	},
+	"l11": {
+		"native": [
+			[
+				"«…, Anna skatījās apkārt.» Pielāgo «iedams» darītājai un pievieno «pa ielu». Raksti visu grupu.",
+				"Iedama pa ielu",
+				"Viena darītāja ir sieviešu dzimtē. Forma «iedama» kopā ar «pa ielu» veido teicienu."
+			],
+			[
+				"«… gar jūru, zēni dziedāja.» Pielāgo divdabi «iedams».",
+				"iedami",
+				"Zēni ir vīriešu dzimtes daudzskaitlī. Abas darbības veic viņi."
+			],
+			[
+				"«… uz skolu, māsas sarunājās.» Pielāgo «skriedams».",
+				"skriedamas",
+				"Abas darbības veic māsas. Daļēji lokāmajam divdabim vajadzīga sieviešu dzimtes daudzskaitļa forma."
+			],
+			[
+				"«… smago somu, Jānis apstājās.» Pielāgo «nesdams».",
+				"nesdams",
+				"Darītājs ir Jānis. Vārds «somu» nosauc priekšmetu, tāpēc tas nenosaka divdabja dzimti."
+			],
+			[
+				"«Līga, … vēstuli, smaidīja.» Pielāgo «lasīdams».",
+				"lasīdama",
+				"Gan lasīja, gan smaidīja Līga. Divdabis ir sieviešu dzimtes vienskaitlī."
+			]
+		]
+	},
+	"l12": {
+		"native": [
+			[
+				"No «zīmēt» izveido procesa nosaukumu nominatīvā ar «-šana».",
+				"zīmēšana",
+				"No celma «zīmē-» un izskaņas «-šana» iegūst «zīmēšana»."
+			],
+			[
+				"«Atvēlu stundu … .» No «lasīt» izveido procesa nosaukumu vajadzīgajā locījumā.",
+				"lasīšanai",
+				"Lasīšana ir mērķis. Kam atvēlu stundu? Lasīšanai."
+			],
+			[
+				"No «nest» izveido procesa nosaukumu nominatīvā ar «-šana».",
+				"nešana",
+				"Forma ir «nešana». Celma beigās pirms «š» nepatur nenoteiksmes «st»."
+			],
+			[
+				"«Sākām ar … .» Izveido procesa nosaukumu no «plānot» vienskaitlī.",
+				"plānošanu",
+				"Plānot → plānošana → ar plānošanu. Prievārds maina vajadzīgo formu."
+			],
+			[
+				"No «mācīties» izveido procesa nosaukumu nominatīvā ar «-šanās».",
+				"mācīšanās",
+				"Atgriezeniskajam darbības vārdam «mācīties» atbilst «mācīšanās». Saglabā abus garos patskaņus vārdā."
+			]
+		]
+	},
+	"l13": {
+		"native": [
+			[
+				"«Viņa … klausās.» No «uzmanīgs» izveido vārdu, kas raksturo darbību.",
+				"uzmanīgi",
+				"Kā klausās? Uzmanīgi. Raksturota klausīšanās, nevis cilvēka pazīme."
+			],
+			[
+				"«Viņi strādā … .» Izveido apstākļa vārdu no «rūpīgs».",
+				"rūpīgi",
+				"«Rūpīgi» raksturo darba norisi. Tas nemainās atkarībā no darītāju skaita."
+			],
+			[
+				"«Atbilde bija … .» Ievieto īpašības vārdu «precīzs» ar nenoteikto galotni.",
+				"precīza",
+				"Kāda bija atbilde? Precīza. Lietvārds ir sieviešu dzimtes vienskaitlī."
+			],
+			[
+				"«Bērns runāja … .» Pārveido «kluss» par apstākļa vārdu.",
+				"klusi",
+				"Kā runāja? Klusi. Apstākļa vārds paskaidro darbības vārdu."
+			],
+			[
+				"«Viņš izteicās … .» Izveido apstākļa vārdu no «skaidrs».",
+				"skaidri",
+				"«Skaidri» raksturo izteikšanās veidu. Salīdzini ar pazīmi «skaidra doma»."
+			]
+		]
+	},
+	"l14": {
+		"native": [
+			[
+				"«Ja būtu laiks, es … vairāk.» Pārveido «lasīt» vēlējuma izteiksmē.",
+				"lasītu",
+				"Iedomātā situācijā vēlējuma formu veido ar «-tu». Darītāju rāda vietniekvārds «es»."
+			],
+			[
+				"«Mēs labprāt … šajā kursā.» Pārveido «mācīties» vēlējuma izteiksmē.",
+				"mācītos",
+				"«Mācīties» ir atgriezenisks darbības vārds. Vēlējuma izteiksmē vajadzīga forma ar «-tos»."
+			],
+			[
+				"«Vai jūs … atvērt logu?» Lieto «varēt» vēlējuma izteiksmē.",
+				"varētu",
+				"Vēlējuma izteiksme padara lūgumu pieklājīgāku. Personu nosauc «jūs»."
+			],
+			[
+				"«Ja būtu siltāks, viņi … pastaigā.» Ievieto «iet» vēlējuma izteiksmē.",
+				"ietu",
+				"Forma «ietu» visās personās ir vienāda. Šeit runāts par vairākiem cilvēkiem."
+			],
+			[
+				"«Ja es to zinātu, es citādi … .» Pārveido «rīkoties» vēlējuma izteiksmē.",
+				"rīkotos",
+				"Atgriezeniskajai nenoteiksmei «rīkoties» atbilst vēlējuma forma «rīkotos»."
+			]
+		]
+	},
+	"l15": {
+		"native": [
+			[
+				"«Kaimiņi stāsta, ka veikals … arī svētdienās.» Lieto «strādāt» atstāstījuma izteiksmes vienkāršajā tagadnē.",
+				"strādājot",
+				"«Strādājot» šeit ir ziņas izteicējs. Informācijas avots ir kaimiņi."
+			],
+			[
+				"«Pēc kolēģu teiktā, situācija … .» Lieto «uzlaboties» atstāstījuma izteiksmes vienkāršajā tagadnē.",
+				"uzlabojoties",
+				"Atgriezeniskajam darbības vārdam ir forma ar «-oties». Ziņa ir saņemta no kolēģiem."
+			],
+			[
+				"«Pēc viņa teiktā, ceļš … slēgts.» Lieto «būt» atstāstījuma izteiksmes vienkāršajā tagadnē.",
+				"esot",
+				"Forma «esot» parāda, ka saņemta ziņa par pašreizējo stāvokli."
+			],
+			[
+				"«Skolotāja stāsta, ka bērni daudz … .» Pārveido «lasīt» atstāstījuma izteiksmes vienkāršajā tagadnē.",
+				"lasot",
+				"Atstāstījuma forma ir «lasot». Tā nemainās atkarībā no darītāju skaita."
+			],
+			[
+				"«Pēc vadītājas teiktā, cenas … .» Lieto «augt» atstāstījuma izteiksmes vienkāršajā tagadnē.",
+				"augot",
+				"Atstāstījuma forma «augot» izsaka citas personas sniegto informāciju. Tās precizitāte jāvērtē atsevišķi."
+			]
+		]
+	},
+	"l16": {
+		"native": [
+			[
+				"«… šovakar līs.» Izvēlies rakstību «varbūt» vai «var būt» pieļāvuma nozīmē.",
+				"varbūt",
+				"Vārdu var aizstāt ar «iespējams». Šajā nozīmē «varbūt» raksta kopā."
+			],
+			[
+				"«Šis uzdevums … sarežģīts.» Ievieto «varbūt» vai «var būt».",
+				"var būt",
+				"«Var» un «būt» ir divi darbības vārdi. Salīdzini ar «mēdz būt sarežģīts»."
+			],
+			[
+				"«Man tev … jāpasaka.» Uzraksti pareizi «kaut / kas».",
+				"kaut kas",
+				"Vietniekvārda savienojumā «kaut kas» abas daļas raksta atsevišķi."
+			],
+			[
+				"«… viss ir kārtībā.» Ieraksti pareizi «pa / gaidām» ar nozīmi «līdz šim brīdim».",
+				"pagaidām",
+				"Apstākļa vārds «pagaidām» rakstāms vienā vārdā."
+			],
+			[
+				"«Es … atnācu.» Uzraksti pareizi «tik / ko» ar nozīmi «pirms maza brīža».",
+				"tikko",
+				"Apstākļa vārdu «tikko» raksta kopā ar diviem «k»."
+			]
+		]
+	},
+	"l17": {
+		"native": [
+			[
+				"«Šorīt ūdens ir … .» Domāta zema temperatūra. Ieraksti «auksts» vai «augsts».",
+				"auksts",
+				"Ūdens temperatūru šeit raksturo «auksts». Salīdzini ar vārdu «aukstums»."
+			],
+			[
+				"«Tas ir ļoti … tornis.» Izvēlies «auksts» vai «augsts», ja runa ir par torņa augstumu.",
+				"augsts",
+				"Runa ir par augstumu. Saglabā burtu «g», pat ja izruna maldina."
+			],
+			[
+				"«Viņš ir … draugs.» Atjauno «la_s», izmantojot pārbaudes formu «laba». Raksti visu vārdu.",
+				"labs",
+				"«Laba» ļauj skaidri sadzirdēt «b». Arī vīriešu dzimtes formā raksta «labs»."
+			],
+			[
+				"«Tas ir mans … .» Atjauno vārdu «dar_s» pēc formas «darba». Raksti visu vārdu.",
+				"darbs",
+				"Vārdā «darba» dzirdams «b». Pirms galotnes «-s» šis burts rakstībā saglabājas."
+			],
+			[
+				"Ieraksti sieviešu dzimtes formu no īpašības vārda «garšīgs» ar nenoteikto galotni. «Zupa ir … .»",
+				"garšīga",
+				"Salīdzini «garša», «garšīgs» un «garšīga». Saglabā garo «ī» un izvēlies galotni «-a»."
+			]
+		]
+	},
+	"l18": {
+		"native": [
+			[
+				"«Draugi … uzticas.» Ievieto «es» vajadzīgajā locījumā.",
+				"man",
+				"Kam uzticas? Man. Darbības vārds prasa datīvu."
+			],
+			[
+				"«Viņi … uzklausīja.» Aizstāj daudzpunkti ar vietniekvārdu «es» atbilstošā formā.",
+				"mani",
+				"Ko uzklausīja? Mani. Darbības vārds «uzklausīt» piesaista akuzatīvu."
+			],
+			[
+				"«Negaidiet, sāciet bez … !» Ievieto «es» pareizajā formā.",
+				"manis",
+				"Aiz «bez» te vajadzīgs vienskaitļa ģenitīvs. Bez kā? Bez manis."
+			],
+			[
+				"«Es runāju ar … .» Ievieto vietniekvārdu «tu» vajadzīgajā formā.",
+				"tevi",
+				"Ar ko runāju? Ar tevi. Prievārda «ar» dēļ šeit neder «tev»."
+			],
+			[
+				"«Es … palīdzu.» Ievieto «viņa» sieviešu dzimtes vienskaitlī.",
+				"viņai",
+				"Kam palīdzu? Viņai. Ar darbības vārdu «palīdzēt» saistīts datīvs."
+			]
+		]
+	},
+	"l19": {
+		"native": [
+			[
+				"Pārveido «ātrs» vispārākajā pakāpē. «Šis ir … vilciens.»",
+				"visātrākais",
+				"Ātrs → ātrāks → visātrākais. Vārds «vilciens» ir vīriešu dzimtes vienskaitļa nominatīvā."
+			],
+			[
+				"«Izvēlējos … ceļu.» Lieto «īss» vispārākajā pakāpē.",
+				"visīsāko",
+				"Īss → īsāks → visīsākais. Jautājums «ko?» prasa formu «visīsāko»."
+			],
+			[
+				"«Palīdzēju … dalībniecei.» Lieto «jauns» vispārākajā pakāpē.",
+				"visjaunākajai",
+				"Dalībniece ir sieviešu dzimtes vienskaitlī. Pēc «palīdzēju» vajadzīgs datīvs ar noteikto galotni."
+			],
+			[
+				"«Tā ir … istaba.» Lieto «silts» vispārākajā pakāpē.",
+				"vissiltākā",
+				"«Vis-» un «silt-» saskaras, tāpēc rakstāmi divi «s». Istaba ir sieviešu dzimtes vienskaitlī."
+			],
+			[
+				"«Mēs runājām par … risinājumiem.» Lieto «labs» vispārākajā pakāpē.",
+				"vislabākajiem",
+				"«Par risinājumiem» ir daudzskaitļa forma ar datīva galotni. Labs → labāks → vislabākajiem."
+			]
+		]
+	}
+}

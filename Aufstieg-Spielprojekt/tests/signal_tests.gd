@@ -5,6 +5,21 @@ var now=1000000
 var count=0
 var errors=0
 
+class LateFrameView:
+	extends "res://learning/signal_view.gd"
+	var pauses=0
+	func intermission():pauses+=1
+
+func stalled_view():
+	var view=LateFrameView.new()
+	view.g={"screen":"signals","focus_pending":false}
+	view.task.start(0,8)
+	view.task.state="presenting"
+	view.task.since=Time.get_ticks_usec()-Signals.STALL_US-1
+	view.presented(view.task.ticket)
+	view.tick()
+	return view
+
 func expect(ok,note):
 	count+=1
 	if ok:return
@@ -107,5 +122,17 @@ func _initialize():
 	model.rows.clear()
 	r=model.summary()
 	expect(r.ms==-1 and r.q1==-1 and r.q3==-1,"no correct responses")
+	var stalled=stalled_view()
+	var exited=stalled_view()
+	exited.g.screen="home"
+	var resumed=stalled_view()
+	resumed.task.ready(Time.get_ticks_usec())
+	resumed.task.pause()
+	verify_pause.call_deferred(stalled,exited,resumed)
+
+func verify_pause(stalled,exited,resumed):
+	expect(stalled.task.state=="paused" and stalled.pauses==1,"render callback replaces a stalled cue")
+	expect(stalled.task.interrupted==1 and stalled.task.rows.is_empty(),"stalled frame carries no score")
+	expect(exited.pauses==0 and resumed.pauses==0,"stale UI callback after leaving or resuming")
 	print("SIGNALS ",count," checks, ",errors," issues")
 	quit(int(errors>0))
